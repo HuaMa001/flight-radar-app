@@ -620,6 +620,58 @@ def send_discord_webhook(taiwan_flights: list):
             print(f"❌ Discord 發送異常: {e}")
 
 
+
+
+# ============================================================
+# 11.5 GitHub Pages 儀表板資料輸出（公開 JSON）
+# ============================================================
+def export_takeoff_dashboard_data(taiwan_flights: list[dict]):
+    """輸出本次符合起飛時間區間的台灣出發航班；不包含任何 Webhook 機密。"""
+    tz_tw = timezone(timedelta(hours=8))
+    now = datetime.now(tz_tw)
+    flights = []
+
+    for item in sorted(taiwan_flights, key=lambda x: int(x.get("dep_ts") or 0)):
+        route_parts = (item.get("route") or "未知 ➔ 未知").split(" ➔ ", 1)
+        origin = route_parts[0] if route_parts else "未知"
+        destination = route_parts[1] if len(route_parts) > 1 else "未知"
+        query = item.get("f_reg") or item.get("f_num") or ""
+        query = sanitize_ascii_registration(str(query).strip())
+        fr24_url = f"https://www.flightradar24.com/{query}" if query and query != "未知" else "https://www.flightradar24.com/"
+
+        flights.append({
+            "direction": "takeoff",
+            "flight_number": item.get("f_num") or "未知",
+            "registration": item.get("f_reg") or "未知",
+            "aircraft": item.get("ac_code") or "未知",
+            "origin": origin,
+            "destination": destination,
+            "route": item.get("route") or "未知",
+            "event_time": item.get("dep_time") or "未知",
+            "event_ts": int(item["dep_ts"]) if item.get("dep_ts") else None,
+            "image_url": item.get("image_url"),
+            "fr24_url": fr24_url,
+        })
+
+    payload = {
+        "direction": "takeoff",
+        "generated_at": now.isoformat(timespec="seconds"),
+        "generated_at_text": now.strftime("%Y-%m-%d %H:%M:%S"),
+        "timezone": "Asia/Taipei",
+        "monitor_count": len(TARGETS),
+        "flight_count": len(flights),
+        "flights": flights,
+    }
+    output_dir = os.path.join("UI", "data")
+    os.makedirs(output_dir, exist_ok=True)
+    output_path = os.path.join(output_dir, "takeoff.json")
+    temp_path = output_path + ".tmp"
+    with open(temp_path, "w", encoding="utf-8") as file:
+        json.dump(payload, file, ensure_ascii=False, indent=2)
+    os.replace(temp_path, output_path)
+    print(f"🌐 起飛儀表板 JSON 已更新：{output_path}（{len(flights)} 架）")
+
+
 # ============================================================
 # 12. 工作流程 (Scanner)
 # ============================================================
@@ -736,9 +788,14 @@ def main():
                 f["image_url"] = get_best_image_for_target(f["f_reg"], fr_api_inst)
 
             print(f"  ✈️ {f['f_num']} | {f['f_reg']} | {f['ac_code']} | {f['route']} | {f['dep_time']}")
-        send_discord_webhook(taiwan_departures)
     else:
         print("\nℹ️ 目前沒有目標班機將在 前後 10 分鐘內 自台灣起飛。")
+
+    # 無航班時也輸出空清單與最新掃描時間，避免網站殘留舊航班
+    export_takeoff_dashboard_data(taiwan_departures)
+
+    if taiwan_departures:
+        send_discord_webhook(taiwan_departures)
 
     if unmatched_targets:
         actually_unmatched = [t for t in TARGETS if t not in matched_dict]
