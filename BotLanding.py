@@ -909,13 +909,16 @@ def _format_short_eta(eta_str: str) -> str:
 
 
 def build_fr24_url(flight_item: dict) -> str:
-    query = flight_item.get("f_reg") or flight_item.get("f_num") or ""
-    query = sanitize_ascii_registration(str(query).strip())
-    return (
-        f"https://www.flightradar24.com/{query}"
-        if query and query != "未知"
-        else "https://www.flightradar24.com/"
-    )
+    reg = sanitize_ascii_registration(str(flight_item.get("f_reg") or "").strip()).lower()
+    if reg and reg != "未知":
+        return f"https://www.flightradar24.com/data/aircraft/{reg}"
+
+    f_num = sanitize_ascii_registration(str(flight_item.get("f_num") or "").strip()).lower()
+    if f_num and f_num != "未知":
+        return f"https://www.flightradar24.com/data/flights/{f_num}"
+
+    return "https://www.flightradar24.com/"
+)
 
 
 def format_landing_embed(f: dict, use_large_image: bool = True) -> dict:
