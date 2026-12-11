@@ -1,9 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-12T07:04:14+08:00",
-  "generated_at_text": "2026-12-12 07:04:14",
+  "generated_at": "2026-12-12T07:13:53+08:00",
+  "generated_at_text": "2026-12-12 07:13:53",
   "timezone": "Asia/Taipei",
   "monitor_count": 124,
-  "flight_count": 0,
-  "flights": []
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "IT240",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "TPE",
+      "destination": "FUK",
+      "route": "TPE ➔ FUK",
+      "event_time": "2026-12-12 07:16",
+      "event_ts": 1797030960,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-50033"
+    }
+  ]
 }
