@@ -1,0 +1,71 @@
+name: FlightRadar24 Target Monitor
+
+on:
+  repository_dispatch:
+    types: [cron_trigger_landing]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    steps:
+      - name: Check out 程式碼
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: 設定 Python 環境
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: 安裝套件
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: 執行監控、產生儀表板資料並推播
+        env:
+          DISCORD_WEBHOOK_URL_TPE: ${{ secrets.DISCORD_LANDING_TPE }}
+          DISCORD_WEBHOOK_URL_TSA: ${{ secrets.DISCORD_LANDING_TSA }}
+          DISCORD_WEBHOOK_URL_KHH: ${{ secrets.DISCORD_LANDING_KHH }}
+          DISCORD_WEBHOOK_URL_ELSE: ${{ secrets.DISCORD_LANDING_ELSE }}
+          DISCORD_WEBHOOK_URL_TPE_FOREIGN: ${{ secrets.DISCORD_LANDING_TPE_FOREIGN }}
+        run: python BotLanding.py
+      - name: Save arrival history & image cache
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add tw_arrival_history.json image_cache/
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update arrival history and image cache [skip ci]"
+            for i in 1 2 3; do
+              git pull --rebase --autostash && git push && break
+              echo "Push 衝突或失敗，第 $i 次重試..."
+              sleep $((i * 2))
+            done
+          fi
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload dashboard artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: UI
+
+  deploy:
+    needs: monitor
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
