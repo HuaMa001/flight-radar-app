@@ -812,7 +812,7 @@ def format_landing_embed(f: dict, use_large_image: bool = True) -> dict:
     event_status = _format_event_status(f.get("arr_ts"), "降落")
 
     embed = {
-        "title": f"🕒  {route}  ｜  {f_reg}（{ac_code}）",
+        "title": f"📍  {route}  ｜  {f_reg}（{ac_code}）",
         "url": build_fr24_url(f),
         "color": _pick_landing_color(f.get("arr_ts")),
         "description": (
