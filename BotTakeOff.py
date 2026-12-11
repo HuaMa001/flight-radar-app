@@ -606,8 +606,12 @@ def send_discord_webhook(taiwan_flights: list):
 
     for i in range(0, len(embeds), 10):
         batch = embeds[i : i + 10]
+        DASHBOARD_URL = "https://huama001.github.io/flight-radar-app/"
         payload = {
-            "content": f"**台灣起飛快報（共 {len(taiwan_flights)} 架）**",
+            "content": (
+                f"**台灣起飛快報（共 {len(taiwan_flights)} 架）**\n"
+                f"🌐 [開啟台灣航班監控儀表板]({DASHBOARD_URL})"
+            ),
             "embeds": batch,
         }
 
