@@ -22,7 +22,6 @@ DISCORD_WEBHOOK_URL_ELSE = os.getenv("DISCORD_WEBHOOK_URL_ELSE", "")
 DEFAULT_WEBHOOK_URL = os.getenv("DISCORD_WEBHOOK_URL", os.getenv("DISCORD", ""))
 
 
-
 def sanitize_ascii_registration(value: str) -> str:
     """
     將各種看起來像減號、但編碼不同的破折號統一轉成標準 ASCII "-"，
@@ -199,6 +198,17 @@ def get_routing_category(dest_text: str, reg_text: str) -> str:
     if "KHH" in d or "RCKH" in d or "KAOHSIUNG" in d or "高雄" in d:
         return "KHH"
     return "ELSE"
+
+
+# ============================================================
+# 4.5 台灣全體降落頻率紀錄模組（不限清單、依註冊號、一天算 1 次）
+# ============================================================
+
+
+
+
+
+
 
 
 # ============================================================
@@ -794,12 +804,8 @@ def send_discord_webhook(taiwan_flights: list):
 
         for i in range(0, len(embeds), 10):
             batch = embeds[i : i + 10]
-            DASHBOARD_URL = "https://huama001.github.io/flight-radar-app/"
             payload = {
-                "content": (
-                    f"**[{category}] 台灣降落快報（共 {len(flights)} 架 · UTC+8）**\n"
-                    f"🌐 [開啟台灣航班監控儀表板]({DASHBOARD_URL})"
-                ),
+                "content": f"**[{category}] 台灣降落快報（共 {len(flights)} 架 · UTC+8）**",
                 "embeds": batch,
             }
             try:
@@ -852,7 +858,7 @@ def export_dashboard_data(taiwan_flights: list[dict], monitor_count: int):
 
     output_dir = os.path.join("UI", "data")
     os.makedirs(output_dir, exist_ok=True)
-    output_path = os.path.join(output_dir, "dashboard.json")
+    output_path = os.path.join(output_dir, "landing.json")
     temp_path = output_path + ".tmp"
     with open(temp_path, "w", encoding="utf-8") as file:
         json.dump(payload, file, ensure_ascii=False, indent=2)
