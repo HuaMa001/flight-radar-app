@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-12T03:07:11+08:00",
-  "generated_at_text": "2026-12-12 03:07:11",
+  "generated_at": "2026-12-12T04:08:52+08:00",
+  "generated_at_text": "2026-12-12 04:08:52",
   "timezone": "Asia/Taipei",
-  "monitor_count": 93,
-  "arrival_count": 5,
+  "monitor_count": 124,
+  "arrival_count": 7,
   "flights": [
     {
-      "flight_number": "BR11",
-      "registration": "B-16715",
+      "flight_number": "BR15",
+      "registration": "B-16706",
       "aircraft": "B77W",
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-12 04:45",
-      "arr_ts": 1797021929,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
+      "eta_time": "2026-12-12 05:03",
+      "arr_ts": 1797023036,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
     {
       "flight_number": "JX1",
@@ -30,14 +30,26 @@
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
     {
+      "flight_number": "BR11",
+      "registration": "B-16715",
+      "aircraft": "B77W",
+      "origin": "LAX",
+      "destination": "TPE",
+      "route": "LAX ➔ TPE",
+      "eta_time": "2026-12-12 05:18",
+      "arr_ts": 1797023897,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
+    },
+    {
       "flight_number": "CI54",
       "registration": "B-18918",
       "aircraft": "A359",
       "origin": "BNE",
       "destination": "TPE",
       "route": "BNE ➔ TPE",
-      "eta_time": "2026-12-12 05:29",
-      "arr_ts": 1797024563,
+      "eta_time": "2026-12-12 05:31",
+      "arr_ts": 1797024687,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1541170_1794418589.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
@@ -48,8 +60,8 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-12 05:48",
-      "arr_ts": 1797025705,
+      "eta_time": "2026-12-12 06:01",
+      "arr_ts": 1797026517,
       "image_url": "https://cdn.jetphotos.com/640cb/6/956709_1795103624.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
@@ -64,6 +76,18 @@
       "arr_ts": 1797048900,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
+    },
+    {
+      "flight_number": "AK176",
+      "registration": "9M-VAA",
+      "aircraft": "A21N",
+      "origin": "KUL",
+      "destination": "TPE",
+      "route": "KUL ➔ TPE",
+      "eta_time": "2026-12-12 14:25",
+      "arr_ts": 1797056700,
+      "image_url": "https://t.plnspttrs.net/41718/1976654_4a1a43dd59_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-vaa"
     }
   ]
 }
