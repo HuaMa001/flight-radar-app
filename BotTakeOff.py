@@ -10,11 +10,26 @@ from FlightRadarAPI import FlightRadar24API
 # ============================================================
 # 1. 環境變數與 targets.txt
 # ============================================================
-
 DISCORD_WEBHOOK_URL = os.getenv(
     "DISCORD_WEBHOOK_URL",
     os.getenv("DISCORD", "")
 )
+
+
+def sanitize_ascii_registration(value: str) -> str:
+    """
+    將各種看起來像減號、但編碼不同的破折號統一轉成標準 ASCII "-"，
+    並過濾掉無法送進 HTTP 請求的非 ASCII 字元。
+    """
+    if not value:
+        return value
+    dash_variants = ["‐", "‑", "‒", "–", "—", "―", "－", "−", "─"]
+    result = str(value)
+    for d in dash_variants:
+        result = result.replace(d, "-")
+    result = result.encode("ascii", "ignore").decode("ascii")
+    return result.strip()
+
 
 def load_targets(filepath: str = "targets.txt") -> list[str]:
     targets = []
@@ -22,7 +37,7 @@ def load_targets(filepath: str = "targets.txt") -> list[str]:
         try:
             with open(filepath, "r", encoding="utf-8") as f:
                 targets = [
-                    line.strip().upper()
+                    sanitize_ascii_registration(line.strip().upper())
                     for line in f
                     if line.strip() and not line.strip().startswith("#")
                 ]
@@ -41,10 +56,15 @@ def load_targets(filepath: str = "targets.txt") -> list[str]:
                 .replace('"', "")
                 .replace("'", "")
             )
-            targets = [t.strip().upper() for t in cleaned_raw.split(",") if t.strip()]
+            targets = [
+                sanitize_ascii_registration(t.strip().upper())
+                for t in cleaned_raw.split(",")
+                if t.strip()
+            ]
             print(f"📋 成功從環境變數載入 {len(targets)} 架目標飛機！")
 
     return list(dict.fromkeys(targets))
+
 
 TARGETS = load_targets("targets.txt")
 
@@ -52,7 +72,6 @@ TARGETS = load_targets("targets.txt")
 # ============================================================
 # 2. HTTP Session (FR24 專用)
 # ============================================================
-
 http_session = requests.Session()
 adapter = requests.adapters.HTTPAdapter(pool_connections=30, pool_maxsize=30, max_retries=1)
 http_session.mount("https://", adapter)
@@ -62,12 +81,12 @@ http_session.mount("http://", adapter)
 # ============================================================
 # 3. Header
 # ============================================================
-
 USER_AGENTS = [
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36",
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0",
 ]
+
 
 def get_headers():
     return {
@@ -83,13 +102,15 @@ def get_headers():
 # ============================================================
 # 4. 基本工具
 # ============================================================
-
 def normalize_target(value: str) -> str:
-    if not value: return ""
+    if not value:
+        return ""
     return str(value).upper().strip().replace("-", "").replace(" ", "")
 
+
 def format_full_datetime(ts: int | None) -> str:
-    if not ts: return "未知"
+    if not ts:
+        return "未知"
     try:
         tz_tw = timezone(timedelta(hours=8))
         dt = datetime.fromtimestamp(int(ts), tz=tz_tw)
@@ -97,8 +118,10 @@ def format_full_datetime(ts: int | None) -> str:
     except Exception:
         return "未知"
 
+
 def check_is_taiwan(text_or_code: str) -> bool:
-    if not text_or_code or text_or_code == "未知": return False
+    if not text_or_code or text_or_code == "未知":
+        return False
     s = str(text_or_code).upper().strip()
     tw_airport_codes = {
         "TPE", "TSA", "KHH", "RMQ", "TNN", "HUN", "TTT", "MZG",
@@ -106,8 +129,10 @@ def check_is_taiwan(text_or_code: str) -> bool:
         "RCMQ", "RCNN", "RCHU", "RCFG", "RCBS", "RCFN", "RCKW",
         "RCMT", "RCLY",
     }
-    if s in tw_airport_codes: return True
-    if len(s) == 4 and s.startswith("RC"): return True
+    if s in tw_airport_codes:
+        return True
+    if len(s) == 4 and s.startswith("RC"):
+        return True
     tw_name_keywords = [
         "TAIPEI", "TAIWAN", "KAOHSIUNG", "TAICHUNG", "TAINAN",
         "HUALIEN", "TAITUNG", "PENGHU", "KINMEN", "MATSU",
@@ -119,10 +144,14 @@ def check_is_taiwan(text_or_code: str) -> bool:
 # ============================================================
 # 5. 圖片獨立請求與 Wikimedia Commons 備援模組
 # ============================================================
-
 def fetch_wikimedia_image(registration: str) -> str | None:
     """當 PlaneSpotters 失敗時，透過 Wikimedia Commons API 進行備援搜尋"""
-    if not registration or registration == "未知": return None
+    if not registration or registration == "未知":
+        return None
+    registration = sanitize_ascii_registration(registration.strip().upper())
+    if not registration:
+        return None
+
     try:
         print(f"     [圖片] 正在向 Wikimedia Commons 搜尋 {registration} 的圖片...")
         search_url = "https://commons.wikimedia.org/w/api.php"
@@ -132,11 +161,11 @@ def fetch_wikimedia_image(registration: str) -> str | None:
             "list": "search",
             "srnamespace": "6",
             "srsearch": registration,
-            "srlimit": 1
+            "srlimit": 1,
         }
-        headers = {"User-Agent": "FlightTrackerBot/1.0 (Educational Project)"}
+        headers = {"User-Agent": "TaiwanFlightWatcher/1.0 (+https://github.com/HuaMa001/flight-radar-app)"}
         res = requests.get(search_url, params=search_params, headers=headers, timeout=5)
-        
+
         if res.status_code == 200:
             data = res.json()
             search_results = data.get("query", {}).get("search", [])
@@ -147,30 +176,35 @@ def fetch_wikimedia_image(registration: str) -> str | None:
                     "format": "json",
                     "titles": file_title,
                     "prop": "imageinfo",
-                    "iiprop": "url"
+                    "iiprop": "url",
                 }
                 info_res = requests.get(search_url, params=info_params, headers=headers, timeout=5)
                 if info_res.status_code == 200:
                     pages = info_res.json().get("query", {}).get("pages", {})
-                    for page_id, page_info in pages.items():
+                    for _, page_info in pages.items():
                         imageinfo = page_info.get("imageinfo", [])
                         if imageinfo:
-                            print(f"     [圖片] 成功從 Wikimedia Commons 獲取圖片！")
+                            print("     [圖片] 成功從 Wikimedia Commons 獲取圖片！")
                             return imageinfo[0].get("url")
     except Exception as e:
         print(f"     [圖片] Wikimedia 查詢異常: {e}")
     return None
 
+
 def fetch_planespotters_image(registration: str) -> str | None:
     """獨立乾淨的請求，失敗時自動導向 Wikimedia 備援"""
-    if not registration or registration == "未知": return None
+    if not registration or registration == "未知":
+        return None
+    registration = sanitize_ascii_registration(registration.strip().upper())
+    if not registration:
+        return None
+
     try:
         print(f"     [圖片] 正在向 PlaneSpotters 請求 {registration} 的兜底圖片...")
-        url = f"https://api.planespotters.net/pub/photos/reg/{registration.strip()}"
+        url = f"https://api.planespotters.net/pub/photos/reg/{registration}"
         clean_headers = {
-            "User-Agent": random.choice(USER_AGENTS),
-            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-            "Accept-Language": "en-US,en;q=0.5"
+            "User-Agent": "TaiwanFlightWatcher/1.0 (+https://github.com/HuaMa001/flight-radar-app)",
+            "Accept": "application/json, text/plain, */*",
         }
         res = requests.get(url, headers=clean_headers, timeout=5)
         if res.status_code == 200:
@@ -181,14 +215,18 @@ def fetch_planespotters_image(registration: str) -> str | None:
             print(f"     [圖片] PlaneSpotters 拒絕請求，狀態碼: {res.status_code}")
     except Exception as e:
         print(f"     [圖片] 獲取 {registration} 發生異常: {e}")
-    
-    # PlaneSpotters 失敗時，轉交 Wikimedia Commons 兜底
+
     return fetch_wikimedia_image(registration)
+
 
 def get_best_image_for_target(f_reg: str, fr_api_inst) -> str | None:
     """最終確認推播前，才執行的深度圖片搜尋邏輯"""
-    if not f_reg or f_reg == "未知": return None
-    
+    if not f_reg or f_reg == "未知":
+        return None
+    f_reg = sanitize_ascii_registration(f_reg.strip().upper())
+    if not f_reg:
+        return None
+
     # 1. 優先透過歷史記錄溯源，拿取 FR24 官方 JetPhotos 大圖
     try:
         print(f"     [圖片] 正在向 FR24 尋找 {f_reg} 的官方高畫質圖片...")
@@ -200,7 +238,7 @@ def get_best_image_for_target(f_reg: str, fr_api_inst) -> str | None:
                 if flight_id:
                     details = fetch_direct_clickhandler(fr_api_inst, flight_id)
                     if details and details.get("image_url"):
-                        print(f"     [圖片] 成功獲取 FR24 官方圖片！")
+                        print("     [圖片] 成功獲取 FR24 官方圖片！")
                         return details["image_url"]
                     break
     except Exception:
@@ -213,7 +251,6 @@ def get_best_image_for_target(f_reg: str, fr_api_inst) -> str | None:
 # ============================================================
 # 6. FlightRadar24 擷取即時詳細資料
 # ============================================================
-
 def fetch_direct_clickhandler(fr_api_inst, flight_obj_or_id) -> dict | None:
     try:
         if hasattr(flight_obj_or_id, "id"):
@@ -222,6 +259,7 @@ def fetch_direct_clickhandler(fr_api_inst, flight_obj_or_id) -> dict | None:
             class DummyFlight:
                 def __init__(self, fid):
                     self.id = fid
+
             details = fr_api_inst.get_flight_details(DummyFlight(flight_obj_or_id))
 
         if not details or not isinstance(details, dict):
@@ -232,12 +270,16 @@ def fetch_direct_clickhandler(fr_api_inst, flight_obj_or_id) -> dict | None:
         dest_obj = (airport.get("destination") or {}).get("code") or {}
 
         origin = (
-            orig_obj.get("iata") or orig_obj.get("icao") or 
-            (airport.get("origin") or {}).get("name") or "未知"
+            orig_obj.get("iata")
+            or orig_obj.get("icao")
+            or (airport.get("origin") or {}).get("name")
+            or "未知"
         )
         destination = (
-            dest_obj.get("iata") or dest_obj.get("icao") or 
-            (airport.get("destination") or {}).get("pluginData", {}).get("details", {}).get("name") or "未知"
+            dest_obj.get("iata")
+            or dest_obj.get("icao")
+            or (airport.get("destination") or {}).get("pluginData", {}).get("details", {}).get("name")
+            or "未知"
         )
 
         ident = details.get("identification") or {}
@@ -277,7 +319,6 @@ def fetch_direct_clickhandler(fr_api_inst, flight_obj_or_id) -> dict | None:
 # ============================================================
 # 7. 建立高速航班索引 & 尋找目標
 # ============================================================
-
 def build_flight_index(all_flights: list) -> dict:
     index = {"registration": {}, "number": {}, "callsign": {}, "normalized": {}}
     for f in all_flights:
@@ -292,11 +333,17 @@ def build_flight_index(all_flights: list) -> dict:
                     index["normalized"][norm] = f
     return index
 
+
 def find_target_in_index(target: str, flight_index: dict):
     t_upper = target.upper().strip()
     t_norm = normalize_target(t_upper)
-    for key, mt in [("registration", "EXACT_REGISTRATION"), ("number", "EXACT_FLIGHT_NUMBER"), ("callsign", "EXACT_CALLSIGN")]:
-        if f := flight_index[key].get(t_upper): return f, mt
+    for key, mt in [
+        ("registration", "EXACT_REGISTRATION"),
+        ("number", "EXACT_FLIGHT_NUMBER"),
+        ("callsign", "EXACT_CALLSIGN"),
+    ]:
+        if f := flight_index[key].get(t_upper):
+            return f, mt
     if t_norm and (f := flight_index["normalized"].get(t_norm)):
         return f, "NORMALIZED_MATCH"
     return None, None
@@ -305,30 +352,36 @@ def find_target_in_index(target: str, flight_index: dict):
 # ============================================================
 # 8. 構建標準結果
 # ============================================================
-
 def build_result(target_raw: str, flight, details: dict, source: str) -> dict | None:
-    if not details: return None
+    if not details:
+        return None
     orig, dest, dep_ts = details["origin"], details["destination"], details["dep_ts"]
-    
+
     f_num = details["f_num"]
-    if f_num == "未知": f_num = getattr(flight, "number", "") or getattr(flight, "callsign", "") or target_raw
+    if f_num == "未知":
+        f_num = getattr(flight, "number", "") or getattr(flight, "callsign", "") or target_raw
     f_reg = details["f_reg"]
-    if f_reg == "未知": f_reg = getattr(flight, "registration", "") or target_raw
+    if f_reg == "未知":
+        f_reg = getattr(flight, "registration", "") or target_raw
 
     return {
-        "target": target_raw, "f_num": f_num, "f_reg": f_reg, "ac_code": details["ac_code"],
-        "route": f"{orig} ➔ {dest}", 
-        "dep_time": details["dep_time"], "dep_ts": dep_ts,
-        "is_taiwan_origin": check_is_taiwan(orig), 
+        "target": target_raw,
+        "f_num": f_num,
+        "f_reg": f_reg,
+        "ac_code": details["ac_code"],
+        "route": f"{orig} ➔ {dest}",
+        "dep_time": details["dep_time"],
+        "dep_ts": dep_ts,
+        "is_taiwan_origin": check_is_taiwan(orig),
         "is_future": bool(dep_ts and int(dep_ts) > int(time.time())),
-        "image_url": details["image_url"], "source": source
+        "image_url": details["image_url"],
+        "source": source,
     }
 
 
 # ============================================================
 # 9. 階段 1.5：掃描台灣機場起飛時刻表 (無圖片負擔)
 # ============================================================
-
 def scan_taiwan_airport_schedules(unmatched_targets: list) -> dict:
     print("\n🛫 階段 1.5：主動掃描台灣四大機場起飛時刻表...")
     start_time = time.time()
@@ -337,12 +390,26 @@ def scan_taiwan_airport_schedules(unmatched_targets: list) -> dict:
     query_ts = int(time.time()) - (2 * 3600)
 
     for apt in airports:
-        url = f"https://api.flightradar24.com/common/v1/airport.json?code={apt}&plugin[]=schedule&plugin-setting[schedule][mode]=departures&plugin-setting[schedule][timestamp]={query_ts}&page=1&limit=150"
+        url = (
+            f"https://api.flightradar24.com/common/v1/airport.json?code={apt}"
+            f"&plugin[]=schedule&plugin-setting[schedule][mode]=departures"
+            f"&plugin-setting[schedule][timestamp]={query_ts}&page=1&limit=150"
+        )
         try:
             res = http_session.get(url, headers=get_headers(), timeout=5)
-            if res.status_code != 200: continue
+            if res.status_code != 200:
+                continue
 
-            departures = res.json().get("result", {}).get("response", {}).get("airport", {}).get("pluginData", {}).get("schedule", {}).get("departures", {}).get("data", [])
+            departures = (
+                res.json()
+                .get("result", {})
+                .get("response", {})
+                .get("airport", {})
+                .get("pluginData", {})
+                .get("schedule", {})
+                .get("departures", {})
+                .get("data", [])
+            )
             for dep in departures:
                 flight = dep.get("flight", {})
                 f_reg = flight.get("aircraft", {}).get("registration", "")
@@ -350,27 +417,31 @@ def scan_taiwan_airport_schedules(unmatched_targets: list) -> dict:
 
                 for t in unmatched_targets:
                     t_norm = normalize_target(t)
-                    if not t_norm: continue
+                    if not t_norm:
+                        continue
 
                     if t_norm == normalize_target(f_reg) or t_norm == normalize_target(f_num):
                         dest = flight.get("airport", {}).get("destination", {}).get("code", {}).get("iata", "未知")
                         dep_ts = flight.get("time", {}).get("scheduled", {}).get("departure")
                         dep_time_str = format_full_datetime(dep_ts)
-                        
+
                         matched[t] = {
-                            "target": t, "f_num": f_num or t, "f_reg": f_reg or "未知",
+                            "target": t,
+                            "f_num": f_num or t,
+                            "f_reg": f_reg or "未知",
                             "ac_code": flight.get("aircraft", {}).get("model", {}).get("code", "未知"),
-                            "route": f"{apt} ➔ {dest}", 
-                            "dep_time": dep_time_str, "dep_ts": dep_ts,
+                            "route": f"{apt} ➔ {dest}",
+                            "dep_time": dep_time_str,
+                            "dep_ts": dep_ts,
                             "is_taiwan_origin": True,
                             "is_future": bool(dep_ts and int(dep_ts) > int(time.time())),
                             "image_url": None,
-                            "source": f"📅 機場時刻表 ({apt})"
+                            "source": f"📅 機場時刻表 ({apt})",
                         }
                         print(f"  └─ 🟢 [時刻表抓取] {t} -> {f_num} ({apt} ➔ {dest}) | 🕒 {dep_time_str}")
         except Exception as e:
             print(f"⚠️ 讀取機場 {apt} 失敗: {e}")
-            
+
     print(f"🛫 階段 1.5 完成：{time.time() - start_time:.2f} 秒 (找到 {len(matched)} 架)")
     return matched
 
@@ -378,7 +449,6 @@ def scan_taiwan_airport_schedules(unmatched_targets: list) -> dict:
 # ============================================================
 # 10. 使用 Flight List API 精準補查 (無圖片負擔)
 # ============================================================
-
 def web_search_target(target_raw: str) -> dict | None:
     target_raw = target_raw.upper().strip()
 
@@ -386,10 +456,12 @@ def web_search_target(target_raw: str) -> dict | None:
         url = f"https://api.flightradar24.com/common/v1/flight/list.json?query={target_raw}&fetchBy={fetch_by}&page=1&limit=15"
         try:
             res = http_session.get(url, headers=get_headers(), timeout=5)
-            if res.status_code != 200: continue
-            
+            if res.status_code != 200:
+                continue
+
             flights = res.json().get("result", {}).get("response", {}).get("data", [])
-            if not flights: continue
+            if not flights:
+                continue
 
             current_ts = int(time.time())
             valid_flights = []
@@ -397,24 +469,43 @@ def web_search_target(target_raw: str) -> dict | None:
             for f in flights:
                 orig = f.get("airport", {}).get("origin", {}).get("code", {}).get("iata")
                 dest = f.get("airport", {}).get("destination", {}).get("code", {}).get("iata")
-                if not orig or not dest: continue
+                if not orig or not dest:
+                    continue
 
                 t_info = f.get("time", {})
-                dep_ts = t_info.get("estimated", {}).get("departure") or t_info.get("scheduled", {}).get("departure") or t_info.get("real", {}).get("departure")
-                if dep_ts: valid_flights.append((f, int(dep_ts), orig))
+                dep_ts = (
+                    t_info.get("estimated", {}).get("departure")
+                    or t_info.get("scheduled", {}).get("departure")
+                    or t_info.get("real", {}).get("departure")
+                )
+                if dep_ts:
+                    valid_flights.append((f, int(dep_ts), orig))
 
-            if not valid_flights: continue
+            if not valid_flights:
+                continue
 
             best_flight = None
-            tw_flights = [(f, ts) for f, ts, orig in valid_flights if check_is_taiwan(orig) and abs(ts - current_ts) <= (12 * 3600)]
+            tw_flights = [
+                (f, ts)
+                for f, ts, orig in valid_flights
+                if check_is_taiwan(orig) and abs(ts - current_ts) <= (12 * 3600)
+            ]
 
-            if tw_flights: best_flight = min(tw_flights, key=lambda x: abs(x[1] - current_ts))[0]
+            if tw_flights:
+                best_flight = min(tw_flights, key=lambda x: abs(x[1] - current_ts))[0]
             else:
-                recent_flights = [(f, ts) for f, ts, orig in valid_flights if abs(ts - current_ts) <= (24 * 3600)]
-                if recent_flights: best_flight = min(recent_flights, key=lambda x: abs(x[1] - current_ts))[0]
-                else: best_flight = min(valid_flights, key=lambda x: abs(x[1] - current_ts))[0]
-            
-            if not best_flight: continue
+                recent_flights = [
+                    (f, ts)
+                    for f, ts, orig in valid_flights
+                    if abs(ts - current_ts) <= (24 * 3600)
+                ]
+                if recent_flights:
+                    best_flight = min(recent_flights, key=lambda x: abs(x[1] - current_ts))[0]
+                else:
+                    best_flight = min(valid_flights, key=lambda x: abs(x[1] - current_ts))[0]
+
+            if not best_flight:
+                continue
 
             orig = best_flight.get("airport", {}).get("origin", {}).get("code", {}).get("iata", "未知")
             dest = best_flight.get("airport", {}).get("destination", {}).get("code", {}).get("iata", "未知")
@@ -422,21 +513,30 @@ def web_search_target(target_raw: str) -> dict | None:
             ident = best_flight.get("identification", {})
             f_num = ident.get("number", {}).get("default") or ident.get("callsign", {}).get("default") or target_raw
             ac_code = best_flight.get("aircraft", {}).get("model", {}).get("code", "未知")
-            
+
             t_info = best_flight.get("time", {})
-            dep_ts = t_info.get("estimated", {}).get("departure") or t_info.get("scheduled", {}).get("departure") or t_info.get("real", {}).get("departure")
+            dep_ts = (
+                t_info.get("estimated", {}).get("departure")
+                or t_info.get("scheduled", {}).get("departure")
+                or t_info.get("real", {}).get("departure")
+            )
 
             t_norm = normalize_target(target_raw)
-            if not (t_norm == normalize_target(f_reg) or t_norm == normalize_target(f_num)): continue
+            if not (t_norm == normalize_target(f_reg) or t_norm == normalize_target(f_num)):
+                continue
 
             return {
-                "target": target_raw, "f_num": f_num, "f_reg": f_reg, "ac_code": ac_code,
-                "route": f"{orig} ➔ {dest}", 
-                "dep_time": format_full_datetime(dep_ts), "dep_ts": dep_ts,
+                "target": target_raw,
+                "f_num": f_num,
+                "f_reg": f_reg,
+                "ac_code": ac_code,
+                "route": f"{orig} ➔ {dest}",
+                "dep_time": format_full_datetime(dep_ts),
+                "dep_ts": dep_ts,
                 "is_taiwan_origin": check_is_taiwan(orig),
                 "is_future": bool(dep_ts and int(dep_ts) > current_ts),
                 "image_url": None,
-                "source": f"🔍 航班資料庫 API ({fetch_by.upper()})"
+                "source": f"🔍 航班資料庫 API ({fetch_by.upper()})",
             }
         except Exception:
             continue
@@ -444,52 +544,74 @@ def web_search_target(target_raw: str) -> dict | None:
 
 
 # ============================================================
-# 11. Discord 與推播 (清爽水藍色排版)
+# 11. Discord 與推播（精簡清爽排版、不去重完整發送）
 # ============================================================
+def build_takeoff_fr24_url(flight_item: dict) -> str:
+    query = flight_item.get("f_reg") or flight_item.get("f_num") or ""
+    query = sanitize_ascii_registration(str(query).strip())
+    return (
+        f"https://www.flightradar24.com/{query}"
+        if query and query != "未知"
+        else "https://www.flightradar24.com/"
+    )
+
+
+def format_takeoff_embed(f: dict, use_large_image: bool = True) -> dict:
+    f_num = f.get("f_num", "未知")
+    f_reg = f.get("f_reg", "未知")
+    ac_code = f.get("ac_code", "未知")
+    route = f.get("route", "未知")
+    dep_time = f.get("dep_time", "未知")
+    source = f.get("source", "FR24")
+
+    embed = {
+        "title": f"🛫 起飛｜{f_num}（{f_reg} · {ac_code}）",
+        "url": build_takeoff_fr24_url(f),
+        "color": 0x3498DB,
+        "description": (
+            f"**航線：** `{route}`\n"
+            f"**預計起飛：** `{dep_time}`（UTC+8）"
+        ),
+        "footer": {
+            "text": f"來源：{source}"
+        },
+    }
+
+    img_url = f.get("image_url")
+    if img_url:
+        if use_large_image:
+            embed["image"] = {"url": img_url}
+        else:
+            embed["thumbnail"] = {"url": img_url}
+
+    return embed
+
 
 def send_discord_webhook(taiwan_flights: list):
     if not DISCORD_WEBHOOK_URL:
         print("⚠️ 未設定 DISCORD Webhook URL，跳過推播。")
         return
 
-    embeds = []
-    for f in taiwan_flights:
-        embed = {
-            "title": f"🚨 彩繪機台灣起飛警報：{f['f_num']}",
-            "color": 0x3498DB,
-            "fields": [
-                {
-                    "name": "機身註冊號", 
-                    "value": f"`{f['f_reg']}` ({f['ac_code']})", 
-                    "inline": True
-                },
-                {
-                    "name": "航線狀況", 
-                    "value": f"📍 **{f['route']}**", 
-                    "inline": True
-                },
-                {
-                    "name": "預計起飛 (UTC+8)", 
-                    "value": f"🕒 `{f['dep_time']}`", 
-                    "inline": False
-                }
-            ],
-            "footer": {
-                "text": f"FR24 智慧航班監測系統 • 來源：{f['source']}"
-            },
-        }
+    if not taiwan_flights:
+        return
 
-        if f.get("image_url"):
-            embed["image"] = {"url": f["image_url"]}
+    # 同時 <= 2 架顯示大圖；>= 3 架自動改用右側小圖避免洗版
+    use_large_image = len(taiwan_flights) <= 2
 
-        embeds.append(embed)
+    embeds = [
+        format_takeoff_embed(f, use_large_image=use_large_image)
+        for f in taiwan_flights
+    ]
 
     for i in range(0, len(embeds), 10):
         batch = embeds[i : i + 10]
-        payload = {"embeds": batch}
-        
+        payload = {
+            "content": f"**台灣起飛快報（共 {len(taiwan_flights)} 架）**",
+            "embeds": batch,
+        }
+
         try:
-            res = requests.post(DISCORD_WEBHOOK_URL, json=payload, timeout=5)
+            res = requests.post(DISCORD_WEBHOOK_URL, json=payload, timeout=8)
             if res.status_code in [200, 204]:
                 print(f"✅ 成功推播第 {i // 10 + 1} 批共 {len(batch)} 架台灣起飛航班！")
             else:
@@ -501,13 +623,13 @@ def send_discord_webhook(taiwan_flights: list):
 # ============================================================
 # 12. 工作流程 (Scanner)
 # ============================================================
-
 def deep_scan_unmatched(unmatched_targets: list):
-    if not unmatched_targets: return {}
+    if not unmatched_targets:
+        return {}
     print(f"\n🔍 第二階段：啟動航班資料庫深層補查 ({len(unmatched_targets)} 架)...")
     start_time = time.time()
     results = {}
-    
+
     with ThreadPoolExecutor(max_workers=min(10, max(1, len(unmatched_targets)))) as executor:
         future_to_target = {executor.submit(web_search_target, target): target for target in unmatched_targets}
         for future in as_completed(future_to_target):
@@ -528,23 +650,23 @@ def deep_scan_unmatched(unmatched_targets: list):
 # ============================================================
 # 13. 最終篩選 (起飛時間：現在 - 10分 <= 起飛 <= 現在 + 10分)
 # ============================================================
-
 def filter_taiwan_departures(matched_dict: dict, minutes_ahead: int = 10, minutes_behind: int = 10):
     now_ts = int(time.time())
     upper_limit_ts = now_ts + (minutes_ahead * 60)
     lower_limit_ts = now_ts - (minutes_behind * 60)
 
     taiwan_departures = []
-    
+
     for f in matched_dict.values():
-        if not f.get("is_taiwan_origin"): continue
+        if not f.get("is_taiwan_origin"):
+            continue
         try:
             dep_ts = int(f.get("dep_ts", 0))
-            if lower_limit_ts <= dep_ts <= upper_limit_ts: 
+            if lower_limit_ts <= dep_ts <= upper_limit_ts:
                 taiwan_departures.append(f)
         except Exception:
             continue
-            
+
     taiwan_departures.sort(key=lambda x: (x.get("dep_ts") or 0))
     return taiwan_departures
 
@@ -552,7 +674,6 @@ def filter_taiwan_departures(matched_dict: dict, minutes_ahead: int = 10, minute
 # ============================================================
 # 14. 主程式
 # ============================================================
-
 def main():
     program_start = time.time()
     print("=" * 65 + "\n✈️ FR24 高速智慧航班起飛監測系統 (100% 資料庫覆蓋升級版)\n" + "=" * 65)
@@ -562,7 +683,8 @@ def main():
         return
     print(f"🎯 監控目標：{len(TARGETS)} 架")
 
-    try: fr_api_inst = FlightRadar24API()
+    try:
+        fr_api_inst = FlightRadar24API()
     except Exception as e:
         print(f"❌ 無法建立 FlightRadar24API：{e}")
         return
@@ -572,7 +694,7 @@ def main():
     matched_dict, unmatched_targets = {}, []
     snapshot = fr_api_inst.get_flights() or []
     flight_index = build_flight_index(snapshot)
-    
+
     for target in TARGETS:
         flight, match_type = find_target_in_index(target, flight_index)
         if flight and (details := fetch_direct_clickhandler(fr_api_inst, flight)):
@@ -612,7 +734,7 @@ def main():
         for f in taiwan_departures:
             if not f.get("image_url"):
                 f["image_url"] = get_best_image_for_target(f["f_reg"], fr_api_inst)
-                
+
             print(f"  ✈️ {f['f_num']} | {f['f_reg']} | {f['ac_code']} | {f['route']} | {f['dep_time']}")
         send_discord_webhook(taiwan_departures)
     else:
@@ -622,7 +744,8 @@ def main():
         actually_unmatched = [t for t in TARGETS if t not in matched_dict]
         if actually_unmatched:
             print("\n❌ 以下目標目前無近期飛行紀錄 (可能在長程維修中)：")
-            for t in actually_unmatched: print(f"    - {t}")
+            for t in actually_unmatched:
+                print(f"    - {t}")
 
     print("\n✅ 程式執行完成。")
 
