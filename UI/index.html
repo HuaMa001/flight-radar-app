@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101827">
-  <meta name="description" content="Taiwan Flight Watcher 台灣航班監控與降落資訊">
+  <meta name="description" content="Taiwan Flight Watcher 台灣航班起降資訊">
   <title>Taiwan Flight Watcher</title>
   <link rel="stylesheet" href="./style.css">
 </head>
@@ -20,9 +20,9 @@
 
     <section class="intro">
       <div>
-        <p class="eyebrow">AIRCRAFT ARRIVAL MONITOR · UTC+8</p>
-        <h1>台灣降落快報</h1>
-        <p class="subline">追蹤目標航機的台灣預計降落資訊</p>
+        <p class="eyebrow">AIRCRAFT MOVEMENT MONITOR · UTC+8</p>
+        <h1>台灣航班起降快報</h1>
+        <p class="subline">追蹤目標航機在台灣的起飛與降落資訊</p>
       </div>
       <button id="refresh-button" class="refresh-button" type="button">↻ <span>重新整理</span></button>
     </section>
@@ -38,6 +38,11 @@
         <strong id="arrival-count">—</strong>
         <span class="stat-foot">Taiwan arrivals</span>
       </article>
+      <article class="stat-card">
+        <span class="stat-label">預計起飛</span>
+        <strong id="takeoff-count">—</strong>
+        <span class="stat-foot">Taiwan departures</span>
+      </article>
       <article class="stat-card stat-wide">
         <span class="stat-label">資料更新時間</span>
         <strong id="updated-at" class="updated-value">讀取中…</strong>
@@ -52,7 +57,12 @@
       </div>
 
       <div class="toolbar">
-        <div class="filters" role="group" aria-label="依目的機場篩選">
+        <div class="filters" role="group" aria-label="依航班方向篩選">
+          <button class="filter direction-filter active" data-direction="ALL" type="button">全部起降</button>
+          <button class="filter direction-filter" data-direction="takeoff" type="button">起飛</button>
+          <button class="filter direction-filter" data-direction="landing" type="button">降落</button>
+        </div>
+        <div class="filters" role="group" aria-label="依台灣機場篩選">
           <button class="filter active" data-airport="ALL" type="button">全部</button>
           <button class="filter" data-airport="TPE" type="button">桃園 TPE</button>
           <button class="filter" data-airport="TSA" type="button">松山 TSA</button>

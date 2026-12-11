@@ -1,6 +1,8 @@
-const DATA_URL = "./data/dashboard.json";
+const LANDING_URL = "./data/landing.json";
+const TAKEOFF_URL = "./data/takeoff.json";
 let allFlights = [];
 let activeAirport = "ALL";
+let activeDirection = "ALL";
 
 const $ = (id) => document.getElementById(id);
 const safeText = (value, fallback = "未知") =>
@@ -10,23 +12,29 @@ function airportName(code) {
   return ({TPE:"桃園 TPE",TSA:"松山 TSA",KHH:"高雄 KHH",RMQ:"台中 RMQ"})[code] || code;
 }
 
-function formatEta(flight) {
-  if (flight.eta_time && flight.eta_time !== "未知") {
-    const match = flight.eta_time.match(/(\d{4})-(\d{2})-(\d{2})\s+(\d{2}):(\d{2})/);
+function formatEventTime(flight) {
+  const raw = flight.event_time || flight.eta_time;
+  if (raw && raw !== "未知") {
+    const match = raw.match(/(\d{4})-(\d{2})-(\d{2})\s+(\d{2}):(\d{2})/);
     if (match) return `${match[2]}/${match[3]} ${match[4]}:${match[5]}`;
   }
-  if (flight.arr_ts) {
-    return new Intl.DateTimeFormat("zh-TW", {
-      timeZone:"Asia/Taipei",month:"2-digit",day:"2-digit",
-      hour:"2-digit",minute:"2-digit",hour12:false
-    }).format(new Date(flight.arr_ts * 1000));
-  }
+  const ts = flight.event_ts || flight.arr_ts;
+  if (ts) return new Intl.DateTimeFormat("zh-TW", {
+    timeZone:"Asia/Taipei",month:"2-digit",day:"2-digit",
+    hour:"2-digit",minute:"2-digit",hour12:false
+  }).format(new Date(ts * 1000));
   return "時間未知";
 }
 
-function landingStatus(flight) {
-  if (!flight.arr_ts) return {label:"時間未知",className:""};
-  const hours = (flight.arr_ts * 1000 - Date.now()) / 3600000;
+function flightStatus(flight) {
+  const ts = flight.event_ts || flight.arr_ts;
+  if (!ts) return {label:"時間未知",className:""};
+  const hours = (ts * 1000 - Date.now()) / 3600000;
+  if (flight.direction === "takeoff") {
+    if (hours < 0) return {label:"起飛時間已過",className:""};
+    if (hours <= 1) return {label:"即將起飛",className:"urgent"};
+    return {label:"預計起飛",className:"soon"};
+  }
   if (hours <= 3) return {label:"即將降落",className:"urgent"};
   if (hours <= 8) return {label:"稍後降落",className:"soon"};
   return {label:"預計降落",className:""};
@@ -59,7 +67,6 @@ function makeFlightCard(flight) {
 
   const main = document.createElement("div");
   main.className = "flight-main";
-
   const top = document.createElement("div");
   top.className = "flight-top";
   const route = document.createElement("span");
@@ -67,13 +74,12 @@ function makeFlightCard(flight) {
   route.textContent = `${safeText(flight.origin)} → ${safeText(flight.destination)}`;
   const airport = document.createElement("span");
   airport.className = "airport-tag";
-  airport.textContent = airportName(safeText(flight.destination));
+  airport.textContent = airportName(flight.direction === "takeoff" ? safeText(flight.origin) : safeText(flight.destination));
   top.append(route, airport);
 
   const number = document.createElement("div");
   number.className = "flight-number";
   number.textContent = safeText(flight.flight_number);
-
   const meta = document.createElement("div");
   meta.className = "meta";
   const reg = document.createElement("span");
@@ -90,13 +96,12 @@ function makeFlightCard(flight) {
   side.className = "flight-side";
   const eta = document.createElement("div");
   eta.className = "eta";
-  eta.textContent = formatEta(flight);
-  const status = landingStatus(flight);
+  eta.textContent = formatEventTime(flight);
+  const status = flightStatus(flight);
   const badge = document.createElement("span");
   badge.className = `status ${status.className}`;
   badge.textContent = status.label;
   side.append(eta, badge);
-
   if (flight.fr24_url) {
     const link = document.createElement("a");
     link.className = "flight-link";
@@ -113,49 +118,63 @@ function makeFlightCard(flight) {
 function renderFlights() {
   const query = $("search-input").value.trim().toLowerCase();
   const filtered = allFlights.filter(f => {
-    const matchesAirport = activeAirport === "ALL" || f.destination === activeAirport;
+    const airport = f.direction === "takeoff" ? f.origin : f.destination;
+    const matchesAirport = activeAirport === "ALL" || airport === activeAirport;
+    const matchesDirection = activeDirection === "ALL" || f.direction === activeDirection;
     const haystack = [f.flight_number,f.registration,f.aircraft,f.route,f.origin,f.destination]
       .map(v => safeText(v,"")).join(" ").toLowerCase();
-    return matchesAirport && haystack.includes(query);
+    return matchesAirport && matchesDirection && haystack.includes(query);
   });
 
   $("flight-list").replaceChildren();
   $("result-count").textContent = `${filtered.length} 架航班`;
-
   if (!filtered.length) {
     const empty = document.createElement("div");
     empty.className = "empty-state";
-    empty.textContent = allFlights.length ? "沒有符合條件的航班。" : "目前沒有監控目標預計降落台灣。下次掃描後會自動更新。";
+    empty.textContent = allFlights.length ? "沒有符合條件的航班。" : "目前沒有符合條件的起飛或降落航班。下次掃描後會自動更新。";
     $("flight-list").appendChild(empty);
     return;
   }
   filtered.forEach(f => $("flight-list").appendChild(makeFlightCard(f)));
 }
 
+async function fetchJson(url) {
+  const response = await fetch(`${url}?t=${Date.now()}`, {cache:"no-store"});
+  if (!response.ok) throw new Error(`${url}: HTTP ${response.status}`);
+  return response.json();
+}
+
 async function loadDashboard() {
   $("system-state").textContent = "更新中";
   $("refresh-button").disabled = true;
   try {
-    const response = await fetch(`${DATA_URL}?t=${Date.now()}`, {cache:"no-store"});
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    const data = await response.json();
+    const [landingResult, takeoffResult] = await Promise.allSettled([
+      fetchJson(LANDING_URL), fetchJson(TAKEOFF_URL)
+    ]);
+    const landing = landingResult.status === "fulfilled" ? landingResult.value : {flights:[]};
+    const takeoff = takeoffResult.status === "fulfilled" ? takeoffResult.value : {flights:[]};
+    allFlights = [
+      ...(Array.isArray(landing.flights) ? landing.flights : []).map(f => ({...f,direction:"landing"})),
+      ...(Array.isArray(takeoff.flights) ? takeoff.flights : []).map(f => ({...f,direction:"takeoff"}))
+    ].sort((a,b) => ((a.event_ts || a.dep_ts || a.arr_ts || 0) - (b.event_ts || b.dep_ts || b.arr_ts || 0)));
 
-    allFlights = Array.isArray(data.flights) ? data.flights : [];
-    $("monitor-count").textContent = safeText(data.monitor_count, "—");
-    $("arrival-count").textContent = safeText(data.arrival_count, allFlights.length);
-    $("updated-at").textContent = safeText(data.generated_at_text, "未知");
-    $("system-state").textContent = "資料已載入";
-
-    if (data.generated_at) {
-      const ageMinutes = Math.max(0, Math.floor((Date.now() - new Date(data.generated_at).getTime()) / 60000));
-      $("update-age").textContent = ageMinutes < 2 ? "剛剛更新" : `${ageMinutes} 分鐘前更新`;
-    } else {
-      $("update-age").textContent = "以台灣時間顯示";
-    }
+    $("monitor-count").textContent = Math.max(Number(landing.monitor_count || 0), Number(takeoff.monitor_count || 0)) || "—";
+    $("arrival-count").textContent = allFlights.filter(f => f.direction === "landing").length;
+    $("takeoff-count").textContent = allFlights.filter(f => f.direction === "takeoff").length;
+    const dates = [landing.generated_at, takeoff.generated_at].filter(Boolean).map(v => new Date(v));
+    const latest = dates.length ? new Date(Math.max(...dates.map(d => d.getTime()))) : null;
+    $("updated-at").textContent = latest ? new Intl.DateTimeFormat("zh-TW", {
+      timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit",
+      hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false
+    }).format(latest) : "尚無資料";
+    $("system-state").textContent = (landingResult.status === "fulfilled" || takeoffResult.status === "fulfilled") ? "資料已載入" : "資料讀取失敗";
+    $("update-age").textContent = latest
+      ? `${Math.max(0,Math.floor((Date.now()-latest.getTime())/60000))} 分鐘前更新`
+      : "等待第一次監控";
     renderFlights();
   } catch (error) {
     $("system-state").textContent = "資料讀取失敗";
-    $("flight-list").innerHTML = '<div class="empty-state">目前無法讀取航班資料，請稍後重新整理。</div>';
+    $("flight-list").textContent = "目前無法讀取航班資料，請稍後重新整理。";
     console.error("Dashboard data load failed:", error);
   } finally {
     $("refresh-button").disabled = false;
@@ -167,6 +186,14 @@ document.querySelectorAll(".filter").forEach(button => {
     document.querySelectorAll(".filter").forEach(item => item.classList.remove("active"));
     button.classList.add("active");
     activeAirport = button.dataset.airport;
+    renderFlights();
+  });
+});
+document.querySelectorAll(".direction-filter").forEach(button => {
+  button.addEventListener("click", () => {
+    document.querySelectorAll(".direction-filter").forEach(item => item.classList.remove("active"));
+    button.classList.add("active");
+    activeDirection = button.dataset.direction;
     renderFlights();
   });
 });
