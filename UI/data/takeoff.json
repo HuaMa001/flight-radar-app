@@ -1,7 +1,9 @@
 {
-  "generated_at": null,
-  "generated_at_text": "尚未執行",
-  "monitor_count": 0,
+  "direction": "takeoff",
+  "generated_at": "2026-12-12T00:52:50+08:00",
+  "generated_at_text": "2026-12-12 00:52:50",
+  "timezone": "Asia/Taipei",
+  "monitor_count": 93,
   "flight_count": 0,
   "flights": []
 }
