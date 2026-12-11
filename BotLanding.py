@@ -40,6 +40,7 @@ def sanitize_ascii_registration(value: str) -> str:
 
 def load_targets(filepath: str = "targets.txt") -> list[str]:
     targets = []
+    loaded_from_file = False
     if os.path.exists(filepath):
         try:
             with open(filepath, "r", encoding="utf-8") as f:
@@ -48,6 +49,7 @@ def load_targets(filepath: str = "targets.txt") -> list[str]:
                     for line in f
                     if line.strip() and not line.strip().startswith("#")
                 ]
+            loaded_from_file = True
             print(f"📁 成功從 `{filepath}` 載入 {len(targets)} 架目標飛機！")
         except Exception as e:
             print(f"⚠️ 讀取 `{filepath}` 失敗: {e}")
@@ -69,7 +71,22 @@ def load_targets(filepath: str = "targets.txt") -> list[str]:
             ]
             print(f"📋 成功從環境變數載入 {len(targets)} 架目標飛機！")
 
-    return list(dict.fromkeys(targets))
+    # 自動去除重複註冊編號並排序。
+    # 若來源是 targets.txt，將整理後的結果直接寫回檔案，讓 GitHub Actions 可提交更新。
+    sorted_targets = sorted({target for target in targets if target})
+    if loaded_from_file and sorted_targets != targets:
+        try:
+            temp_path = f"{filepath}.tmp"
+            with open(temp_path, "w", encoding="utf-8", newline="\n") as f:
+                f.write("\n".join(sorted_targets) + ("\n" if sorted_targets else ""))
+            os.replace(temp_path, filepath)
+            print(f"📝 已自動整理並更新 `{filepath}`（排序及去除重複，共 {len(sorted_targets)} 架）")
+        except Exception as e:
+            print(f"⚠️ 更新 `{filepath}` 失敗，仍使用記憶體中的整理結果：{e}")
+    elif loaded_from_file:
+        print(f"✅ `{filepath}` 順序正確，無需更新。")
+
+    return sorted_targets
 
 
 TARGETS = load_targets("targets.txt")
