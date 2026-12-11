@@ -34,3 +34,13 @@ jobs:
           DISCORD_WEBHOOK_URL_TPE_FOREIGN: ${{ secrets.DISCORD_LANDING_TPE_FOREIGN}}
         run: python BotLanding.py
         
+      - name: Save arrival history & image cache
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add tw_arrival_history.json image_cache/
+          if ! git diff --staged --quiet; then
+            git pull --rebase --autostash
+            git commit -m "chore: update arrival history and image cache [skip ci]"
+            git push
+          fi
