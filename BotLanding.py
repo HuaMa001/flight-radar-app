@@ -21,10 +21,6 @@ DISCORD_WEBHOOK_URL_ELSE = os.getenv("DISCORD_WEBHOOK_URL_ELSE", "")
 # 兜底 fallback
 DEFAULT_WEBHOOK_URL = os.getenv("DISCORD_WEBHOOK_URL", os.getenv("DISCORD", ""))
 
-# 台灣全體降落頻率紀錄檔（依註冊號、一天算 1 次、保留近 365 天）
-TW_HISTORY_FILE = "tw_arrival_history.json"
-HISTORY_KEEP_DAYS = 365
-TW_SCHEDULE_AIRPORTS = ["TPE", "TSA", "KHH", "RMQ"]
 
 
 def sanitize_ascii_registration(value: str) -> str:
@@ -203,180 +199,6 @@ def get_routing_category(dest_text: str, reg_text: str) -> str:
     if "KHH" in d or "RCKH" in d or "KAOHSIUNG" in d or "高雄" in d:
         return "KHH"
     return "ELSE"
-
-
-# ============================================================
-# 4.5 台灣全體降落頻率紀錄模組（不限清單、依註冊號、一天算 1 次）
-# ============================================================
-def load_tw_history(filepath: str = TW_HISTORY_FILE) -> dict:
-    if not os.path.exists(filepath):
-        return {}
-    try:
-        with open(filepath, "r", encoding="utf-8") as f:
-            data = json.load(f)
-            return data if isinstance(data, dict) else {}
-    except Exception as e:
-        print(f"⚠️ 讀取到台頻率紀錄失敗：{e}")
-        return {}
-
-
-def save_tw_history(
-    history: dict,
-    filepath: str = TW_HISTORY_FILE,
-    keep_days: int = HISTORY_KEEP_DAYS,
-):
-    tz_tw = timezone(timedelta(hours=8))
-    cutoff_date = (datetime.now(tz_tw) - timedelta(days=keep_days)).strftime("%Y-%m-%d")
-
-    pruned = {}
-    for reg, day_map in history.items():
-        if not isinstance(day_map, dict):
-            continue
-        filtered_days = {
-            d_str: info for d_str, info in day_map.items() if d_str >= cutoff_date
-        }
-        if filtered_days:
-            pruned[reg] = dict(sorted(filtered_days.items()))
-
-    try:
-        with open(filepath, "w", encoding="utf-8") as f:
-            json.dump(pruned, f, ensure_ascii=False, indent=2)
-    except Exception as e:
-        print(f"⚠️ 儲存台灣到台頻率紀錄失敗：{e}")
-
-
-def _fetch_single_airport_arrivals_for_history(apt: str, query_ts: int) -> list[dict]:
-    tz_tw = timezone(timedelta(hours=8))
-    url = (
-        f"https://api.flightradar24.com/common/v1/airport.json?code={apt}"
-        f"&plugin[]=schedule&plugin-setting[schedule][mode]=arrivals"
-        f"&plugin-setting[schedule][timestamp]={query_ts}&page=1&limit=150"
-    )
-    items = []
-    try:
-        res = http_session.get(url, headers=get_headers(), timeout=5)
-        if res.status_code != 200:
-            return items
-
-        arrivals = (
-            res.json()
-            .get("result", {})
-            .get("response", {})
-            .get("airport", {})
-            .get("pluginData", {})
-            .get("schedule", {})
-            .get("arrivals", {})
-            .get("data", [])
-        )
-        for arr in arrivals:
-            flight = arr.get("flight", {})
-            f_reg = sanitize_ascii_registration(
-                (flight.get("aircraft", {}).get("registration", "") or "").strip().upper()
-            )
-            if not f_reg or f_reg == "未知":
-                continue
-
-            f_num = (
-                flight.get("identification", {}).get("number", {}).get("default")
-                or flight.get("identification", {}).get("callsign", {}).get("default")
-                or "未知"
-            )
-            ac_code = flight.get("aircraft", {}).get("model", {}).get("code", "未知")
-            orig = (
-                flight.get("airport", {}).get("origin", {}).get("code", {}).get("iata")
-                or "未知"
-            )
-            t_info = flight.get("time", {})
-            arr_ts = (
-                t_info.get("real", {}).get("arrival")
-                or t_info.get("estimated", {}).get("arrival")
-                or t_info.get("scheduled", {}).get("arrival")
-            )
-            eta_str = (
-                datetime.fromtimestamp(int(arr_ts), tz=tz_tw).strftime("%Y-%m-%d %H:%M")
-                if arr_ts
-                else "未知"
-            )
-
-            items.append({
-                "f_num": f_num,
-                "f_reg": f_reg,
-                "ac_code": ac_code,
-                "route": f"{orig} ➔ {apt}",
-                "destination": apt,
-                "eta_time": eta_str,
-                "arr_ts": arr_ts,
-                "is_taiwan_dest": True,
-            })
-    except Exception as e:
-        print(f"⚠️ 收集機場 {apt} 降落紀錄失敗: {e}")
-    return items
-
-
-def record_all_taiwan_arrivals_daily(
-    extra_flights: list[dict] | None = None,
-    filepath: str = TW_HISTORY_FILE,
-    keep_days: int = HISTORY_KEEP_DAYS,
-):
-    """
-    平行掃描台灣機場降落時刻表，將「所有」降落到台灣的飛機（不限 targets.txt）
-    依機身註冊號記錄到歷史檔，同一天（UTC+8）同一註冊號只算 1 次。
-    """
-    print("\n📊 記錄台灣全體降落頻率（平行掃描機場時刻表，依註冊號每天計次 1 次）...")
-    start_time = time.time()
-    query_ts = int(time.time()) - (2 * 3600)
-
-    all_observed = []
-    with ThreadPoolExecutor(max_workers=len(TW_SCHEDULE_AIRPORTS)) as executor:
-        futures = [
-            executor.submit(_fetch_single_airport_arrivals_for_history, apt, query_ts)
-            for apt in TW_SCHEDULE_AIRPORTS
-        ]
-        for fut in as_completed(futures):
-            all_observed.extend(fut.result() or [])
-
-    combined = list(all_observed) + list(extra_flights or [])
-    history = load_tw_history(filepath)
-    tz_tw = timezone(timedelta(hours=8))
-    now_ts = int(time.time())
-    new_reg_days = 0
-
-    for f in combined:
-        if not f.get("is_taiwan_dest"):
-            continue
-        reg = sanitize_ascii_registration((f.get("f_reg") or "").strip().upper())
-        if not reg or reg == "未知":
-            continue
-
-        arr_ts = int(f.get("arr_ts") or now_ts)
-        arr_dt = datetime.fromtimestamp(arr_ts, tz=tz_tw)
-        day_str = arr_dt.strftime("%Y-%m-%d")
-        time_str = arr_dt.strftime("%Y-%m-%d %H:%M")
-
-        day_map = history.get(reg)
-        if not isinstance(day_map, dict):
-            day_map = {}
-
-        if day_str not in day_map:
-            day_map[day_str] = {
-                "datetime": time_str,
-                "f_num": f.get("f_num", "未知"),
-                "route": f.get("route", "未知"),
-                "ac_code": f.get("ac_code", "未知"),
-            }
-            new_reg_days += 1
-        else:
-            day_map[day_str]["datetime"] = time_str
-            day_map[day_str]["f_num"] = f.get("f_num", day_map[day_str].get("f_num", "未知"))
-            day_map[day_str]["route"] = f.get("route", day_map[day_str].get("route", "未知"))
-
-        history[reg] = day_map
-
-    save_tw_history(history, filepath, keep_days=keep_days)
-    print(
-        f"📊 頻率紀錄更新完成（{time.time() - start_time:.2f} 秒）："
-        f"新增 {new_reg_days} 筆註冊號當日紀錄，目前累計 {len(history)} 架註冊號。"
-    )
 
 
 # ============================================================
@@ -1030,12 +852,12 @@ def export_dashboard_data(taiwan_flights: list[dict], monitor_count: int):
 
     output_dir = os.path.join("UI", "data")
     os.makedirs(output_dir, exist_ok=True)
-    output_path = os.path.join(output_dir, "landing.json")
+    output_path = os.path.join(output_dir, "dashboard.json")
     temp_path = output_path + ".tmp"
     with open(temp_path, "w", encoding="utf-8") as file:
         json.dump(payload, file, ensure_ascii=False, indent=2)
     os.replace(temp_path, output_path)
-    print(f"🌐 降落儀表板 JSON 已更新：{output_path}（{len(flights)} 架）")
+    print(f"🌐 儀表板 JSON 已更新：{output_path}（{len(flights)} 架）")
 
 
 # ============================================================
@@ -1128,9 +950,6 @@ def main():
     print(f" • ❌ 未找到：{final_unmatched} 架")
     print(f" • 🛬 預計降落台灣：{len(taiwan_arrivals)} 架")
     print(f" • ⏱️ 本次總耗時：{time.time() - program_start:.2f} 秒\n" + "=" * 65)
-
-    # === 記錄台灣全體降落頻率（不限清單、依註冊號、一天算 1 次）===
-    record_all_taiwan_arrivals_daily(extra_flights=taiwan_arrivals)
 
     # === 最終資料整理：圖片取得、儀表板輸出、Discord 推播 ===
     if taiwan_arrivals:

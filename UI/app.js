@@ -181,11 +181,11 @@ async function loadDashboard() {
   }
 }
 
-document.querySelectorAll(".filter").forEach(button => {
+document.querySelectorAll(".filter[data-airport]").forEach(button => {
   button.addEventListener("click", () => {
-    document.querySelectorAll(".filter").forEach(item => item.classList.remove("active"));
+    document.querySelectorAll(".filter[data-airport]").forEach(item => item.classList.remove("active"));
     button.classList.add("active");
-    activeAirport = button.dataset.airport;
+    activeAirport = button.dataset.airport || "ALL";
     renderFlights();
   });
 });
