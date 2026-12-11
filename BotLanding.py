@@ -842,6 +842,24 @@ def build_fr24_url(flight_item: dict) -> str:
     )
 
 
+def _pick_landing_color(arr_ts: int | None) -> int:
+    if not arr_ts:
+        return 0x95A5A6
+    hours_left = (int(arr_ts) - int(time.time())) / 3600.0
+    if hours_left <= 3:
+        return 0xE74C3C  # 3 小時內：醒目紅
+    if hours_left <= 8:
+        return 0xE67E22  # 3～8 小時內：橘色
+    return 0x3498DB      # 8 小時以上：藍色
+
+
+def _format_short_eta(eta_str: str) -> str:
+    # "2026-12-12 04:45" -> "12/12 04:45"，降低視覺雜訊
+    if eta_str and len(eta_str) >= 16 and eta_str[4] == "-":
+        return f"{eta_str[5:7]}/{eta_str[8:10]} {eta_str[11:16]}"
+    return eta_str or "未知"
+
+
 def format_landing_embed(
     f: dict,
     category_label: str = "",
@@ -852,31 +870,25 @@ def format_landing_embed(
     f_reg = f.get("f_reg", "未知")
     ac_code = f.get("ac_code", "未知")
     route = f.get("route", "未知")
-    eta_time = f.get("eta_time", "未知")
+    short_eta = _format_short_eta(f.get("eta_time", "未知"))
     source = f.get("source", "FR24")
 
-    prefix = f"[{category_label}] " if category_label else ""
-
-    freq_line = ""
+    freq_part = ""
     if freq_info:
-        days_cnt = freq_info["days_count"]
-        win_days = freq_info["window_days"]
-        tier_label = freq_info["tier_label"]
-        today_tag = "🆕 今日首筆" if freq_info.get("added_today") else "今日已計次"
-        freq_line = (
-            f"\n**近 {win_days} 天到台：** `{days_cnt}` 天（{tier_label}｜{today_tag}）"
-        )
+        freq_part = f" · 近{freq_info['window_days']}天 {freq_info['days_count']}次（{freq_info['tier_label']}）"
+
+    query = sanitize_ascii_registration(str(f_reg if f_reg != "未知" else f_num).strip())
+    fr24_url = (
+        f"https://www.flightradar24.com/{query}"
+        if query and query != "未知"
+        else "https://www.flightradar24.com/"
+    )
 
     embed = {
-        "title": f"🛬 {prefix}{f_num}｜{f_reg}（{ac_code}）",
-        "url": build_fr24_url(f),
-        "color": 0xE67E22,
-        "description": (
-            f"**航線：** `{route}`\n"
-            f"**預計降落：** `{eta_time}`（UTC+8）"
-            f"{freq_line}"
-        ),
-        "footer": {"text": f"來源：{source}"},
+        "title": f"🕒 {short_eta}  ｜  {route}  ｜  {f_reg}（{ac_code}）",
+        "url": fr24_url,
+        "color": _pick_landing_color(f.get("arr_ts")),
+        "description": f"**航班：** {f_num}{freq_part}\n**來源：** {source}",
     }
 
     img_url = f.get("image_url")
