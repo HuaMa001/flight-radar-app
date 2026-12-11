@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-12T04:08:52+08:00",
-  "generated_at_text": "2026-12-12 04:08:52",
+  "generated_at": "2026-12-12T05:09:16+08:00",
+  "generated_at_text": "2026-12-12 05:09:16",
   "timezone": "Asia/Taipei",
   "monitor_count": 124,
-  "arrival_count": 7,
+  "arrival_count": 9,
   "flights": [
-    {
-      "flight_number": "BR15",
-      "registration": "B-16706",
-      "aircraft": "B77W",
-      "origin": "LAX",
-      "destination": "TPE",
-      "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-12 05:03",
-      "arr_ts": 1797023036,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
-    },
-    {
-      "flight_number": "JX1",
-      "registration": "B-58554",
-      "aircraft": "A35K",
-      "origin": "LAX",
-      "destination": "TPE",
-      "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-12 05:14",
-      "arr_ts": 1797023694,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
-    },
     {
       "flight_number": "BR11",
       "registration": "B-16715",
@@ -36,8 +12,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-12 05:18",
-      "arr_ts": 1797023897,
+      "eta_time": "2026-12-12 05:20",
+      "arr_ts": 1797024001,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     },
@@ -48,10 +24,34 @@
       "origin": "BNE",
       "destination": "TPE",
       "route": "BNE ➔ TPE",
-      "eta_time": "2026-12-12 05:31",
-      "arr_ts": 1797024687,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1541170_1794418589.jpg?v=0",
+      "eta_time": "2026-12-12 05:29",
+      "arr_ts": 1797024569,
+      "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
+    },
+    {
+      "flight_number": "BR15",
+      "registration": "B-16706",
+      "aircraft": "B77W",
+      "origin": "LAX",
+      "destination": "TPE",
+      "route": "LAX ➔ TPE",
+      "eta_time": "2026-12-12 05:40",
+      "arr_ts": 1797025202,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
+    },
+    {
+      "flight_number": "JX1",
+      "registration": "B-58554",
+      "aircraft": "A35K",
+      "origin": "LAX",
+      "destination": "TPE",
+      "route": "LAX ➔ TPE",
+      "eta_time": "2026-12-12 05:49",
+      "arr_ts": 1797025783,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
     {
       "flight_number": "CI21",
@@ -61,8 +61,8 @@
       "destination": "TPE",
       "route": "SEA ➔ TPE",
       "eta_time": "2026-12-12 06:01",
-      "arr_ts": 1797026517,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/956709_1795103624.jpg?v=0",
+      "arr_ts": 1797026514,
+      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
     {
@@ -88,6 +88,30 @@
       "arr_ts": 1797056700,
       "image_url": "https://t.plnspttrs.net/41718/1976654_4a1a43dd59_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-vaa"
+    },
+    {
+      "flight_number": "MU5097",
+      "registration": "B-6507",
+      "aircraft": "A333",
+      "origin": "SHA",
+      "destination": "TSA",
+      "route": "SHA ➔ TSA",
+      "eta_time": "2026-12-12 16:15",
+      "arr_ts": 1797063300,
+      "image_url": "https://t.plnspttrs.net/47482/2012339_ccfd26e987_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-6507"
+    },
+    {
+      "flight_number": "CI103",
+      "registration": "B-18101",
+      "aircraft": "A21N",
+      "origin": "NRT",
+      "destination": "KHH",
+      "route": "NRT ➔ KHH",
+      "eta_time": "2026-12-12 16:50",
+      "arr_ts": 1797065400,
+      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     }
   ]
 }
