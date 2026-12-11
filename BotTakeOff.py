@@ -582,12 +582,57 @@ def build_takeoff_fr24_url(flight_item: dict) -> str:
     )
 
 
+def _format_event_status(event_ts: int | str | None) -> str:
+    """依距離預定起飛的時間，標示即將／稍後／預計起飛。"""
+    try:
+        if event_ts is None or event_ts == "":
+            return "時間未知（起飛）"
+        seconds = int(event_ts) - int(time.time())
+    except (TypeError, ValueError):
+        return "時間未知（起飛）"
+
+    if seconds < 0:
+        return "已超過預定起飛時間"
+    if seconds <= 30 * 60:
+        return "即將起飛"
+    if seconds <= 2 * 60 * 60:
+        return "稍後起飛"
+    return "預計起飛"
+
+
+def _format_time_remaining(event_ts: int | str | None) -> str:
+    """計算距離預計起飛的剩餘時間；時間已過時顯示已過多久。"""
+    try:
+        if event_ts is None or event_ts == "":
+            return "時間未知"
+        seconds = int(event_ts) - int(time.time())
+    except (TypeError, ValueError):
+        return "時間未知"
+
+    is_past = seconds < 0
+    minutes = abs(seconds) // 60
+    days, remainder = divmod(minutes, 24 * 60)
+    hours, mins = divmod(remainder, 60)
+
+    parts = []
+    if days:
+        parts.append(f"{days} 天")
+    if hours:
+        parts.append(f"{hours} 小時")
+    if mins or not parts:
+        parts.append(f"{mins} 分鐘")
+    duration = " ".join(parts)
+    return f"已超過 {duration}" if is_past else f"還有 {duration}"
+
+
 def format_takeoff_embed(f: dict, use_large_image: bool = True) -> dict:
     f_num = f.get("f_num", "未知")
     f_reg = f.get("f_reg", "未知")
     ac_code = f.get("ac_code", "未知")
     route = f.get("route", "未知")
     dep_time = f.get("dep_time", "未知")
+    time_remaining = _format_time_remaining(f.get("dep_ts"))
+    event_status = _format_event_status(f.get("dep_ts"))
     source = f.get("source", "FR24")
 
     embed = {
@@ -596,7 +641,9 @@ def format_takeoff_embed(f: dict, use_large_image: bool = True) -> dict:
         "color": 0x3498DB,
         "description": (
             f"**航線：** `{route}`\n"
-            f"**預計起飛：** `{dep_time}`（UTC+8）"
+            f"**狀態：** `{event_status}`\n"
+            f"**預計起飛：** `{dep_time}`（UTC+8）\n"
+            f"**距離起飛：** `{time_remaining}`"
         ),
         "footer": {
             "text": f"來源：{source}"

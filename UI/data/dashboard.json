@@ -1,69 +1,8 @@
 {
-  "generated_at": "2026-12-12T02:25:42+08:00",
-  "generated_at_text": "2026-12-12 02:25:42",
+  "generated_at": null,
+  "generated_at_text": "等待第一次 GitHub Actions 掃描",
   "timezone": "Asia/Taipei",
-  "monitor_count": 93,
-  "arrival_count": 5,
-  "flights": [
-    {
-      "flight_number": "BR11",
-      "registration": "B-16715",
-      "aircraft": "B77W",
-      "origin": "LAX",
-      "destination": "TPE",
-      "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-12 04:45",
-      "arr_ts": 1797021929,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
-    },
-    {
-      "flight_number": "JX1",
-      "registration": "B-58554",
-      "aircraft": "A35K",
-      "origin": "LAX",
-      "destination": "TPE",
-      "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-12 05:14",
-      "arr_ts": 1797023694,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
-    },
-    {
-      "flight_number": "CI54",
-      "registration": "B-18918",
-      "aircraft": "A359",
-      "origin": "BNE",
-      "destination": "TPE",
-      "route": "BNE ➔ TPE",
-      "eta_time": "2026-12-12 05:31",
-      "arr_ts": 1797024671,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1541170_1794418589.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
-    },
-    {
-      "flight_number": "CI21",
-      "registration": "B-18916",
-      "aircraft": "A359",
-      "origin": "SEA",
-      "destination": "TPE",
-      "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-12 05:40",
-      "arr_ts": 1797025245,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/956709_1795103624.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
-    },
-    {
-      "flight_number": "CI151",
-      "registration": "B-18311",
-      "aircraft": "A333",
-      "origin": "NGO",
-      "destination": "TPE",
-      "route": "NGO ➔ TPE",
-      "eta_time": "2026-12-12 12:15",
-      "arr_ts": 1797048900,
-      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
-    }
-  ]
+  "monitor_count": 0,
+  "arrival_count": 0,
+  "flights": []
 }

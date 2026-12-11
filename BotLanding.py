@@ -22,6 +22,7 @@ DISCORD_WEBHOOK_URL_ELSE = os.getenv("DISCORD_WEBHOOK_URL_ELSE", "")
 DEFAULT_WEBHOOK_URL = os.getenv("DISCORD_WEBHOOK_URL", os.getenv("DISCORD", ""))
 
 
+
 def sanitize_ascii_registration(value: str) -> str:
     """
     將各種看起來像減號、但編碼不同的破折號統一轉成標準 ASCII "-"，
@@ -198,17 +199,6 @@ def get_routing_category(dest_text: str, reg_text: str) -> str:
     if "KHH" in d or "RCKH" in d or "KAOHSIUNG" in d or "高雄" in d:
         return "KHH"
     return "ELSE"
-
-
-# ============================================================
-# 4.5 台灣全體降落頻率紀錄模組（不限清單、依註冊號、一天算 1 次）
-# ============================================================
-
-
-
-
-
-
 
 
 # ============================================================
@@ -752,18 +742,68 @@ def build_fr24_url(flight_item: dict) -> str:
     return "https://www.flightradar24.com/"
 
 
+def _format_event_status(event_ts: int | str | None, event_name: str) -> str:
+    """依距離預定事件的時間，標示即將／稍後／預計起飛或降落。"""
+    try:
+        if event_ts is None or event_ts == "":
+            return f"時間未知（{event_name}）"
+        seconds = int(event_ts) - int(time.time())
+    except (TypeError, ValueError):
+        return f"時間未知（{event_name}）"
+
+    if seconds < 0:
+        return f"已超過預定{event_name}時間"
+    if seconds <= 30 * 60:
+        return f"即將{event_name}"
+    if seconds <= 2 * 60 * 60:
+        return f"稍後{event_name}"
+    return f"預計{event_name}"
+
+
+def _format_time_remaining(event_ts: int | str | None, event_name: str) -> str:
+    """計算距離預計降落／起飛的剩餘時間；時間已過時顯示已過多久。"""
+    try:
+        if event_ts is None or event_ts == "":
+            return "時間未知"
+        seconds = int(event_ts) - int(time.time())
+    except (TypeError, ValueError):
+        return "時間未知"
+
+    is_past = seconds < 0
+    minutes = abs(seconds) // 60
+    days, remainder = divmod(minutes, 24 * 60)
+    hours, mins = divmod(remainder, 60)
+
+    parts = []
+    if days:
+        parts.append(f"{days} 天")
+    if hours:
+        parts.append(f"{hours} 小時")
+    if mins or not parts:
+        parts.append(f"{mins} 分鐘")
+    duration = " ".join(parts)
+    return f"已超過 {duration}" if is_past else f"還有 {duration}"
+
+
 def format_landing_embed(f: dict, use_large_image: bool = True) -> dict:
     f_num = f.get("f_num", "未知")
     f_reg = f.get("f_reg", "未知")
     ac_code = f.get("ac_code", "未知")
     route = f.get("route", "未知")
     short_eta = _format_short_eta(f.get("eta_time", "未知"))
+    time_remaining = _format_time_remaining(f.get("arr_ts"), "降落")
+    event_status = _format_event_status(f.get("arr_ts"), "降落")
 
     embed = {
         "title": f"🕒 {short_eta}  ｜  {route}  ｜  {f_reg}（{ac_code}）",
         "url": build_fr24_url(f),
         "color": _pick_landing_color(f.get("arr_ts")),
-        "description": f"**航班：** {f_num}",
+        "description": (
+            f"**航班：** {f_num}\n"
+            f"**狀態：** `{event_status}`\n"
+            f"**預計降落：** `{short_eta}`（UTC+8）\n"
+            f"**距離降落：** `{time_remaining}`"
+        ),
     }
 
     img_url = f.get("image_url")
@@ -804,8 +844,12 @@ def send_discord_webhook(taiwan_flights: list):
 
         for i in range(0, len(embeds), 10):
             batch = embeds[i : i + 10]
+            DASHBOARD_URL = "https://huama001.github.io/flight-radar-app/"
             payload = {
-                "content": f"**[{category}] 台灣降落快報（共 {len(flights)} 架 · UTC+8）**",
+                "content": (
+                    f"**[{category}] 台灣降落快報（共 {len(flights)} 架 · UTC+8）**\n"
+                    f"🌐 [開啟台灣航班監控儀表板]({DASHBOARD_URL})"
+                ),
                 "embeds": batch,
             }
             try:
