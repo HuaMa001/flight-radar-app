@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-12T06:09:03+08:00",
-  "generated_at_text": "2026-12-12 06:09:03",
+  "generated_at": "2026-12-12T07:08:08+08:00",
+  "generated_at_text": "2026-12-12 07:08:08",
   "timezone": "Asia/Taipei",
   "monitor_count": 124,
-  "arrival_count": 7,
+  "arrival_count": 6,
   "flights": [
-    {
-      "flight_number": "JX1",
-      "registration": "B-58554",
-      "aircraft": "A35K",
-      "origin": "LAX",
-      "destination": "TPE",
-      "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-12 06:13",
-      "arr_ts": 1797027216,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
-    },
-    {
-      "flight_number": "CI21",
-      "registration": "B-18916",
-      "aircraft": "A359",
-      "origin": "SEA",
-      "destination": "TPE",
-      "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-12 06:18",
-      "arr_ts": 1797027531,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/956709_1795103624.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
-    },
     {
       "flight_number": "CI151",
       "registration": "B-18311",
@@ -88,6 +64,18 @@
       "arr_ts": 1797065400,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
+      "flight_number": "CI101",
+      "registration": "B-18916",
+      "aircraft": "A359",
+      "origin": "NRT",
+      "destination": "TPE",
+      "route": "NRT ➔ TPE",
+      "eta_time": "2026-12-12 17:45",
+      "arr_ts": 1797068700,
+      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     }
   ]
 }
