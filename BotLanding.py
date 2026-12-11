@@ -918,7 +918,6 @@ def build_fr24_url(flight_item: dict) -> str:
         return f"https://www.flightradar24.com/data/flights/{f_num}"
 
     return "https://www.flightradar24.com/"
-)
 
 
 def format_landing_embed(f: dict, use_large_image: bool = True) -> dict:
@@ -985,6 +984,54 @@ def send_discord_webhook(taiwan_flights: list):
                     print(f"❌ [{category}] Discord 發送失敗，狀態碼: {res.status_code}")
             except Exception as e:
                 print(f"❌ [{category}] Discord 發送異常: {e}")
+
+
+
+
+# ============================================================
+# 11.5 GitHub Pages 儀表板資料輸出（公開 JSON）
+# ============================================================
+def export_dashboard_data(taiwan_flights: list[dict], monitor_count: int):
+    """
+    將本次掃描的目標台灣降落航班輸出至 GitHub Pages。
+    僅輸出公開航班資訊；Webhook / Cookie / Token 不會寫入 JSON。
+    """
+    tz_tw = timezone(timedelta(hours=8))
+    now = datetime.now(tz_tw)
+
+    flights = []
+    for item in sorted(taiwan_flights, key=lambda x: int(x.get("arr_ts") or 0)):
+        origin = (item.get("route") or "未知").split(" ➔ ")[0]
+        flights.append({
+            "flight_number": item.get("f_num") or "未知",
+            "registration": item.get("f_reg") or "未知",
+            "aircraft": item.get("ac_code") or "未知",
+            "origin": origin,
+            "destination": item.get("destination") or "未知",
+            "route": item.get("route") or "未知",
+            "eta_time": item.get("eta_time") or "未知",
+            "arr_ts": int(item["arr_ts"]) if item.get("arr_ts") else None,
+            "image_url": item.get("image_url"),
+            "fr24_url": build_fr24_url(item),
+        })
+
+    payload = {
+        "generated_at": now.isoformat(timespec="seconds"),
+        "generated_at_text": now.strftime("%Y-%m-%d %H:%M:%S"),
+        "timezone": "Asia/Taipei",
+        "monitor_count": int(monitor_count),
+        "arrival_count": len(flights),
+        "flights": flights,
+    }
+
+    output_dir = os.path.join("UI", "data")
+    os.makedirs(output_dir, exist_ok=True)
+    output_path = os.path.join(output_dir, "dashboard.json")
+    temp_path = output_path + ".tmp"
+    with open(temp_path, "w", encoding="utf-8") as file:
+        json.dump(payload, file, ensure_ascii=False, indent=2)
+    os.replace(temp_path, output_path)
+    print(f"🌐 儀表板 JSON 已更新：{output_path}（{len(flights)} 架）")
 
 
 # ============================================================
@@ -1081,16 +1128,22 @@ def main():
     # === 記錄台灣全體降落頻率（不限清單、依註冊號、一天算 1 次）===
     record_all_taiwan_arrivals_daily(extra_flights=taiwan_arrivals)
 
-    # === 最終推播：檢查與獲取圖片 ===
+    # === 最終資料整理：圖片取得、儀表板輸出、Discord 推播 ===
     if taiwan_arrivals:
-        print("\n🚨 發現預計降落台灣的目標，開始檢查與獲取圖片並準備推播...")
+        print("\n🚨 發現預計降落台灣的目標，開始檢查與獲取圖片...")
         for f in taiwan_arrivals:
             if not f.get("image_url"):
                 f["image_url"] = get_best_image_for_target(f["f_reg"], fr_api_inst)
             print(f"  ✈️ {f['f_num']} | {f['f_reg']} | {f['ac_code']} | {f['route']} | {f['eta_time']}")
-        send_discord_webhook(taiwan_arrivals)
     else:
         print("\nℹ️ 目前沒有目標班機預計降落台灣。")
+
+    # 無航班時也輸出空清單與最新時間，避免網頁沿用舊資料
+    export_dashboard_data(taiwan_arrivals, len(TARGETS))
+
+    # 保留原本五組 Discord Webhook 分流
+    if taiwan_arrivals:
+        send_discord_webhook(taiwan_arrivals)
 
     if unmatched_targets:
         actually_unmatched = [t for t in TARGETS if t not in matched_dict]

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Taiwan Flight Watcher 台灣航班監控與降落資訊">
+  <title>Taiwan Flight Watcher</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Taiwan Flight Watcher 首頁">
+        <span class="brand-icon">✈</span>
+        <span><strong>Taiwan Flight Watcher</strong><small>台灣航班監控</small></span>
+      </a>
+      <div class="live-state"><span class="pulse"></span><span id="system-state">載入中</span></div>
+    </header>
+
+    <section class="intro">
+      <div>
+        <p class="eyebrow">AIRCRAFT ARRIVAL MONITOR · UTC+8</p>
+        <h1>台灣降落快報</h1>
+        <p class="subline">追蹤目標航機的台灣預計降落資訊</p>
+      </div>
+      <button id="refresh-button" class="refresh-button" type="button">↻ <span>重新整理</span></button>
+    </section>
+
+    <section class="summary" aria-label="監控摘要">
+      <article class="stat-card">
+        <span class="stat-label">監控目標</span>
+        <strong id="monitor-count">—</strong>
+        <span class="stat-foot">Aircraft tracked</span>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">預計降落</span>
+        <strong id="arrival-count">—</strong>
+        <span class="stat-foot">Taiwan arrivals</span>
+      </article>
+      <article class="stat-card stat-wide">
+        <span class="stat-label">資料更新時間</span>
+        <strong id="updated-at" class="updated-value">讀取中…</strong>
+        <span class="stat-foot" id="update-age">以台灣時間顯示</span>
+      </article>
+    </section>
+
+    <section class="flight-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">UPCOMING FLIGHTS</p><h2>航班列表</h2></div>
+        <span id="result-count" class="result-count">0 架航班</span>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="依目的機場篩選">
+          <button class="filter active" data-airport="ALL" type="button">全部</button>
+          <button class="filter" data-airport="TPE" type="button">桃園 TPE</button>
+          <button class="filter" data-airport="TSA" type="button">松山 TSA</button>
+          <button class="filter" data-airport="KHH" type="button">高雄 KHH</button>
+          <button class="filter" data-airport="RMQ" type="button">台中 RMQ</button>
+        </div>
+        <label class="search-box"><span>⌕</span><input id="search-input" type="search" placeholder="搜尋航班 / 註冊號 / 機型" autocomplete="off"></label>
+      </div>
+
+      <div id="flight-list" class="flight-list" aria-live="polite">
+        <div class="empty-state">正在載入航班資料…</div>
+      </div>
+      <p class="disclaimer">航班時間及狀態以資料來源為準；本頁為監控資訊整理，非航空公司官方資訊。</p>
+    </section>
+
+    <footer class="footer">
+      <span>Taiwan Flight Watcher</span>
+      <span>Powered by GitHub Actions · GitHub Pages</span>
+    </footer>
+  </main>
+  <script src="./app.js" defer></script>
+</body>
+</html>
