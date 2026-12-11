@@ -10,10 +10,14 @@ on:
 jobs:
   monitor:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
 
     steps:
       - name: Check out 程式碼
         uses: actions/checkout@v4
+        with:
+          persist-credentials: true
 
       - name: 設定 Python 環境
         uses: actions/setup-python@v5
@@ -31,16 +35,19 @@ jobs:
           DISCORD_WEBHOOK_URL_TSA: ${{ secrets.DISCORD_LANDING_TSA }}
           DISCORD_WEBHOOK_URL_KHH: ${{ secrets.DISCORD_LANDING_KHH }}
           DISCORD_WEBHOOK_URL_ELSE: ${{ secrets.DISCORD_LANDING_ELSE }}
-          DISCORD_WEBHOOK_URL_TPE_FOREIGN: ${{ secrets.DISCORD_LANDING_TPE_FOREIGN}}
+          DISCORD_WEBHOOK_URL_TPE_FOREIGN: ${{ secrets.DISCORD_LANDING_TPE_FOREIGN }}
         run: python BotLanding.py
-        
+
       - name: Save arrival history & image cache
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add tw_arrival_history.json image_cache/
           if ! git diff --staged --quiet; then
-            git pull --rebase --autostash
             git commit -m "chore: update arrival history and image cache [skip ci]"
-            git push
+            for i in 1 2 3; do
+              git pull --rebase --autostash && git push && break
+              echo "Push 衝突或失敗，第 $i 次重試..."
+              sleep $((i * 2))
+            done
           fi
