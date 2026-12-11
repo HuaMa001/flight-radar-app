@@ -1030,12 +1030,12 @@ def export_dashboard_data(taiwan_flights: list[dict], monitor_count: int):
 
     output_dir = os.path.join("UI", "data")
     os.makedirs(output_dir, exist_ok=True)
-    output_path = os.path.join(output_dir, "dashboard.json")
+    output_path = os.path.join(output_dir, "landing.json")
     temp_path = output_path + ".tmp"
     with open(temp_path, "w", encoding="utf-8") as file:
         json.dump(payload, file, ensure_ascii=False, indent=2)
     os.replace(temp_path, output_path)
-    print(f"🌐 儀表板 JSON 已更新：{output_path}（{len(flights)} 架）")
+    print(f"🌐 降落儀表板 JSON 已更新：{output_path}（{len(flights)} 架）")
 
 
 # ============================================================
