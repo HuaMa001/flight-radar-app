@@ -1,0 +1,79 @@
+name: FlightRadar24 TakeOff Monitor
+
+on:
+  repository_dispatch:
+    types: [cron_trigger_takeOff]
+  workflow_dispatch:
+
+concurrency:
+  group: github-pages-deployment
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    steps:
+      - name: Check out 程式碼
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: 設定 Python 環境
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 安裝套件
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: 執行起飛監控、產生儀表板資料並推播
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_TAKEOFF_ALL }}
+        run: python BotTakeOff.py
+
+      - name: Save takeoff dashboard data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add UI/data/takeoff.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update takeoff dashboard data [skip ci]"
+            for i in 1 2 3; do
+              git pull --rebase --autostash && git push && exit 0
+              echo "Push 衝突或失敗，第 $i 次重試..."
+              sleep $((i * 2))
+            done
+            echo "無法推送起飛儀表板資料"
+            exit 1
+          fi
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload dashboard artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: UI
+
+  deploy:
+    needs: monitor
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
