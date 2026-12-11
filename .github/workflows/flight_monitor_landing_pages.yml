@@ -40,26 +40,18 @@ jobs:
           DISCORD_WEBHOOK_URL_ELSE: ${{ secrets.DISCORD_LANDING_ELSE }}
           DISCORD_WEBHOOK_URL_TPE_FOREIGN: ${{ secrets.DISCORD_LANDING_TPE_FOREIGN }}
         run: python BotLanding.py
-      - name: Save arrival history & image cache
+      - name: Save landing dashboard data & image cache
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add tw_arrival_history.json image_cache/ UI/data/landing.json
+
+          # 自動加入新增、修改及刪除的檔案
+          git add -A
+
           if ! git diff --staged --quiet; then
-            git commit -m "chore: update landing dashboard data and history [skip ci]"
-            pushed=false
-            for i in 1 2 3; do
-              if git pull --rebase --autostash && git push; then
-                pushed=true
-                break
-              fi
-              echo "Push 衝突或失敗，第 $i 次重試..."
-              sleep $((i * 2))
-            done
-            if [ "$pushed" != "true" ]; then
-              echo "無法推送降落儀表板資料與歷史紀錄"
-              exit 1
-            fi
+            git commit -m "chore: update landing dashboard data [skip ci]"
+            git pull --rebase --autostash
+            git push
           fi
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
