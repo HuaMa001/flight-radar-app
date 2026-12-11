@@ -11,10 +11,12 @@ from FlightRadarAPI import FlightRadar24API
 # ============================================================
 # 1. 環境變數與 targets.txt
 # ============================================================
-DISCORD_WEBHOOK_URL = os.getenv(
-    "DISCORD_WEBHOOK_URL",
-    os.getenv("DISCORD", "")
-)
+# Discord 起飛通知：依起飛機場與航空器註冊號分流
+DISCORD_TAKEOFF_TPE = os.getenv("DISCORD_TAKEOFF_TPE", "")
+DISCORD_TAKEOFF_TPE_FOREIGN = os.getenv("DISCORD_TAKEOFF_TPE_FOREIGN", "")
+DISCORD_TAKEOFF_TSA = os.getenv("DISCORD_TAKEOFF_TSA", "")
+DISCORD_TAKEOFF_KHH = os.getenv("DISCORD_TAKEOFF_KHH", "")
+DISCORD_TAKEOFF_ELSE = os.getenv("DISCORD_TAKEOFF_ELSE", "")
 
 
 def sanitize_ascii_registration(value: str) -> str:
@@ -140,6 +142,26 @@ def check_is_taiwan(text_or_code: str) -> bool:
         "台北", "台灣", "高雄", "台中", "台南", "花蓮", "台東"
     ]
     return any(kw in s for kw in tw_name_keywords)
+
+
+def is_taiwan_registration(reg: str) -> bool:
+    """以台灣民航機註冊號 B-xxxxx 判斷是否為國內註冊航空器。"""
+    import re
+    if not reg or reg == "未知":
+        return False
+    return bool(re.fullmatch(r"B-\d{5}", str(reg).upper().strip()))
+
+
+def get_takeoff_routing_category(origin_text: str, reg_text: str) -> str:
+    """依起飛機場分流；桃園機場再區分台灣註冊與外籍航空器。"""
+    origin = str(origin_text or "").upper().strip()
+    if any(code in origin for code in ("TPE", "RCTP", "TAOYUAN", "桃園")):
+        return "TPE" if is_taiwan_registration(reg_text) else "TPE_FOREIGN"
+    if any(code in origin for code in ("TSA", "RCSS", "SONGSHAN", "松山")):
+        return "TSA"
+    if any(code in origin for code in ("KHH", "RCKH", "KAOHSIUNG", "高雄")):
+        return "KHH"
+    return "ELSE"
 
 
 # ============================================================
@@ -370,6 +392,7 @@ def build_result(target_raw: str, flight, details: dict, source: str) -> dict | 
         "f_num": f_num,
         "f_reg": f_reg,
         "ac_code": details["ac_code"],
+        "origin": orig,
         "route": f"{orig} ➔ {dest}",
         "dep_time": details["dep_time"],
         "dep_ts": dep_ts,
@@ -431,6 +454,7 @@ def scan_taiwan_airport_schedules(unmatched_targets: list) -> dict:
                             "f_num": f_num or t,
                             "f_reg": f_reg or "未知",
                             "ac_code": flight.get("aircraft", {}).get("model", {}).get("code", "未知"),
+                            "origin": apt,
                             "route": f"{apt} ➔ {dest}",
                             "dep_time": dep_time_str,
                             "dep_ts": dep_ts,
@@ -531,6 +555,7 @@ def web_search_target(target_raw: str) -> dict | None:
                 "f_num": f_num,
                 "f_reg": f_reg,
                 "ac_code": ac_code,
+                "origin": orig,
                 "route": f"{orig} ➔ {dest}",
                 "dep_time": format_full_datetime(dep_ts),
                 "dep_ts": dep_ts,
@@ -589,41 +614,53 @@ def format_takeoff_embed(f: dict, use_large_image: bool = True) -> dict:
 
 
 def send_discord_webhook(taiwan_flights: list):
-    if not DISCORD_WEBHOOK_URL:
-        print("⚠️ 未設定 DISCORD Webhook URL，跳過推播。")
-        return
-
     if not taiwan_flights:
         return
 
-    # 同時 <= 2 架顯示大圖；>= 3 架自動改用右側小圖避免洗版
-    use_large_image = len(taiwan_flights) <= 2
+    webhook_routes = {
+        "TPE": DISCORD_TAKEOFF_TPE,
+        "TPE_FOREIGN": DISCORD_TAKEOFF_TPE_FOREIGN,
+        "TSA": DISCORD_TAKEOFF_TSA,
+        "KHH": DISCORD_TAKEOFF_KHH,
+        "ELSE": DISCORD_TAKEOFF_ELSE,
+    }
 
-    embeds = [
-        format_takeoff_embed(f, use_large_image=use_large_image)
-        for f in taiwan_flights
-    ]
+    grouped_flights = {}
+    for flight in taiwan_flights:
+        origin = flight.get("origin")
+        if not origin:
+            # 舊格式資料相容：由「起飛地 ➔ 目的地」擷取起飛地
+            origin = str(flight.get("route", "")).split("➔", 1)[0].strip()
+        category = get_takeoff_routing_category(origin, flight.get("f_reg", ""))
+        grouped_flights.setdefault(category, []).append(flight)
 
-    for i in range(0, len(embeds), 10):
-        batch = embeds[i : i + 10]
-        DASHBOARD_URL = "https://huama001.github.io/flight-radar-app/"
-        payload = {
-            "content": (
-                f"**台灣起飛快報（共 {len(taiwan_flights)} 架）**\n"
-                f"🌐 [開啟台灣航班監控儀表板]({DASHBOARD_URL})"
-            ),
-            "embeds": batch,
-        }
+    for category, flights in grouped_flights.items():
+        target_webhook = webhook_routes.get(category)
+        if not target_webhook:
+            print(f"⚠️ 未設定 [{category}] 的 Discord Webhook，跳過該分類共 {len(flights)} 架班機。")
+            continue
 
-        try:
-            res = requests.post(DISCORD_WEBHOOK_URL, json=payload, timeout=8)
-            if res.status_code in [200, 204]:
-                print(f"✅ 成功推播第 {i // 10 + 1} 批共 {len(batch)} 架台灣起飛航班！")
-            else:
-                print(f"❌ Discord 發送失敗，HTTP 狀態碼: {res.status_code}")
-        except Exception as e:
-            print(f"❌ Discord 發送異常: {e}")
+        use_large_image = len(flights) <= 2
+        embeds = [format_takeoff_embed(f, use_large_image=use_large_image) for f in flights]
 
+        for i in range(0, len(embeds), 10):
+            batch = embeds[i : i + 10]
+            dashboard_url = "https://huama001.github.io/flight-radar-app/"
+            payload = {
+                "content": (
+                    f"**[{category}] 台灣起飛快報（共 {len(flights)} 架 · UTC+8）**\n"
+                    f"🌐 [開啟台灣航班監控儀表板]({dashboard_url})"
+                ),
+                "embeds": batch,
+            }
+            try:
+                response = requests.post(target_webhook, json=payload, timeout=8)
+                if response.status_code in [200, 204]:
+                    print(f"✅ 成功推播 [{category}] 第 {i // 10 + 1} 批共 {len(batch)} 架起飛航班！")
+                else:
+                    print(f"❌ [{category}] Discord 發送失敗，HTTP 狀態碼: {response.status_code}")
+            except Exception as exc:
+                print(f"❌ [{category}] Discord 發送異常: {exc}")
 
 
 
