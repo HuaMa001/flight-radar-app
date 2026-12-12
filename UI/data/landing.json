@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-13T05:08:53+08:00",
-  "generated_at_text": "2026-12-13 05:08:53",
+  "generated_at": "2026-12-13T06:09:15+08:00",
+  "generated_at_text": "2026-12-13 06:09:15",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 3,
   "flights": [
-    {
-      "flight_number": "CI23",
-      "registration": "B-18007",
-      "aircraft": "B77W",
-      "origin": "ONT",
-      "destination": "TPE",
-      "route": "ONT ➔ TPE",
-      "eta_time": "2026-12-13 05:34",
-      "arr_ts": 1797111252,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/721828_1794750888.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
-    },
     {
       "flight_number": "CI165",
       "registration": "B-18101",
@@ -40,6 +28,18 @@
       "arr_ts": 1797150900,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
+    },
+    {
+      "flight_number": "CI101",
+      "registration": "B-18916",
+      "aircraft": "A359",
+      "origin": "NRT",
+      "destination": "TPE",
+      "route": "NRT ➔ TPE",
+      "eta_time": "2026-12-13 17:45",
+      "arr_ts": 1797155100,
+      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     }
   ]
 }

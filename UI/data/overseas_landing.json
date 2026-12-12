@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-13T05:08:53+08:00",
-  "generated_at_text": "2026-12-13 05:08:53",
+  "generated_at": "2026-12-13T06:09:15+08:00",
+  "generated_at_text": "2026-12-13 06:09:15",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 13,
+  "arrival_count": 10,
   "flights": [
-    {
-      "flight_number": "VN348",
-      "registration": "VN-A897",
-      "aircraft": "A359",
-      "origin": "HAN",
-      "destination": "NGO",
-      "route": "HAN ➔ NGO",
-      "eta_time": "2026-12-13 05:23",
-      "arr_ts": 1797110637,
-      "image_url": "https://t.plnspttrs.net/32257/2014274_15666b9ef9_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/vn-a897"
-    },
-    {
-      "flight_number": "CX6",
-      "registration": "B-LJE",
-      "aircraft": "B748",
-      "origin": "HKG",
-      "destination": "NRT",
-      "route": "HKG ➔ NRT",
-      "eta_time": "2026-12-13 05:25",
-      "arr_ts": 1797110708,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/576426_1795276636.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-lje"
-    },
     {
       "flight_number": "NH892",
       "registration": "JA894A",
@@ -36,22 +12,10 @@
       "origin": "SGN",
       "destination": "HND",
       "route": "SGN ➔ HND",
-      "eta_time": "2026-12-13 05:46",
-      "arr_ts": 1797111970,
+      "eta_time": "2026-12-13 06:25",
+      "arr_ts": 1797114300,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
-    },
-    {
-      "flight_number": "TG682",
-      "registration": "HS-TKQ",
-      "aircraft": "B77W",
-      "origin": "BKK",
-      "destination": "HND",
-      "route": "BKK ➔ HND",
-      "eta_time": "2026-12-13 06:03",
-      "arr_ts": 1797112987,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/584417_1795018547.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-tkq"
     },
     {
       "flight_number": "NH204",
@@ -60,8 +24,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-13 07:43",
-      "arr_ts": 1797118997,
+      "eta_time": "2026-12-13 07:40",
+      "arr_ts": 1797118803,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1450805_1787405464.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja875a"
     },
@@ -72,22 +36,10 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-13 09:25",
-      "arr_ts": 1797125115,
+      "eta_time": "2026-12-13 09:22",
+      "arr_ts": 1797124976,
       "image_url": "https://cdn.jetphotos.com/640cb/6/683187_1794851731.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyt"
-    },
-    {
-      "flight_number": "CI100",
-      "registration": "B-18916",
-      "aircraft": "A359",
-      "origin": "TPE",
-      "destination": "NRT",
-      "route": "TPE ➔ NRT",
-      "eta_time": "2026-12-13 12:30",
-      "arr_ts": 1797136200,
-      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
     {
       "flight_number": "MF809",
@@ -108,8 +60,8 @@
       "origin": "LAX",
       "destination": "NRT",
       "route": "LAX ➔ NRT",
-      "eta_time": "2026-12-13 15:19",
-      "arr_ts": 1797146386,
+      "eta_time": "2026-12-13 15:16",
+      "arr_ts": 1797146171,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     },
@@ -120,8 +72,8 @@
       "origin": "LAX",
       "destination": "NRT",
       "route": "LAX ➔ NRT",
-      "eta_time": "2026-12-13 15:35",
-      "arr_ts": 1797147357,
+      "eta_time": "2026-12-13 15:43",
+      "arr_ts": 1797147832,
       "image_url": "https://cdn.jetphotos.com/640cb/5/484287_1795183766.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-swj"
     },
@@ -144,8 +96,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-13 16:38",
-      "arr_ts": 1797151095,
+      "eta_time": "2026-12-13 16:17",
+      "arr_ts": 1797149859,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1757099_1794135143.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja872a"
     },
@@ -160,6 +112,18 @@
       "arr_ts": 1797154200,
       "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-xtr"
+    },
+    {
+      "flight_number": "NH111",
+      "registration": "JA784A",
+      "aircraft": "B77W",
+      "origin": "ORD",
+      "destination": "HND",
+      "route": "ORD ➔ HND",
+      "eta_time": "2026-12-13 20:10",
+      "arr_ts": 1797163800,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     }
   ],
   "airports": [
