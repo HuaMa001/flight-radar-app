@@ -34,6 +34,13 @@ jobs:
           pip install -r requirements.txt
       - name: 執行監控、產生儀表板資料並推播
         env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_LANDING_CHANNEL_TPE: ${{ secrets.DISCORD_LANDING_CHANNEL_TPE }}
+          DISCORD_LANDING_CHANNEL_TPE_FOREIGN: ${{ secrets.DISCORD_LANDING_CHANNEL_TPE_FOREIGN }}
+          DISCORD_LANDING_CHANNEL_TSA: ${{ secrets.DISCORD_LANDING_CHANNEL_TSA }}
+          DISCORD_LANDING_CHANNEL_KHH: ${{ secrets.DISCORD_LANDING_CHANNEL_KHH }}
+          DISCORD_LANDING_CHANNEL_ELSE: ${{ secrets.DISCORD_LANDING_CHANNEL_ELSE }}
+          DISCORD_LANDING_CHANNEL_OP: ${{ secrets.DISCORD_LANDING_CHANNEL_OP }}
           DISCORD_WEBHOOK_URL_TPE: ${{ secrets.DISCORD_LANDING_TPE }}
           DISCORD_WEBHOOK_URL_TSA: ${{ secrets.DISCORD_LANDING_TSA }}
           DISCORD_WEBHOOK_URL_KHH: ${{ secrets.DISCORD_LANDING_KHH }}
