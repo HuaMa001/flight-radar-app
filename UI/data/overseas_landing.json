@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T16:56:00+08:00",
-  "generated_at_text": "2026-12-12 16:56:00",
+  "generated_at": "2026-12-12T17:05:28+08:00",
+  "generated_at_text": "2026-12-12 17:05:28",
   "timezone": "Asia/Taipei",
   "monitor_count": 124,
-  "arrival_count": 4,
+  "arrival_count": 3,
   "flights": [
     {
       "flight_number": "BC18",
@@ -12,22 +12,10 @@
       "origin": "FUK",
       "destination": "HND",
       "route": "FUK ➔ HND",
-      "eta_time": "2026-12-12 17:11",
-      "arr_ts": 1797066693,
+      "eta_time": "2026-12-12 17:08",
+      "arr_ts": 1797066524,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja73ab"
-    },
-    {
-      "flight_number": "5Y4432",
-      "registration": "N249BA",
-      "aircraft": "BLCF",
-      "origin": "PAE",
-      "destination": "NGO",
-      "route": "PAE ➔ NGO",
-      "eta_time": "2026-12-12 17:23",
-      "arr_ts": 1797067421,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1607639_1793115832.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/n249ba"
     },
     {
       "flight_number": "NH115",
@@ -36,8 +24,8 @@
       "origin": "YVR",
       "destination": "HND",
       "route": "YVR ➔ HND",
-      "eta_time": "2026-12-12 17:45",
-      "arr_ts": 1797068733,
+      "eta_time": "2026-12-12 17:43",
+      "arr_ts": 1797068614,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
     },
