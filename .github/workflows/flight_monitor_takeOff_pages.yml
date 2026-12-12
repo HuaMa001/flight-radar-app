@@ -56,7 +56,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add UI/data/takeoff.json
+          # 同步提交台灣與海外起飛資料
+          git add UI/data/takeoff.json UI/data/overseas_takeoff.json
           if ! git diff --staged --quiet; then
             git commit -m "chore: update takeoff dashboard data [skip ci]"
             for i in 1 2 3; do
