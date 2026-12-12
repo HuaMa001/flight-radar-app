@@ -808,7 +808,7 @@ def deep_scan_unmatched(unmatched_targets: list):
 # ============================================================
 # 13. 最終篩選 (起飛時間：現在 - 10分 <= 起飛 <= 現在 + 120分)
 # ============================================================
-def filter_taiwan_departures(matched_dict: dict, : int = 120, minutes_behind: int = 10):
+def filter_taiwan_departures(matched_dict: dict, minutes_ahead: int = 120, minutes_behind: int = 10):
     now_ts = int(time.time())
     upper_limit_ts = now_ts + (minutes_ahead * 60)
     lower_limit_ts = now_ts - (minutes_behind * 60)
