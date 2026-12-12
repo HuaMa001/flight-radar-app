@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T18:09:13+08:00",
-  "generated_at_text": "2026-12-12 18:09:13",
+  "generated_at": "2026-12-12T19:07:51+08:00",
+  "generated_at_text": "2026-12-12 19:07:51",
   "timezone": "Asia/Taipei",
-  "monitor_count": 124,
-  "arrival_count": 3,
+  "monitor_count": 125,
+  "arrival_count": 5,
   "flights": [
     {
       "flight_number": "NH266",
@@ -12,10 +12,22 @@
       "origin": "FUK",
       "destination": "HND",
       "route": "FUK ➔ HND",
-      "eta_time": "2026-12-12 19:06",
-      "arr_ts": 1797073597,
+      "eta_time": "2026-12-12 19:10",
+      "arr_ts": 1797073800,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
+    },
+    {
+      "flight_number": "HD88",
+      "registration": "JA607A",
+      "aircraft": "B763",
+      "origin": "AKJ",
+      "destination": "HND",
+      "route": "AKJ ➔ HND",
+      "eta_time": "2026-12-12 20:11",
+      "arr_ts": 1797077470,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
     },
     {
       "flight_number": "NH204",
@@ -40,6 +52,18 @@
       "arr_ts": 1797126300,
       "image_url": "https://cdn.jetphotos.com/640cb/6/683187_1794851731.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyt"
+    },
+    {
+      "flight_number": "CI100",
+      "registration": "B-18916",
+      "aircraft": "A359",
+      "origin": "TPE",
+      "destination": "NRT",
+      "route": "TPE ➔ NRT",
+      "eta_time": "2026-12-13 12:30",
+      "arr_ts": 1797136200,
+      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     }
   ],
   "airports": [
