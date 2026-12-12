@@ -9,13 +9,17 @@ let overseasFlights = [];
 let overseasAirports = [];
 let activeOverseasAirport = "ALL";
 let activeOverseasDirection = "ALL";
+let overseasAirportNames = {};
 
 const $ = (id) => document.getElementById(id);
 const safeText = (value, fallback = "未知") =>
   value === null || value === undefined || value === "" ? fallback : String(value);
 
 function airportName(code) {
-  return ({TPE:"桃園 TPE",TSA:"松山 TSA",KHH:"高雄 KHH",RMQ:"台中 RMQ"})[code] || code;
+  const tw = ({TPE:"桃園 TPE",TSA:"松山 TSA",KHH:"高雄 KHH",RMQ:"台中 RMQ"})[code];
+  if (tw) return tw;
+  const name = overseasAirportNames[code];
+  return name ? `${name} ${code}` : code;
 }
 
 function formatEventTime(flight) {
@@ -155,7 +159,7 @@ function renderOverseasFilters() {
     const button = document.createElement("button");
     button.type = "button";
     button.className = `filter${code === activeOverseasAirport ? " active" : ""}`;
-    button.textContent = code === "ALL" ? "全部" : code;
+    button.textContent = code === "ALL" ? "全部" : airportName(code);
     button.addEventListener("click", () => {
       activeOverseasAirport = code;
       renderOverseasFilters();
@@ -222,6 +226,7 @@ async function loadDashboard() {
       ...(Array.isArray(osTakeoff.airports) ? osTakeoff.airports : []),
       ...(Array.isArray(osLanding.airports) ? osLanding.airports : [])
     ]));
+    overseasAirportNames = {...(osTakeoff.airport_names || {}), ...(osLanding.airport_names || {})};
     const landing = landingResult.status === "fulfilled" ? landingResult.value : {flights:[]};
     const takeoff = takeoffResult.status === "fulfilled" ? takeoffResult.value : {flights:[]};
     allFlights = [

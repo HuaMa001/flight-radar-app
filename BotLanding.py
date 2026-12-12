@@ -209,32 +209,61 @@ def is_taiwan_registration(reg: str) -> bool:
     return bool(re.fullmatch(r"^B-\d{5}$", reg.upper().strip()))
 
 
-def load_extra_airports(filepath: str = "extra_airports.txt") -> list[str]:
-    """讀取臨時追蹤的海外機場（IATA 3 碼或 ICAO 4 碼，每行一個，# 開頭為註解）。"""
-    airports = set()
+def load_extra_airports(filepath: str = "extra_airports.txt") -> dict[str, str]:
+    """讀取臨時追蹤的海外機場。格式：每行「代碼 [自訂名稱]」，# 之後為註解。
+    代碼為 IATA 3 碼或 ICAO 4 碼；回傳 {代碼: 自訂名稱（沒填則為空字串）}。"""
+    airports: dict[str, str] = {}
     if not os.path.exists(filepath):
-        return []
+        return airports
     try:
         with open(filepath, "r", encoding="utf-8-sig") as f:
             for line in f:
-                line = line.split("#", 1)[0].replace(",", " ")
-                for code in line.split():
-                    code = code.upper()
-                    if not (code.isalpha() and len(code) in (3, 4)):
-                        print(f"⚠️ `{filepath}` 略過無效機場代碼：{code}")
-                    elif check_is_taiwan(code):
-                        print(f"⚠️ `{filepath}` 略過台灣機場（已由原本流程處理）：{code}")
-                    else:
-                        airports.add(code)
+                line = line.split("#", 1)[0].strip()
+                if not line:
+                    continue
+                parts = line.replace(",", " ").replace("，", " ").split(None, 1)
+                code = parts[0].upper()
+                name = parts[1].strip() if len(parts) > 1 else ""
+                if not (code.isalpha() and len(code) in (3, 4)):
+                    print(f"⚠️ `{filepath}` 略過無效機場代碼：{code}")
+                elif check_is_taiwan(code):
+                    print(f"⚠️ `{filepath}` 略過台灣機場（已由原本流程處理）：{code}")
+                else:
+                    airports[code] = name
     except Exception as e:
         print(f"⚠️ 讀取 `{filepath}` 失敗：{e}")
-    result = sorted(airports)
-    if result:
-        print(f"🌏 臨時追蹤海外機場 {len(result)} 個：{', '.join(result)}")
-    return result
+    if airports:
+        print(f"🌏 臨時追蹤海外機場 {len(airports)} 個：{', '.join(sorted(airports))}")
+    return airports
 
 
-EXTRA_AIRPORTS = load_extra_airports("extra_airports.txt")
+# 內建常見海外機場中文名（可在 extra_airports.txt 用「代碼 名稱」覆蓋）
+BUILTIN_AIRPORT_NAMES = {
+    "NRT": "東京成田", "HND": "東京羽田", "KIX": "大阪關西", "ITM": "大阪伊丹", "NGO": "名古屋中部",
+    "FUK": "福岡", "CTS": "札幌新千歲", "OKA": "沖繩那霸", "ICN": "首爾仁川", "GMP": "首爾金浦",
+    "PUS": "釜山金海", "CJU": "濟州", "HKG": "香港", "MFM": "澳門", "PVG": "上海浦東", "SHA": "上海虹橋",
+    "PEK": "北京首都", "PKX": "北京大興", "CAN": "廣州白雲", "SZX": "深圳寶安", "XMN": "廈門高崎",
+    "BKK": "曼谷素萬那普", "DMK": "曼谷廊曼", "SIN": "新加坡樟宜", "KUL": "吉隆坡", "MNL": "馬尼拉",
+    "CEB": "宿霧", "SGN": "胡志明市", "HAN": "河內", "DAD": "峴港", "CGK": "雅加達", "DPS": "峇里島",
+    "LAX": "洛杉磯", "SFO": "舊金山", "SEA": "西雅圖", "JFK": "紐約甘迺迪", "ORD": "芝加哥歐海爾",
+    "YVR": "溫哥華", "LHR": "倫敦希斯洛", "CDG": "巴黎戴高樂", "FRA": "法蘭克福", "AMS": "阿姆斯特丹",
+    "SYD": "雪梨", "MEL": "墨爾本", "DXB": "杜拜", "DOH": "杜哈",
+}
+
+
+_EXTRA_AIRPORT_CONFIG = load_extra_airports("extra_airports.txt")
+EXTRA_AIRPORTS = sorted(_EXTRA_AIRPORT_CONFIG)
+EXTRA_AIRPORT_NAMES = {
+    code: (_EXTRA_AIRPORT_CONFIG[code] or BUILTIN_AIRPORT_NAMES.get(code, ""))
+    for code in EXTRA_AIRPORTS
+}
+
+
+def get_extra_airport_label(code: str) -> str:
+    """回傳「機場名稱（代碼）」；查不到名稱時只回傳代碼。"""
+    code = str(code or "").upper().strip()
+    name = EXTRA_AIRPORT_NAMES.get(code, "")
+    return f"{name}（{code}）" if name else code
 
 
 def is_extra_dest(dest_text: str) -> bool:
@@ -839,7 +868,7 @@ def _format_time_remaining(event_ts: int | str | None, event_name: str) -> str:
     return f"已超過 {duration}" if is_past else f"還有 {duration}"
 
 
-def format_landing_embed(f: dict, use_large_image: bool = True) -> dict:
+def format_landing_embed(f: dict, use_large_image: bool = True, airport_label: str | None = None) -> dict:
     f_num = f.get("f_num", "未知")
     f_reg = f.get("f_reg", "未知")
     ac_code = f.get("ac_code", "未知")
@@ -847,12 +876,14 @@ def format_landing_embed(f: dict, use_large_image: bool = True) -> dict:
     short_eta = _format_short_eta(f.get("eta_time", "未知"))
     time_remaining = _format_time_remaining(f.get("arr_ts"), "降落")
     event_status = _format_event_status(f.get("arr_ts"), "降落")
+    airport_line = f"**降落機場：** `{airport_label}`\n" if airport_label else ""
 
     embed = {
         "title": f"{f_reg}（{ac_code}）｜📍{route}  ",
         "url": build_fr24_url(f),
         "color": _pick_landing_color(f.get("arr_ts")),
         "description": (
+            f"{airport_line}"
             f"**航班：** {f_num}\n"
             f"**狀態：** `{event_status}`\n"
             f"**預計降落：** `{short_eta}`（UTC+8）\n"
@@ -886,22 +917,25 @@ def send_discord_webhook(taiwan_flights: list):
     grouped_flights = defaultdict(list)
     for f in taiwan_flights:
         cat = get_routing_category(f.get("destination", ""), f.get("f_reg", ""))
-        grouped_flights[cat].append(f)
+        # 海外追蹤機場再依機場細分，每個機場各自一則訊息並標註機場名稱
+        sub = str(f.get("destination", "")).upper().strip() if cat == "OP" else ""
+        grouped_flights[(cat, sub)].append(f)
 
-    for category, flights in grouped_flights.items():
+    for (category, sub), flights in grouped_flights.items():
+        airport_label = get_extra_airport_label(sub) if sub else None
         target_webhook = webhook_routes.get(category)
         if not target_webhook:
             print(f"⚠️ 未設定 [{category}] 的 Webhook URL，跳過該分類共 {len(flights)} 架班機。")
             continue
 
         use_large_image = len(flights) <= 2
-        embeds = [format_landing_embed(f, use_large_image=use_large_image) for f in flights]
+        embeds = [format_landing_embed(f, use_large_image=use_large_image, airport_label=airport_label) for f in flights]
 
         for i in range(0, len(embeds), 10):
             batch = embeds[i : i + 10]
             DASHBOARD_URL = "https://huama001.github.io/flight-radar-app/"
             if category == "OP":
-                content = f"**[OP] 海外機場降落快報（共 {len(flights)} 架 · UTC+8）**"
+                content = f"**[OP] {airport_label} 降落快報（共 {len(flights)} 架 · UTC+8）**"
             else:
                 content = (
                     f"**[{category}] 台灣降落快報（共 {len(flights)} 架 · UTC+8）**\n"
@@ -1075,7 +1109,7 @@ def main():
     tw_arrivals = [f for f in taiwan_arrivals if not is_extra_dest(f.get("destination"))]
     op_arrivals = [f for f in taiwan_arrivals if is_extra_dest(f.get("destination"))]
     export_dashboard_data(tw_arrivals, len(TARGETS))
-    export_dashboard_data(op_arrivals, len(TARGETS), filename="overseas_landing.json", extra={"airports": EXTRA_AIRPORTS})
+    export_dashboard_data(op_arrivals, len(TARGETS), filename="overseas_landing.json", extra={"airports": EXTRA_AIRPORTS, "airport_names": EXTRA_AIRPORT_NAMES})
 
     # 保留原本五組 Discord Webhook 分流
     if taiwan_arrivals:
