@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-13T00:13:49+08:00",
-  "generated_at_text": "2026-12-13 00:13:49",
+  "generated_at": "2026-12-13T00:23:52+08:00",
+  "generated_at_text": "2026-12-13 00:23:52",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 2,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "LAX",
       "route": "TPE ➔ LAX",
-      "event_time": "2026-12-13 00:27",
-      "event_ts": 1797092820,
+      "event_time": "2026-12-13 00:22",
+      "event_ts": 1797092520,
       "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/B-16706"
     },
