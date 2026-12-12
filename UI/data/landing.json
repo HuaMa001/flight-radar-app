@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-12T17:05:28+08:00",
-  "generated_at_text": "2026-12-12 17:05:28",
+  "generated_at": "2026-12-12T17:14:13+08:00",
+  "generated_at_text": "2026-12-12 17:14:13",
   "timezone": "Asia/Taipei",
   "monitor_count": 124,
   "arrival_count": 5,
   "flights": [
-    {
-      "flight_number": "JX801",
-      "registration": "B-58554",
-      "aircraft": "A35K",
-      "origin": "NRT",
-      "destination": "TPE",
-      "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-12 17:08",
-      "arr_ts": 1797066482,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
-    },
     {
       "flight_number": "CI101",
       "registration": "B-18916",
@@ -42,6 +30,18 @@
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
     {
+      "flight_number": "CI936",
+      "registration": "B-18101",
+      "aircraft": "A21N",
+      "origin": "HKG",
+      "destination": "KHH",
+      "route": "HKG ➔ KHH",
+      "eta_time": "2026-12-12 22:15",
+      "arr_ts": 1797084900,
+      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
       "flight_number": "AK177",
       "registration": "9M-VAA",
       "aircraft": "A21N",
@@ -60,8 +60,8 @@
       "origin": "ONT",
       "destination": "TPE",
       "route": "ONT ➔ TPE",
-      "eta_time": "2026-12-13 05:03",
-      "arr_ts": 1797109421,
+      "eta_time": "2026-12-13 05:05",
+      "arr_ts": 1797109542,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     }
