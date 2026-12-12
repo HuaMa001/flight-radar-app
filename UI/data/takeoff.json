@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-13T06:13:52+08:00",
-  "generated_at_text": "2026-12-13 06:13:52",
+  "generated_at": "2026-12-13T06:23:49+08:00",
+  "generated_at_text": "2026-12-13 06:23:49",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 3,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "FUK",
       "route": "TPE ➔ FUK",
-      "event_time": "2026-12-13 06:45",
-      "event_ts": 1797115500,
+      "event_time": "2026-12-13 06:46",
+      "event_ts": 1797115560,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/B-50033"
     },
