@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T11:08:55+08:00",
-  "generated_at_text": "2026-12-12 11:08:55",
+  "generated_at": "2026-12-12T12:07:59+08:00",
+  "generated_at_text": "2026-12-12 12:07:59",
   "timezone": "Asia/Taipei",
   "monitor_count": 124,
   "arrival_count": 8,
@@ -12,8 +12,8 @@
       "origin": "NGO",
       "destination": "TPE",
       "route": "NGO ➔ TPE",
-      "eta_time": "2026-12-12 12:10",
-      "arr_ts": 1797048655,
+      "eta_time": "2026-12-12 12:06",
+      "arr_ts": 1797048417,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
@@ -24,8 +24,8 @@
       "origin": "FUK",
       "destination": "TPE",
       "route": "FUK ➔ TPE",
-      "eta_time": "2026-12-12 12:36",
-      "arr_ts": 1797050186,
+      "eta_time": "2026-12-12 12:31",
+      "arr_ts": 1797049861,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
@@ -36,8 +36,8 @@
       "origin": "KUL",
       "destination": "TPE",
       "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-12 13:57",
-      "arr_ts": 1797055049,
+      "eta_time": "2026-12-12 14:01",
+      "arr_ts": 1797055288,
       "image_url": "https://t.plnspttrs.net/41718/1976654_4a1a43dd59_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-vaa"
     },
