@@ -50,6 +50,51 @@ function flightStatus(flight) {
   return {label:"預計降落",className:""};
 }
 
+// ===== 圖片燈箱 =====
+function toLargeImage(url) {
+  // Planespotters 縮圖 *_280.jpg 另有 *_700.jpg 大圖；失敗時退回原圖
+  return String(url).replace(/_280(\.\w+)$/, "_700$1");
+}
+
+function openLightbox(url, caption) {
+  closeLightbox();
+  const overlay = document.createElement("div");
+  overlay.id = "lightbox";
+  overlay.className = "lightbox";
+  overlay.setAttribute("role", "dialog");
+  overlay.setAttribute("aria-modal", "true");
+
+  const closeBtn = document.createElement("button");
+  closeBtn.className = "lightbox-close";
+  closeBtn.type = "button";
+  closeBtn.setAttribute("aria-label", "關閉");
+  closeBtn.textContent = "✕";
+
+  const fig = document.createElement("figure");
+  const img = document.createElement("img");
+  img.alt = caption;
+  img.referrerPolicy = "no-referrer";
+  const large = toLargeImage(url);
+  img.src = large;
+  img.onerror = () => { if (img.src !== url) img.src = url; };
+  const cap = document.createElement("figcaption");
+  cap.textContent = caption;
+  fig.append(img, cap);
+
+  overlay.append(closeBtn, fig);
+  overlay.addEventListener("click", e => { if (e.target !== img) closeLightbox(); });
+  document.body.appendChild(overlay);
+  document.body.classList.add("no-scroll");
+  closeBtn.focus();
+}
+
+function closeLightbox() {
+  const el = document.getElementById("lightbox");
+  if (el) el.remove();
+  document.body.classList.remove("no-scroll");
+}
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeLightbox(); });
+
 function makeFlightCard(flight) {
   const card = document.createElement("article");
   card.className = "flight-card";
@@ -67,6 +112,15 @@ function makeFlightCard(flight) {
       placeholder.textContent = "✈";
       img.replaceWith(placeholder);
     };
+    img.classList.add("zoomable");
+    img.tabIndex = 0;
+    img.setAttribute("role", "button");
+    img.title = "點擊放大";
+    const caption = `${safeText(flight.registration)} · ${safeText(flight.flight_number)} · ${safeText(flight.aircraft)}`;
+    img.addEventListener("click", () => openLightbox(flight.image_url, caption));
+    img.addEventListener("keydown", e => {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openLightbox(flight.image_url, caption); }
+    });
     card.appendChild(img);
   } else {
     const placeholder = document.createElement("div");
