@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-12T17:38:54+08:00",
-  "generated_at_text": "2026-12-12 17:38:54",
+  "generated_at": "2026-12-12T17:14:13+08:00",
+  "generated_at_text": "2026-12-12 17:14:13",
   "timezone": "Asia/Taipei",
   "monitor_count": 124,
-  "arrival_count": 2,
+  "arrival_count": 3,
   "flights": [
+    {
+      "flight_number": "5Y4432",
+      "registration": "N249BA",
+      "aircraft": "BLCF",
+      "origin": "PAE",
+      "destination": "NGO",
+      "route": "PAE ➔ NGO",
+      "eta_time": "2026-12-12 17:24",
+      "arr_ts": 1797067488,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1607639_1793115832.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/n249ba"
+    },
     {
       "flight_number": "NH115",
       "registration": "JA923A",
@@ -12,8 +24,8 @@
       "origin": "YVR",
       "destination": "HND",
       "route": "YVR ➔ HND",
-      "eta_time": "2026-12-12 17:44",
-      "arr_ts": 1797068695,
+      "eta_time": "2026-12-12 17:46",
+      "arr_ts": 1797068794,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
     },
