@@ -1,33 +1,21 @@
 {
-  "generated_at": "2026-12-12T17:14:13+08:00",
-  "generated_at_text": "2026-12-12 17:14:13",
+  "generated_at": "2026-12-12T18:09:13+08:00",
+  "generated_at_text": "2026-12-12 18:09:13",
   "timezone": "Asia/Taipei",
   "monitor_count": 124,
   "arrival_count": 3,
   "flights": [
     {
-      "flight_number": "5Y4432",
-      "registration": "N249BA",
-      "aircraft": "BLCF",
-      "origin": "PAE",
-      "destination": "NGO",
-      "route": "PAE ➔ NGO",
-      "eta_time": "2026-12-12 17:24",
-      "arr_ts": 1797067488,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1607639_1793115832.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/n249ba"
-    },
-    {
-      "flight_number": "NH115",
-      "registration": "JA923A",
-      "aircraft": "B789",
-      "origin": "YVR",
+      "flight_number": "NH266",
+      "registration": "JA609A",
+      "aircraft": "B763",
+      "origin": "FUK",
       "destination": "HND",
-      "route": "YVR ➔ HND",
-      "eta_time": "2026-12-12 17:46",
-      "arr_ts": 1797068794,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
+      "route": "FUK ➔ HND",
+      "eta_time": "2026-12-12 19:06",
+      "arr_ts": 1797073597,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
     },
     {
       "flight_number": "NH204",
@@ -40,6 +28,18 @@
       "arr_ts": 1797119100,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1450805_1787405464.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja875a"
+    },
+    {
+      "flight_number": "LH716",
+      "registration": "D-ABYT",
+      "aircraft": "B748",
+      "origin": "FRA",
+      "destination": "HND",
+      "route": "FRA ➔ HND",
+      "eta_time": "2026-12-13 09:45",
+      "arr_ts": 1797126300,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/683187_1794851731.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyt"
     }
   ],
   "airports": [
