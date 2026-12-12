@@ -806,9 +806,9 @@ def deep_scan_unmatched(unmatched_targets: list):
 
 
 # ============================================================
-# 13. 最終篩選 (起飛時間：現在 - 10分 <= 起飛 <= 現在 + 10分)
+# 13. 最終篩選 (起飛時間：現在 - 30分 <= 起飛 <= 現在 + 30分)
 # ============================================================
-def filter_taiwan_departures(matched_dict: dict, minutes_ahead: int = 10, minutes_behind: int = 10):
+def filter_taiwan_departures(matched_dict: dict, : int = 30, minutes_behind: int = 30):
     now_ts = int(time.time())
     upper_limit_ts = now_ts + (minutes_ahead * 60)
     lower_limit_ts = now_ts - (minutes_behind * 60)
@@ -876,7 +876,7 @@ def main():
         matched_dict.update(deep_results)
 
     # === 最終篩選 ===
-    taiwan_departures = filter_taiwan_departures(matched_dict, minutes_ahead=10, minutes_behind=10)
+    taiwan_departures = filter_taiwan_departures(matched_dict, =30, minutes_behind=30)
     final_unmatched = len(TARGETS) - len(matched_dict)
 
     print("\n" + "=" * 65 + "\n📊 掃描結果總結\n" + "=" * 65)
