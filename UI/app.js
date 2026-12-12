@@ -289,6 +289,20 @@ async function loadDashboard() {
       ...(Array.isArray(osLanding.airports) ? osLanding.airports : [])
     ]));
     overseasAirportNames = {...(osTakeoff.airport_names || {}), ...(osLanding.airport_names || {})};
+    // 海外分頁摘要：監控目標、預計降落、預計起飛、資料更新時間
+    $("os-monitor-count").textContent = Math.max(Number(osLanding.monitor_count || 0), Number(osTakeoff.monitor_count || 0)) || "—";
+    $("os-arrival-count").textContent = overseasFlights.filter(f => f.direction === "landing").length;
+    $("os-takeoff-count").textContent = overseasFlights.filter(f => f.direction === "takeoff").length;
+    const osDates = [osTakeoff.generated_at, osLanding.generated_at].filter(Boolean).map(v => new Date(v));
+    const osLatest = osDates.length ? new Date(Math.max(...osDates.map(d => d.getTime()))) : null;
+    $("os-updated-at").textContent = osLatest ? new Intl.DateTimeFormat("zh-TW", {
+      timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit",
+      hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false
+    }).format(osLatest) : "尚無資料";
+    $("os-update-age").textContent = osLatest
+      ? `${Math.max(0,Math.floor((Date.now()-osLatest.getTime())/60000))} 分鐘前更新`
+      : "等待第一次監控";
+
     const landing = landingResult.status === "fulfilled" ? landingResult.value : {flights:[]};
     const takeoff = takeoffResult.status === "fulfilled" ? takeoffResult.value : {flights:[]};
     allFlights = [
