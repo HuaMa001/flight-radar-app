@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T08:09:09+08:00",
-  "generated_at_text": "2026-12-12 08:09:09",
+  "generated_at": "2026-12-12T09:09:04+08:00",
+  "generated_at_text": "2026-12-12 09:09:04",
   "timezone": "Asia/Taipei",
   "monitor_count": 124,
   "arrival_count": 7,
@@ -12,8 +12,8 @@
       "origin": "OKA",
       "destination": "TPE",
       "route": "OKA ➔ TPE",
-      "eta_time": "2026-12-12 08:57",
-      "arr_ts": 1797037063,
+      "eta_time": "2026-12-12 09:15",
+      "arr_ts": 1797038100,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2339594_1794924959.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja07rk"
     },
@@ -24,8 +24,8 @@
       "origin": "NGO",
       "destination": "TPE",
       "route": "NGO ➔ TPE",
-      "eta_time": "2026-12-12 12:15",
-      "arr_ts": 1797048900,
+      "eta_time": "2026-12-12 11:59",
+      "arr_ts": 1797047968,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
