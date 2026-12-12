@@ -876,7 +876,7 @@ def main():
         matched_dict.update(deep_results)
 
     # === 最終篩選 ===
-    taiwan_departures = filter_taiwan_departures(matched_dict, =120, minutes_behind=10)
+    taiwan_departures = filter_taiwan_departures(matched_dict, minutes_ahead=120, minutes_behind=10)
     final_unmatched = len(TARGETS) - len(matched_dict)
 
     print("\n" + "=" * 65 + "\n📊 掃描結果總結\n" + "=" * 65)
