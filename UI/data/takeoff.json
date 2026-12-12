@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-12T07:53:51+08:00",
-  "generated_at_text": "2026-12-12 07:53:51",
+  "generated_at": "2026-12-12T08:04:05+08:00",
+  "generated_at_text": "2026-12-12 08:04:05",
   "timezone": "Asia/Taipei",
   "monitor_count": 124,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "KHH",
       "destination": "NRT",
       "route": "KHH ➔ NRT",
-      "event_time": "2026-12-12 08:01",
-      "event_ts": 1797033660,
+      "event_time": "2026-12-12 08:00",
+      "event_ts": 1797033600,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18101"
     }
