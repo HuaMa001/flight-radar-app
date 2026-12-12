@@ -659,7 +659,7 @@ def build_takeoff_fr24_url(flight_item: dict) -> str:
     query = flight_item.get("f_reg") or flight_item.get("f_num") or ""
     query = sanitize_ascii_registration(str(query).strip())
     return (
-        f"https://www.flightradar24.com/{query}"
+        f"https://www.https://www.flightradar24.com/data/aircraft/{query}"
         if query and query != "未知"
         else "https://www.flightradar24.com/"
     )
