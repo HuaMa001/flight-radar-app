@@ -1,46 +1,10 @@
 {
-  "generated_at": "2026-12-12T21:08:48+08:00",
-  "generated_at_text": "2026-12-12 21:08:48",
+  "generated_at": "2026-12-12T22:09:00+08:00",
+  "generated_at_text": "2026-12-12 22:09:00",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 6,
+  "arrival_count": 4,
   "flights": [
-    {
-      "flight_number": "VN578",
-      "registration": "VN-A327",
-      "aircraft": "A321",
-      "origin": "HAN",
-      "destination": "TPE",
-      "route": "HAN ➔ TPE",
-      "eta_time": "2026-12-12 21:10",
-      "arr_ts": 1797081053,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/499286_1793174800.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/vn-a327"
-    },
-    {
-      "flight_number": "BR872",
-      "registration": "B-16715",
-      "aircraft": "B77W",
-      "origin": "HKG",
-      "destination": "TPE",
-      "route": "HKG ➔ TPE",
-      "eta_time": "2026-12-12 21:44",
-      "arr_ts": 1797083090,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
-    },
-    {
-      "flight_number": "IT203",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "NRT",
-      "destination": "TPE",
-      "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-12 21:51",
-      "arr_ts": 1797083485,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
-    },
     {
       "flight_number": "CI936",
       "registration": "B-18101",
@@ -48,8 +12,8 @@
       "origin": "HKG",
       "destination": "KHH",
       "route": "HKG ➔ KHH",
-      "eta_time": "2026-12-12 22:15",
-      "arr_ts": 1797084900,
+      "eta_time": "2026-12-12 22:17",
+      "arr_ts": 1797085040,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -60,10 +24,22 @@
       "origin": "KIX",
       "destination": "TPE",
       "route": "KIX ➔ TPE",
-      "eta_time": "2026-12-12 23:12",
-      "arr_ts": 1797088324,
+      "eta_time": "2026-12-12 23:07",
+      "arr_ts": 1797088079,
       "image_url": "https://t.plnspttrs.net/41718/1976654_4a1a43dd59_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-vaa"
+    },
+    {
+      "flight_number": "BR858",
+      "registration": "B-17812",
+      "aircraft": "B78X",
+      "origin": "HKG",
+      "destination": "TPE",
+      "route": "HKG ➔ TPE",
+      "eta_time": "2026-12-12 23:20",
+      "arr_ts": 1797088818,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
     {
       "flight_number": "CI23",
@@ -72,8 +48,8 @@
       "origin": "ONT",
       "destination": "TPE",
       "route": "ONT ➔ TPE",
-      "eta_time": "2026-12-13 04:56",
-      "arr_ts": 1797108999,
+      "eta_time": "2026-12-13 05:09",
+      "arr_ts": 1797109794,
       "image_url": "https://cdn.jetphotos.com/640cb/5/721828_1794750888.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     }
