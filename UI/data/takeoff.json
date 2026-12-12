@@ -1,23 +1,9 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-12T18:04:10+08:00",
-  "generated_at_text": "2026-12-12 18:04:10",
+  "generated_at": "2026-12-12T18:23:51+08:00",
+  "generated_at_text": "2026-12-12 18:23:51",
   "timezone": "Asia/Taipei",
-  "monitor_count": 124,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "CI935",
-      "registration": "B-18101",
-      "aircraft": "A21N",
-      "origin": "KHH",
-      "destination": "HKG",
-      "route": "KHH ➔ HKG",
-      "event_time": "2026-12-12 18:19",
-      "event_ts": 1797070740,
-      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18101"
-    }
-  ]
+  "monitor_count": 125,
+  "flight_count": 0,
+  "flights": []
 }
