@@ -1,11 +1,24 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-12T14:13:56+08:00",
-  "generated_at_text": "2026-12-12 14:13:56",
+  "generated_at": "2026-12-12T13:55:38+08:00",
+  "generated_at_text": "2026-12-12 13:55:38",
   "timezone": "Asia/Taipei",
-  "monitor_count": 123,
-  "flight_count": 1,
+  "monitor_count": 124,
+  "flight_count": 2,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "IT202",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "TPE",
+      "destination": "NRT",
+      "route": "TPE ➔ NRT",
+      "event_time": "2026-12-12 13:57",
+      "event_ts": 1797055020,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-50033"
+    },
     {
       "direction": "takeoff",
       "flight_number": "AK176",

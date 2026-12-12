@@ -27,6 +27,12 @@
       <button id="refresh-button" class="refresh-button" type="button">↻ <span>重新整理</span></button>
     </section>
 
+    <nav class="tabs" role="tablist" aria-label="資料分頁">
+      <button class="tab active" id="tab-taiwan" data-tab="taiwan" role="tab" aria-selected="true" type="button">台灣航班</button>
+      <button class="tab" id="tab-overseas" data-tab="overseas" role="tab" aria-selected="false" type="button">海外機場 <span id="overseas-badge" class="tab-badge">0</span></button>
+    </nav>
+
+    <div id="panel-taiwan" role="tabpanel" aria-labelledby="tab-taiwan">
     <section class="summary" aria-label="監控摘要">
       <article class="stat-card">
         <span class="stat-label">監控目標</span>
@@ -77,6 +83,29 @@
       </div>
       <p class="disclaimer">航班時間及狀態以資料來源為準；本頁為監控資訊整理，非航空公司官方資訊。</p>
     </section>
+    </div>
+
+    <div id="panel-overseas" role="tabpanel" aria-labelledby="tab-overseas" hidden>
+      <section class="flight-section overseas-section">
+        <div class="section-heading">
+          <div><p class="eyebrow">OVERSEAS MOVEMENTS</p><h2>海外機場起降</h2></div>
+          <span id="overseas-count" class="result-count">0 架航班</span>
+        </div>
+        <div class="toolbar">
+          <div class="filters" role="group" aria-label="依航班方向篩選">
+            <button class="filter overseas-direction active" data-direction="ALL" type="button">全部起降</button>
+            <button class="filter overseas-direction" data-direction="takeoff" type="button">起飛</button>
+            <button class="filter overseas-direction" data-direction="landing" type="button">降落</button>
+          </div>
+          <div id="overseas-filters" class="filters" role="group" aria-label="依海外機場篩選"></div>
+          <label class="search-box"><span>⌕</span><input id="overseas-search" type="search" placeholder="搜尋航班 / 註冊號 / 機型" autocomplete="off"></label>
+        </div>
+        <div id="overseas-list" class="flight-list" aria-live="polite">
+          <div class="empty-state">正在載入航班資料…</div>
+        </div>
+        <p class="disclaimer" id="overseas-note">此分頁顯示臨時追蹤海外機場（extra_airports.txt）的起飛與降落航班，時間以台灣時間（UTC+8）顯示。</p>
+      </section>
+    </div>
 
     <footer class="footer">
       <span>Taiwan Flight Watcher</span>

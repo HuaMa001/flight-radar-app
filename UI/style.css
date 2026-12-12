@@ -58,3 +58,12 @@ h2{font-size:20px;margin:0}
 .footer{border-top:1px solid #25344a;margin-top:36px;padding-top:17px;color:#71839a;font-size:10px;gap:12px;flex-wrap:wrap}
 @media(max-width:700px){.page{padding:18px 14px 28px}.intro{padding-top:27px}.summary{grid-template-columns:1fr 1fr}.stat-wide{grid-column:1/-1;min-height:88px}.toolbar{align-items:stretch}.search-box{width:100%;min-width:0}.flight-card{grid-template-columns:82px minmax(0,1fr);gap:12px;padding:10px}.flight-photo{width:82px;height:76px}.flight-side{grid-column:2;display:flex;align-items:center;justify-content:space-between;text-align:left;min-width:0;border-top:1px solid #26364d;padding-top:8px}.flight-side .status{margin:0}.flight-side .flight-link{margin:0}.route{font-size:15px}.meta{gap:8px}.meta span{font-size:10px}.updated-value{font-size:15px!important}}
 @media(max-width:390px){.refresh-button span{display:none}.filter{padding:7px 8px}.flight-card{grid-template-columns:70px minmax(0,1fr);gap:9px}.flight-photo{width:70px;height:70px}.route{font-size:14px}}
+
+.tabs{display:flex;gap:8px;margin:0 0 22px;border-bottom:1px solid #25344a}
+.tab{border:0;border-bottom:2px solid transparent;background:transparent;color:var(--muted);padding:10px 14px;font-size:13px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:7px;margin-bottom:-1px}
+.tab:hover{color:#cfe2fb}
+.tab.active{color:#e5f2ff;border-bottom-color:var(--blue)}
+.tab-badge{font-size:10px;background:#20344d;color:#9db9d9;border-radius:999px;padding:2px 7px;min-width:20px;text-align:center}
+.tab.active .tab-badge{background:#1d4774;color:#e5f2ff}
+.overseas-section{margin-top:12px}
+[hidden]{display:none!important}

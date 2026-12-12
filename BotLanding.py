@@ -17,6 +17,8 @@ DISCORD_WEBHOOK_URL_TPE_FOREIGN = os.getenv("DISCORD_WEBHOOK_URL_TPE_FOREIGN", "
 DISCORD_WEBHOOK_URL_TSA = os.getenv("DISCORD_WEBHOOK_URL_TSA", "")
 DISCORD_WEBHOOK_URL_KHH = os.getenv("DISCORD_WEBHOOK_URL_KHH", "")
 DISCORD_WEBHOOK_URL_ELSE = os.getenv("DISCORD_WEBHOOK_URL_ELSE", "")
+# 臨時追蹤的海外機場（extra_airports.txt）專用 webhook（刻意不使用 DEFAULT_WEBHOOK_URL 備援）
+DISCORD_WEBHOOK_URL_OP = os.getenv("DISCORD_WEBHOOK_URL_OP", "")
 
 # 兜底 fallback
 DEFAULT_WEBHOOK_URL = os.getenv("DISCORD_WEBHOOK_URL", os.getenv("DISCORD", ""))
@@ -207,8 +209,43 @@ def is_taiwan_registration(reg: str) -> bool:
     return bool(re.fullmatch(r"^B-\d{5}$", reg.upper().strip()))
 
 
+def load_extra_airports(filepath: str = "extra_airports.txt") -> list[str]:
+    """讀取臨時追蹤的海外機場（IATA 3 碼或 ICAO 4 碼，每行一個，# 開頭為註解）。"""
+    airports = set()
+    if not os.path.exists(filepath):
+        return []
+    try:
+        with open(filepath, "r", encoding="utf-8-sig") as f:
+            for line in f:
+                line = line.split("#", 1)[0].replace(",", " ")
+                for code in line.split():
+                    code = code.upper()
+                    if not (code.isalpha() and len(code) in (3, 4)):
+                        print(f"⚠️ `{filepath}` 略過無效機場代碼：{code}")
+                    elif check_is_taiwan(code):
+                        print(f"⚠️ `{filepath}` 略過台灣機場（已由原本流程處理）：{code}")
+                    else:
+                        airports.add(code)
+    except Exception as e:
+        print(f"⚠️ 讀取 `{filepath}` 失敗：{e}")
+    result = sorted(airports)
+    if result:
+        print(f"🌏 臨時追蹤海外機場 {len(result)} 個：{', '.join(result)}")
+    return result
+
+
+EXTRA_AIRPORTS = load_extra_airports("extra_airports.txt")
+
+
+def is_extra_dest(dest_text: str) -> bool:
+    """降落機場是否為 extra_airports.txt 內的海外機場（代碼需完全相同）。"""
+    return str(dest_text or "").upper().strip() in EXTRA_AIRPORTS
+
+
 def get_routing_category(dest_text: str, reg_text: str) -> str:
     d = str(dest_text).upper().strip()
+    if is_extra_dest(d):
+        return "OP"
     if "TPE" in d or "RCTP" in d or "TAOYUAN" in d or "桃園" in d:
         return "TPE" if is_taiwan_registration(reg_text) else "TPE_FOREIGN"
     if "TSA" in d or "RCSS" in d or "SONGSHAN" in d or "松山" in d:
@@ -566,7 +603,7 @@ def build_result(target_raw: str, flight, details: dict, source: str) -> dict | 
 def scan_taiwan_airport_schedules(unmatched_targets: list) -> dict:
     print("\n🛬 階段 1.5：主動掃描台灣四大機場降落時刻表...")
     start_time = time.time()
-    airports = ["TPE", "TSA", "KHH", "RMQ"]
+    airports = ["TPE", "TSA", "KHH", "RMQ"] + [a for a in EXTRA_AIRPORTS if a not in ("TPE", "TSA", "KHH", "RMQ")]
     matched = {}
     query_ts = int(time.time()) - (2 * 3600)
     current_ts = int(time.time())
@@ -619,7 +656,7 @@ def scan_taiwan_airport_schedules(unmatched_targets: list) -> dict:
                             "destination": apt,
                             "eta_time": eta_time_str,
                             "arr_ts": arr_ts,
-                            "is_taiwan_dest": True,
+                            "is_taiwan_dest": check_is_taiwan(apt),
                             "image_url": None,
                             "source": f"📅 機場時刻表 ({apt})",
                         }
@@ -843,6 +880,7 @@ def send_discord_webhook(taiwan_flights: list):
         "TSA": DISCORD_WEBHOOK_URL_TSA or DEFAULT_WEBHOOK_URL,
         "KHH": DISCORD_WEBHOOK_URL_KHH or DEFAULT_WEBHOOK_URL,
         "ELSE": DISCORD_WEBHOOK_URL_ELSE or DEFAULT_WEBHOOK_URL,
+        "OP": DISCORD_WEBHOOK_URL_OP,
     }
 
     grouped_flights = defaultdict(list)
@@ -862,13 +900,14 @@ def send_discord_webhook(taiwan_flights: list):
         for i in range(0, len(embeds), 10):
             batch = embeds[i : i + 10]
             DASHBOARD_URL = "https://huama001.github.io/flight-radar-app/"
-            payload = {
-                "content": (
+            if category == "OP":
+                content = f"**[OP] 海外機場降落快報（共 {len(flights)} 架 · UTC+8）**"
+            else:
+                content = (
                     f"**[{category}] 台灣降落快報（共 {len(flights)} 架 · UTC+8）**\n"
                     f"🌐 [開啟台灣航班監控儀表板]({DASHBOARD_URL})"
-                ),
-                "embeds": batch,
-            }
+                )
+            payload = {"content": content, "embeds": batch}
             try:
                 res = requests.post(target_webhook, json=payload, timeout=8)
                 if res.status_code in [200, 204]:
@@ -884,7 +923,7 @@ def send_discord_webhook(taiwan_flights: list):
 # ============================================================
 # 11.5 GitHub Pages 儀表板資料輸出（公開 JSON）
 # ============================================================
-def export_dashboard_data(taiwan_flights: list[dict], monitor_count: int):
+def export_dashboard_data(taiwan_flights: list[dict], monitor_count: int, filename: str = "landing.json", extra: dict | None = None):
     """
     將本次掃描的目標台灣降落航班輸出至 GitHub Pages。
     僅輸出公開航班資訊；Webhook / Cookie / Token 不會寫入 JSON。
@@ -915,11 +954,12 @@ def export_dashboard_data(taiwan_flights: list[dict], monitor_count: int):
         "monitor_count": int(monitor_count),
         "arrival_count": len(flights),
         "flights": flights,
+        **(extra or {}),
     }
 
     output_dir = os.path.join("UI", "data")
     os.makedirs(output_dir, exist_ok=True)
-    output_path = os.path.join(output_dir, "landing.json")
+    output_path = os.path.join(output_dir, filename)
     temp_path = output_path + ".tmp"
     with open(temp_path, "w", encoding="utf-8") as file:
         json.dump(payload, file, ensure_ascii=False, indent=2)
@@ -1007,7 +1047,10 @@ def main():
         matched_dict.update(deep_results)
 
     # === 最終篩選 ===
-    taiwan_arrivals = [f for f in matched_dict.values() if f.get("is_taiwan_dest")]
+    taiwan_arrivals = [
+        f for f in matched_dict.values()
+        if f.get("is_taiwan_dest") or is_extra_dest(f.get("destination"))
+    ]
     taiwan_arrivals.sort(key=lambda x: (x.get("arr_ts") or 0))
     final_unmatched = len(TARGETS) - len(matched_dict)
 
@@ -1015,7 +1058,7 @@ def main():
     print(f" • 監控目標數：{len(TARGETS)} 架")
     print(f" • 成功定位：{len(matched_dict)} 架")
     print(f" • ❌ 未找到：{final_unmatched} 架")
-    print(f" • 🛬 預計降落台灣：{len(taiwan_arrivals)} 架")
+    print(f" • 🛬 預計降落台灣：{len([f for f in taiwan_arrivals if not is_extra_dest(f.get('destination'))])} 架｜海外追蹤機場：{len([f for f in taiwan_arrivals if is_extra_dest(f.get('destination'))])} 架")
     print(f" • ⏱️ 本次總耗時：{time.time() - program_start:.2f} 秒\n" + "=" * 65)
 
     # === 最終資料整理：圖片取得、儀表板輸出、Discord 推播 ===
@@ -1029,7 +1072,10 @@ def main():
         print("\nℹ️ 目前沒有目標班機預計降落台灣。")
 
     # 無航班時也輸出空清單與最新時間，避免網頁沿用舊資料
-    export_dashboard_data(taiwan_arrivals, len(TARGETS))
+    tw_arrivals = [f for f in taiwan_arrivals if not is_extra_dest(f.get("destination"))]
+    op_arrivals = [f for f in taiwan_arrivals if is_extra_dest(f.get("destination"))]
+    export_dashboard_data(tw_arrivals, len(TARGETS))
+    export_dashboard_data(op_arrivals, len(TARGETS), filename="overseas_landing.json", extra={"airports": EXTRA_AIRPORTS})
 
     # 保留原本五組 Discord Webhook 分流
     if taiwan_arrivals:

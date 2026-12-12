@@ -1,8 +1,14 @@
 const LANDING_URL = "./data/landing.json";
 const TAKEOFF_URL = "./data/takeoff.json";
+const OVERSEAS_TAKEOFF_URL = "./data/overseas_takeoff.json";
+const OVERSEAS_LANDING_URL = "./data/overseas_landing.json";
 let allFlights = [];
 let activeAirport = "ALL";
 let activeDirection = "ALL";
+let overseasFlights = [];
+let overseasAirports = [];
+let activeOverseasAirport = "ALL";
+let activeOverseasDirection = "ALL";
 
 const $ = (id) => document.getElementById(id);
 const safeText = (value, fallback = "未知") =>
@@ -138,6 +144,61 @@ function renderFlights() {
   filtered.forEach(f => $("flight-list").appendChild(makeFlightCard(f)));
 }
 
+const overseasAirportOf = (f) => f.direction === "takeoff" ? f.origin : f.destination;
+
+function renderOverseasFilters() {
+  const box = $("overseas-filters");
+  box.replaceChildren();
+  const codes = ["ALL", ...Array.from(new Set([...overseasAirports, ...overseasFlights.map(overseasAirportOf)])).filter(Boolean)];
+  if (!codes.includes(activeOverseasAirport)) activeOverseasAirport = "ALL";
+  codes.forEach(code => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = `filter${code === activeOverseasAirport ? " active" : ""}`;
+    button.textContent = code === "ALL" ? "全部" : code;
+    button.addEventListener("click", () => {
+      activeOverseasAirport = code;
+      renderOverseasFilters();
+      renderOverseas();
+    });
+    box.appendChild(button);
+  });
+}
+
+function renderOverseas() {
+  const query = $("overseas-search").value.trim().toLowerCase();
+  const filtered = overseasFlights.filter(f => {
+    const matchesAirport = activeOverseasAirport === "ALL" || overseasAirportOf(f) === activeOverseasAirport;
+    const matchesDirection = activeOverseasDirection === "ALL" || f.direction === activeOverseasDirection;
+    const haystack = [f.flight_number,f.registration,f.aircraft,f.route,f.origin,f.destination]
+      .map(v => safeText(v,"")).join(" ").toLowerCase();
+    return matchesAirport && matchesDirection && haystack.includes(query);
+  });
+  $("overseas-list").replaceChildren();
+  $("overseas-count").textContent = `${filtered.length} 架航班`;
+  $("overseas-badge").textContent = overseasFlights.length;
+  if (!filtered.length) {
+    const empty = document.createElement("div");
+    empty.className = "empty-state";
+    empty.textContent = overseasFlights.length
+      ? "沒有符合條件的航班。"
+      : (overseasAirports.length ? "追蹤的海外機場目前沒有符合條件的起降航班。" : "尚未設定海外追蹤機場（在 extra_airports.txt 新增機場代碼）。");
+    $("overseas-list").appendChild(empty);
+    return;
+  }
+  filtered.forEach(f => $("overseas-list").appendChild(makeFlightCard(f)));
+}
+
+function switchTab(name) {
+  document.querySelectorAll(".tab").forEach(tab => {
+    const active = tab.dataset.tab === name;
+    tab.classList.toggle("active", active);
+    tab.setAttribute("aria-selected", String(active));
+  });
+  $("panel-taiwan").hidden = name !== "taiwan";
+  $("panel-overseas").hidden = name !== "overseas";
+}
+
 async function fetchJson(url) {
   const response = await fetch(`${url}?t=${Date.now()}`, {cache:"no-store"});
   if (!response.ok) throw new Error(`${url}: HTTP ${response.status}`);
@@ -148,9 +209,19 @@ async function loadDashboard() {
   $("system-state").textContent = "更新中";
   $("refresh-button").disabled = true;
   try {
-    const [landingResult, takeoffResult] = await Promise.allSettled([
-      fetchJson(LANDING_URL), fetchJson(TAKEOFF_URL)
+    const [landingResult, takeoffResult, osTakeoffResult, osLandingResult] = await Promise.allSettled([
+      fetchJson(LANDING_URL), fetchJson(TAKEOFF_URL), fetchJson(OVERSEAS_TAKEOFF_URL), fetchJson(OVERSEAS_LANDING_URL)
     ]);
+    const osTakeoff = osTakeoffResult.status === "fulfilled" ? osTakeoffResult.value : {flights:[],airports:[]};
+    const osLanding = osLandingResult.status === "fulfilled" ? osLandingResult.value : {flights:[],airports:[]};
+    overseasFlights = [
+      ...(Array.isArray(osTakeoff.flights) ? osTakeoff.flights : []).map(f => ({...f,direction:"takeoff"})),
+      ...(Array.isArray(osLanding.flights) ? osLanding.flights : []).map(f => ({...f,direction:"landing"}))
+    ].sort((a,b) => ((a.event_ts || a.arr_ts || 0) - (b.event_ts || b.arr_ts || 0)));
+    overseasAirports = Array.from(new Set([
+      ...(Array.isArray(osTakeoff.airports) ? osTakeoff.airports : []),
+      ...(Array.isArray(osLanding.airports) ? osLanding.airports : [])
+    ]));
     const landing = landingResult.status === "fulfilled" ? landingResult.value : {flights:[]};
     const takeoff = takeoffResult.status === "fulfilled" ? takeoffResult.value : {flights:[]};
     allFlights = [
@@ -161,7 +232,7 @@ async function loadDashboard() {
     $("monitor-count").textContent = Math.max(Number(landing.monitor_count || 0), Number(takeoff.monitor_count || 0)) || "—";
     $("arrival-count").textContent = allFlights.filter(f => f.direction === "landing").length;
     $("takeoff-count").textContent = allFlights.filter(f => f.direction === "takeoff").length;
-    const dates = [landing.generated_at, takeoff.generated_at].filter(Boolean).map(v => new Date(v));
+    const dates = [landing.generated_at, takeoff.generated_at, osTakeoff.generated_at, osLanding.generated_at].filter(Boolean).map(v => new Date(v));
     const latest = dates.length ? new Date(Math.max(...dates.map(d => d.getTime()))) : null;
     $("updated-at").textContent = latest ? new Intl.DateTimeFormat("zh-TW", {
       timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit",
@@ -172,6 +243,8 @@ async function loadDashboard() {
       ? `${Math.max(0,Math.floor((Date.now()-latest.getTime())/60000))} 分鐘前更新`
       : "等待第一次監控";
     renderFlights();
+    renderOverseasFilters();
+    renderOverseas();
   } catch (error) {
     $("system-state").textContent = "資料讀取失敗";
     $("flight-list").textContent = "目前無法讀取航班資料，請稍後重新整理。";
@@ -198,5 +271,15 @@ document.querySelectorAll(".direction-filter").forEach(button => {
   });
 });
 $("search-input").addEventListener("input", renderFlights);
+$("overseas-search").addEventListener("input", renderOverseas);
+document.querySelectorAll(".overseas-direction").forEach(button => {
+  button.addEventListener("click", () => {
+    document.querySelectorAll(".overseas-direction").forEach(item => item.classList.remove("active"));
+    button.classList.add("active");
+    activeOverseasDirection = button.dataset.direction;
+    renderOverseas();
+  });
+});
+document.querySelectorAll(".tab").forEach(tab => tab.addEventListener("click", () => switchTab(tab.dataset.tab)));
 $("refresh-button").addEventListener("click", loadDashboard);
 loadDashboard();
