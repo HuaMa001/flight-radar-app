@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-12T07:08:08+08:00",
-  "generated_at_text": "2026-12-12 07:08:08",
+  "generated_at": "2026-12-12T08:09:09+08:00",
+  "generated_at_text": "2026-12-12 08:09:09",
   "timezone": "Asia/Taipei",
   "monitor_count": 124,
-  "arrival_count": 6,
+  "arrival_count": 7,
   "flights": [
+    {
+      "flight_number": "NU301",
+      "registration": "JA07RK",
+      "aircraft": "B738",
+      "origin": "OKA",
+      "destination": "TPE",
+      "route": "OKA ➔ TPE",
+      "eta_time": "2026-12-12 08:57",
+      "arr_ts": 1797037063,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2339594_1794924959.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja07rk"
+    },
     {
       "flight_number": "CI151",
       "registration": "B-18311",
