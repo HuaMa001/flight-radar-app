@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T03:09:06+08:00",
-  "generated_at_text": "2026-12-13 03:09:06",
+  "generated_at": "2026-12-13T04:09:10+08:00",
+  "generated_at_text": "2026-12-13 04:09:10",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 2,
@@ -12,8 +12,8 @@
       "origin": "ONT",
       "destination": "TPE",
       "route": "ONT ➔ TPE",
-      "eta_time": "2026-12-13 05:37",
-      "arr_ts": 1797111422,
+      "eta_time": "2026-12-13 05:40",
+      "arr_ts": 1797111655,
       "image_url": "https://cdn.jetphotos.com/640cb/5/721828_1794750888.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
