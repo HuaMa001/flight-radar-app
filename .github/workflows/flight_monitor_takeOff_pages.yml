@@ -42,7 +42,7 @@ jobs:
           DISCORD_TAKEOFF_TSA: ${{ secrets.DISCORD_TAKEOFF_TSA }}
           DISCORD_TAKEOFF_KHH: ${{ secrets.DISCORD_TAKEOFF_KHH }}
           DISCORD_TAKEOFF_ELSE: ${{ secrets.DISCORD_TAKEOFF_ELSE }}
-          DISCORD_WEBHOOK_URL_OP: ${{ secrets.DISCORD_TAKEOFF_OP }}
+          DISCORD_TAKEOFF_OP:: ${{ secrets.DISCORD_TAKEOFF_OP }}
         run: python BotTakeOff.py
 
       - name: Save takeoff dashboard data
