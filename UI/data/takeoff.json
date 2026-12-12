@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-12T08:13:55+08:00",
-  "generated_at_text": "2026-12-12 08:13:55",
+  "generated_at": "2026-12-12T08:23:52+08:00",
+  "generated_at_text": "2026-12-12 08:23:52",
   "timezone": "Asia/Taipei",
   "monitor_count": 124,
   "flight_count": 2,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "HAN",
       "route": "TPE ➔ HAN",
-      "event_time": "2026-12-12 08:04",
-      "event_ts": 1797033840,
+      "event_time": "2026-12-12 08:14",
+      "event_ts": 1797034440,
       "image_url": "https://cdn.jetphotos.com/640cb/6/499286_1793174800.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/VN-A327"
     },
@@ -27,8 +27,8 @@
       "origin": "TPE",
       "destination": "HAN",
       "route": "TPE ➔ HAN",
-      "event_time": "2026-12-12 08:22",
-      "event_ts": 1797034920,
+      "event_time": "2026-12-12 08:28",
+      "event_ts": 1797035280,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18918"
     }
