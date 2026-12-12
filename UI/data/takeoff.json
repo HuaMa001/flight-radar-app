@@ -1,23 +1,9 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-12T10:33:52+08:00",
-  "generated_at_text": "2026-12-12 10:33:52",
+  "generated_at": "2026-12-12T10:43:54+08:00",
+  "generated_at_text": "2026-12-12 10:43:54",
   "timezone": "Asia/Taipei",
   "monitor_count": 124,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "JX802",
-      "registration": "B-58553",
-      "aircraft": "A35K",
-      "origin": "TPE",
-      "destination": "NRT",
-      "route": "TPE ➔ NRT",
-      "event_time": "2026-12-12 10:24",
-      "event_ts": 1797042240,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-58553"
-    }
-  ]
+  "flight_count": 0,
+  "flights": []
 }
