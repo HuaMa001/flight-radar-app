@@ -1,36 +1,9 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-12T08:43:53+08:00",
-  "generated_at_text": "2026-12-12 08:43:53",
+  "generated_at": "2026-12-12T08:53:47+08:00",
+  "generated_at_text": "2026-12-12 08:53:47",
   "timezone": "Asia/Taipei",
   "monitor_count": 124,
-  "flight_count": 2,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "JX800",
-      "registration": "B-58554",
-      "aircraft": "A35K",
-      "origin": "TPE",
-      "destination": "NRT",
-      "route": "TPE ➔ NRT",
-      "event_time": "2026-12-12 08:35",
-      "event_ts": 1797035700,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-58554"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "BR184",
-      "registration": "B-17812",
-      "aircraft": "B78X",
-      "origin": "TPE",
-      "destination": "NRT",
-      "route": "TPE ➔ NRT",
-      "event_time": "2026-12-12 08:46",
-      "event_ts": 1797036360,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-17812"
-    }
-  ]
+  "flight_count": 0,
+  "flights": []
 }
