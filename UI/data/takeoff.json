@@ -1,23 +1,9 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-12T09:53:52+08:00",
-  "generated_at_text": "2026-12-12 09:53:52",
+  "generated_at": "2026-12-12T10:04:04+08:00",
+  "generated_at_text": "2026-12-12 10:04:04",
   "timezone": "Asia/Taipei",
   "monitor_count": 124,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "CI100",
-      "registration": "B-18916",
-      "aircraft": "A359",
-      "origin": "TPE",
-      "destination": "NRT",
-      "route": "TPE ➔ NRT",
-      "event_time": "2026-12-12 09:50",
-      "event_ts": 1797040200,
-      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18916"
-    }
-  ]
+  "flight_count": 0,
+  "flights": []
 }
