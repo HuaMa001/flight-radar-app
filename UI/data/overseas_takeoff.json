@@ -1,11 +1,25 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-12T20:43:52+08:00",
-  "generated_at_text": "2026-12-12 20:43:52",
+  "generated_at": "2026-12-12T20:53:45+08:00",
+  "generated_at_text": "2026-12-12 20:53:45",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "NH116",
+      "registration": "JA923A",
+      "aircraft": "B789",
+      "origin": "HND",
+      "destination": "YVR",
+      "route": "HND ➔ YVR",
+      "event_time": "2026-12-12 20:50",
+      "event_ts": 1797079800,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA923A"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
