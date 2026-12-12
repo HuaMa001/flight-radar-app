@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T17:14:13+08:00",
-  "generated_at_text": "2026-12-12 17:14:13",
+  "generated_at": "2026-12-12T17:28:50+08:00",
+  "generated_at_text": "2026-12-12 17:28:50",
   "timezone": "Asia/Taipei",
   "monitor_count": 124,
   "arrival_count": 3,
@@ -12,8 +12,8 @@
       "origin": "PAE",
       "destination": "NGO",
       "route": "PAE ➔ NGO",
-      "eta_time": "2026-12-12 17:24",
-      "arr_ts": 1797067488,
+      "eta_time": "2026-12-12 17:27",
+      "arr_ts": 1797067648,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1607639_1793115832.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n249ba"
     },
@@ -24,8 +24,8 @@
       "origin": "YVR",
       "destination": "HND",
       "route": "YVR ➔ HND",
-      "eta_time": "2026-12-12 17:46",
-      "arr_ts": 1797068794,
+      "eta_time": "2026-12-12 17:47",
+      "arr_ts": 1797068850,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
     },
