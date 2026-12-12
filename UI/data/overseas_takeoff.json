@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-12T18:23:51+08:00",
-  "generated_at_text": "2026-12-12 18:23:51",
+  "generated_at": "2026-12-12T18:34:57+08:00",
+  "generated_at_text": "2026-12-12 18:34:57",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 2,
@@ -14,9 +14,9 @@
       "origin": "HND",
       "destination": "OKA",
       "route": "HND ➔ OKA",
-      "event_time": "2026-12-12 18:19",
-      "event_ts": 1797070740,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1805073_1793986470.jpg?v=0",
+      "event_time": "2026-12-12 18:29",
+      "event_ts": 1797071340,
+      "image_url": "https://t.plnspttrs.net/30131/1977056_d6ca254732_280.jpg",
       "fr24_url": "https://www.flightradar24.com/JA06RK"
     },
     {
@@ -27,9 +27,9 @@
       "origin": "HND",
       "destination": "SYD",
       "route": "HND ➔ SYD",
-      "event_time": "2026-12-12 18:20",
-      "event_ts": 1797070800,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
+      "event_time": "2026-12-12 18:30",
+      "event_ts": 1797071400,
+      "image_url": "https://t.plnspttrs.net/24918/2016447_86af8372bd_280.jpg",
       "fr24_url": "https://www.flightradar24.com/JA869J"
     }
   ],
