@@ -942,7 +942,10 @@ def send_discord_webhook(taiwan_flights: list):
             continue
 
         # 只有本分類確定有新航班要推播時才清空；同一分類本次執行只清空一次。
-        if not clear_channel_for_category(category, DISCORD_LANDING_CHANNELS, DISCORD_BOT_TOKEN, cleared_categories):
+        if not clear_channel_for_category(
+            category, DISCORD_LANDING_CHANNELS, DISCORD_BOT_TOKEN, cleared_categories
+        ):
+            print(f"⛔ [{category}] 清空程序回報失敗；本分類 {len(flights)} 架航班全部停止推播。")
             continue
 
         use_large_image = len(flights) <= 2
