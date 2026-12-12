@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T19:07:51+08:00",
-  "generated_at_text": "2026-12-12 19:07:51",
+  "generated_at": "2026-12-12T20:09:10+08:00",
+  "generated_at_text": "2026-12-12 20:09:10",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 4,
+  "arrival_count": 6,
   "flights": [
     {
       "flight_number": "VN578",
@@ -12,10 +12,34 @@
       "origin": "HAN",
       "destination": "TPE",
       "route": "HAN ➔ TPE",
-      "eta_time": "2026-12-12 21:18",
-      "arr_ts": 1797081526,
+      "eta_time": "2026-12-12 21:20",
+      "arr_ts": 1797081640,
       "image_url": "https://cdn.jetphotos.com/640cb/6/499286_1793174800.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/vn-a327"
+    },
+    {
+      "flight_number": "BR872",
+      "registration": "B-16715",
+      "aircraft": "B77W",
+      "origin": "HKG",
+      "destination": "TPE",
+      "route": "HKG ➔ TPE",
+      "eta_time": "2026-12-12 21:25",
+      "arr_ts": 1797081900,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
+    },
+    {
+      "flight_number": "IT203",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "NRT",
+      "destination": "TPE",
+      "route": "NRT ➔ TPE",
+      "eta_time": "2026-12-12 21:48",
+      "arr_ts": 1797083303,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
     {
       "flight_number": "CI936",
@@ -48,9 +72,9 @@
       "origin": "ONT",
       "destination": "TPE",
       "route": "ONT ➔ TPE",
-      "eta_time": "2026-12-13 04:40",
-      "arr_ts": 1797108003,
-      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
+      "eta_time": "2026-12-13 04:51",
+      "arr_ts": 1797108673,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/721828_1794750888.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     }
   ]
