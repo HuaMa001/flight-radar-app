@@ -51,11 +51,6 @@ function flightStatus(flight) {
 }
 
 // ===== 圖片燈箱 =====
-function toLargeImage(url) {
-  // Planespotters 縮圖 *_280.jpg 另有 *_700.jpg 大圖；失敗時退回原圖
-  return String(url).replace(/_280(\.\w+)$/, "_700$1");
-}
-
 function openLightbox(url, caption) {
   closeLightbox();
   const overlay = document.createElement("div");
@@ -77,14 +72,24 @@ function openLightbox(url, caption) {
   fig.style.cssText = "margin:0;max-width:100%;max-height:100%;display:flex;flex-direction:column;align-items:center;gap:10px";
   const img = document.createElement("img");
   img.alt = caption;
-  img.style.cssText = "max-width:min(96vw,1000px);max-height:80vh;border-radius:10px;object-fit:contain;background:#26364b";
+  img.style.cssText = "width:min(92vw,820px);height:auto;max-height:78vh;border-radius:10px;object-fit:contain;background:#26364b";
   img.referrerPolicy = "no-referrer";
-  const large = toLargeImage(url);
-  img.src = large;
-  img.onerror = () => { if (img.src !== url) img.src = url; };
+  // 直接顯示資料中的原始圖片網址（PlaneSpotters 只提供 _280 縮圖，沒有更大的尺寸），以 CSS 放大
+  img.src = url;
   const cap = document.createElement("figcaption");
-  cap.style.cssText = "color:#cfe0f5;font-size:14px";
+  cap.style.cssText = "color:#cfe0f5;font-size:14px;text-align:center";
   cap.textContent = caption;
+  img.onerror = () => {
+    cap.textContent = `${caption}（圖片無法載入）`;
+    const link = document.createElement("a");
+    link.href = url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.textContent = " 在新分頁開啟原圖";
+    link.style.cssText = "color:#7fb2ff";
+    link.addEventListener("click", e => e.stopPropagation());
+    cap.appendChild(link);
+  };
   fig.append(img, cap);
 
   overlay.append(closeBtn, fig);
