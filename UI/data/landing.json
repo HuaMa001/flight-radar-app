@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-12T12:07:59+08:00",
-  "generated_at_text": "2026-12-12 12:07:59",
+  "generated_at": "2026-12-12T13:08:50+08:00",
+  "generated_at_text": "2026-12-12 13:08:50",
   "timezone": "Asia/Taipei",
   "monitor_count": 124,
   "arrival_count": 8,
   "flights": [
-    {
-      "flight_number": "CI151",
-      "registration": "B-18311",
-      "aircraft": "A333",
-      "origin": "NGO",
-      "destination": "TPE",
-      "route": "NGO ➔ TPE",
-      "eta_time": "2026-12-12 12:06",
-      "arr_ts": 1797048417,
-      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
-    },
-    {
-      "flight_number": "IT241",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "FUK",
-      "destination": "TPE",
-      "route": "FUK ➔ TPE",
-      "eta_time": "2026-12-12 12:31",
-      "arr_ts": 1797049861,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
-    },
     {
       "flight_number": "AK176",
       "registration": "9M-VAA",
@@ -37,7 +13,7 @@
       "destination": "TPE",
       "route": "KUL ➔ TPE",
       "eta_time": "2026-12-12 14:01",
-      "arr_ts": 1797055288,
+      "arr_ts": 1797055277,
       "image_url": "https://t.plnspttrs.net/41718/1976654_4a1a43dd59_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-vaa"
     },
@@ -48,10 +24,22 @@
       "origin": "HAN",
       "destination": "TPE",
       "route": "HAN ➔ TPE",
-      "eta_time": "2026-12-12 15:10",
-      "arr_ts": 1797059400,
+      "eta_time": "2026-12-12 15:14",
+      "arr_ts": 1797059652,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
+    },
+    {
+      "flight_number": "BR183",
+      "registration": "B-17812",
+      "aircraft": "B78X",
+      "origin": "NRT",
+      "destination": "TPE",
+      "route": "NRT ➔ TPE",
+      "eta_time": "2026-12-12 16:12",
+      "arr_ts": 1797063134,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
     {
       "flight_number": "MU5097",
@@ -72,10 +60,22 @@
       "origin": "NRT",
       "destination": "KHH",
       "route": "NRT ➔ KHH",
-      "eta_time": "2026-12-12 16:50",
-      "arr_ts": 1797065400,
+      "eta_time": "2026-12-12 16:45",
+      "arr_ts": 1797065132,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
+      "flight_number": "JX801",
+      "registration": "B-58554",
+      "aircraft": "A35K",
+      "origin": "NRT",
+      "destination": "TPE",
+      "route": "NRT ➔ TPE",
+      "eta_time": "2026-12-12 16:50",
+      "arr_ts": 1797065400,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
     {
       "flight_number": "CI101",
