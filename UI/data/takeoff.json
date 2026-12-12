@@ -1,23 +1,9 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-13T00:34:03+08:00",
-  "generated_at_text": "2026-12-13 00:34:03",
+  "generated_at": "2026-12-13T00:43:51+08:00",
+  "generated_at_text": "2026-12-13 00:43:51",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "AK177",
-      "registration": "9M-VAA",
-      "aircraft": "A21N",
-      "origin": "TPE",
-      "destination": "KUL",
-      "route": "TPE ➔ KUL",
-      "event_time": "2026-12-13 00:25",
-      "event_ts": 1797092700,
-      "image_url": "https://t.plnspttrs.net/41718/1976654_4a1a43dd59_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/9M-VAA"
-    }
-  ]
+  "flight_count": 0,
+  "flights": []
 }
