@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-12T16:09:03+08:00",
-  "generated_at_text": "2026-12-12 16:09:03",
+  "generated_at": "2026-12-12T16:56:00+08:00",
+  "generated_at_text": "2026-12-12 16:56:00",
   "timezone": "Asia/Taipei",
   "monitor_count": 124,
   "arrival_count": 6,
   "flights": [
-    {
-      "flight_number": "BR183",
-      "registration": "B-17812",
-      "aircraft": "B78X",
-      "origin": "NRT",
-      "destination": "TPE",
-      "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-12 16:32",
-      "arr_ts": 1797064331,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
-    },
     {
       "flight_number": "CI103",
       "registration": "B-18101",
@@ -24,9 +12,9 @@
       "origin": "NRT",
       "destination": "KHH",
       "route": "NRT ➔ KHH",
-      "eta_time": "2026-12-12 16:53",
-      "arr_ts": 1797065616,
-      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
+      "eta_time": "2026-12-12 16:52",
+      "arr_ts": 1797065570,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/484359_1794061221.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
     {
@@ -36,10 +24,22 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-12 16:54",
-      "arr_ts": 1797065669,
+      "eta_time": "2026-12-12 17:06",
+      "arr_ts": 1797066374,
       "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
+    },
+    {
+      "flight_number": "CI101",
+      "registration": "B-18916",
+      "aircraft": "A359",
+      "origin": "NRT",
+      "destination": "TPE",
+      "route": "NRT ➔ TPE",
+      "eta_time": "2026-12-12 18:21",
+      "arr_ts": 1797070905,
+      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
     {
       "flight_number": "JX803",
@@ -48,8 +48,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-12 18:40",
-      "arr_ts": 1797072004,
+      "eta_time": "2026-12-12 18:42",
+      "arr_ts": 1797072128,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
@@ -72,8 +72,8 @@
       "origin": "ONT",
       "destination": "TPE",
       "route": "ONT ➔ TPE",
-      "eta_time": "2026-12-13 05:13",
-      "arr_ts": 1797110008,
+      "eta_time": "2026-12-13 05:06",
+      "arr_ts": 1797109601,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     }
