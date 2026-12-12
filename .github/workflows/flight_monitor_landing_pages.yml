@@ -39,6 +39,7 @@ jobs:
           DISCORD_WEBHOOK_URL_KHH: ${{ secrets.DISCORD_LANDING_KHH }}
           DISCORD_WEBHOOK_URL_ELSE: ${{ secrets.DISCORD_LANDING_ELSE }}
           DISCORD_WEBHOOK_URL_TPE_FOREIGN: ${{ secrets.DISCORD_LANDING_TPE_FOREIGN }}
+          DISCORD_WEBHOOK_URL_OP: ${{ secrets.DISCORD_LANDING__OP }}
         run: python BotLanding.py
       - name: Save landing dashboard data & image cache
         run: |
