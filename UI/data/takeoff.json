@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-12T08:23:52+08:00",
-  "generated_at_text": "2026-12-12 08:23:52",
+  "generated_at": "2026-12-12T08:33:55+08:00",
+  "generated_at_text": "2026-12-12 08:33:55",
   "timezone": "Asia/Taipei",
   "monitor_count": 124,
   "flight_count": 2,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "VN579",
-      "registration": "VN-A327",
-      "aircraft": "A321",
-      "origin": "TPE",
-      "destination": "HAN",
-      "route": "TPE ➔ HAN",
-      "event_time": "2026-12-12 08:14",
-      "event_ts": 1797034440,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/499286_1793174800.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/VN-A327"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI791",
@@ -27,10 +14,23 @@
       "origin": "TPE",
       "destination": "HAN",
       "route": "TPE ➔ HAN",
-      "event_time": "2026-12-12 08:28",
-      "event_ts": 1797035280,
+      "event_time": "2026-12-12 08:31",
+      "event_ts": 1797035460,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18918"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "BR184",
+      "registration": "B-17812",
+      "aircraft": "B78X",
+      "origin": "TPE",
+      "destination": "NRT",
+      "route": "TPE ➔ NRT",
+      "event_time": "2026-12-12 08:32",
+      "event_ts": 1797035520,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-17812"
     }
   ]
 }
