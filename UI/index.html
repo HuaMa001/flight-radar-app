@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#101827">
   <meta name="description" content="Taiwan Flight Watcher 台灣航班起降資訊">
   <title>Taiwan Flight Watcher</title>
-  <link rel="stylesheet" href="./style.css?v=20261212b">
+  <link rel="stylesheet" href="./style.css?v=20261212c">
 </head>
 <body>
   <main class="page">
@@ -86,6 +86,29 @@
     </div>
 
     <div id="panel-overseas" role="tabpanel" aria-labelledby="tab-overseas" hidden>
+      <section class="summary" aria-label="海外監控摘要">
+        <article class="stat-card">
+          <span class="stat-label">監控目標</span>
+          <strong id="os-monitor-count">—</strong>
+          <span class="stat-foot">Aircraft tracked</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">預計降落</span>
+          <strong id="os-arrival-count">—</strong>
+          <span class="stat-foot">Overseas arrivals</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">預計起飛</span>
+          <strong id="os-takeoff-count">—</strong>
+          <span class="stat-foot">Overseas departures</span>
+        </article>
+        <article class="stat-card stat-wide">
+          <span class="stat-label">資料更新時間</span>
+          <strong id="os-updated-at" class="updated-value">讀取中…</strong>
+          <span class="stat-foot" id="os-update-age">以台灣時間顯示</span>
+        </article>
+      </section>
+
       <section class="flight-section overseas-section">
         <div class="section-heading">
           <div><p class="eyebrow">OVERSEAS MOVEMENTS</p><h2>海外機場起降</h2></div>
@@ -112,6 +135,6 @@
       <span>Powered by GitHub Actions · GitHub Pages</span>
     </footer>
   </main>
-  <script src="./app.js?v=20261212b" defer></script>
+  <script src="./app.js?v=20261212c" defer></script>
 </body>
 </html>
