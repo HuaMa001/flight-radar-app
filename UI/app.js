@@ -61,23 +61,29 @@ function openLightbox(url, caption) {
   const overlay = document.createElement("div");
   overlay.id = "lightbox";
   overlay.className = "lightbox";
+  // 關鍵樣式內嵌：即使 style.css 尚未更新或被快取，燈箱仍會正確浮在最上層
+  overlay.style.cssText = "position:fixed;top:0;left:0;right:0;bottom:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;background:rgba(5,10,18,.92);padding:24px;cursor:zoom-out;box-sizing:border-box";
   overlay.setAttribute("role", "dialog");
   overlay.setAttribute("aria-modal", "true");
 
   const closeBtn = document.createElement("button");
   closeBtn.className = "lightbox-close";
   closeBtn.type = "button";
+  closeBtn.style.cssText = "position:absolute;top:14px;right:14px;width:40px;height:40px;border:0;border-radius:50%;background:#26364b;color:#fff;font-size:18px;cursor:pointer";
   closeBtn.setAttribute("aria-label", "關閉");
   closeBtn.textContent = "✕";
 
   const fig = document.createElement("figure");
+  fig.style.cssText = "margin:0;max-width:100%;max-height:100%;display:flex;flex-direction:column;align-items:center;gap:10px";
   const img = document.createElement("img");
   img.alt = caption;
+  img.style.cssText = "max-width:min(96vw,1000px);max-height:80vh;border-radius:10px;object-fit:contain;background:#26364b";
   img.referrerPolicy = "no-referrer";
   const large = toLargeImage(url);
   img.src = large;
   img.onerror = () => { if (img.src !== url) img.src = url; };
   const cap = document.createElement("figcaption");
+  cap.style.cssText = "color:#cfe0f5;font-size:14px";
   cap.textContent = caption;
   fig.append(img, cap);
 
@@ -85,6 +91,7 @@ function openLightbox(url, caption) {
   overlay.addEventListener("click", e => { if (e.target !== img) closeLightbox(); });
   document.body.appendChild(overlay);
   document.body.classList.add("no-scroll");
+  document.body.style.overflow = "hidden";
   closeBtn.focus();
 }
 
@@ -92,6 +99,7 @@ function closeLightbox() {
   const el = document.getElementById("lightbox");
   if (el) el.remove();
   document.body.classList.remove("no-scroll");
+  document.body.style.overflow = "";
 }
 document.addEventListener("keydown", e => { if (e.key === "Escape") closeLightbox(); });
 
