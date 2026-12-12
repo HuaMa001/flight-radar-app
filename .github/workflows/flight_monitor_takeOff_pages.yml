@@ -37,7 +37,11 @@ jobs:
 
       - name: 執行起飛監控、產生儀表板資料並推播
         env:
-          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_TAKEOFF_ALL }}
+          DISCORD_TAKEOFF_TPE: ${{ secrets.DISCORD_TAKEOFF_TPE }}
+          DISCORD_TAKEOFF_TPE_FOREIGN: ${{ secrets.DISCORD_TAKEOFF_TPE_FOREIGN }}
+          DISCORD_TAKEOFF_TSA: ${{ secrets.DISCORD_TAKEOFF_TSA }}
+          DISCORD_TAKEOFF_KHH: ${{ secrets.DISCORD_TAKEOFF_KHH }}
+          DISCORD_TAKEOFF_ELSE: ${{ secrets.DISCORD_TAKEOFF_ELSE }}
         run: python BotTakeOff.py
 
       - name: Save takeoff dashboard data
