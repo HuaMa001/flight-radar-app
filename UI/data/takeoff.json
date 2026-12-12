@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-12T17:00:29+08:00",
-  "generated_at_text": "2026-12-12 17:00:29",
+  "generated_at": "2026-12-12T17:18:08+08:00",
+  "generated_at_text": "2026-12-12 17:18:08",
   "timezone": "Asia/Taipei",
   "monitor_count": 124,
   "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "BR871",
-      "registration": "B-16715",
-      "aircraft": "B77W",
-      "origin": "TPE",
+      "flight_number": "CI935",
+      "registration": "B-18101",
+      "aircraft": "A21N",
+      "origin": "KHH",
       "destination": "HKG",
-      "route": "TPE ➔ HKG",
-      "event_time": "2026-12-12 17:07",
-      "event_ts": 1797066420,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-16715"
+      "route": "KHH ➔ HKG",
+      "event_time": "2026-12-12 18:00",
+      "event_ts": 1797069600,
+      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18101"
     }
   ]
 }
