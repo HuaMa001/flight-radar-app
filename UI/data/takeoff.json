@@ -1,9 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-12T19:33:57+08:00",
-  "generated_at_text": "2026-12-12 19:33:57",
+  "generated_at": "2026-12-12T19:43:53+08:00",
+  "generated_at_text": "2026-12-12 19:43:53",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 0,
-  "flights": []
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "CI24",
+      "registration": "B-18918",
+      "aircraft": "A359",
+      "origin": "TPE",
+      "destination": "ONT",
+      "route": "TPE ➔ ONT",
+      "event_time": "2026-12-12 21:35",
+      "event_ts": 1797082500,
+      "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18918"
+    }
+  ]
 }
