@@ -6,6 +6,7 @@ import random
 import time
 import requests
 from FlightRadarAPI import FlightRadar24API
+from discord_channel_cleaner import clear_channel_for_category
 
 
 # ============================================================
@@ -19,6 +20,17 @@ DISCORD_TAKEOFF_KHH = os.getenv("DISCORD_TAKEOFF_KHH", "")
 DISCORD_TAKEOFF_ELSE = os.getenv("DISCORD_TAKEOFF_ELSE", "")
 # 臨時追蹤的海外機場（extra_airports.txt）專用 webhook
 DISCORD_TAKEOFF_OP = os.getenv("DISCORD_TAKEOFF_OP", "")
+
+# 清空頻道使用的 Bot（與 Webhook 不同，必須具備管理訊息權限）
+DISCORD_BOT_TOKEN = os.getenv("DISCORD_BOT_TOKEN", "")
+DISCORD_TAKEOFF_CHANNELS = {
+    "TPE": os.getenv("DISCORD_TAKEOFF_CHANNEL_TPE", ""),
+    "TPE_FOREIGN": os.getenv("DISCORD_TAKEOFF_CHANNEL_TPE_FOREIGN", ""),
+    "TSA": os.getenv("DISCORD_TAKEOFF_CHANNEL_TSA", ""),
+    "KHH": os.getenv("DISCORD_TAKEOFF_CHANNEL_KHH", ""),
+    "ELSE": os.getenv("DISCORD_TAKEOFF_CHANNEL_ELSE", ""),
+    "OP": os.getenv("DISCORD_TAKEOFF_CHANNEL_OP", ""),
+}
 
 
 def sanitize_ascii_registration(value: str) -> str:
@@ -770,11 +782,16 @@ def send_discord_webhook(taiwan_flights: list):
         sub = str(origin).upper().strip() if category == "OP" else ""
         grouped_flights.setdefault((category, sub), []).append(flight)
 
+    cleared_categories = set()
     for (category, sub), flights in grouped_flights.items():
         airport_label = get_extra_airport_label(sub) if sub else None
         target_webhook = webhook_routes.get(category)
         if not target_webhook:
             print(f"⚠️ 未設定 [{category}] 的 Discord Webhook，跳過該分類共 {len(flights)} 架班機。")
+            continue
+
+        # 只有本分類確定有新航班要推播時才清空；同一分類本次執行只清空一次。
+        if not clear_channel_for_category(category, DISCORD_TAKEOFF_CHANNELS, DISCORD_BOT_TOKEN, cleared_categories):
             continue
 
         use_large_image = len(flights) <= 2
