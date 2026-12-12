@@ -1,23 +1,9 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-12T15:43:53+08:00",
-  "generated_at_text": "2026-12-12 15:43:53",
+  "generated_at": "2026-12-12T15:53:53+08:00",
+  "generated_at_text": "2026-12-12 15:53:53",
   "timezone": "Asia/Taipei",
   "monitor_count": 124,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "AK176",
-      "registration": "9M-VAA",
-      "aircraft": "A21N",
-      "origin": "TPE",
-      "destination": "KIX",
-      "route": "TPE ➔ KIX",
-      "event_time": "2026-12-12 15:40",
-      "event_ts": 1797061200,
-      "image_url": "https://t.plnspttrs.net/41718/1976654_4a1a43dd59_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/9M-VAA"
-    }
-  ]
+  "flight_count": 0,
+  "flights": []
 }
