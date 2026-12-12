@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-13T06:23:49+08:00",
-  "generated_at_text": "2026-12-13 06:23:49",
+  "generated_at": "2026-12-13T06:35:02+08:00",
+  "generated_at_text": "2026-12-13 06:35:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 3,
+  "flight_count": 4,
   "flights": [
     {
       "direction": "takeoff",
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "FUK",
       "route": "TPE ➔ FUK",
-      "event_time": "2026-12-13 06:46",
-      "event_ts": 1797115560,
+      "event_time": "2026-12-13 06:49",
+      "event_ts": 1797115740,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/B-50033"
     },
@@ -44,6 +44,19 @@
       "event_ts": 1797120000,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18311"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "CI130",
+      "registration": "B-18007",
+      "aircraft": "B77W",
+      "origin": "TPE",
+      "destination": "CTS",
+      "route": "TPE ➔ CTS",
+      "event_time": "2026-12-13 08:35",
+      "event_ts": 1797122100,
+      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18007"
     }
   ]
 }
