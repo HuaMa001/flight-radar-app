@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-12T09:09:04+08:00",
-  "generated_at_text": "2026-12-12 09:09:04",
+  "generated_at": "2026-12-12T10:08:54+08:00",
+  "generated_at_text": "2026-12-12 10:08:54",
   "timezone": "Asia/Taipei",
   "monitor_count": 124,
   "arrival_count": 7,
   "flights": [
-    {
-      "flight_number": "NU301",
-      "registration": "JA07RK",
-      "aircraft": "B738",
-      "origin": "OKA",
-      "destination": "TPE",
-      "route": "OKA ➔ TPE",
-      "eta_time": "2026-12-12 09:15",
-      "arr_ts": 1797038100,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2339594_1794924959.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja07rk"
-    },
     {
       "flight_number": "CI151",
       "registration": "B-18311",
@@ -24,10 +12,22 @@
       "origin": "NGO",
       "destination": "TPE",
       "route": "NGO ➔ TPE",
-      "eta_time": "2026-12-12 11:59",
-      "arr_ts": 1797047968,
+      "eta_time": "2026-12-12 12:12",
+      "arr_ts": 1797048735,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
+    },
+    {
+      "flight_number": "IT241",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "FUK",
+      "destination": "TPE",
+      "route": "FUK ➔ TPE",
+      "eta_time": "2026-12-12 12:40",
+      "arr_ts": 1797050400,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
     {
       "flight_number": "AK176",
@@ -36,8 +36,8 @@
       "origin": "KUL",
       "destination": "TPE",
       "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-12 14:25",
-      "arr_ts": 1797056700,
+      "eta_time": "2026-12-12 14:06",
+      "arr_ts": 1797055583,
       "image_url": "https://t.plnspttrs.net/41718/1976654_4a1a43dd59_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-vaa"
     },
