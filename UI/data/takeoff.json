@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-12T21:13:56+08:00",
-  "generated_at_text": "2026-12-12 21:13:56",
+  "generated_at": "2026-12-12T21:24:49+08:00",
+  "generated_at_text": "2026-12-12 21:24:49",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "ONT",
       "route": "TPE ➔ ONT",
-      "event_time": "2026-12-12 21:35",
-      "event_ts": 1797082500,
+      "event_time": "2026-12-12 21:50",
+      "event_ts": 1797083400,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18918"
     }

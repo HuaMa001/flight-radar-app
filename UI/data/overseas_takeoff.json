@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-12T21:13:56+08:00",
-  "generated_at_text": "2026-12-12 21:13:56",
+  "generated_at": "2026-12-12T21:24:49+08:00",
+  "generated_at_text": "2026-12-12 21:24:49",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "KZ164",
-      "registration": "JA12KZ",
-      "aircraft": "B748",
-      "origin": "NRT",
-      "destination": "ANC",
-      "route": "NRT ➔ ANC",
-      "event_time": "2026-12-12 21:10",
-      "event_ts": 1797081000,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA12KZ"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
