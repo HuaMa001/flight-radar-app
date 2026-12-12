@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-12T20:09:10+08:00",
-  "generated_at_text": "2026-12-12 20:09:10",
+  "generated_at": "2026-12-12T21:08:48+08:00",
+  "generated_at_text": "2026-12-12 21:08:48",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 5,
+  "arrival_count": 3,
   "flights": [
-    {
-      "flight_number": "HD88",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "AKJ",
-      "destination": "HND",
-      "route": "AKJ ➔ HND",
-      "eta_time": "2026-12-12 20:14",
-      "arr_ts": 1797077691,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
-    },
-    {
-      "flight_number": "JL920",
-      "registration": "JA15XJ",
-      "aircraft": "A359",
-      "origin": "OKA",
-      "destination": "HND",
-      "route": "OKA ➔ HND",
-      "eta_time": "2026-12-12 20:56",
-      "arr_ts": 1797080209,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
-    },
     {
       "flight_number": "NH204",
       "registration": "JA875A",
@@ -36,8 +12,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-13 07:49",
-      "arr_ts": 1797119364,
+      "eta_time": "2026-12-13 08:03",
+      "arr_ts": 1797120225,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1450805_1787405464.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja875a"
     },
