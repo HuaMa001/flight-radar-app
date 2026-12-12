@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-12T22:09:00+08:00",
-  "generated_at_text": "2026-12-12 22:09:00",
+  "generated_at": "2026-12-12T23:09:02+08:00",
+  "generated_at_text": "2026-12-12 23:09:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 4,
+  "arrival_count": 3,
   "flights": [
     {
-      "flight_number": "CI936",
-      "registration": "B-18101",
-      "aircraft": "A21N",
+      "flight_number": "BR858",
+      "registration": "B-17812",
+      "aircraft": "B78X",
       "origin": "HKG",
-      "destination": "KHH",
-      "route": "HKG ➔ KHH",
-      "eta_time": "2026-12-12 22:17",
-      "arr_ts": 1797085040,
-      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+      "destination": "TPE",
+      "route": "HKG ➔ TPE",
+      "eta_time": "2026-12-12 23:10",
+      "arr_ts": 1797088248,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
     {
       "flight_number": "AK177",
@@ -24,22 +24,10 @@
       "origin": "KIX",
       "destination": "TPE",
       "route": "KIX ➔ TPE",
-      "eta_time": "2026-12-12 23:07",
-      "arr_ts": 1797088079,
+      "eta_time": "2026-12-12 23:11",
+      "arr_ts": 1797088291,
       "image_url": "https://t.plnspttrs.net/41718/1976654_4a1a43dd59_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-vaa"
-    },
-    {
-      "flight_number": "BR858",
-      "registration": "B-17812",
-      "aircraft": "B78X",
-      "origin": "HKG",
-      "destination": "TPE",
-      "route": "HKG ➔ TPE",
-      "eta_time": "2026-12-12 23:20",
-      "arr_ts": 1797088818,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
     {
       "flight_number": "CI23",
@@ -48,8 +36,8 @@
       "origin": "ONT",
       "destination": "TPE",
       "route": "ONT ➔ TPE",
-      "eta_time": "2026-12-13 05:09",
-      "arr_ts": 1797109794,
+      "eta_time": "2026-12-13 05:10",
+      "arr_ts": 1797109843,
       "image_url": "https://cdn.jetphotos.com/640cb/5/721828_1794750888.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     }
