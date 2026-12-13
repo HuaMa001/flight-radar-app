@@ -1,36 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-13T11:43:52+08:00",
-  "generated_at_text": "2026-12-13 11:43:52",
+  "generated_at": "2026-12-13T11:53:51+08:00",
+  "generated_at_text": "2026-12-13 11:53:51",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "BC13",
-      "registration": "JA73AB",
-      "aircraft": "B738",
+      "flight_number": "HD23",
+      "registration": "JA607A",
+      "aircraft": "B763",
       "origin": "HND",
-      "destination": "FUK",
-      "route": "HND ➔ FUK",
-      "event_time": "2026-12-13 11:35",
-      "event_ts": 1797132900,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA73AB"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "LH717",
-      "registration": "D-ABYT",
-      "aircraft": "B748",
-      "origin": "HND",
-      "destination": "FRA",
-      "route": "HND ➔ FRA",
-      "event_time": "2026-12-13 11:36",
-      "event_ts": 1797132960,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/683187_1794851731.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/D-ABYT"
+      "destination": "CTS",
+      "route": "HND ➔ CTS",
+      "event_time": "2026-12-13 12:00",
+      "event_ts": 1797134400,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA607A"
     }
   ],
   "airports": [
