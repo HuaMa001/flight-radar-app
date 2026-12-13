@@ -1,11 +1,24 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-13T11:34:06+08:00",
-  "generated_at_text": "2026-12-13 11:34:06",
+  "generated_at": "2026-12-13T11:43:52+08:00",
+  "generated_at_text": "2026-12-13 11:43:52",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "BC13",
+      "registration": "JA73AB",
+      "aircraft": "B738",
+      "origin": "HND",
+      "destination": "FUK",
+      "route": "HND ➔ FUK",
+      "event_time": "2026-12-13 11:35",
+      "event_ts": 1797132900,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA73AB"
+    },
     {
       "direction": "takeoff",
       "flight_number": "LH717",
@@ -14,8 +27,8 @@
       "origin": "HND",
       "destination": "FRA",
       "route": "HND ➔ FRA",
-      "event_time": "2026-12-13 11:45",
-      "event_ts": 1797133500,
+      "event_time": "2026-12-13 11:36",
+      "event_ts": 1797132960,
       "image_url": "https://cdn.jetphotos.com/640cb/6/683187_1794851731.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/D-ABYT"
     }
