@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-14T07:43:54+08:00",
-  "generated_at_text": "2026-12-14 07:43:54",
+  "generated_at": "2026-12-14T07:53:53+08:00",
+  "generated_at_text": "2026-12-14 07:53:53",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH661",
-      "registration": "JA614A",
-      "aircraft": "B763",
-      "origin": "HND",
-      "destination": "NGS",
-      "route": "HND ➔ NGS",
-      "event_time": "2026-12-14 07:42",
-      "event_ts": 1797205320,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA614A"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
