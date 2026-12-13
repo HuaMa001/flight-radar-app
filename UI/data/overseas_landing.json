@@ -1,46 +1,10 @@
 {
-  "generated_at": "2026-12-13T18:08:09+08:00",
-  "generated_at_text": "2026-12-13 18:08:09",
+  "generated_at": "2026-12-13T19:09:07+08:00",
+  "generated_at_text": "2026-12-13 19:09:07",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 5,
+  "arrival_count": 3,
   "flights": [
-    {
-      "flight_number": "NH870",
-      "registration": "JA894A",
-      "aircraft": "B789",
-      "origin": "MNL",
-      "destination": "HND",
-      "route": "MNL ➔ HND",
-      "eta_time": "2026-12-13 18:57",
-      "arr_ts": 1797159432,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
-    },
-    {
-      "flight_number": "NH648",
-      "registration": "JA614A",
-      "aircraft": "B763",
-      "origin": "KMJ",
-      "destination": "HND",
-      "route": "KMJ ➔ HND",
-      "eta_time": "2026-12-13 19:06",
-      "arr_ts": 1797160010,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
-    },
-    {
-      "flight_number": "JL916",
-      "registration": "JA15XJ",
-      "aircraft": "A359",
-      "origin": "OKA",
-      "destination": "HND",
-      "route": "OKA ➔ HND",
-      "eta_time": "2026-12-13 19:20",
-      "arr_ts": 1797160800,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
-    },
     {
       "flight_number": "XJ606",
       "registration": "HS-XTR",
@@ -48,8 +12,8 @@
       "origin": "DMK",
       "destination": "NRT",
       "route": "DMK ➔ NRT",
-      "eta_time": "2026-12-13 19:40",
-      "arr_ts": 1797162046,
+      "eta_time": "2026-12-13 19:41",
+      "arr_ts": 1797162110,
       "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-xtr"
     },
@@ -60,10 +24,22 @@
       "origin": "ORD",
       "destination": "HND",
       "route": "ORD ➔ HND",
-      "eta_time": "2026-12-13 19:45",
-      "arr_ts": 1797162350,
+      "eta_time": "2026-12-13 19:53",
+      "arr_ts": 1797162839,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
+    },
+    {
+      "flight_number": "JL916",
+      "registration": "JA15XJ",
+      "aircraft": "A359",
+      "origin": "OKA",
+      "destination": "HND",
+      "route": "OKA ➔ HND",
+      "eta_time": "2026-12-13 20:06",
+      "arr_ts": 1797163600,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
     }
   ],
   "airports": [
