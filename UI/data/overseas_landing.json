@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-13T19:09:07+08:00",
-  "generated_at_text": "2026-12-13 19:09:07",
+  "generated_at": "2026-12-13T20:07:54+08:00",
+  "generated_at_text": "2026-12-13 20:07:54",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 3,
+  "arrival_count": 1,
   "flights": [
-    {
-      "flight_number": "XJ606",
-      "registration": "HS-XTR",
-      "aircraft": "A333",
-      "origin": "DMK",
-      "destination": "NRT",
-      "route": "DMK ➔ NRT",
-      "eta_time": "2026-12-13 19:41",
-      "arr_ts": 1797162110,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-xtr"
-    },
     {
       "flight_number": "NH111",
       "registration": "JA784A",
@@ -24,22 +12,10 @@
       "origin": "ORD",
       "destination": "HND",
       "route": "ORD ➔ HND",
-      "eta_time": "2026-12-13 19:53",
-      "arr_ts": 1797162839,
+      "eta_time": "2026-12-13 20:10",
+      "arr_ts": 1797163800,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
-    },
-    {
-      "flight_number": "JL916",
-      "registration": "JA15XJ",
-      "aircraft": "A359",
-      "origin": "OKA",
-      "destination": "HND",
-      "route": "OKA ➔ HND",
-      "eta_time": "2026-12-13 20:06",
-      "arr_ts": 1797163600,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
     }
   ],
   "airports": [
