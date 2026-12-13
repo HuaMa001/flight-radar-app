@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T02:08:55+08:00",
-  "generated_at_text": "2026-12-14 02:08:55",
+  "generated_at": "2026-12-14T03:10:01+08:00",
+  "generated_at_text": "2026-12-14 03:10:01",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 1,
@@ -12,8 +12,8 @@
       "origin": "IAH",
       "destination": "HND",
       "route": "IAH ➔ HND",
-      "eta_time": "2026-12-14 14:03",
-      "arr_ts": 1797228180,
+      "eta_time": "2026-12-14 14:09",
+      "arr_ts": 1797228564,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1450805_1787405464.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja875a"
     }
