@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T09:09:13+08:00",
-  "generated_at_text": "2026-12-13 09:09:13",
+  "generated_at": "2026-12-13T10:09:06+08:00",
+  "generated_at_text": "2026-12-13 10:09:06",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 5,
@@ -12,8 +12,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-13 12:13",
-      "arr_ts": 1797135193,
+      "eta_time": "2026-12-13 12:14",
+      "arr_ts": 1797135261,
       "image_url": "https://cdn.jetphotos.com/640cb/6/576426_1795276636.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-lje"
     },
