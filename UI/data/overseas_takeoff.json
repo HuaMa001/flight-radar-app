@@ -1,11 +1,38 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-13T09:34:01+08:00",
-  "generated_at_text": "2026-12-13 09:34:01",
+  "generated_at": "2026-12-13T09:43:53+08:00",
+  "generated_at_text": "2026-12-13 09:43:53",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 2,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "NH102",
+      "registration": "JA880A",
+      "aircraft": "B789",
+      "origin": "HND",
+      "destination": "IAD",
+      "route": "HND ➔ IAD",
+      "event_time": "2026-12-13 09:39",
+      "event_ts": 1797125940,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA880A"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "NH249",
+      "registration": "JA614A",
+      "aircraft": "B763",
+      "origin": "HND",
+      "destination": "FUK",
+      "route": "HND ➔ FUK",
+      "event_time": "2026-12-13 09:45",
+      "event_ts": 1797126300,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA614A"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
