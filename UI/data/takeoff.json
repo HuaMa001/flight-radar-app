@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-13T07:54:47+08:00",
-  "generated_at_text": "2026-12-13 07:54:47",
+  "generated_at": "2026-12-13T08:08:12+08:00",
+  "generated_at_text": "2026-12-13 08:08:12",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 3,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "CTU",
       "route": "TPE ➔ CTU",
-      "event_time": "2026-12-13 08:00",
-      "event_ts": 1797120000,
+      "event_time": "2026-12-13 08:19",
+      "event_ts": 1797121140,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18311"
     },
@@ -27,8 +27,8 @@
       "origin": "TPE",
       "destination": "CTS",
       "route": "TPE ➔ CTS",
-      "event_time": "2026-12-13 08:35",
-      "event_ts": 1797122100,
+      "event_time": "2026-12-13 08:36",
+      "event_ts": 1797122160,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18007"
     },
