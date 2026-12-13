@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-14T06:34:03+08:00",
-  "generated_at_text": "2026-12-14 06:34:03",
+  "generated_at": "2026-12-14T06:43:56+08:00",
+  "generated_at_text": "2026-12-14 06:43:56",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH671",
-      "registration": "JA872A",
-      "aircraft": "B789",
-      "origin": "HND",
-      "destination": "HIJ",
-      "route": "HND ➔ HIJ",
-      "event_time": "2026-12-14 06:28",
-      "event_ts": 1797200880,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1757099_1794135143.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA872A"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
