@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-14T06:09:09+08:00",
-  "generated_at_text": "2026-12-14 06:09:09",
+  "generated_at": "2026-12-14T07:09:26+08:00",
+  "generated_at_text": "2026-12-14 07:09:26",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 4,
   "flights": [
-    {
-      "flight_number": "JX1",
-      "registration": "B-58553",
-      "aircraft": "A35K",
-      "origin": "LAX",
-      "destination": "TPE",
-      "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-14 06:12",
-      "arr_ts": 1797199952,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
-    },
     {
       "flight_number": "CI756",
       "registration": "B-18311",
@@ -25,7 +13,7 @@
       "destination": "TPE",
       "route": "SIN ➔ TPE",
       "eta_time": "2026-12-14 07:25",
-      "arr_ts": 1797204332,
+      "arr_ts": 1797204314,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
@@ -36,8 +24,8 @@
       "origin": "ICN",
       "destination": "TPE",
       "route": "ICN ➔ TPE",
-      "eta_time": "2026-12-14 07:41",
-      "arr_ts": 1797205278,
+      "eta_time": "2026-12-14 07:37",
+      "arr_ts": 1797205058,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2063359_1794414470.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n454pa"
     },
@@ -52,6 +40,18 @@
       "arr_ts": 1797228900,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
+      "flight_number": "CI754",
+      "registration": "B-18918",
+      "aircraft": "A359",
+      "origin": "SIN",
+      "destination": "TPE",
+      "route": "SIN ➔ TPE",
+      "eta_time": "2026-12-14 19:05",
+      "arr_ts": 1797246300,
+      "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     }
   ]
 }
