@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-13T15:09:54+08:00",
-  "generated_at_text": "2026-12-13 15:09:54",
+  "generated_at": "2026-12-13T16:07:48+08:00",
+  "generated_at_text": "2026-12-13 16:07:48",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 8,
+  "arrival_count": 9,
   "flights": [
     {
       "flight_number": "CI552",
@@ -12,8 +12,8 @@
       "origin": "CTU",
       "destination": "TPE",
       "route": "CTU ➔ TPE",
-      "eta_time": "2026-12-13 16:36",
-      "arr_ts": 1797150974,
+      "eta_time": "2026-12-13 16:37",
+      "arr_ts": 1797151034,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
@@ -25,7 +25,7 @@
       "destination": "TPE",
       "route": "NRT ➔ TPE",
       "eta_time": "2026-12-13 17:22",
-      "arr_ts": 1797153771,
+      "arr_ts": 1797153779,
       "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
@@ -36,8 +36,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-13 17:45",
-      "arr_ts": 1797155100,
+      "eta_time": "2026-12-13 18:42",
+      "arr_ts": 1797158546,
       "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
@@ -48,8 +48,8 @@
       "origin": "CTS",
       "destination": "TPE",
       "route": "CTS ➔ TPE",
-      "eta_time": "2026-12-13 18:15",
-      "arr_ts": 1797156900,
+      "eta_time": "2026-12-13 19:55",
+      "arr_ts": 1797162911,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
@@ -66,14 +66,26 @@
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
     {
+      "flight_number": "BR27",
+      "registration": "B-16715",
+      "aircraft": "B77W",
+      "origin": "SFO",
+      "destination": "TPE",
+      "route": "SFO ➔ TPE",
+      "eta_time": "2026-12-14 04:51",
+      "arr_ts": 1797195092,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
+    },
+    {
       "flight_number": "CI23",
       "registration": "B-18918",
       "aircraft": "A359",
       "origin": "ONT",
       "destination": "TPE",
       "route": "ONT ➔ TPE",
-      "eta_time": "2026-12-14 04:50",
-      "arr_ts": 1797195054,
+      "eta_time": "2026-12-14 05:00",
+      "arr_ts": 1797195613,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
@@ -84,22 +96,22 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-14 05:40",
-      "arr_ts": 1797198000,
+      "eta_time": "2026-12-14 05:00",
+      "arr_ts": 1797195631,
       "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
     {
-      "flight_number": "BR27",
-      "registration": "B-16715",
-      "aircraft": "B77W",
-      "origin": "SFO",
+      "flight_number": "JX1",
+      "registration": "B-58553",
+      "aircraft": "A35K",
+      "origin": "LAX",
       "destination": "TPE",
-      "route": "SFO ➔ TPE",
-      "eta_time": "2026-12-14 05:40",
-      "arr_ts": 1797198000,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
+      "route": "LAX ➔ TPE",
+      "eta_time": "2026-12-14 05:20",
+      "arr_ts": 1797196847,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     }
   ]
 }

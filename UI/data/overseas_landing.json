@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-13T15:09:54+08:00",
-  "generated_at_text": "2026-12-13 15:09:54",
+  "generated_at": "2026-12-13T16:07:48+08:00",
+  "generated_at_text": "2026-12-13 16:07:48",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 9,
+  "arrival_count": 8,
   "flights": [
     {
-      "flight_number": "HD26",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "CTS",
+      "flight_number": "JL52",
+      "registration": "JA869J",
+      "aircraft": "B789",
+      "origin": "SYD",
       "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-13 15:39",
-      "arr_ts": 1797147540,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
+      "route": "SYD ➔ HND",
+      "eta_time": "2026-12-13 16:10",
+      "arr_ts": 1797149400,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
     },
     {
       "flight_number": "SQ11",
@@ -24,34 +24,10 @@
       "origin": "LAX",
       "destination": "NRT",
       "route": "LAX ➔ NRT",
-      "eta_time": "2026-12-13 15:40",
-      "arr_ts": 1797147630,
+      "eta_time": "2026-12-13 16:16",
+      "arr_ts": 1797149774,
       "image_url": "https://cdn.jetphotos.com/640cb/5/484287_1795183766.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-swj"
-    },
-    {
-      "flight_number": "JL52",
-      "registration": "JA869J",
-      "aircraft": "B789",
-      "origin": "SYD",
-      "destination": "HND",
-      "route": "SYD ➔ HND",
-      "eta_time": "2026-12-13 15:57",
-      "arr_ts": 1797148644,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
-    },
-    {
-      "flight_number": "BC16",
-      "registration": "JA73AB",
-      "aircraft": "B738",
-      "origin": "FUK",
-      "destination": "HND",
-      "route": "FUK ➔ HND",
-      "eta_time": "2026-12-13 16:03",
-      "arr_ts": 1797149036,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja73ab"
     },
     {
       "flight_number": "NH224",
@@ -60,8 +36,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-13 16:24",
-      "arr_ts": 1797150296,
+      "eta_time": "2026-12-13 16:19",
+      "arr_ts": 1797149967,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1757099_1794135143.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja872a"
     },
@@ -72,10 +48,22 @@
       "origin": "MMY",
       "destination": "HND",
       "route": "MMY ➔ HND",
-      "eta_time": "2026-12-13 17:07",
-      "arr_ts": 1797152876,
+      "eta_time": "2026-12-13 17:11",
+      "arr_ts": 1797153061,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1805073_1793986470.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja06rk"
+    },
+    {
+      "flight_number": "NH115",
+      "registration": "JA923A",
+      "aircraft": "B789",
+      "origin": "YVR",
+      "destination": "HND",
+      "route": "YVR ➔ HND",
+      "eta_time": "2026-12-13 17:22",
+      "arr_ts": 1797153779,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
     },
     {
       "flight_number": "NH870",
@@ -84,8 +72,8 @@
       "origin": "MNL",
       "destination": "HND",
       "route": "MNL ➔ HND",
-      "eta_time": "2026-12-13 19:00",
-      "arr_ts": 1797159600,
+      "eta_time": "2026-12-13 18:56",
+      "arr_ts": 1797159395,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
     },
@@ -96,8 +84,8 @@
       "origin": "DMK",
       "destination": "NRT",
       "route": "DMK ➔ NRT",
-      "eta_time": "2026-12-13 19:50",
-      "arr_ts": 1797162612,
+      "eta_time": "2026-12-13 19:41",
+      "arr_ts": 1797162076,
       "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-xtr"
     },
