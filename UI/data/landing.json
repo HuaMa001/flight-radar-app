@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-13T10:09:06+08:00",
-  "generated_at_text": "2026-12-13 10:09:06",
+  "generated_at": "2026-12-13T11:09:02+08:00",
+  "generated_at_text": "2026-12-13 11:09:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 5,
+  "arrival_count": 7,
   "flights": [
     {
       "flight_number": "CX9",
@@ -12,10 +12,22 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-13 12:14",
-      "arr_ts": 1797135261,
+      "eta_time": "2026-12-13 12:10",
+      "arr_ts": 1797135030,
       "image_url": "https://cdn.jetphotos.com/640cb/6/576426_1795276636.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-lje"
+    },
+    {
+      "flight_number": "IT241",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "FUK",
+      "destination": "TPE",
+      "route": "FUK ➔ TPE",
+      "eta_time": "2026-12-13 12:40",
+      "arr_ts": 1797136800,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
     {
       "flight_number": "CI165",
@@ -28,6 +40,18 @@
       "arr_ts": 1797142500,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
+      "flight_number": "5Y8911",
+      "registration": "N853GT",
+      "aircraft": "B748",
+      "origin": "SIN",
+      "destination": "TPE",
+      "route": "SIN ➔ TPE",
+      "eta_time": "2026-12-13 14:23",
+      "arr_ts": 1797143013,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/489979_1794988000.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/n853gt"
     },
     {
       "flight_number": "CI552",
