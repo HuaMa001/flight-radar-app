@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-13T09:04:17+08:00",
-  "generated_at_text": "2026-12-13 09:04:17",
+  "generated_at": "2026-12-13T09:13:49+08:00",
+  "generated_at_text": "2026-12-13 09:13:49",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "CI130",
-      "registration": "B-18007",
-      "aircraft": "B77W",
-      "origin": "TPE",
-      "destination": "CTS",
-      "route": "TPE ➔ CTS",
-      "event_time": "2026-12-13 09:03",
-      "event_ts": 1797123780,
-      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18007"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI100",
