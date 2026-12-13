@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-13T14:24:00+08:00",
-  "generated_at_text": "2026-12-13 14:24:00",
+  "generated_at": "2026-12-13T14:35:03+08:00",
+  "generated_at_text": "2026-12-13 14:35:03",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "MF810",
-      "registration": "B-5633",
-      "aircraft": "B738",
-      "origin": "NRT",
-      "destination": "FOC",
-      "route": "NRT ➔ FOC",
-      "event_time": "2026-12-13 14:30",
-      "event_ts": 1797143400,
-      "image_url": "https://t.plnspttrs.net/16590/2003352_73afa29c36_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-5633"
-    },
     {
       "direction": "takeoff",
       "flight_number": "BC519",
@@ -27,8 +14,8 @@
       "origin": "HND",
       "destination": "OKA",
       "route": "HND ➔ OKA",
-      "event_time": "2026-12-13 14:45",
-      "event_ts": 1797144300,
+      "event_time": "2026-12-13 15:00",
+      "event_ts": 1797145200,
       "image_url": null,
       "fr24_url": "https://www.flightradar24.com/BC519"
     }
