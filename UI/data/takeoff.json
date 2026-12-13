@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-13T08:34:06+08:00",
-  "generated_at_text": "2026-12-13 08:34:06",
+  "generated_at": "2026-12-13T08:43:56+08:00",
+  "generated_at_text": "2026-12-13 08:43:56",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 3,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "CI551",
-      "registration": "B-18311",
-      "aircraft": "A333",
+      "flight_number": "JX800",
+      "registration": "B-58554",
+      "aircraft": "A35K",
       "origin": "TPE",
-      "destination": "CTU",
-      "route": "TPE ➔ CTU",
-      "event_time": "2026-12-13 08:40",
-      "event_ts": 1797122400,
-      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18311"
+      "destination": "NRT",
+      "route": "TPE ➔ NRT",
+      "event_time": "2026-12-13 08:35",
+      "event_ts": 1797122100,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-58554"
     },
     {
       "direction": "takeoff",
