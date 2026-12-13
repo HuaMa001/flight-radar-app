@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-14T05:43:55+08:00",
-  "generated_at_text": "2026-12-14 05:43:55",
+  "generated_at": "2026-12-14T05:53:48+08:00",
+  "generated_at_text": "2026-12-14 05:53:48",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "HND",
       "destination": "CTS",
       "route": "HND ➔ CTS",
-      "event_time": "2026-12-14 05:55",
-      "event_ts": 1797198900,
+      "event_time": "2026-12-14 05:44",
+      "event_ts": 1797198240,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA73AB"
     }
