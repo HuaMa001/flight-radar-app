@@ -1,11 +1,24 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-13T15:05:09+08:00",
-  "generated_at_text": "2026-12-13 15:05:09",
+  "generated_at": "2026-12-13T15:14:50+08:00",
+  "generated_at_text": "2026-12-13 15:14:50",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "IT254",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "TPE",
+      "destination": "SDJ",
+      "route": "TPE ➔ SDJ",
+      "event_time": "2026-12-13 15:19",
+      "event_ts": 1797146340,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-50033"
+    },
     {
       "direction": "takeoff",
       "flight_number": "CI176",

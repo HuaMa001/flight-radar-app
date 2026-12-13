@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-13T15:05:09+08:00",
-  "generated_at_text": "2026-12-13 15:05:09",
+  "generated_at": "2026-12-13T15:14:50+08:00",
+  "generated_at_text": "2026-12-13 15:14:50",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "5Y4531",
-      "registration": "N249BA",
-      "aircraft": "BLCF",
-      "origin": "NGO",
-      "destination": "ANC",
-      "route": "NGO ➔ ANC",
-      "event_time": "2026-12-13 15:10",
-      "event_ts": 1797145800,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1607639_1793115832.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/N249BA"
+      "flight_number": "NH645",
+      "registration": "JA614A",
+      "aircraft": "B763",
+      "origin": "HND",
+      "destination": "KMJ",
+      "route": "HND ➔ KMJ",
+      "event_time": "2026-12-13 15:05",
+      "event_ts": 1797145500,
+      "image_url": "https://t.plnspttrs.net/23228/1997824_8193d226a1_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/JA614A"
     }
   ],
   "airports": [
