@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-14T06:54:58+08:00",
-  "generated_at_text": "2026-12-14 06:54:58",
+  "generated_at": "2026-12-14T07:04:19+08:00",
+  "generated_at_text": "2026-12-14 07:04:19",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 4,
+  "flight_count": 3,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "IT236",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "TPE",
-      "destination": "HKD",
-      "route": "TPE ➔ HKD",
-      "event_time": "2026-12-14 06:45",
-      "event_ts": 1797201900,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-50033"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI164",
