@@ -1,11 +1,25 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-13T08:53:53+08:00",
-  "generated_at_text": "2026-12-13 08:53:53",
+  "generated_at": "2026-12-13T09:04:17+08:00",
+  "generated_at_text": "2026-12-13 09:04:17",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "NH869",
+      "registration": "JA894A",
+      "aircraft": "B789",
+      "origin": "HND",
+      "destination": "MNL",
+      "route": "HND ➔ MNL",
+      "event_time": "2026-12-13 09:05",
+      "event_ts": 1797123900,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA894A"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",

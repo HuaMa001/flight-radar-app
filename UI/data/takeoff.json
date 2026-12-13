@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-13T08:53:53+08:00",
-  "generated_at_text": "2026-12-13 08:53:53",
+  "generated_at": "2026-12-13T09:04:17+08:00",
+  "generated_at_text": "2026-12-13 09:04:17",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 2,
@@ -27,8 +27,8 @@
       "origin": "TPE",
       "destination": "NRT",
       "route": "TPE ➔ NRT",
-      "event_time": "2026-12-13 09:30",
-      "event_ts": 1797125400,
+      "event_time": "2026-12-13 09:32",
+      "event_ts": 1797125520,
       "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18916"
     }
