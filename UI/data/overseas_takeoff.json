@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-13T16:53:52+08:00",
-  "generated_at_text": "2026-12-13 16:53:52",
+  "generated_at": "2026-12-13T17:04:07+08:00",
+  "generated_at_text": "2026-12-13 17:04:07",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 2,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "HD31",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "HND",
-      "destination": "CTS",
-      "route": "HND ➔ CTS",
-      "event_time": "2026-12-13 17:00",
-      "event_ts": 1797152400,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA607A"
-    },
     {
       "direction": "takeoff",
       "flight_number": "JL51",
@@ -31,6 +18,19 @@
       "event_ts": 1797156900,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA869J"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "XJ607",
+      "registration": "HS-XTR",
+      "aircraft": "A333",
+      "origin": "NRT",
+      "destination": "DMK",
+      "route": "NRT ➔ DMK",
+      "event_time": "2026-12-13 18:55",
+      "event_ts": 1797159300,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/HS-XTR"
     }
   ],
   "airports": [
