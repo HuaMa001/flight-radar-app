@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-14T07:33:58+08:00",
-  "generated_at_text": "2026-12-14 07:33:58",
+  "generated_at": "2026-12-14T07:43:54+08:00",
+  "generated_at_text": "2026-12-14 07:43:54",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "NU45",
-      "registration": "JA07RK",
-      "aircraft": "B738",
-      "origin": "NGO",
-      "destination": "OKA",
-      "route": "NGO ➔ OKA",
-      "event_time": "2026-12-14 07:27",
-      "event_ts": 1797204420,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1759791_1795326837.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA07RK"
+      "flight_number": "NH661",
+      "registration": "JA614A",
+      "aircraft": "B763",
+      "origin": "HND",
+      "destination": "NGS",
+      "route": "HND ➔ NGS",
+      "event_time": "2026-12-14 07:42",
+      "event_ts": 1797205320,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA614A"
     }
   ],
   "airports": [
