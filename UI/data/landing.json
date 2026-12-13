@@ -1,46 +1,10 @@
 {
-  "generated_at": "2026-12-14T05:09:52+08:00",
-  "generated_at_text": "2026-12-14 05:09:52",
+  "generated_at": "2026-12-14T06:09:09+08:00",
+  "generated_at_text": "2026-12-14 06:09:09",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 6,
+  "arrival_count": 4,
   "flights": [
-    {
-      "flight_number": "CI23",
-      "registration": "B-18918",
-      "aircraft": "A359",
-      "origin": "ONT",
-      "destination": "TPE",
-      "route": "ONT ➔ TPE",
-      "eta_time": "2026-12-14 05:22",
-      "arr_ts": 1797196951,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1541170_1794418589.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
-    },
-    {
-      "flight_number": "BR27",
-      "registration": "B-16715",
-      "aircraft": "B77W",
-      "origin": "SFO",
-      "destination": "TPE",
-      "route": "SFO ➔ TPE",
-      "eta_time": "2026-12-14 05:41",
-      "arr_ts": 1797198072,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
-    },
-    {
-      "flight_number": "BR15",
-      "registration": "B-16706",
-      "aircraft": "B77W",
-      "origin": "LAX",
-      "destination": "TPE",
-      "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-14 05:43",
-      "arr_ts": 1797198239,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
-    },
     {
       "flight_number": "JX1",
       "registration": "B-58553",
@@ -48,8 +12,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-14 05:52",
-      "arr_ts": 1797198771,
+      "eta_time": "2026-12-14 06:12",
+      "arr_ts": 1797199952,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
@@ -60,10 +24,22 @@
       "origin": "SIN",
       "destination": "TPE",
       "route": "SIN ➔ TPE",
-      "eta_time": "2026-12-14 07:28",
-      "arr_ts": 1797204495,
+      "eta_time": "2026-12-14 07:25",
+      "arr_ts": 1797204332,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
+    },
+    {
+      "flight_number": "5Y8997",
+      "registration": "N454PA",
+      "aircraft": "B744",
+      "origin": "ICN",
+      "destination": "TPE",
+      "route": "ICN ➔ TPE",
+      "eta_time": "2026-12-14 07:41",
+      "arr_ts": 1797205278,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2063359_1794414470.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/n454pa"
     },
     {
       "flight_number": "CI165",
