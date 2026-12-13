@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-13T08:04:11+08:00",
-  "generated_at_text": "2026-12-13 08:04:11",
+  "generated_at": "2026-12-13T09:09:13+08:00",
+  "generated_at_text": "2026-12-13 09:09:13",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 4,
+  "arrival_count": 5,
   "flights": [
+    {
+      "flight_number": "CX9",
+      "registration": "B-LJE",
+      "aircraft": "B748",
+      "origin": "NRT",
+      "destination": "TPE",
+      "route": "NRT ➔ TPE",
+      "eta_time": "2026-12-13 12:13",
+      "arr_ts": 1797135193,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/576426_1795276636.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-lje"
+    },
     {
       "flight_number": "CI165",
       "registration": "B-18101",
