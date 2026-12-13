@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-13T08:14:04+08:00",
-  "generated_at_text": "2026-12-13 08:14:04",
+  "generated_at": "2026-12-13T08:23:56+08:00",
+  "generated_at_text": "2026-12-13 08:23:56",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 3,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "CI551",
-      "registration": "B-18311",
-      "aircraft": "A333",
-      "origin": "TPE",
-      "destination": "CTU",
-      "route": "TPE ➔ CTU",
-      "event_time": "2026-12-13 08:19",
-      "event_ts": 1797121140,
-      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18311"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI130",
@@ -31,6 +18,19 @@
       "event_ts": 1797122160,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18007"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "CI551",
+      "registration": "B-18311",
+      "aircraft": "A333",
+      "origin": "TPE",
+      "destination": "CTU",
+      "route": "TPE ➔ CTU",
+      "event_time": "2026-12-13 08:40",
+      "event_ts": 1797122400,
+      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18311"
     },
     {
       "direction": "takeoff",
