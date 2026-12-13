@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-13T21:53:58+08:00",
-  "generated_at_text": "2026-12-13 21:53:58",
+  "generated_at": "2026-12-13T22:04:06+08:00",
+  "generated_at_text": "2026-12-13 22:04:06",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH879",
-      "registration": "JA923A",
-      "aircraft": "B789",
-      "origin": "HND",
-      "destination": "SYD",
-      "route": "HND ➔ SYD",
-      "event_time": "2026-12-13 21:45",
-      "event_ts": 1797169500,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA923A"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
