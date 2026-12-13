@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-13T19:04:08+08:00",
-  "generated_at_text": "2026-12-13 19:04:08",
+  "generated_at": "2026-12-13T19:13:53+08:00",
+  "generated_at_text": "2026-12-13 19:13:53",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "JL989",
-      "registration": "JA06RK",
-      "aircraft": "B738",
-      "origin": "HND",
-      "destination": "OKA",
-      "route": "HND ➔ OKA",
-      "event_time": "2026-12-13 18:59",
-      "event_ts": 1797159540,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1805073_1793986470.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA06RK"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
