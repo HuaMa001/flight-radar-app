@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-13T22:08:52+08:00",
-  "generated_at_text": "2026-12-13 22:08:52",
+  "generated_at": "2026-12-13T23:09:00+08:00",
+  "generated_at_text": "2026-12-13 23:09:00",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 1,
   "flights": [
     {
-      "flight_number": "NU46",
-      "registration": "JA07RK",
-      "aircraft": "B738",
-      "origin": "OKA",
-      "destination": "NGO",
-      "route": "OKA ➔ NGO",
-      "eta_time": "2026-12-13 22:42",
-      "arr_ts": 1797172946,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2339594_1794924959.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja07rk"
+      "flight_number": "NH101",
+      "registration": "JA880A",
+      "aircraft": "B789",
+      "origin": "IAD",
+      "destination": "HND",
+      "route": "IAD ➔ HND",
+      "eta_time": "2026-12-14 14:40",
+      "arr_ts": 1797230400,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     }
   ],
   "airports": [
