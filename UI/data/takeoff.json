@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-13T20:04:07+08:00",
-  "generated_at_text": "2026-12-13 20:04:07",
+  "generated_at": "2026-12-13T20:13:59+08:00",
+  "generated_at_text": "2026-12-13 20:13:59",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "5Y8992",
-      "registration": "N853GT",
-      "aircraft": "B748",
-      "origin": "TPE",
-      "destination": "ANC",
-      "route": "TPE ➔ ANC",
-      "event_time": "2026-12-13 20:04",
-      "event_ts": 1797163440,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/489979_1794988000.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/N853GT"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI755",
