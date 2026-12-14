@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-14T23:09:06+08:00",
-  "generated_at_text": "2026-12-14 23:09:06",
+  "generated_at": "2026-12-15T00:07:05+08:00",
+  "generated_at_text": "2026-12-15 00:07:05",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 1,
+  "arrival_count": 2,
   "flights": [
+    {
+      "flight_number": "TR894",
+      "registration": "9V-OJJ",
+      "aircraft": "B789",
+      "origin": "SIN",
+      "destination": "NRT",
+      "route": "SIN ➔ NRT",
+      "eta_time": "2026-12-15 06:17",
+      "arr_ts": 1797286630,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/871935_1794097003.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-ojj"
+    },
     {
       "flight_number": "LH716",
       "registration": "D-ABYR",
@@ -12,8 +24,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-15 09:29",
-      "arr_ts": 1797298141,
+      "eta_time": "2026-12-15 09:33",
+      "arr_ts": 1797298438,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1470501_1793540045.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyr"
     }
