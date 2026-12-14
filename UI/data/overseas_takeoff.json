@@ -1,11 +1,25 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-14T08:34:02+08:00",
-  "generated_at_text": "2026-12-14 08:34:02",
+  "generated_at": "2026-12-14T08:43:48+08:00",
+  "generated_at_text": "2026-12-14 08:43:48",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "NH110",
+      "registration": "JA784A",
+      "aircraft": "B77W",
+      "origin": "HND",
+      "destination": "JFK",
+      "route": "HND ➔ JFK",
+      "event_time": "2026-12-14 10:35",
+      "event_ts": 1797215700,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA784A"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
