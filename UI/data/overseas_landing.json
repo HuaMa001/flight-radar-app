@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-14T17:09:08+08:00",
-  "generated_at_text": "2026-12-14 17:09:08",
+  "generated_at": "2026-12-14T18:08:57+08:00",
+  "generated_at_text": "2026-12-14 18:08:57",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 3,
+  "arrival_count": 6,
   "flights": [
-    {
-      "flight_number": "JL516",
-      "registration": "JA15XJ",
-      "aircraft": "A359",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-14 17:12",
-      "arr_ts": 1797239563,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
-    },
     {
       "flight_number": "NU44",
       "registration": "JA07RK",
@@ -24,10 +12,22 @@
       "origin": "OKA",
       "destination": "NGO",
       "route": "OKA ➔ NGO",
-      "eta_time": "2026-12-14 17:25",
-      "arr_ts": 1797240300,
+      "eta_time": "2026-12-14 18:48",
+      "arr_ts": 1797245318,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2339594_1794924959.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja07rk"
+    },
+    {
+      "flight_number": "HD32",
+      "registration": "JA607A",
+      "aircraft": "B763",
+      "origin": "CTS",
+      "destination": "HND",
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-14 18:57",
+      "arr_ts": 1797245843,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
     },
     {
       "flight_number": "NH890",
@@ -37,9 +37,45 @@
       "destination": "HND",
       "route": "SYD ➔ HND",
       "eta_time": "2026-12-14 19:18",
-      "arr_ts": 1797247084,
+      "arr_ts": 1797247133,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
+    },
+    {
+      "flight_number": "NH712",
+      "registration": "JA614A",
+      "aircraft": "B763",
+      "origin": "CTS",
+      "destination": "NGO",
+      "route": "CTS ➔ NGO",
+      "eta_time": "2026-12-14 19:25",
+      "arr_ts": 1797247500,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
+    },
+    {
+      "flight_number": "CI150",
+      "registration": "B-18311",
+      "aircraft": "A333",
+      "origin": "TPE",
+      "destination": "NGO",
+      "route": "TPE ➔ NGO",
+      "eta_time": "2026-12-14 19:50",
+      "arr_ts": 1797249000,
+      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
+    },
+    {
+      "flight_number": "LH716",
+      "registration": "D-ABYR",
+      "aircraft": "B748",
+      "origin": "FRA",
+      "destination": "HND",
+      "route": "FRA ➔ HND",
+      "eta_time": "2026-12-15 09:45",
+      "arr_ts": 1797299100,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1470501_1793540045.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyr"
     }
   ],
   "airports": [
