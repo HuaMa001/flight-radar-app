@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T05:09:01+08:00",
-  "generated_at_text": "2026-12-15 05:09:01",
+  "generated_at": "2026-12-15T06:09:07+08:00",
+  "generated_at_text": "2026-12-15 06:09:07",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 4,
@@ -12,8 +12,8 @@
       "origin": "SIN",
       "destination": "NRT",
       "route": "SIN ➔ NRT",
-      "eta_time": "2026-12-15 06:02",
-      "arr_ts": 1797285739,
+      "eta_time": "2026-12-15 06:10",
+      "arr_ts": 1797286200,
       "image_url": "https://cdn.jetphotos.com/640cb/5/871935_1794097003.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-ojj"
     },
@@ -24,8 +24,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-15 09:38",
-      "arr_ts": 1797298681,
+      "eta_time": "2026-12-15 09:34",
+      "arr_ts": 1797298450,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1470501_1793540045.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyr"
     },
@@ -36,8 +36,8 @@
       "origin": "LAX",
       "destination": "NRT",
       "route": "LAX ➔ NRT",
-      "eta_time": "2026-12-15 15:21",
-      "arr_ts": 1797319297,
+      "eta_time": "2026-12-15 15:15",
+      "arr_ts": 1797318946,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     },
@@ -49,7 +49,7 @@
       "destination": "HND",
       "route": "JFK ➔ HND",
       "eta_time": "2026-12-15 15:51",
-      "arr_ts": 1797321099,
+      "arr_ts": 1797321068,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     }
