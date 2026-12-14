@@ -1,36 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-14T08:43:48+08:00",
-  "generated_at_text": "2026-12-14 08:43:48",
+  "generated_at": "2026-12-14T08:53:53+08:00",
+  "generated_at_text": "2026-12-14 08:53:53",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 3,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "BR184",
-      "registration": "B-17812",
-      "aircraft": "B78X",
+      "flight_number": "JX800",
+      "registration": "B-58554",
+      "aircraft": "A35K",
       "origin": "TPE",
       "destination": "NRT",
       "route": "TPE ➔ NRT",
-      "event_time": "2026-12-14 08:39",
-      "event_ts": 1797208740,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-17812"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "CI753",
-      "registration": "B-18918",
-      "aircraft": "A359",
-      "origin": "TPE",
-      "destination": "SIN",
-      "route": "TPE ➔ SIN",
-      "event_time": "2026-12-14 08:46",
-      "event_ts": 1797209160,
-      "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18918"
+      "event_time": "2026-12-14 08:44",
+      "event_ts": 1797209040,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1225655_1795323138.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-58554"
     },
     {
       "direction": "takeoff",
