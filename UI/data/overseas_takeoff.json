@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-14T19:33:58+08:00",
-  "generated_at_text": "2026-12-14 19:33:58",
+  "generated_at": "2026-12-14T19:43:45+08:00",
+  "generated_at_text": "2026-12-14 19:43:45",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NU49",
-      "registration": "JA07RK",
-      "aircraft": "B738",
-      "origin": "NGO",
-      "destination": "OKA",
-      "route": "NGO ➔ OKA",
-      "event_time": "2026-12-14 19:37",
-      "event_ts": 1797248220,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1759791_1795326837.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA07RK"
-    },
     {
       "direction": "takeoff",
       "flight_number": "NH207",
