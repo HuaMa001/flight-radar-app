@@ -1,11 +1,24 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-14T13:04:09+08:00",
-  "generated_at_text": "2026-12-14 13:04:09",
+  "generated_at": "2026-12-14T13:13:57+08:00",
+  "generated_at_text": "2026-12-14 13:13:57",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "NH27",
+      "registration": "JA614A",
+      "aircraft": "B763",
+      "origin": "HND",
+      "destination": "ITM",
+      "route": "HND ➔ ITM",
+      "event_time": "2026-12-14 13:14",
+      "event_ts": 1797225240,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA614A"
+    },
     {
       "direction": "takeoff",
       "flight_number": "BC519",
