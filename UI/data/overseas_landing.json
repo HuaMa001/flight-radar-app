@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-14T18:08:57+08:00",
-  "generated_at_text": "2026-12-14 18:08:57",
+  "generated_at": "2026-12-14T19:08:58+08:00",
+  "generated_at_text": "2026-12-14 19:08:58",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 6,
+  "arrival_count": 5,
   "flights": [
-    {
-      "flight_number": "NU44",
-      "registration": "JA07RK",
-      "aircraft": "B738",
-      "origin": "OKA",
-      "destination": "NGO",
-      "route": "OKA ➔ NGO",
-      "eta_time": "2026-12-14 18:48",
-      "arr_ts": 1797245318,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2339594_1794924959.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja07rk"
-    },
-    {
-      "flight_number": "HD32",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-14 18:57",
-      "arr_ts": 1797245843,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
-    },
     {
       "flight_number": "NH890",
       "registration": "JA923A",
@@ -36,8 +12,8 @@
       "origin": "SYD",
       "destination": "HND",
       "route": "SYD ➔ HND",
-      "eta_time": "2026-12-14 19:18",
-      "arr_ts": 1797247133,
+      "eta_time": "2026-12-14 19:17",
+      "arr_ts": 1797247042,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
     },
@@ -48,8 +24,8 @@
       "origin": "CTS",
       "destination": "NGO",
       "route": "CTS ➔ NGO",
-      "eta_time": "2026-12-14 19:25",
-      "arr_ts": 1797247500,
+      "eta_time": "2026-12-14 19:55",
+      "arr_ts": 1797249334,
       "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
     },
@@ -60,10 +36,22 @@
       "origin": "TPE",
       "destination": "NGO",
       "route": "TPE ➔ NGO",
-      "eta_time": "2026-12-14 19:50",
-      "arr_ts": 1797249000,
+      "eta_time": "2026-12-14 21:03",
+      "arr_ts": 1797253433,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
+    },
+    {
+      "flight_number": "JL974",
+      "registration": "JA06RK",
+      "aircraft": "B738",
+      "origin": "ISG",
+      "destination": "HND",
+      "route": "ISG ➔ HND",
+      "eta_time": "2026-12-14 21:15",
+      "arr_ts": 1797254144,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1805073_1793986470.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja06rk"
     },
     {
       "flight_number": "LH716",
