@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-14T14:43:49+08:00",
-  "generated_at_text": "2026-12-14 14:43:49",
+  "generated_at": "2026-12-14T14:53:49+08:00",
+  "generated_at_text": "2026-12-14 14:53:49",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
@@ -9,15 +9,15 @@
     {
       "direction": "takeoff",
       "flight_number": "BC519",
-      "registration": "未知",
-      "aircraft": "737",
+      "registration": "JA73NL",
+      "aircraft": "B738",
       "origin": "HND",
       "destination": "OKA",
       "route": "HND ➔ OKA",
-      "event_time": "2026-12-14 14:35",
-      "event_ts": 1797230100,
-      "image_url": null,
-      "fr24_url": "https://www.flightradar24.com/BC519"
+      "event_time": "2026-12-14 14:45",
+      "event_ts": 1797230700,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/937341_1781539063.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA73NL"
     }
   ],
   "airports": [
