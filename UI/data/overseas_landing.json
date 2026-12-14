@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-14T09:09:03+08:00",
-  "generated_at_text": "2026-12-14 09:09:03",
+  "generated_at": "2026-12-14T10:08:11+08:00",
+  "generated_at_text": "2026-12-14 10:08:11",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 13,
+  "arrival_count": 12,
   "flights": [
-    {
-      "flight_number": "NH674",
-      "registration": "JA872A",
-      "aircraft": "B789",
-      "origin": "HIJ",
-      "destination": "HND",
-      "route": "HIJ ➔ HND",
-      "eta_time": "2026-12-14 09:34",
-      "arr_ts": 1797212070,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1757099_1794135143.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja872a"
-    },
-    {
-      "flight_number": "HD14",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-14 09:44",
-      "arr_ts": 1797212680,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
-    },
     {
       "flight_number": "KZ175",
       "registration": "JA12KZ",
@@ -36,8 +12,8 @@
       "origin": "ANC",
       "destination": "NRT",
       "route": "ANC ➔ NRT",
-      "eta_time": "2026-12-14 10:58",
-      "arr_ts": 1797217104,
+      "eta_time": "2026-12-14 11:06",
+      "arr_ts": 1797217571,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
@@ -48,22 +24,22 @@
       "origin": "TPE",
       "destination": "NRT",
       "route": "TPE ➔ NRT",
-      "eta_time": "2026-12-14 11:22",
-      "arr_ts": 1797218560,
+      "eta_time": "2026-12-14 11:17",
+      "arr_ts": 1797218223,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
     {
-      "flight_number": "JX800",
-      "registration": "B-58554",
-      "aircraft": "A35K",
-      "origin": "TPE",
-      "destination": "NRT",
-      "route": "TPE ➔ NRT",
-      "eta_time": "2026-12-14 11:35",
-      "arr_ts": 1797219300,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
+      "flight_number": "JL506",
+      "registration": "JA15XJ",
+      "aircraft": "A359",
+      "origin": "CTS",
+      "destination": "HND",
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-14 11:18",
+      "arr_ts": 1797218334,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
     },
     {
       "flight_number": "XJ602",
@@ -72,10 +48,22 @@
       "origin": "DMK",
       "destination": "NRT",
       "route": "DMK ➔ NRT",
-      "eta_time": "2026-12-14 12:03",
-      "arr_ts": 1797221033,
+      "eta_time": "2026-12-14 12:02",
+      "arr_ts": 1797220955,
       "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-xtr"
+    },
+    {
+      "flight_number": "JX802",
+      "registration": "B-58553",
+      "aircraft": "A35K",
+      "origin": "TPE",
+      "destination": "NRT",
+      "route": "TPE ➔ NRT",
+      "eta_time": "2026-12-14 13:20",
+      "arr_ts": 1797225600,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
     {
       "flight_number": "NH806",
@@ -84,8 +72,8 @@
       "origin": "BKK",
       "destination": "NRT",
       "route": "BKK ➔ NRT",
-      "eta_time": "2026-12-14 13:54",
-      "arr_ts": 1797227697,
+      "eta_time": "2026-12-14 13:46",
+      "arr_ts": 1797227160,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
     },
@@ -96,8 +84,8 @@
       "origin": "IAD",
       "destination": "HND",
       "route": "IAD ➔ HND",
-      "eta_time": "2026-12-14 13:57",
-      "arr_ts": 1797227822,
+      "eta_time": "2026-12-14 13:52",
+      "arr_ts": 1797227523,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     },
@@ -108,8 +96,8 @@
       "origin": "SEA",
       "destination": "NRT",
       "route": "SEA ➔ NRT",
-      "eta_time": "2026-12-14 14:07",
-      "arr_ts": 1797228423,
+      "eta_time": "2026-12-14 14:11",
+      "arr_ts": 1797228667,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     },
@@ -120,10 +108,22 @@
       "origin": "IAH",
       "destination": "HND",
       "route": "IAH ➔ HND",
-      "eta_time": "2026-12-14 14:29",
-      "arr_ts": 1797229748,
+      "eta_time": "2026-12-14 14:33",
+      "arr_ts": 1797230017,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1450805_1787405464.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja875a"
+    },
+    {
+      "flight_number": "K4550",
+      "registration": "N708CK",
+      "aircraft": "B744",
+      "origin": "ORD",
+      "destination": "NRT",
+      "route": "ORD ➔ NRT",
+      "eta_time": "2026-12-14 16:13",
+      "arr_ts": 1797236036,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/402234_1794741907.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/n708ck"
     },
     {
       "flight_number": "JL52",
@@ -133,21 +133,9 @@
       "destination": "HND",
       "route": "SYD ➔ HND",
       "eta_time": "2026-12-14 16:14",
-      "arr_ts": 1797236063,
+      "arr_ts": 1797236059,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
-    },
-    {
-      "flight_number": "K4550",
-      "registration": "N708CK",
-      "aircraft": "B744",
-      "origin": "ORD",
-      "destination": "NRT",
-      "route": "ORD ➔ NRT",
-      "eta_time": "2026-12-14 16:15",
-      "arr_ts": 1797236154,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/402234_1794741907.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/n708ck"
     },
     {
       "flight_number": "NH890",
@@ -156,8 +144,8 @@
       "origin": "SYD",
       "destination": "HND",
       "route": "SYD ➔ HND",
-      "eta_time": "2026-12-14 19:15",
-      "arr_ts": 1797246900,
+      "eta_time": "2026-12-14 19:01",
+      "arr_ts": 1797246116,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
     }
