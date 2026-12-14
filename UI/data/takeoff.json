@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-14T23:53:58+08:00",
-  "generated_at_text": "2026-12-14 23:53:58",
+  "generated_at": "2026-12-15T00:02:10+08:00",
+  "generated_at_text": "2026-12-15 00:02:10",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 2,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "BR28",
-      "registration": "B-16706",
-      "aircraft": "B77W",
-      "origin": "TPE",
-      "destination": "SFO",
-      "route": "TPE ➔ SFO",
-      "event_time": "2026-12-14 23:44",
-      "event_ts": 1797263040,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-16706"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI8",
@@ -31,6 +18,19 @@
       "event_ts": 1797264360,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18918"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "BR28",
+      "registration": "B-16706",
+      "aircraft": "B77W",
+      "origin": "TPE",
+      "destination": "SFO",
+      "route": "TPE ➔ SFO",
+      "event_time": "2026-12-15 00:18",
+      "event_ts": 1797265080,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-16706"
     }
   ]
 }
