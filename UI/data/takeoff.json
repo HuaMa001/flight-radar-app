@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-14T22:32:08+08:00",
-  "generated_at_text": "2026-12-14 22:32:08",
+  "generated_at": "2026-12-14T22:45:00+08:00",
+  "generated_at_text": "2026-12-14 22:45:00",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "JX101",
-      "registration": "B-58554",
-      "aircraft": "A35K",
-      "origin": "TPE",
-      "destination": "PRG",
-      "route": "TPE ➔ PRG",
-      "event_time": "2026-12-14 22:30",
-      "event_ts": 1797258600,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1225655_1795323138.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-58554"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI8",
