@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-14T20:53:51+08:00",
-  "generated_at_text": "2026-12-14 20:53:51",
+  "generated_at": "2026-12-14T21:05:13+08:00",
+  "generated_at_text": "2026-12-14 21:05:13",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
@@ -14,10 +14,23 @@
       "origin": "TPE",
       "destination": "BKK",
       "route": "TPE ➔ BKK",
-      "event_time": "2026-12-14 21:04",
-      "event_ts": 1797253440,
+      "event_time": "2026-12-14 21:19",
+      "event_ts": 1797254340,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/B-17812"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "JX101",
+      "registration": "B-58554",
+      "aircraft": "A35K",
+      "origin": "TPE",
+      "destination": "PRG",
+      "route": "TPE ➔ PRG",
+      "event_time": "2026-12-14 22:30",
+      "event_ts": 1797258600,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1225655_1795323138.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-58554"
     }
   ]
 }
