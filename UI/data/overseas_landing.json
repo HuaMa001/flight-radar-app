@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-14T19:08:58+08:00",
-  "generated_at_text": "2026-12-14 19:08:58",
+  "generated_at": "2026-12-14T20:09:02+08:00",
+  "generated_at_text": "2026-12-14 20:09:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 5,
+  "arrival_count": 3,
   "flights": [
-    {
-      "flight_number": "NH890",
-      "registration": "JA923A",
-      "aircraft": "B789",
-      "origin": "SYD",
-      "destination": "HND",
-      "route": "SYD ➔ HND",
-      "eta_time": "2026-12-14 19:17",
-      "arr_ts": 1797247042,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
-    },
-    {
-      "flight_number": "NH712",
-      "registration": "JA614A",
-      "aircraft": "B763",
-      "origin": "CTS",
-      "destination": "NGO",
-      "route": "CTS ➔ NGO",
-      "eta_time": "2026-12-14 19:55",
-      "arr_ts": 1797249334,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
-    },
     {
       "flight_number": "CI150",
       "registration": "B-18311",
@@ -36,8 +12,8 @@
       "origin": "TPE",
       "destination": "NGO",
       "route": "TPE ➔ NGO",
-      "eta_time": "2026-12-14 21:03",
-      "arr_ts": 1797253433,
+      "eta_time": "2026-12-14 21:04",
+      "arr_ts": 1797253496,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
@@ -48,8 +24,8 @@
       "origin": "ISG",
       "destination": "HND",
       "route": "ISG ➔ HND",
-      "eta_time": "2026-12-14 21:15",
-      "arr_ts": 1797254144,
+      "eta_time": "2026-12-14 21:11",
+      "arr_ts": 1797253860,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1805073_1793986470.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja06rk"
     },
