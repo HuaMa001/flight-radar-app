@@ -1,11 +1,25 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-14T16:04:04+08:00",
-  "generated_at_text": "2026-12-14 16:04:04",
+  "generated_at": "2026-12-14T16:13:58+08:00",
+  "generated_at_text": "2026-12-14 16:13:58",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "JL62",
+      "registration": "JA861J",
+      "aircraft": "B789",
+      "origin": "NRT",
+      "destination": "LAX",
+      "route": "NRT ➔ LAX",
+      "event_time": "2026-12-14 16:15",
+      "event_ts": 1797236100,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA861J"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
