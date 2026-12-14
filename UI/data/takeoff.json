@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-15T00:13:52+08:00",
-  "generated_at_text": "2026-12-15 00:13:52",
+  "generated_at": "2026-12-15T00:22:53+08:00",
+  "generated_at_text": "2026-12-15 00:22:53",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
@@ -14,10 +14,23 @@
       "origin": "TPE",
       "destination": "LAX",
       "route": "TPE ➔ LAX",
-      "event_time": "2026-12-15 00:25",
-      "event_ts": 1797265500,
+      "event_time": "2026-12-15 00:24",
+      "event_ts": 1797265440,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18918"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "BR16",
+      "registration": "B-16715",
+      "aircraft": "B77W",
+      "origin": "TPE",
+      "destination": "LAX",
+      "route": "TPE ➔ LAX",
+      "event_time": "2026-12-15 00:26",
+      "event_ts": 1797265560,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-16715"
     }
   ]
 }
