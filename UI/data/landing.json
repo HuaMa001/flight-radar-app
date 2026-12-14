@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T03:08:02+08:00",
-  "generated_at_text": "2026-12-15 03:08:02",
+  "generated_at": "2026-12-15T04:09:00+08:00",
+  "generated_at_text": "2026-12-15 04:09:00",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 4,
+  "arrival_count": 5,
   "flights": [
     {
       "flight_number": "CI21",
@@ -12,8 +12,8 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-15 05:02",
-      "arr_ts": 1797282173,
+      "eta_time": "2026-12-15 04:59",
+      "arr_ts": 1797281998,
       "image_url": "https://cdn.jetphotos.com/640cb/6/956709_1795103624.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
@@ -24,10 +24,22 @@
       "origin": "YVR",
       "destination": "TPE",
       "route": "YVR ➔ TPE",
-      "eta_time": "2026-12-15 05:36",
-      "arr_ts": 1797284176,
+      "eta_time": "2026-12-15 05:35",
+      "arr_ts": 1797284119,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1315111_1795428138.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
+    },
+    {
+      "flight_number": "BR206",
+      "registration": "B-17812",
+      "aircraft": "B78X",
+      "origin": "BKK",
+      "destination": "TPE",
+      "route": "BKK ➔ TPE",
+      "eta_time": "2026-12-15 06:56",
+      "arr_ts": 1797289006,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
     {
       "flight_number": "CI151",
