@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-14T19:13:59+08:00",
-  "generated_at_text": "2026-12-14 19:13:59",
+  "generated_at": "2026-12-14T19:24:54+08:00",
+  "generated_at_text": "2026-12-14 19:24:54",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "HND",
       "destination": "MXP",
       "route": "HND ➔ MXP",
-      "event_time": "2026-12-14 20:50",
-      "event_ts": 1797252600,
+      "event_time": "2026-12-14 20:40",
+      "event_ts": 1797252000,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA880A"
     }
