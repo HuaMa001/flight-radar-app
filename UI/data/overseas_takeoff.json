@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-14T10:33:57+08:00",
-  "generated_at_text": "2026-12-14 10:33:57",
+  "generated_at": "2026-12-14T10:43:56+08:00",
+  "generated_at_text": "2026-12-14 10:43:56",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 2,
@@ -14,8 +14,8 @@
       "origin": "HND",
       "destination": "JFK",
       "route": "HND ➔ JFK",
-      "event_time": "2026-12-14 10:35",
-      "event_ts": 1797215700,
+      "event_time": "2026-12-14 10:34",
+      "event_ts": 1797215640,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA784A"
     },
