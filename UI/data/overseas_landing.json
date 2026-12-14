@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T15:09:15+08:00",
-  "generated_at_text": "2026-12-14 15:09:15",
+  "generated_at": "2026-12-14T16:08:45+08:00",
+  "generated_at_text": "2026-12-14 16:08:45",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 3,
+  "arrival_count": 4,
   "flights": [
     {
       "flight_number": "JL52",
@@ -12,8 +12,8 @@
       "origin": "SYD",
       "destination": "HND",
       "route": "SYD ➔ HND",
-      "eta_time": "2026-12-14 16:08",
-      "arr_ts": 1797235692,
+      "eta_time": "2026-12-14 16:10",
+      "arr_ts": 1797235800,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
     },
@@ -24,10 +24,22 @@
       "origin": "ORD",
       "destination": "NRT",
       "route": "ORD ➔ NRT",
-      "eta_time": "2026-12-14 16:22",
-      "arr_ts": 1797236543,
+      "eta_time": "2026-12-14 16:24",
+      "arr_ts": 1797236643,
       "image_url": "https://cdn.jetphotos.com/640cb/5/402234_1794741907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n708ck"
+    },
+    {
+      "flight_number": "JL516",
+      "registration": "JA15XJ",
+      "aircraft": "A359",
+      "origin": "CTS",
+      "destination": "HND",
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-14 17:07",
+      "arr_ts": 1797239259,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
     },
     {
       "flight_number": "NH890",
@@ -36,8 +48,8 @@
       "origin": "SYD",
       "destination": "HND",
       "route": "SYD ➔ HND",
-      "eta_time": "2026-12-14 19:22",
-      "arr_ts": 1797247329,
+      "eta_time": "2026-12-14 19:18",
+      "arr_ts": 1797247133,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
     }
