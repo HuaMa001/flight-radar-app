@@ -1,23 +1,9 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-14T18:34:04+08:00",
-  "generated_at_text": "2026-12-14 18:34:04",
+  "generated_at": "2026-12-14T18:43:51+08:00",
+  "generated_at_text": "2026-12-14 18:43:51",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "CI150",
-      "registration": "B-18311",
-      "aircraft": "A333",
-      "origin": "TPE",
-      "destination": "NGO",
-      "route": "TPE ➔ NGO",
-      "event_time": "2026-12-14 18:41",
-      "event_ts": 1797244860,
-      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18311"
-    }
-  ]
+  "flight_count": 0,
+  "flights": []
 }
