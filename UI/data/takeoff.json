@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-14T07:53:53+08:00",
-  "generated_at_text": "2026-12-14 07:53:53",
+  "generated_at": "2026-12-14T08:05:13+08:00",
+  "generated_at_text": "2026-12-14 08:05:13",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 2,
@@ -27,8 +27,8 @@
       "origin": "TPE",
       "destination": "SIN",
       "route": "TPE ➔ SIN",
-      "event_time": "2026-12-14 08:20",
-      "event_ts": 1797207600,
+      "event_time": "2026-12-14 08:32",
+      "event_ts": 1797208320,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18918"
     }
