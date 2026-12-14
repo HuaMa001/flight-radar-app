@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-14T10:43:56+08:00",
-  "generated_at_text": "2026-12-14 10:43:56",
+  "generated_at": "2026-12-14T10:53:56+08:00",
+  "generated_at_text": "2026-12-14 10:53:56",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH110",
-      "registration": "JA784A",
-      "aircraft": "B77W",
-      "origin": "HND",
-      "destination": "JFK",
-      "route": "HND ➔ JFK",
-      "event_time": "2026-12-14 10:34",
-      "event_ts": 1797215640,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA784A"
-    },
     {
       "direction": "takeoff",
       "flight_number": "XJ603",
