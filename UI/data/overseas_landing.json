@@ -1,58 +1,10 @@
 {
-  "generated_at": "2026-12-14T14:08:48+08:00",
-  "generated_at_text": "2026-12-14 14:08:48",
+  "generated_at": "2026-12-14T15:09:15+08:00",
+  "generated_at_text": "2026-12-14 15:09:15",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 7,
+  "arrival_count": 3,
   "flights": [
-    {
-      "flight_number": "JL67",
-      "registration": "JA861J",
-      "aircraft": "B789",
-      "origin": "SEA",
-      "destination": "NRT",
-      "route": "SEA ➔ NRT",
-      "eta_time": "2026-12-14 14:20",
-      "arr_ts": 1797229219,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
-    },
-    {
-      "flight_number": "HD24",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-14 14:25",
-      "arr_ts": 1797229508,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
-    },
-    {
-      "flight_number": "NH113",
-      "registration": "JA875A",
-      "aircraft": "B789",
-      "origin": "IAH",
-      "destination": "HND",
-      "route": "IAH ➔ HND",
-      "eta_time": "2026-12-14 14:36",
-      "arr_ts": 1797230216,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1450805_1787405464.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja875a"
-    },
-    {
-      "flight_number": "NH101",
-      "registration": "JA880A",
-      "aircraft": "B789",
-      "origin": "IAD",
-      "destination": "HND",
-      "route": "IAD ➔ HND",
-      "eta_time": "2026-12-14 14:40",
-      "arr_ts": 1797230400,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
-    },
     {
       "flight_number": "JL52",
       "registration": "JA869J",
@@ -60,8 +12,8 @@
       "origin": "SYD",
       "destination": "HND",
       "route": "SYD ➔ HND",
-      "eta_time": "2026-12-14 16:05",
-      "arr_ts": 1797235546,
+      "eta_time": "2026-12-14 16:08",
+      "arr_ts": 1797235692,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
     },
@@ -72,8 +24,8 @@
       "origin": "ORD",
       "destination": "NRT",
       "route": "ORD ➔ NRT",
-      "eta_time": "2026-12-14 16:17",
-      "arr_ts": 1797236225,
+      "eta_time": "2026-12-14 16:22",
+      "arr_ts": 1797236543,
       "image_url": "https://cdn.jetphotos.com/640cb/5/402234_1794741907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n708ck"
     },
@@ -85,7 +37,7 @@
       "destination": "HND",
       "route": "SYD ➔ HND",
       "eta_time": "2026-12-14 19:22",
-      "arr_ts": 1797247348,
+      "arr_ts": 1797247329,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
     }
