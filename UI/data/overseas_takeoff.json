@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-15T07:14:03+08:00",
-  "generated_at_text": "2026-12-15 07:14:03",
+  "generated_at": "2026-12-15T07:23:54+08:00",
+  "generated_at_text": "2026-12-15 07:23:54",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH1079",
-      "registration": "JA609A",
-      "aircraft": "B763",
-      "origin": "HND",
-      "destination": "MMY",
-      "route": "HND ➔ MMY",
-      "event_time": "2026-12-15 07:08",
-      "event_ts": 1797289680,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA609A"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
