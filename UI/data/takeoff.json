@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-15T00:02:10+08:00",
-  "generated_at_text": "2026-12-15 00:02:10",
+  "generated_at": "2026-12-15T00:13:52+08:00",
+  "generated_at_text": "2026-12-15 00:13:52",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
@@ -14,23 +14,10 @@
       "origin": "TPE",
       "destination": "LAX",
       "route": "TPE ➔ LAX",
-      "event_time": "2026-12-15 00:06",
-      "event_ts": 1797264360,
+      "event_time": "2026-12-15 00:25",
+      "event_ts": 1797265500,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18918"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "BR28",
-      "registration": "B-16706",
-      "aircraft": "B77W",
-      "origin": "TPE",
-      "destination": "SFO",
-      "route": "TPE ➔ SFO",
-      "event_time": "2026-12-15 00:18",
-      "event_ts": 1797265080,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-16706"
     }
   ]
 }
