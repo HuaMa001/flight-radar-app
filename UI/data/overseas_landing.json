@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-14T12:09:03+08:00",
-  "generated_at_text": "2026-12-14 12:09:03",
+  "generated_at": "2026-12-14T13:08:54+08:00",
+  "generated_at_text": "2026-12-14 13:08:54",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 8,
+  "arrival_count": 10,
   "flights": [
+    {
+      "flight_number": "NH26",
+      "registration": "JA609A",
+      "aircraft": "B763",
+      "origin": "ITM",
+      "destination": "HND",
+      "route": "ITM ➔ HND",
+      "eta_time": "2026-12-14 13:11",
+      "arr_ts": 1797225093,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
+    },
     {
       "flight_number": "JX802",
       "registration": "B-58553",
@@ -12,8 +24,8 @@
       "origin": "TPE",
       "destination": "NRT",
       "route": "TPE ➔ NRT",
-      "eta_time": "2026-12-14 13:21",
-      "arr_ts": 1797225715,
+      "eta_time": "2026-12-14 13:14",
+      "arr_ts": 1797225245,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
@@ -24,8 +36,8 @@
       "origin": "BKK",
       "destination": "NRT",
       "route": "BKK ➔ NRT",
-      "eta_time": "2026-12-14 13:45",
-      "arr_ts": 1797227137,
+      "eta_time": "2026-12-14 13:42",
+      "arr_ts": 1797226933,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
     },
@@ -36,8 +48,8 @@
       "origin": "IAD",
       "destination": "HND",
       "route": "IAD ➔ HND",
-      "eta_time": "2026-12-14 13:58",
-      "arr_ts": 1797227893,
+      "eta_time": "2026-12-14 13:59",
+      "arr_ts": 1797227975,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     },
@@ -48,10 +60,22 @@
       "origin": "SEA",
       "destination": "NRT",
       "route": "SEA ➔ NRT",
-      "eta_time": "2026-12-14 14:13",
-      "arr_ts": 1797228783,
+      "eta_time": "2026-12-14 14:15",
+      "arr_ts": 1797228913,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
+    },
+    {
+      "flight_number": "HD24",
+      "registration": "JA607A",
+      "aircraft": "B763",
+      "origin": "CTS",
+      "destination": "HND",
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-14 14:16",
+      "arr_ts": 1797229017,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
     },
     {
       "flight_number": "NH113",
@@ -60,8 +84,8 @@
       "origin": "IAH",
       "destination": "HND",
       "route": "IAH ➔ HND",
-      "eta_time": "2026-12-14 14:30",
-      "arr_ts": 1797229837,
+      "eta_time": "2026-12-14 14:33",
+      "arr_ts": 1797230006,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1450805_1787405464.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja875a"
     },
@@ -72,8 +96,8 @@
       "origin": "SYD",
       "destination": "HND",
       "route": "SYD ➔ HND",
-      "eta_time": "2026-12-14 16:14",
-      "arr_ts": 1797236059,
+      "eta_time": "2026-12-14 16:07",
+      "arr_ts": 1797235638,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
     },
@@ -84,8 +108,8 @@
       "origin": "ORD",
       "destination": "NRT",
       "route": "ORD ➔ NRT",
-      "eta_time": "2026-12-14 16:21",
-      "arr_ts": 1797236511,
+      "eta_time": "2026-12-14 16:17",
+      "arr_ts": 1797236225,
       "image_url": "https://cdn.jetphotos.com/640cb/5/402234_1794741907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n708ck"
     },
@@ -96,8 +120,8 @@
       "origin": "SYD",
       "destination": "HND",
       "route": "SYD ➔ HND",
-      "eta_time": "2026-12-14 19:19",
-      "arr_ts": 1797247167,
+      "eta_time": "2026-12-14 19:15",
+      "arr_ts": 1797246935,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
     }
