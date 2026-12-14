@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T01:09:04+08:00",
-  "generated_at_text": "2026-12-15 01:09:04",
+  "generated_at": "2026-12-15T02:09:05+08:00",
+  "generated_at_text": "2026-12-15 02:09:05",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 2,
@@ -12,8 +12,8 @@
       "origin": "SIN",
       "destination": "NRT",
       "route": "SIN ➔ NRT",
-      "eta_time": "2026-12-15 06:06",
-      "arr_ts": 1797286015,
+      "eta_time": "2026-12-15 06:01",
+      "arr_ts": 1797285681,
       "image_url": "https://cdn.jetphotos.com/640cb/5/871935_1794097003.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-ojj"
     },
@@ -24,8 +24,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-15 09:28",
-      "arr_ts": 1797298122,
+      "eta_time": "2026-12-15 09:23",
+      "arr_ts": 1797297836,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1470501_1793540045.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyr"
     }
