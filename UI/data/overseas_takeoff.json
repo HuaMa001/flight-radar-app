@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-15T07:05:11+08:00",
-  "generated_at_text": "2026-12-15 07:05:11",
+  "generated_at": "2026-12-15T07:14:03+08:00",
+  "generated_at_text": "2026-12-15 07:14:03",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "HND",
       "destination": "MMY",
       "route": "HND ➔ MMY",
-      "event_time": "2026-12-15 06:58",
-      "event_ts": 1797289080,
+      "event_time": "2026-12-15 07:08",
+      "event_ts": 1797289680,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA609A"
     }
