@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-15T00:35:14+08:00",
-  "generated_at_text": "2026-12-15 00:35:14",
+  "generated_at": "2026-12-15T00:43:50+08:00",
+  "generated_at_text": "2026-12-15 00:43:50",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "LAX",
       "route": "TPE ➔ LAX",
-      "event_time": "2026-12-15 00:32",
-      "event_ts": 1797265920,
+      "event_time": "2026-12-15 00:43",
+      "event_ts": 1797266580,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18918"
     }
