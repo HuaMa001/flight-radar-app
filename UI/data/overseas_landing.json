@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-14T22:09:09+08:00",
-  "generated_at_text": "2026-12-14 22:09:09",
+  "generated_at": "2026-12-14T23:09:06+08:00",
+  "generated_at_text": "2026-12-14 23:09:06",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 2,
+  "arrival_count": 1,
   "flights": [
-    {
-      "flight_number": "JL530",
-      "registration": "JA15XJ",
-      "aircraft": "A359",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-14 22:55",
-      "arr_ts": 1797260119,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
-    },
     {
       "flight_number": "LH716",
       "registration": "D-ABYR",
@@ -24,8 +12,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-15 09:27",
-      "arr_ts": 1797298055,
+      "eta_time": "2026-12-15 09:29",
+      "arr_ts": 1797298141,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1470501_1793540045.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyr"
     }
