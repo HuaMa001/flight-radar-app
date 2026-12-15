@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-15T17:04:23+08:00",
-  "generated_at_text": "2026-12-15 17:04:23",
+  "generated_at": "2026-12-15T17:13:56+08:00",
+  "generated_at_text": "2026-12-15 17:13:56",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "PVG",
       "route": "TPE ➔ PVG",
-      "event_time": "2026-12-15 17:22",
-      "event_ts": 1797326520,
+      "event_time": "2026-12-15 17:25",
+      "event_ts": 1797326700,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18007"
     }
