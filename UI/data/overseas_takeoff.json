@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-15T17:43:58+08:00",
-  "generated_at_text": "2026-12-15 17:43:58",
+  "generated_at": "2026-12-15T17:54:57+08:00",
+  "generated_at_text": "2026-12-15 17:54:57",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "NH897",
-      "registration": "JA894A",
-      "aircraft": "B789",
-      "origin": "NRT",
-      "destination": "HAN",
-      "route": "NRT ➔ HAN",
-      "event_time": "2026-12-15 17:34",
-      "event_ts": 1797327240,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA894A"
+      "flight_number": "HD35",
+      "registration": "JA607A",
+      "aircraft": "B763",
+      "origin": "HND",
+      "destination": "CTS",
+      "route": "HND ➔ CTS",
+      "event_time": "2026-12-15 17:57",
+      "event_ts": 1797328620,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA607A"
     }
   ],
   "airports": [
