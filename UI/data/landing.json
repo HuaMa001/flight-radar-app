@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-15T14:09:09+08:00",
-  "generated_at_text": "2026-12-15 14:09:09",
+  "generated_at": "2026-12-15T15:09:05+08:00",
+  "generated_at_text": "2026-12-15 15:09:05",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 9,
   "flights": [
-    {
-      "flight_number": "CI185",
-      "registration": "B-18101",
-      "aircraft": "A21N",
-      "origin": "GMP",
-      "destination": "KHH",
-      "route": "GMP ➔ KHH",
-      "eta_time": "2026-12-15 14:05",
-      "arr_ts": 1797314725,
-      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
-    },
-    {
-      "flight_number": "BR234",
-      "registration": "B-17812",
-      "aircraft": "B78X",
-      "origin": "CRK",
-      "destination": "TPE",
-      "route": "CRK ➔ TPE",
-      "eta_time": "2026-12-15 14:13",
-      "arr_ts": 1797315228,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
-    },
     {
       "flight_number": "CI782",
       "registration": "B-18007",
@@ -36,8 +12,8 @@
       "origin": "SGN",
       "destination": "TPE",
       "route": "SGN ➔ TPE",
-      "eta_time": "2026-12-15 16:18",
-      "arr_ts": 1797322691,
+      "eta_time": "2026-12-15 16:13",
+      "arr_ts": 1797322439,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
@@ -48,8 +24,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-15 17:45",
-      "arr_ts": 1797327900,
+      "eta_time": "2026-12-15 17:46",
+      "arr_ts": 1797327965,
       "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
@@ -66,6 +42,18 @@
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
     {
+      "flight_number": "CI177",
+      "registration": "B-18101",
+      "aircraft": "A21N",
+      "origin": "KIX",
+      "destination": "KHH",
+      "route": "KIX ➔ KHH",
+      "eta_time": "2026-12-15 22:45",
+      "arr_ts": 1797345900,
+      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
       "flight_number": "CI7",
       "registration": "B-18918",
       "aircraft": "A359",
@@ -76,6 +64,18 @@
       "arr_ts": 1797369600,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
+    },
+    {
+      "flight_number": "JX1",
+      "registration": "B-58553",
+      "aircraft": "A35K",
+      "origin": "LAX",
+      "destination": "TPE",
+      "route": "LAX ➔ TPE",
+      "eta_time": "2026-12-16 05:30",
+      "arr_ts": 1797370200,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
     {
       "flight_number": "BR27",
