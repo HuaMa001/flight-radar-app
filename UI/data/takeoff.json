@@ -1,9 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-15T11:35:05+08:00",
-  "generated_at_text": "2026-12-15 11:35:05",
+  "generated_at": "2026-12-15T11:43:50+08:00",
+  "generated_at_text": "2026-12-15 11:43:50",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 0,
-  "flights": []
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "VN585",
+      "registration": "VN-A327",
+      "aircraft": "A321",
+      "origin": "KHH",
+      "destination": "HAN",
+      "route": "KHH ➔ HAN",
+      "event_time": "2026-12-15 11:38",
+      "event_ts": 1797305880,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/499286_1793174800.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/VN-A327"
+    }
+  ]
 }
