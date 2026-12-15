@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-15T14:23:50+08:00",
-  "generated_at_text": "2026-12-15 14:23:50",
+  "generated_at": "2026-12-15T14:34:08+08:00",
+  "generated_at_text": "2026-12-15 14:34:08",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "JL519",
-      "registration": "JA15XJ",
-      "aircraft": "A359",
-      "origin": "HND",
-      "destination": "CTS",
-      "route": "HND ➔ CTS",
-      "event_time": "2026-12-15 14:15",
-      "event_ts": 1797315300,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA15XJ"
-    },
     {
       "direction": "takeoff",
       "flight_number": "BC519",
