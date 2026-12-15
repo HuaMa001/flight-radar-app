@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-15T17:09:21+08:00",
-  "generated_at_text": "2026-12-15 17:09:21",
+  "generated_at": "2026-12-15T18:08:57+08:00",
+  "generated_at_text": "2026-12-15 18:08:57",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 6,
   "flights": [
-    {
-      "flight_number": "HD60",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "HKD",
-      "destination": "HND",
-      "route": "HKD ➔ HND",
-      "eta_time": "2026-12-15 17:10",
-      "arr_ts": 1797325800,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
-    },
     {
       "flight_number": "JL518",
       "registration": "JA15XJ",
@@ -24,10 +12,22 @@
       "origin": "CTS",
       "destination": "HND",
       "route": "CTS ➔ HND",
-      "eta_time": "2026-12-15 18:00",
-      "arr_ts": 1797328800,
+      "eta_time": "2026-12-15 18:39",
+      "arr_ts": 1797331151,
       "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
+    },
+    {
+      "flight_number": "NH38",
+      "registration": "JA614A",
+      "aircraft": "B763",
+      "origin": "ITM",
+      "destination": "HND",
+      "route": "ITM ➔ HND",
+      "eta_time": "2026-12-15 19:10",
+      "arr_ts": 1797333000,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
     },
     {
       "flight_number": "KZ173",
@@ -36,8 +36,8 @@
       "origin": "DFW",
       "destination": "NRT",
       "route": "DFW ➔ NRT",
-      "eta_time": "2026-12-15 19:36",
-      "arr_ts": 1797334567,
+      "eta_time": "2026-12-15 19:32",
+      "arr_ts": 1797334347,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
@@ -48,8 +48,8 @@
       "origin": "KUL",
       "destination": "HND",
       "route": "KUL ➔ HND",
-      "eta_time": "2026-12-15 21:38",
-      "arr_ts": 1797341909,
+      "eta_time": "2026-12-15 21:37",
+      "arr_ts": 1797341863,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1214738_1789086775.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxz"
     },
@@ -60,8 +60,8 @@
       "origin": "MXP",
       "destination": "HND",
       "route": "MXP ➔ HND",
-      "eta_time": "2026-12-16 06:20",
-      "arr_ts": 1797373200,
+      "eta_time": "2026-12-16 05:36",
+      "arr_ts": 1797370570,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     },

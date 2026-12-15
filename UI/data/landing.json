@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-15T17:09:21+08:00",
-  "generated_at_text": "2026-12-15 17:09:21",
+  "generated_at": "2026-12-15T18:08:57+08:00",
+  "generated_at_text": "2026-12-15 18:08:57",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 9,
+  "arrival_count": 8,
   "flights": [
-    {
-      "flight_number": "CI101",
-      "registration": "B-18916",
-      "aircraft": "A359",
-      "origin": "NRT",
-      "destination": "TPE",
-      "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-15 17:39",
-      "arr_ts": 1797327588,
-      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
-    },
     {
       "flight_number": "CI522",
       "registration": "B-18311",
@@ -60,8 +48,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-16 04:45",
-      "arr_ts": 1797367514,
+      "eta_time": "2026-12-16 04:47",
+      "arr_ts": 1797367624,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
@@ -84,8 +72,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-16 05:10",
-      "arr_ts": 1797369053,
+      "eta_time": "2026-12-16 05:18",
+      "arr_ts": 1797369529,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     },
@@ -96,8 +84,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-16 05:17",
-      "arr_ts": 1797369449,
+      "eta_time": "2026-12-16 05:21",
+      "arr_ts": 1797369676,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
