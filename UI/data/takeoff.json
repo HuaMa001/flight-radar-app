@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-15T14:53:54+08:00",
-  "generated_at_text": "2026-12-15 14:53:54",
+  "generated_at": "2026-12-15T15:04:02+08:00",
+  "generated_at_text": "2026-12-15 15:04:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 2,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "SDJ",
       "route": "TPE ➔ SDJ",
-      "event_time": "2026-12-15 14:59",
-      "event_ts": 1797317940,
+      "event_time": "2026-12-15 15:12",
+      "event_ts": 1797318720,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1549834_1795428201.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/B-50033"
     },
