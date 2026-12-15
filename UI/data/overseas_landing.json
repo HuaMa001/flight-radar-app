@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T07:10:03+08:00",
-  "generated_at_text": "2026-12-15 07:10:03",
+  "generated_at": "2026-12-15T08:09:02+08:00",
+  "generated_at_text": "2026-12-15 08:09:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 6,
+  "arrival_count": 8,
   "flights": [
     {
       "flight_number": "HD12",
@@ -12,8 +12,8 @@
       "origin": "CTS",
       "destination": "HND",
       "route": "CTS ➔ HND",
-      "eta_time": "2026-12-15 08:35",
-      "arr_ts": 1797294900,
+      "eta_time": "2026-12-15 08:34",
+      "arr_ts": 1797294873,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
     },
@@ -24,10 +24,22 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-15 09:35",
-      "arr_ts": 1797298511,
+      "eta_time": "2026-12-15 09:32",
+      "arr_ts": 1797298327,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1470501_1793540045.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyr"
+    },
+    {
+      "flight_number": "NH836",
+      "registration": "JA894A",
+      "aircraft": "B789",
+      "origin": "CGK",
+      "destination": "NRT",
+      "route": "CGK ➔ NRT",
+      "eta_time": "2026-12-15 14:38",
+      "arr_ts": 1797316715,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
     },
     {
       "flight_number": "JL61",
@@ -36,22 +48,10 @@
       "origin": "LAX",
       "destination": "NRT",
       "route": "LAX ➔ NRT",
-      "eta_time": "2026-12-15 15:23",
-      "arr_ts": 1797319393,
+      "eta_time": "2026-12-15 15:25",
+      "arr_ts": 1797319542,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
-    },
-    {
-      "flight_number": "NH109",
-      "registration": "JA784A",
-      "aircraft": "B77W",
-      "origin": "JFK",
-      "destination": "HND",
-      "route": "JFK ➔ HND",
-      "eta_time": "2026-12-15 15:58",
-      "arr_ts": 1797321516,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     },
     {
       "flight_number": "NH185",
@@ -60,10 +60,22 @@
       "origin": "HNL",
       "destination": "HND",
       "route": "HNL ➔ HND",
-      "eta_time": "2026-12-15 16:20",
-      "arr_ts": 1797322800,
+      "eta_time": "2026-12-15 15:30",
+      "arr_ts": 1797319850,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
+    },
+    {
+      "flight_number": "NH109",
+      "registration": "JA784A",
+      "aircraft": "B77W",
+      "origin": "JFK",
+      "destination": "HND",
+      "route": "JFK ➔ HND",
+      "eta_time": "2026-12-15 15:47",
+      "arr_ts": 1797320871,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     },
     {
       "flight_number": "KZ173",
@@ -72,10 +84,22 @@
       "origin": "DFW",
       "destination": "NRT",
       "route": "DFW ➔ NRT",
-      "eta_time": "2026-12-15 19:04",
-      "arr_ts": 1797332695,
+      "eta_time": "2026-12-15 19:03",
+      "arr_ts": 1797332607,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
+    },
+    {
+      "flight_number": "D7522",
+      "registration": "9M-XXZ",
+      "aircraft": "A333",
+      "origin": "KUL",
+      "destination": "HND",
+      "route": "KUL ➔ HND",
+      "eta_time": "2026-12-15 21:40",
+      "arr_ts": 1797342000,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1214738_1789086775.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxz"
     }
   ],
   "airports": [
