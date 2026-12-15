@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T15:09:05+08:00",
-  "generated_at_text": "2026-12-15 15:09:05",
+  "generated_at": "2026-12-15T16:09:12+08:00",
+  "generated_at_text": "2026-12-15 16:09:12",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 9,
@@ -12,8 +12,8 @@
       "origin": "SGN",
       "destination": "TPE",
       "route": "SGN ➔ TPE",
-      "eta_time": "2026-12-15 16:13",
-      "arr_ts": 1797322439,
+      "eta_time": "2026-12-15 16:20",
+      "arr_ts": 1797322842,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
@@ -24,8 +24,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-15 17:46",
-      "arr_ts": 1797327965,
+      "eta_time": "2026-12-15 17:40",
+      "arr_ts": 1797327604,
       "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
@@ -60,22 +60,10 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-16 05:20",
-      "arr_ts": 1797369600,
+      "eta_time": "2026-12-16 04:49",
+      "arr_ts": 1797367779,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
-    },
-    {
-      "flight_number": "JX1",
-      "registration": "B-58553",
-      "aircraft": "A35K",
-      "origin": "LAX",
-      "destination": "TPE",
-      "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-16 05:30",
-      "arr_ts": 1797370200,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
     {
       "flight_number": "BR27",
@@ -84,10 +72,22 @@
       "origin": "SFO",
       "destination": "TPE",
       "route": "SFO ➔ TPE",
-      "eta_time": "2026-12-16 05:40",
-      "arr_ts": 1797370800,
+      "eta_time": "2026-12-16 04:57",
+      "arr_ts": 1797368236,
       "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
+    },
+    {
+      "flight_number": "JX1",
+      "registration": "B-58553",
+      "aircraft": "A35K",
+      "origin": "LAX",
+      "destination": "TPE",
+      "route": "LAX ➔ TPE",
+      "eta_time": "2026-12-16 05:10",
+      "arr_ts": 1797369000,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
     {
       "flight_number": "BR15",
@@ -96,8 +96,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-16 05:40",
-      "arr_ts": 1797370800,
+      "eta_time": "2026-12-16 05:38",
+      "arr_ts": 1797370682,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     },
