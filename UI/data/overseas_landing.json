@@ -1,58 +1,10 @@
 {
-  "generated_at": "2026-12-15T13:08:53+08:00",
-  "generated_at_text": "2026-12-15 13:08:53",
+  "generated_at": "2026-12-15T14:09:09+08:00",
+  "generated_at_text": "2026-12-15 14:09:09",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 11,
+  "arrival_count": 8,
   "flights": [
-    {
-      "flight_number": "HD20",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-15 13:08",
-      "arr_ts": 1797311289,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
-    },
-    {
-      "flight_number": "JL904",
-      "registration": "JA15XJ",
-      "aircraft": "A359",
-      "origin": "OKA",
-      "destination": "HND",
-      "route": "OKA ➔ HND",
-      "eta_time": "2026-12-15 13:13",
-      "arr_ts": 1797311580,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
-    },
-    {
-      "flight_number": "NH1080",
-      "registration": "JA609A",
-      "aircraft": "B763",
-      "origin": "MMY",
-      "destination": "HND",
-      "route": "MMY ➔ HND",
-      "eta_time": "2026-12-15 13:38",
-      "arr_ts": 1797313086,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
-    },
-    {
-      "flight_number": "NU42",
-      "registration": "JA07RK",
-      "aircraft": "B738",
-      "origin": "OKA",
-      "destination": "NGO",
-      "route": "OKA ➔ NGO",
-      "eta_time": "2026-12-15 13:39",
-      "arr_ts": 1797313199,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2339594_1794924959.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja07rk"
-    },
     {
       "flight_number": "NH836",
       "registration": "JA894A",
@@ -60,8 +12,8 @@
       "origin": "CGK",
       "destination": "NRT",
       "route": "CGK ➔ NRT",
-      "eta_time": "2026-12-15 14:28",
-      "arr_ts": 1797316124,
+      "eta_time": "2026-12-15 14:22",
+      "arr_ts": 1797315741,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
     },
@@ -72,8 +24,8 @@
       "origin": "LAX",
       "destination": "NRT",
       "route": "LAX ➔ NRT",
-      "eta_time": "2026-12-15 15:34",
-      "arr_ts": 1797320059,
+      "eta_time": "2026-12-15 15:32",
+      "arr_ts": 1797319975,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     },
@@ -84,8 +36,8 @@
       "origin": "HNL",
       "destination": "HND",
       "route": "HNL ➔ HND",
-      "eta_time": "2026-12-15 15:47",
-      "arr_ts": 1797320863,
+      "eta_time": "2026-12-15 15:52",
+      "arr_ts": 1797321169,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
     },
@@ -108,8 +60,8 @@
       "origin": "DFW",
       "destination": "NRT",
       "route": "DFW ➔ NRT",
-      "eta_time": "2026-12-15 19:28",
-      "arr_ts": 1797334095,
+      "eta_time": "2026-12-15 19:31",
+      "arr_ts": 1797334276,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
@@ -124,6 +76,18 @@
       "arr_ts": 1797342000,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1214738_1789086775.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxz"
+    },
+    {
+      "flight_number": "NH208",
+      "registration": "JA880A",
+      "aircraft": "B789",
+      "origin": "MXP",
+      "destination": "HND",
+      "route": "MXP ➔ HND",
+      "eta_time": "2026-12-16 06:20",
+      "arr_ts": 1797373200,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     },
     {
       "flight_number": "NH204",
