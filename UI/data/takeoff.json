@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-16T00:04:03+08:00",
-  "generated_at_text": "2026-12-16 00:04:03",
+  "generated_at": "2026-12-16T00:13:52+08:00",
+  "generated_at_text": "2026-12-16 00:13:52",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "SEA",
       "route": "TPE ➔ SEA",
-      "event_time": "2026-12-16 00:06",
-      "event_ts": 1797350760,
+      "event_time": "2026-12-16 00:25",
+      "event_ts": 1797351900,
       "image_url": "https://t.plnspttrs.net/14531/2018084_27346b7edb_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18916"
     }
