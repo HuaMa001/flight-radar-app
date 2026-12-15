@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-15T10:10:05+08:00",
-  "generated_at_text": "2026-12-15 10:10:05",
+  "generated_at": "2026-12-15T11:09:05+08:00",
+  "generated_at_text": "2026-12-15 11:09:05",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 6,
+  "arrival_count": 5,
   "flights": [
-    {
-      "flight_number": "VN584",
-      "registration": "VN-A327",
-      "aircraft": "A321",
-      "origin": "HAN",
-      "destination": "KHH",
-      "route": "HAN ➔ KHH",
-      "eta_time": "2026-12-15 10:45",
-      "arr_ts": 1797302737,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/499286_1793174800.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/vn-a327"
-    },
     {
       "flight_number": "CI151",
       "registration": "B-18311",
@@ -24,8 +12,8 @@
       "origin": "NGO",
       "destination": "TPE",
       "route": "NGO ➔ TPE",
-      "eta_time": "2026-12-15 12:12",
-      "arr_ts": 1797307956,
+      "eta_time": "2026-12-15 12:05",
+      "arr_ts": 1797307519,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
@@ -36,8 +24,8 @@
       "origin": "FUK",
       "destination": "TPE",
       "route": "FUK ➔ TPE",
-      "eta_time": "2026-12-15 12:40",
-      "arr_ts": 1797309600,
+      "eta_time": "2026-12-15 12:35",
+      "arr_ts": 1797309327,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },

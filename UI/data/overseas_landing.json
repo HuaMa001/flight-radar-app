@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-15T10:10:05+08:00",
-  "generated_at_text": "2026-12-15 10:10:05",
+  "generated_at": "2026-12-15T11:09:05+08:00",
+  "generated_at_text": "2026-12-15 11:09:05",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 7,
+  "arrival_count": 9,
   "flights": [
+    {
+      "flight_number": "NH710",
+      "registration": "JA614A",
+      "aircraft": "B763",
+      "origin": "CTS",
+      "destination": "NGO",
+      "route": "CTS ➔ NGO",
+      "eta_time": "2026-12-15 11:55",
+      "arr_ts": 1797306951,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
+    },
     {
       "flight_number": "JL972",
       "registration": "JA06RK",
@@ -12,10 +24,22 @@
       "origin": "ISG",
       "destination": "HND",
       "route": "ISG ➔ HND",
-      "eta_time": "2026-12-15 12:20",
-      "arr_ts": 1797308431,
+      "eta_time": "2026-12-15 12:21",
+      "arr_ts": 1797308483,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1805073_1793986470.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja06rk"
+    },
+    {
+      "flight_number": "JL904",
+      "registration": "JA15XJ",
+      "aircraft": "A359",
+      "origin": "OKA",
+      "destination": "HND",
+      "route": "OKA ➔ HND",
+      "eta_time": "2026-12-15 12:35",
+      "arr_ts": 1797309300,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
     },
     {
       "flight_number": "NH836",
@@ -24,8 +48,8 @@
       "origin": "CGK",
       "destination": "NRT",
       "route": "CGK ➔ NRT",
-      "eta_time": "2026-12-15 14:33",
-      "arr_ts": 1797316420,
+      "eta_time": "2026-12-15 14:35",
+      "arr_ts": 1797316545,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
     },
@@ -36,8 +60,8 @@
       "origin": "LAX",
       "destination": "NRT",
       "route": "LAX ➔ NRT",
-      "eta_time": "2026-12-15 15:28",
-      "arr_ts": 1797319718,
+      "eta_time": "2026-12-15 15:33",
+      "arr_ts": 1797319997,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     },
@@ -48,8 +72,8 @@
       "origin": "HNL",
       "destination": "HND",
       "route": "HNL ➔ HND",
-      "eta_time": "2026-12-15 15:34",
-      "arr_ts": 1797320092,
+      "eta_time": "2026-12-15 15:39",
+      "arr_ts": 1797320395,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
     },
@@ -60,8 +84,8 @@
       "origin": "JFK",
       "destination": "HND",
       "route": "JFK ➔ HND",
-      "eta_time": "2026-12-15 16:04",
-      "arr_ts": 1797321874,
+      "eta_time": "2026-12-15 16:07",
+      "arr_ts": 1797322078,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     },
@@ -72,8 +96,8 @@
       "origin": "DFW",
       "destination": "NRT",
       "route": "DFW ➔ NRT",
-      "eta_time": "2026-12-15 19:22",
-      "arr_ts": 1797333754,
+      "eta_time": "2026-12-15 19:27",
+      "arr_ts": 1797334043,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
