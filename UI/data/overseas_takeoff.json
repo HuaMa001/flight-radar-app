@@ -1,11 +1,38 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-15T21:44:01+08:00",
-  "generated_at_text": "2026-12-15 21:44:01",
+  "generated_at": "2026-12-15T21:55:06+08:00",
+  "generated_at_text": "2026-12-15 21:55:06",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 2,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "KZ4",
+      "registration": "JA12KZ",
+      "aircraft": "B748",
+      "origin": "NRT",
+      "destination": "ANC",
+      "route": "NRT ➔ ANC",
+      "event_time": "2026-12-15 21:50",
+      "event_ts": 1797342600,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA12KZ"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "D7523",
+      "registration": "9M-XXZ",
+      "aircraft": "A333",
+      "origin": "HND",
+      "destination": "KUL",
+      "route": "HND ➔ KUL",
+      "event_time": "2026-12-15 22:55",
+      "event_ts": 1797346500,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1214738_1789086775.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/9M-XXZ"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
