@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T03:08:56+08:00",
-  "generated_at_text": "2026-12-16 03:08:56",
+  "generated_at": "2026-12-16T04:08:18+08:00",
+  "generated_at_text": "2026-12-16 04:08:18",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 6,
+  "arrival_count": 7,
   "flights": [
     {
       "flight_number": "CI7",
@@ -12,8 +12,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-16 05:10",
-      "arr_ts": 1797369053,
+      "eta_time": "2026-12-16 05:08",
+      "arr_ts": 1797368899,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1541170_1794418589.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
@@ -24,8 +24,8 @@
       "origin": "SFO",
       "destination": "TPE",
       "route": "SFO ➔ TPE",
-      "eta_time": "2026-12-16 05:12",
-      "arr_ts": 1797369152,
+      "eta_time": "2026-12-16 05:13",
+      "arr_ts": 1797369207,
       "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
@@ -37,7 +37,7 @@
       "destination": "TPE",
       "route": "LAX ➔ TPE",
       "eta_time": "2026-12-16 05:31",
-      "arr_ts": 1797370284,
+      "arr_ts": 1797370277,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
@@ -48,8 +48,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-16 05:52",
-      "arr_ts": 1797371567,
+      "eta_time": "2026-12-16 05:55",
+      "arr_ts": 1797371745,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     },
@@ -60,8 +60,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-16 06:25",
-      "arr_ts": 1797373520,
+      "eta_time": "2026-12-16 06:35",
+      "arr_ts": 1797374135,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1225655_1795323138.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
@@ -76,6 +76,18 @@
       "arr_ts": 1797401700,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
+      "flight_number": "CI792",
+      "registration": "B-18311",
+      "aircraft": "A333",
+      "origin": "HAN",
+      "destination": "TPE",
+      "route": "HAN ➔ TPE",
+      "eta_time": "2026-12-16 15:10",
+      "arr_ts": 1797405000,
+      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     }
   ]
 }
