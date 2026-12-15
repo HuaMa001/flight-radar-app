@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-15T11:53:53+08:00",
-  "generated_at_text": "2026-12-15 11:53:53",
+  "generated_at": "2026-12-15T12:04:02+08:00",
+  "generated_at_text": "2026-12-15 12:04:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "LH717",
-      "registration": "D-ABYR",
-      "aircraft": "B748",
-      "origin": "HND",
-      "destination": "FRA",
-      "route": "HND ➔ FRA",
-      "event_time": "2026-12-15 11:45",
-      "event_ts": 1797306300,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1470501_1793540045.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/D-ABYR"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
