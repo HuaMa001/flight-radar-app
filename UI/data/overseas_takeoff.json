@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-15T21:55:06+08:00",
-  "generated_at_text": "2026-12-15 21:55:06",
+  "generated_at": "2026-12-15T22:04:08+08:00",
+  "generated_at_text": "2026-12-15 22:04:08",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "KZ4",
-      "registration": "JA12KZ",
-      "aircraft": "B748",
-      "origin": "NRT",
-      "destination": "ANC",
-      "route": "NRT ➔ ANC",
-      "event_time": "2026-12-15 21:50",
-      "event_ts": 1797342600,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA12KZ"
-    },
     {
       "direction": "takeoff",
       "flight_number": "D7523",
