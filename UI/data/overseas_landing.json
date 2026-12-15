@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-15T18:08:57+08:00",
-  "generated_at_text": "2026-12-15 18:08:57",
+  "generated_at": "2026-12-15T19:09:07+08:00",
+  "generated_at_text": "2026-12-15 19:09:07",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 6,
+  "arrival_count": 7,
   "flights": [
-    {
-      "flight_number": "JL518",
-      "registration": "JA15XJ",
-      "aircraft": "A359",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-15 18:39",
-      "arr_ts": 1797331151,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
-    },
     {
       "flight_number": "NH38",
       "registration": "JA614A",
@@ -36,8 +24,8 @@
       "origin": "DFW",
       "destination": "NRT",
       "route": "DFW ➔ NRT",
-      "eta_time": "2026-12-15 19:32",
-      "arr_ts": 1797334347,
+      "eta_time": "2026-12-15 19:33",
+      "arr_ts": 1797334417,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
@@ -48,8 +36,8 @@
       "origin": "KUL",
       "destination": "HND",
       "route": "KUL ➔ HND",
-      "eta_time": "2026-12-15 21:37",
-      "arr_ts": 1797341863,
+      "eta_time": "2026-12-15 21:39",
+      "arr_ts": 1797341962,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1214738_1789086775.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxz"
     },
@@ -60,10 +48,22 @@
       "origin": "MXP",
       "destination": "HND",
       "route": "MXP ➔ HND",
-      "eta_time": "2026-12-16 05:36",
-      "arr_ts": 1797370570,
+      "eta_time": "2026-12-16 05:38",
+      "arr_ts": 1797370734,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
+    },
+    {
+      "flight_number": "K4556",
+      "registration": "N708CK",
+      "aircraft": "B744",
+      "origin": "ORD",
+      "destination": "NRT",
+      "route": "ORD ➔ NRT",
+      "eta_time": "2026-12-16 07:04",
+      "arr_ts": 1797375887,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/402234_1794741907.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/n708ck"
     },
     {
       "flight_number": "NH204",
@@ -76,6 +76,18 @@
       "arr_ts": 1797378300,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1450805_1787405464.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja875a"
+    },
+    {
+      "flight_number": "LH716",
+      "registration": "D-ABYT",
+      "aircraft": "B748",
+      "origin": "FRA",
+      "destination": "HND",
+      "route": "FRA ➔ HND",
+      "eta_time": "2026-12-16 09:45",
+      "arr_ts": 1797385500,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/683187_1794851731.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyt"
     }
   ],
   "airports": [
