@@ -1,11 +1,25 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-15T17:34:08+08:00",
-  "generated_at_text": "2026-12-15 17:34:08",
+  "generated_at": "2026-12-15T17:43:58+08:00",
+  "generated_at_text": "2026-12-15 17:43:58",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "NH897",
+      "registration": "JA894A",
+      "aircraft": "B789",
+      "origin": "NRT",
+      "destination": "HAN",
+      "route": "NRT ➔ HAN",
+      "event_time": "2026-12-15 17:34",
+      "event_ts": 1797327240,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA894A"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
