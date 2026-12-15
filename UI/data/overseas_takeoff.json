@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-15T15:04:02+08:00",
-  "generated_at_text": "2026-12-15 15:04:02",
+  "generated_at": "2026-12-15T15:14:47+08:00",
+  "generated_at_text": "2026-12-15 15:14:47",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH33",
-      "registration": "JA609A",
-      "aircraft": "B763",
-      "origin": "HND",
-      "destination": "ITM",
-      "route": "HND ➔ ITM",
-      "event_time": "2026-12-15 14:58",
-      "event_ts": 1797317880,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/551798_1795476890.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA609A"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
