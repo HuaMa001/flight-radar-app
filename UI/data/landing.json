@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T11:09:05+08:00",
-  "generated_at_text": "2026-12-15 11:09:05",
+  "generated_at": "2026-12-15T12:08:58+08:00",
+  "generated_at_text": "2026-12-15 12:08:58",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 5,
@@ -12,8 +12,8 @@
       "origin": "NGO",
       "destination": "TPE",
       "route": "NGO ➔ TPE",
-      "eta_time": "2026-12-15 12:05",
-      "arr_ts": 1797307519,
+      "eta_time": "2026-12-15 12:15",
+      "arr_ts": 1797308100,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
@@ -24,8 +24,8 @@
       "origin": "FUK",
       "destination": "TPE",
       "route": "FUK ➔ TPE",
-      "eta_time": "2026-12-15 12:35",
-      "arr_ts": 1797309327,
+      "eta_time": "2026-12-15 12:33",
+      "arr_ts": 1797309181,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
@@ -36,8 +36,8 @@
       "origin": "GMP",
       "destination": "KHH",
       "route": "GMP ➔ KHH",
-      "eta_time": "2026-12-15 14:10",
-      "arr_ts": 1797315000,
+      "eta_time": "2026-12-15 13:51",
+      "arr_ts": 1797313901,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
