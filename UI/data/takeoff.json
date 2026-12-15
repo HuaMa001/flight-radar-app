@@ -1,36 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-16T06:23:58+08:00",
-  "generated_at_text": "2026-12-16 06:23:58",
+  "generated_at": "2026-12-16T06:34:04+08:00",
+  "generated_at_text": "2026-12-16 06:34:04",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 3,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "CI164",
-      "registration": "B-18101",
-      "aircraft": "A21N",
-      "origin": "KHH",
-      "destination": "ICN",
-      "route": "KHH ➔ ICN",
-      "event_time": "2026-12-16 07:05",
-      "event_ts": 1797375900,
-      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18101"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "CI791",
-      "registration": "B-18311",
-      "aircraft": "A333",
+      "flight_number": "IT230",
+      "registration": "B-50033",
+      "aircraft": "A20N",
       "origin": "TPE",
-      "destination": "HAN",
-      "route": "TPE ➔ HAN",
-      "event_time": "2026-12-16 08:15",
-      "event_ts": 1797380100,
-      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18311"
+      "destination": "OKA",
+      "route": "TPE ➔ OKA",
+      "event_time": "2026-12-16 06:43",
+      "event_ts": 1797374580,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1549834_1795428201.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-50033"
     },
     {
       "direction": "takeoff",
