@@ -1,46 +1,10 @@
 {
-  "generated_at": "2026-12-15T16:09:12+08:00",
-  "generated_at_text": "2026-12-15 16:09:12",
+  "generated_at": "2026-12-15T17:09:21+08:00",
+  "generated_at_text": "2026-12-15 17:09:21",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 8,
+  "arrival_count": 6,
   "flights": [
-    {
-      "flight_number": "NH109",
-      "registration": "JA784A",
-      "aircraft": "B77W",
-      "origin": "JFK",
-      "destination": "HND",
-      "route": "JFK ➔ HND",
-      "eta_time": "2026-12-15 16:07",
-      "arr_ts": 1797322055,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
-    },
-    {
-      "flight_number": "NH185",
-      "registration": "JA923A",
-      "aircraft": "B789",
-      "origin": "HNL",
-      "destination": "HND",
-      "route": "HNL ➔ HND",
-      "eta_time": "2026-12-15 16:20",
-      "arr_ts": 1797322800,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
-    },
-    {
-      "flight_number": "BC764",
-      "registration": "JA73AB",
-      "aircraft": "B738",
-      "origin": "CTS",
-      "destination": "NGO",
-      "route": "CTS ➔ NGO",
-      "eta_time": "2026-12-15 16:29",
-      "arr_ts": 1797323352,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja73ab"
-    },
     {
       "flight_number": "HD60",
       "registration": "JA607A",
@@ -48,10 +12,22 @@
       "origin": "HKD",
       "destination": "HND",
       "route": "HKD ➔ HND",
-      "eta_time": "2026-12-15 17:08",
-      "arr_ts": 1797325690,
+      "eta_time": "2026-12-15 17:10",
+      "arr_ts": 1797325800,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
+    },
+    {
+      "flight_number": "JL518",
+      "registration": "JA15XJ",
+      "aircraft": "A359",
+      "origin": "CTS",
+      "destination": "HND",
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-15 18:00",
+      "arr_ts": 1797328800,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
     },
     {
       "flight_number": "KZ173",
@@ -60,8 +36,8 @@
       "origin": "DFW",
       "destination": "NRT",
       "route": "DFW ➔ NRT",
-      "eta_time": "2026-12-15 19:38",
-      "arr_ts": 1797334701,
+      "eta_time": "2026-12-15 19:36",
+      "arr_ts": 1797334567,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
@@ -73,7 +49,7 @@
       "destination": "HND",
       "route": "KUL ➔ HND",
       "eta_time": "2026-12-15 21:38",
-      "arr_ts": 1797341937,
+      "arr_ts": 1797341909,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1214738_1789086775.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxz"
     },
