@@ -1,37 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-16T08:44:55+08:00",
-  "generated_at_text": "2026-12-16 08:44:55",
+  "generated_at": "2026-12-16T08:54:04+08:00",
+  "generated_at_text": "2026-12-16 08:54:04",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 5,
+  "flight_count": 4,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH869",
-      "registration": "JA923A",
-      "aircraft": "B789",
-      "origin": "HND",
-      "destination": "MNL",
-      "route": "HND ➔ MNL",
-      "event_time": "2026-12-16 08:39",
-      "event_ts": 1797381540,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA923A"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "FX5154",
-      "registration": "N884FD",
-      "aircraft": "B77L",
-      "origin": "NRT",
-      "destination": "ICN",
-      "route": "NRT ➔ ICN",
-      "event_time": "2026-12-16 08:40",
-      "event_ts": 1797381656,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/515609_1795285247.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/N884FD"
-    },
     {
       "direction": "takeoff",
       "flight_number": "NH215",
@@ -40,8 +14,8 @@
       "origin": "HND",
       "destination": "CDG",
       "route": "HND ➔ CDG",
-      "event_time": "2026-12-16 09:00",
-      "event_ts": 1797382800,
+      "event_time": "2026-12-16 08:45",
+      "event_ts": 1797381900,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA880A"
     },
@@ -70,6 +44,19 @@
       "event_ts": 1797387900,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA894A"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "JL39",
+      "registration": "JA869J",
+      "aircraft": "B789",
+      "origin": "HND",
+      "destination": "DEL",
+      "route": "HND ➔ DEL",
+      "event_time": "2026-12-16 10:45",
+      "event_ts": 1797389100,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA869J"
     }
   ],
   "airports": [
