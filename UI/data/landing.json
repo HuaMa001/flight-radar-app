@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T23:10:19+08:00",
-  "generated_at_text": "2026-12-16 23:10:19",
+  "generated_at": "2026-12-17T00:09:11+08:00",
+  "generated_at_text": "2026-12-17 00:09:11",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 3,
@@ -12,8 +12,8 @@
       "origin": "HAN",
       "destination": "TPE",
       "route": "HAN ➔ TPE",
-      "eta_time": "2026-12-17 01:10",
-      "arr_ts": 1797441037,
+      "eta_time": "2026-12-17 01:06",
+      "arr_ts": 1797440805,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1757904_1795143431.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n453pa"
     },
@@ -24,8 +24,8 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-17 04:28",
-      "arr_ts": 1797452929,
+      "eta_time": "2026-12-17 04:34",
+      "arr_ts": 1797453265,
       "image_url": "https://cdn.jetphotos.com/640cb/6/956709_1795103624.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
