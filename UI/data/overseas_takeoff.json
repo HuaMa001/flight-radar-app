@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-16T09:54:54+08:00",
-  "generated_at_text": "2026-12-16 09:54:54",
+  "generated_at": "2026-12-16T10:04:17+08:00",
+  "generated_at_text": "2026-12-16 10:04:17",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 4,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "JL511",
-      "registration": "JA15XJ",
-      "aircraft": "A359",
-      "origin": "HND",
-      "destination": "CTS",
-      "route": "HND ➔ CTS",
-      "event_time": "2026-12-16 09:53",
-      "event_ts": 1797385980,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA15XJ"
-    },
     {
       "direction": "takeoff",
       "flight_number": "XJ603",
@@ -57,6 +44,19 @@
       "event_ts": 1797389100,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA869J"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "LH717",
+      "registration": "D-ABYT",
+      "aircraft": "B748",
+      "origin": "HND",
+      "destination": "FRA",
+      "route": "HND ➔ FRA",
+      "event_time": "2026-12-16 12:01",
+      "event_ts": 1797393660,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/356078_1795344655.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/D-ABYT"
     }
   ],
   "airports": [

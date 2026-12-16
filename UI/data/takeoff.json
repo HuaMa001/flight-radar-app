@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-16T09:54:54+08:00",
-  "generated_at_text": "2026-12-16 09:54:54",
+  "generated_at": "2026-12-16T10:04:17+08:00",
+  "generated_at_text": "2026-12-16 10:04:17",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
@@ -14,10 +14,23 @@
       "origin": "TPE",
       "destination": "BKK",
       "route": "TPE ➔ BKK",
-      "event_time": "2026-12-16 10:03",
-      "event_ts": 1797386580,
+      "event_time": "2026-12-16 10:01",
+      "event_ts": 1797386460,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/B-16715"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "BR215",
+      "registration": "B-16706",
+      "aircraft": "B77W",
+      "origin": "TPE",
+      "destination": "SIN",
+      "route": "TPE ➔ SIN",
+      "event_time": "2026-12-16 10:08",
+      "event_ts": 1797386880,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-16706"
     }
   ]
 }
