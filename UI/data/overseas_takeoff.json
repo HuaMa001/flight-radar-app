@@ -1,51 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-16T16:23:51+08:00",
-  "generated_at_text": "2026-12-16 16:23:51",
+  "generated_at": "2026-12-16T16:34:05+08:00",
+  "generated_at_text": "2026-12-16 16:34:05",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 3,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "HD87",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "HND",
-      "destination": "AKJ",
-      "route": "HND ➔ AKJ",
-      "event_time": "2026-12-16 16:15",
-      "event_ts": 1797408900,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA607A"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "JL62",
-      "registration": "JA861J",
-      "aircraft": "B789",
-      "origin": "NRT",
-      "destination": "LAX",
-      "route": "NRT ➔ LAX",
-      "event_time": "2026-12-16 16:17",
-      "event_ts": 1797409020,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA861J"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "NH265",
-      "registration": "JA609A",
-      "aircraft": "B763",
-      "origin": "HND",
-      "destination": "FUK",
-      "route": "HND ➔ FUK",
-      "event_time": "2026-12-16 16:24",
-      "event_ts": 1797409440,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1677341_1795662575.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA609A"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
