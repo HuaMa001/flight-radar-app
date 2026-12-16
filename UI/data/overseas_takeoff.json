@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-16T18:33:59+08:00",
-  "generated_at_text": "2026-12-16 18:33:59",
+  "generated_at": "2026-12-16T18:45:00+08:00",
+  "generated_at_text": "2026-12-16 18:45:00",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH669",
-      "registration": "JA614A",
-      "aircraft": "B763",
-      "origin": "HND",
-      "destination": "NGS",
-      "route": "HND ➔ NGS",
-      "event_time": "2026-12-16 18:32",
-      "event_ts": 1797417120,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA614A"
-    },
     {
       "direction": "takeoff",
       "flight_number": "MU540",
