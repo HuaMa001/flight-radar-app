@@ -1,11 +1,24 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-16T11:53:51+08:00",
-  "generated_at_text": "2026-12-16 11:53:51",
+  "generated_at": "2026-12-16T12:05:02+08:00",
+  "generated_at_text": "2026-12-16 12:05:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "IT750",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "TPE",
+      "destination": "OIT",
+      "route": "TPE ➔ OIT",
+      "event_time": "2026-12-16 12:17",
+      "event_ts": 1797394620,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1549834_1795428201.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-50033"
+    },
     {
       "direction": "takeoff",
       "flight_number": "CI783",
