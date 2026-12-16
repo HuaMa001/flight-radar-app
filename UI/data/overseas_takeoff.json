@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-16T10:53:54+08:00",
-  "generated_at_text": "2026-12-16 10:53:54",
+  "generated_at": "2026-12-16T11:04:06+08:00",
+  "generated_at_text": "2026-12-16 11:04:06",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "JL39",
-      "registration": "JA869J",
-      "aircraft": "B789",
-      "origin": "HND",
-      "destination": "DEL",
-      "route": "HND ➔ DEL",
-      "event_time": "2026-12-16 10:55",
-      "event_ts": 1797389700,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA869J"
-    },
     {
       "direction": "takeoff",
       "flight_number": "LH717",
