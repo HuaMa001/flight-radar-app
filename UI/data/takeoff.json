@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-17T00:13:53+08:00",
-  "generated_at_text": "2026-12-17 00:13:53",
+  "generated_at": "2026-12-17T00:23:54+08:00",
+  "generated_at_text": "2026-12-17 00:23:54",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
@@ -14,23 +14,10 @@
       "origin": "TPE",
       "destination": "SFO",
       "route": "TPE ➔ SFO",
-      "event_time": "2026-12-17 00:13",
-      "event_ts": 1797437580,
+      "event_time": "2026-12-17 00:21",
+      "event_ts": 1797438060,
       "image_url": "https://t.plnspttrs.net/47754/2020070_b62f6032d3_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18007"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "CI51",
-      "registration": "B-18918",
-      "aircraft": "A359",
-      "origin": "TPE",
-      "destination": "SYD",
-      "route": "TPE ➔ SYD",
-      "event_time": "2026-12-17 00:17",
-      "event_ts": 1797437820,
-      "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18918"
     }
   ]
 }
