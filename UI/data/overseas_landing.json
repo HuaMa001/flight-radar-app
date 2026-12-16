@@ -1,58 +1,10 @@
 {
-  "generated_at": "2026-12-16T20:08:04+08:00",
-  "generated_at_text": "2026-12-16 20:08:04",
+  "generated_at": "2026-12-16T21:09:09+08:00",
+  "generated_at_text": "2026-12-16 21:09:09",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 7,
+  "arrival_count": 4,
   "flights": [
-    {
-      "flight_number": "HD88",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "AKJ",
-      "destination": "HND",
-      "route": "AKJ ➔ HND",
-      "eta_time": "2026-12-16 20:16",
-      "arr_ts": 1797423404,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
-    },
-    {
-      "flight_number": "NH270",
-      "registration": "JA609A",
-      "aircraft": "B763",
-      "origin": "FUK",
-      "destination": "HND",
-      "route": "FUK ➔ HND",
-      "eta_time": "2026-12-16 20:37",
-      "arr_ts": 1797424670,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
-    },
-    {
-      "flight_number": "CI150",
-      "registration": "B-18311",
-      "aircraft": "A333",
-      "origin": "TPE",
-      "destination": "NGO",
-      "route": "TPE ➔ NGO",
-      "eta_time": "2026-12-16 20:51",
-      "arr_ts": 1797425508,
-      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
-    },
-    {
-      "flight_number": "NU46",
-      "registration": "JA05RK",
-      "aircraft": "B738",
-      "origin": "OKA",
-      "destination": "NGO",
-      "route": "OKA ➔ NGO",
-      "eta_time": "2026-12-16 21:06",
-      "arr_ts": 1797426361,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2166300_1793648738.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja05rk"
-    },
     {
       "flight_number": "JL388",
       "registration": "JA15XJ",
@@ -60,8 +12,8 @@
       "origin": "FUK",
       "destination": "HND",
       "route": "FUK ➔ HND",
-      "eta_time": "2026-12-16 21:15",
-      "arr_ts": 1797426900,
+      "eta_time": "2026-12-16 21:21",
+      "arr_ts": 1797427293,
       "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
     },
@@ -72,10 +24,22 @@
       "origin": "JFK",
       "destination": "HND",
       "route": "JFK ➔ HND",
-      "eta_time": "2026-12-17 03:53",
-      "arr_ts": 1797450832,
+      "eta_time": "2026-12-17 03:49",
+      "arr_ts": 1797450598,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
+    },
+    {
+      "flight_number": "JL30",
+      "registration": "JA869J",
+      "aircraft": "B789",
+      "origin": "DEL",
+      "destination": "HND",
+      "route": "DEL ➔ HND",
+      "eta_time": "2026-12-17 05:30",
+      "arr_ts": 1797456600,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
     },
     {
       "flight_number": "KZ49",
