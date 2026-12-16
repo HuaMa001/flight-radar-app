@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-17T06:14:11+08:00",
-  "generated_at_text": "2026-12-17 06:14:11",
+  "generated_at": "2026-12-17T06:23:58+08:00",
+  "generated_at_text": "2026-12-17 06:23:58",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "HND",
       "destination": "SYD",
       "route": "HND ➔ SYD",
-      "event_time": "2026-12-17 07:35",
-      "event_ts": 1797464100,
+      "event_time": "2026-12-17 07:45",
+      "event_ts": 1797464700,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA923A"
     }
