@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-16T23:14:14+08:00",
-  "generated_at_text": "2026-12-16 23:14:14",
+  "generated_at": "2026-12-16T23:25:09+08:00",
+  "generated_at_text": "2026-12-16 23:25:09",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 3,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "BR71",
-      "registration": "B-16715",
-      "aircraft": "B77W",
-      "origin": "TPE",
-      "destination": "MUC",
-      "route": "TPE ➔ MUC",
-      "event_time": "2026-12-16 23:25",
-      "event_ts": 1797434700,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-16715"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI4",
@@ -44,6 +31,19 @@
       "event_ts": 1797436200,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18918"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "BR71",
+      "registration": "B-16715",
+      "aircraft": "B77W",
+      "origin": "TPE",
+      "destination": "MUC",
+      "route": "TPE ➔ MUC",
+      "event_time": "2026-12-16 23:55",
+      "event_ts": 1797436500,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-16715"
     }
   ]
 }
