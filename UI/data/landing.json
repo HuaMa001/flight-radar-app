@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T15:09:05+08:00",
-  "generated_at_text": "2026-12-16 15:09:05",
+  "generated_at": "2026-12-16T16:09:14+08:00",
+  "generated_at_text": "2026-12-16 16:09:14",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 8,
+  "arrival_count": 11,
   "flights": [
     {
       "flight_number": "BR183",
@@ -12,8 +12,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-16 16:18",
-      "arr_ts": 1797409125,
+      "eta_time": "2026-12-16 16:22",
+      "arr_ts": 1797409366,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
@@ -24,22 +24,22 @@
       "origin": "HAN",
       "destination": "TPE",
       "route": "HAN ➔ TPE",
-      "eta_time": "2026-12-16 16:41",
-      "arr_ts": 1797410506,
+      "eta_time": "2026-12-16 16:42",
+      "arr_ts": 1797410544,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
     {
-      "flight_number": "JX801",
-      "registration": "B-58553",
-      "aircraft": "A35K",
-      "origin": "NRT",
+      "flight_number": "IT751",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "OIT",
       "destination": "TPE",
-      "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-16 16:52",
-      "arr_ts": 1797411173,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
+      "route": "OIT ➔ TPE",
+      "eta_time": "2026-12-16 18:11",
+      "arr_ts": 1797415869,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
     {
       "flight_number": "JX803",
@@ -48,8 +48,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-16 18:45",
-      "arr_ts": 1797417900,
+      "eta_time": "2026-12-16 18:35",
+      "arr_ts": 1797417339,
       "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
@@ -60,10 +60,46 @@
       "origin": "SIN",
       "destination": "TPE",
       "route": "SIN ➔ TPE",
-      "eta_time": "2026-12-16 19:06",
-      "arr_ts": 1797419214,
+      "eta_time": "2026-12-16 19:05",
+      "arr_ts": 1797419137,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
+    },
+    {
+      "flight_number": "BR202",
+      "registration": "B-16715",
+      "aircraft": "B77W",
+      "origin": "BKK",
+      "destination": "TPE",
+      "route": "BKK ➔ TPE",
+      "eta_time": "2026-12-16 19:15",
+      "arr_ts": 1797419700,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
+    },
+    {
+      "flight_number": "5Y8975",
+      "registration": "N853GT",
+      "aircraft": "B748",
+      "origin": "SIN",
+      "destination": "TPE",
+      "route": "SIN ➔ TPE",
+      "eta_time": "2026-12-16 19:57",
+      "arr_ts": 1797422241,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/489979_1794988000.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/n853gt"
+    },
+    {
+      "flight_number": "BR216",
+      "registration": "B-16706",
+      "aircraft": "B77W",
+      "origin": "SIN",
+      "destination": "TPE",
+      "route": "SIN ➔ TPE",
+      "eta_time": "2026-12-16 20:15",
+      "arr_ts": 1797423300,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
     {
       "flight_number": "CI784",
