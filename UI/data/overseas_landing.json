@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-16T09:10:14+08:00",
-  "generated_at_text": "2026-12-16 09:10:14",
+  "generated_at": "2026-12-16T10:09:08+08:00",
+  "generated_at_text": "2026-12-16 10:09:08",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 6,
+  "arrival_count": 5,
   "flights": [
-    {
-      "flight_number": "LH716",
-      "registration": "D-ABYT",
-      "aircraft": "B748",
-      "origin": "FRA",
-      "destination": "HND",
-      "route": "FRA ➔ HND",
-      "eta_time": "2026-12-16 09:17",
-      "arr_ts": 1797383869,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/356078_1795344655.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyt"
-    },
     {
       "flight_number": "HD82",
       "registration": "JA607A",
@@ -24,8 +12,8 @@
       "origin": "AKJ",
       "destination": "HND",
       "route": "AKJ ➔ HND",
-      "eta_time": "2026-12-16 09:55",
-      "arr_ts": 1797386120,
+      "eta_time": "2026-12-16 10:10",
+      "arr_ts": 1797387000,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
     },
@@ -36,8 +24,8 @@
       "origin": "TPE",
       "destination": "NRT",
       "route": "TPE ➔ NRT",
-      "eta_time": "2026-12-16 11:07",
-      "arr_ts": 1797390433,
+      "eta_time": "2026-12-16 11:04",
+      "arr_ts": 1797390250,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
@@ -48,8 +36,8 @@
       "origin": "TPE",
       "destination": "NRT",
       "route": "TPE ➔ NRT",
-      "eta_time": "2026-12-16 11:35",
-      "arr_ts": 1797392100,
+      "eta_time": "2026-12-16 11:42",
+      "arr_ts": 1797392548,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
@@ -61,7 +49,7 @@
       "destination": "NRT",
       "route": "DMK ➔ NRT",
       "eta_time": "2026-12-16 12:08",
-      "arr_ts": 1797394103,
+      "arr_ts": 1797394123,
       "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-xtr"
     },
@@ -73,7 +61,7 @@
       "destination": "NRT",
       "route": "SEA ➔ NRT",
       "eta_time": "2026-12-16 13:58",
-      "arr_ts": 1797400682,
+      "arr_ts": 1797400720,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     }
