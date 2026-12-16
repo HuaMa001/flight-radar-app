@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T22:09:06+08:00",
-  "generated_at_text": "2026-12-16 22:09:06",
+  "generated_at": "2026-12-16T23:10:19+08:00",
+  "generated_at_text": "2026-12-16 23:10:19",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 4,
@@ -13,7 +13,7 @@
       "destination": "HND",
       "route": "JFK ➔ HND",
       "eta_time": "2026-12-17 03:56",
-      "arr_ts": 1797450998,
+      "arr_ts": 1797451008,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     },
@@ -24,8 +24,8 @@
       "origin": "DEL",
       "destination": "HND",
       "route": "DEL ➔ HND",
-      "eta_time": "2026-12-17 05:30",
-      "arr_ts": 1797456600,
+      "eta_time": "2026-12-17 05:52",
+      "arr_ts": 1797457937,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
     },
@@ -36,8 +36,8 @@
       "origin": "BOM",
       "destination": "NRT",
       "route": "BOM ➔ NRT",
-      "eta_time": "2026-12-17 06:25",
-      "arr_ts": 1797459900,
+      "eta_time": "2026-12-17 06:19",
+      "arr_ts": 1797459545,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
     },
@@ -48,8 +48,8 @@
       "origin": "MXP",
       "destination": "NRT",
       "route": "MXP ➔ NRT",
-      "eta_time": "2026-12-17 09:55",
-      "arr_ts": 1797472516,
+      "eta_time": "2026-12-17 09:40",
+      "arr_ts": 1797471614,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     }
