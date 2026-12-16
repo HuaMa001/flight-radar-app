@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-16T08:09:18+08:00",
-  "generated_at_text": "2026-12-16 08:09:18",
+  "generated_at": "2026-12-16T09:10:14+08:00",
+  "generated_at_text": "2026-12-16 09:10:14",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 5,
+  "arrival_count": 6,
   "flights": [
-    {
-      "flight_number": "NH50",
-      "registration": "JA609A",
-      "aircraft": "B763",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-16 08:10",
-      "arr_ts": 1797379800,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
-    },
-    {
-      "flight_number": "JL500",
-      "registration": "JA15XJ",
-      "aircraft": "A359",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-16 08:18",
-      "arr_ts": 1797380307,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
-    },
     {
       "flight_number": "LH716",
       "registration": "D-ABYT",
@@ -36,10 +12,46 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-16 09:28",
-      "arr_ts": 1797384499,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/683187_1794851731.jpg?v=0",
+      "eta_time": "2026-12-16 09:17",
+      "arr_ts": 1797383869,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/356078_1795344655.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyt"
+    },
+    {
+      "flight_number": "HD82",
+      "registration": "JA607A",
+      "aircraft": "B763",
+      "origin": "AKJ",
+      "destination": "HND",
+      "route": "AKJ ➔ HND",
+      "eta_time": "2026-12-16 09:55",
+      "arr_ts": 1797386120,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
+    },
+    {
+      "flight_number": "BR184",
+      "registration": "B-17812",
+      "aircraft": "B78X",
+      "origin": "TPE",
+      "destination": "NRT",
+      "route": "TPE ➔ NRT",
+      "eta_time": "2026-12-16 11:07",
+      "arr_ts": 1797390433,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
+    },
+    {
+      "flight_number": "JX800",
+      "registration": "B-58553",
+      "aircraft": "A35K",
+      "origin": "TPE",
+      "destination": "NRT",
+      "route": "TPE ➔ NRT",
+      "eta_time": "2026-12-16 11:35",
+      "arr_ts": 1797392100,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
     {
       "flight_number": "XJ602",
@@ -48,8 +60,8 @@
       "origin": "DMK",
       "destination": "NRT",
       "route": "DMK ➔ NRT",
-      "eta_time": "2026-12-16 12:06",
-      "arr_ts": 1797393983,
+      "eta_time": "2026-12-16 12:08",
+      "arr_ts": 1797394103,
       "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-xtr"
     },
@@ -60,8 +72,8 @@
       "origin": "SEA",
       "destination": "NRT",
       "route": "SEA ➔ NRT",
-      "eta_time": "2026-12-16 13:55",
-      "arr_ts": 1797400532,
+      "eta_time": "2026-12-16 13:58",
+      "arr_ts": 1797400682,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     }

@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-16T08:09:18+08:00",
-  "generated_at_text": "2026-12-16 08:09:18",
+  "generated_at": "2026-12-16T09:10:14+08:00",
+  "generated_at_text": "2026-12-16 09:10:14",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 3,
+  "arrival_count": 4,
   "flights": [
+    {
+      "flight_number": "IT231",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "OKA",
+      "destination": "TPE",
+      "route": "OKA ➔ TPE",
+      "eta_time": "2026-12-16 10:17",
+      "arr_ts": 1797387423,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
+    },
     {
       "flight_number": "CI165",
       "registration": "B-18101",
