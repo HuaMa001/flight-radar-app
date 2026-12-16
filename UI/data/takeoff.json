@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-17T07:04:09+08:00",
-  "generated_at_text": "2026-12-17 07:04:09",
+  "generated_at": "2026-12-17T07:14:55+08:00",
+  "generated_at_text": "2026-12-17 07:14:55",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "KHH",
       "destination": "GMP",
       "route": "KHH ➔ GMP",
-      "event_time": "2026-12-17 07:20",
-      "event_ts": 1797463200,
+      "event_time": "2026-12-17 07:12",
+      "event_ts": 1797462720,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18101"
     }
