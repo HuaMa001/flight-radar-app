@@ -1,9 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-16T20:53:53+08:00",
-  "generated_at_text": "2026-12-16 20:53:53",
+  "generated_at": "2026-12-16T21:04:18+08:00",
+  "generated_at_text": "2026-12-16 21:04:18",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 0,
-  "flights": []
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "JX101",
+      "registration": "B-58553",
+      "aircraft": "A35K",
+      "origin": "TPE",
+      "destination": "PRG",
+      "route": "TPE ➔ PRG",
+      "event_time": "2026-12-16 22:30",
+      "event_ts": 1797431400,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-58553"
+    }
+  ]
 }
