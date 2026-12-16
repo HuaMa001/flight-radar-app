@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T13:08:13+08:00",
-  "generated_at_text": "2026-12-16 13:08:13",
+  "generated_at": "2026-12-16T14:08:11+08:00",
+  "generated_at_text": "2026-12-16 14:08:11",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 6,
+  "arrival_count": 7,
   "flights": [
     {
       "flight_number": "CI165",
@@ -13,7 +13,7 @@
       "destination": "KHH",
       "route": "ICN ➔ KHH",
       "eta_time": "2026-12-16 14:12",
-      "arr_ts": 1797401569,
+      "arr_ts": 1797401529,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -36,10 +36,22 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-16 16:15",
-      "arr_ts": 1797408922,
+      "eta_time": "2026-12-16 16:17",
+      "arr_ts": 1797409072,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
+    },
+    {
+      "flight_number": "JX801",
+      "registration": "B-58553",
+      "aircraft": "A35K",
+      "origin": "NRT",
+      "destination": "TPE",
+      "route": "NRT ➔ TPE",
+      "eta_time": "2026-12-16 16:48",
+      "arr_ts": 1797410914,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
     {
       "flight_number": "CI754",
