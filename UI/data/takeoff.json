@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-17T07:23:51+08:00",
-  "generated_at_text": "2026-12-17 07:23:51",
+  "generated_at": "2026-12-17T07:34:13+08:00",
+  "generated_at_text": "2026-12-17 07:34:13",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
@@ -14,10 +14,23 @@
       "origin": "TPE",
       "destination": "HKD",
       "route": "TPE ➔ HKD",
-      "event_time": "2026-12-17 07:23",
-      "event_ts": 1797463380,
+      "event_time": "2026-12-17 07:33",
+      "event_ts": 1797463980,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1549834_1795428201.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/B-50033"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "CI100",
+      "registration": "B-18916",
+      "aircraft": "A359",
+      "origin": "TPE",
+      "destination": "NRT",
+      "route": "TPE ➔ NRT",
+      "event_time": "2026-12-17 09:30",
+      "event_ts": 1797471000,
+      "image_url": "https://t.plnspttrs.net/05424/2020025_5b99f3099c_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18916"
     }
   ]
 }
