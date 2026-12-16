@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-16T07:08:12+08:00",
-  "generated_at_text": "2026-12-16 07:08:12",
+  "generated_at": "2026-12-16T08:09:18+08:00",
+  "generated_at_text": "2026-12-16 08:09:18",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 4,
+  "arrival_count": 3,
   "flights": [
-    {
-      "flight_number": "JX102",
-      "registration": "B-58554",
-      "aircraft": "A35K",
-      "origin": "PRG",
-      "destination": "TPE",
-      "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-16 07:10",
-      "arr_ts": 1797376200,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
-    },
     {
       "flight_number": "CI165",
       "registration": "B-18101",
