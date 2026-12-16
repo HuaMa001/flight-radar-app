@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-16T15:13:58+08:00",
-  "generated_at_text": "2026-12-16 15:13:58",
+  "generated_at": "2026-12-16T15:23:50+08:00",
+  "generated_at_text": "2026-12-16 15:23:50",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
@@ -14,10 +14,23 @@
       "origin": "KHH",
       "destination": "KIX",
       "route": "KHH ➔ KIX",
-      "event_time": "2026-12-16 15:25",
-      "event_ts": 1797405900,
+      "event_time": "2026-12-16 15:27",
+      "event_ts": 1797406020,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18101"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "CI150",
+      "registration": "B-18311",
+      "aircraft": "A333",
+      "origin": "TPE",
+      "destination": "NGO",
+      "route": "TPE ➔ NGO",
+      "event_time": "2026-12-16 17:15",
+      "event_ts": 1797412500,
+      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18311"
     }
   ]
 }
