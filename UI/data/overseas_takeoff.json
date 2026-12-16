@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-16T11:23:50+08:00",
-  "generated_at_text": "2026-12-16 11:23:50",
+  "generated_at": "2026-12-16T11:34:01+08:00",
+  "generated_at_text": "2026-12-16 11:34:01",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "HD83",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "HND",
-      "destination": "AKJ",
-      "route": "HND ➔ AKJ",
-      "event_time": "2026-12-16 11:14",
-      "event_ts": 1797390840,
-      "image_url": "https://t.plnspttrs.net/38942/2019152_f30fa3c979_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/JA607A"
-    },
     {
       "direction": "takeoff",
       "flight_number": "LH717",
