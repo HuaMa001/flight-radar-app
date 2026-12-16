@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T02:09:08+08:00",
-  "generated_at_text": "2026-12-17 02:09:08",
+  "generated_at": "2026-12-17T03:08:06+08:00",
+  "generated_at_text": "2026-12-17 03:08:06",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 2,
+  "arrival_count": 3,
   "flights": [
     {
       "flight_number": "CI21",
@@ -12,8 +12,8 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-17 04:41",
-      "arr_ts": 1797453713,
+      "eta_time": "2026-12-17 04:44",
+      "arr_ts": 1797453870,
       "image_url": "https://cdn.jetphotos.com/640cb/6/956709_1795103624.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
@@ -28,6 +28,18 @@
       "arr_ts": 1797480900,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
+    },
+    {
+      "flight_number": "CI185",
+      "registration": "B-18101",
+      "aircraft": "A21N",
+      "origin": "GMP",
+      "destination": "KHH",
+      "route": "GMP ➔ KHH",
+      "eta_time": "2026-12-17 14:10",
+      "arr_ts": 1797487800,
+      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     }
   ]
 }
