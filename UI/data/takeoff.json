@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-16T08:13:54+08:00",
-  "generated_at_text": "2026-12-16 08:13:54",
+  "generated_at": "2026-12-16T08:23:56+08:00",
+  "generated_at_text": "2026-12-16 08:23:56",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 3,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "CI791",
-      "registration": "B-18311",
-      "aircraft": "A333",
+      "flight_number": "BR184",
+      "registration": "B-17812",
+      "aircraft": "B78X",
       "origin": "TPE",
-      "destination": "HAN",
-      "route": "TPE ➔ HAN",
-      "event_time": "2026-12-16 08:15",
-      "event_ts": 1797380100,
-      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18311"
+      "destination": "NRT",
+      "route": "TPE ➔ NRT",
+      "event_time": "2026-12-16 08:19",
+      "event_ts": 1797380340,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-17812"
     },
     {
       "direction": "takeoff",
@@ -31,6 +31,19 @@
       "event_ts": 1797381120,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18918"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "CI791",
+      "registration": "B-18311",
+      "aircraft": "A333",
+      "origin": "TPE",
+      "destination": "HAN",
+      "route": "TPE ➔ HAN",
+      "event_time": "2026-12-16 08:51",
+      "event_ts": 1797382260,
+      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18311"
     }
   ]
 }
