@@ -1,11 +1,24 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-16T13:13:55+08:00",
-  "generated_at_text": "2026-12-16 13:13:55",
+  "generated_at": "2026-12-16T13:23:54+08:00",
+  "generated_at_text": "2026-12-16 13:23:54",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 3,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "NH593",
+      "registration": "JA614A",
+      "aircraft": "B763",
+      "origin": "HND",
+      "destination": "MYJ",
+      "route": "HND ➔ MYJ",
+      "event_time": "2026-12-16 13:23",
+      "event_ts": 1797398580,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA614A"
+    },
     {
       "direction": "takeoff",
       "flight_number": "XJ603",
