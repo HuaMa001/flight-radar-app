@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T11:08:02+08:00",
-  "generated_at_text": "2026-12-16 11:08:02",
+  "generated_at": "2026-12-16T12:10:02+08:00",
+  "generated_at_text": "2026-12-16 12:10:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 5,
@@ -12,8 +12,8 @@
       "origin": "ICN",
       "destination": "KHH",
       "route": "ICN ➔ KHH",
-      "eta_time": "2026-12-16 14:15",
-      "arr_ts": 1797401700,
+      "eta_time": "2026-12-16 14:10",
+      "arr_ts": 1797401451,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },

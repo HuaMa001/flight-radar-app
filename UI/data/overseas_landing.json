@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-16T11:08:02+08:00",
-  "generated_at_text": "2026-12-16 11:08:02",
+  "generated_at": "2026-12-16T12:10:02+08:00",
+  "generated_at_text": "2026-12-16 12:10:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 5,
+  "arrival_count": 6,
   "flights": [
     {
-      "flight_number": "JX800",
-      "registration": "B-58553",
-      "aircraft": "A35K",
-      "origin": "TPE",
-      "destination": "NRT",
-      "route": "TPE ➔ NRT",
-      "eta_time": "2026-12-16 11:41",
-      "arr_ts": 1797392478,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
+      "flight_number": "NH250",
+      "registration": "JA614A",
+      "aircraft": "B763",
+      "origin": "FUK",
+      "destination": "HND",
+      "route": "FUK ➔ HND",
+      "eta_time": "2026-12-16 12:22",
+      "arr_ts": 1797394935,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
     },
     {
       "flight_number": "XJ602",
@@ -24,22 +24,22 @@
       "origin": "DMK",
       "destination": "NRT",
       "route": "DMK ➔ NRT",
-      "eta_time": "2026-12-16 12:04",
-      "arr_ts": 1797393868,
+      "eta_time": "2026-12-16 12:40",
+      "arr_ts": 1797396000,
       "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-xtr"
     },
     {
-      "flight_number": "NH250",
-      "registration": "JA614A",
-      "aircraft": "B763",
-      "origin": "FUK",
-      "destination": "HND",
-      "route": "FUK ➔ HND",
-      "eta_time": "2026-12-16 12:25",
-      "arr_ts": 1797395100,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
+      "flight_number": "JX802",
+      "registration": "B-58554",
+      "aircraft": "A35K",
+      "origin": "TPE",
+      "destination": "NRT",
+      "route": "TPE ➔ NRT",
+      "eta_time": "2026-12-16 12:59",
+      "arr_ts": 1797397182,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
     {
       "flight_number": "JL67",
@@ -48,8 +48,8 @@
       "origin": "SEA",
       "destination": "NRT",
       "route": "SEA ➔ NRT",
-      "eta_time": "2026-12-16 14:00",
-      "arr_ts": 1797400833,
+      "eta_time": "2026-12-16 13:59",
+      "arr_ts": 1797400793,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     },
@@ -64,6 +64,18 @@
       "arr_ts": 1797413400,
       "image_url": "https://t.plnspttrs.net/25150/2018471_1f376b6677_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-6538"
+    },
+    {
+      "flight_number": "NH159",
+      "registration": "JA784A",
+      "aircraft": "B77W",
+      "origin": "JFK",
+      "destination": "HND",
+      "route": "JFK ➔ HND",
+      "eta_time": "2026-12-17 04:25",
+      "arr_ts": 1797452700,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     }
   ],
   "airports": [
