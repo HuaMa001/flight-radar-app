@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-16T10:09:08+08:00",
-  "generated_at_text": "2026-12-16 10:09:08",
+  "generated_at": "2026-12-16T11:08:02+08:00",
+  "generated_at_text": "2026-12-16 11:08:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 5,
   "flights": [
-    {
-      "flight_number": "IT231",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "OKA",
-      "destination": "TPE",
-      "route": "OKA ➔ TPE",
-      "eta_time": "2026-12-16 10:17",
-      "arr_ts": 1797387420,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
-    },
     {
       "flight_number": "CI165",
       "registration": "B-18101",
@@ -64,6 +52,18 @@
       "arr_ts": 1797428400,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
+    },
+    {
+      "flight_number": "CI21",
+      "registration": "B-18916",
+      "aircraft": "A359",
+      "origin": "SEA",
+      "destination": "TPE",
+      "route": "SEA ➔ TPE",
+      "eta_time": "2026-12-17 05:20",
+      "arr_ts": 1797456000,
+      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     }
   ]
 }
