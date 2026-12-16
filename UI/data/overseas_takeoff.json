@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-17T07:44:02+08:00",
-  "generated_at_text": "2026-12-17 07:44:02",
+  "generated_at": "2026-12-17T07:53:50+08:00",
+  "generated_at_text": "2026-12-17 07:53:50",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "NH889",
-      "registration": "JA923A",
-      "aircraft": "B789",
+      "flight_number": "BC303",
+      "registration": "JA73AB",
+      "aircraft": "B738",
       "origin": "HND",
-      "destination": "SYD",
-      "route": "HND ➔ SYD",
-      "event_time": "2026-12-17 07:40",
-      "event_ts": 1797464400,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA923A"
+      "destination": "KOJ",
+      "route": "HND ➔ KOJ",
+      "event_time": "2026-12-17 07:46",
+      "event_ts": 1797464760,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA73AB"
     }
   ],
   "airports": [
