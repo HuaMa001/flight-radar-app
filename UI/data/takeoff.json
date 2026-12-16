@@ -1,36 +1,9 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-16T10:13:49+08:00",
-  "generated_at_text": "2026-12-16 10:13:49",
+  "generated_at": "2026-12-16T10:24:59+08:00",
+  "generated_at_text": "2026-12-16 10:24:59",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "BR215",
-      "registration": "B-16706",
-      "aircraft": "B77W",
-      "origin": "TPE",
-      "destination": "SIN",
-      "route": "TPE ➔ SIN",
-      "event_time": "2026-12-16 10:07",
-      "event_ts": 1797386820,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-16706"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "JX802",
-      "registration": "B-58554",
-      "aircraft": "A35K",
-      "origin": "TPE",
-      "destination": "NRT",
-      "route": "TPE ➔ NRT",
-      "event_time": "2026-12-16 10:10",
-      "event_ts": 1797387000,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1225655_1795323138.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-58554"
-    }
-  ]
+  "flight_count": 0,
+  "flights": []
 }

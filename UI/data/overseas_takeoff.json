@@ -1,37 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-16T10:13:49+08:00",
-  "generated_at_text": "2026-12-16 10:13:49",
+  "generated_at": "2026-12-16T10:24:59+08:00",
+  "generated_at_text": "2026-12-16 10:24:59",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 5,
+  "flight_count": 3,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH249",
-      "registration": "JA609A",
-      "aircraft": "B763",
-      "origin": "HND",
-      "destination": "FUK",
-      "route": "HND ➔ FUK",
-      "event_time": "2026-12-16 10:12",
-      "event_ts": 1797387120,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/551798_1795476890.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA609A"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "XJ603",
-      "registration": "HS-XTR",
-      "aircraft": "A333",
-      "origin": "NRT",
-      "destination": "DMK",
-      "route": "NRT ➔ DMK",
-      "event_time": "2026-12-16 10:20",
-      "event_ts": 1797387600,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/HS-XTR"
-    },
     {
       "direction": "takeoff",
       "flight_number": "NH829",
