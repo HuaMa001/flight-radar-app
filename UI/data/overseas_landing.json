@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-18T04:09:33+08:00",
-  "generated_at_text": "2026-12-18 04:09:33",
+  "generated_at": "2026-12-18T05:07:32+08:00",
+  "generated_at_text": "2026-12-18 05:07:32",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 9,
+  "arrival_count": 7,
   "flights": [
-    {
-      "flight_number": "NH880",
-      "registration": "JA923A",
-      "aircraft": "B789",
-      "origin": "SYD",
-      "destination": "HND",
-      "route": "SYD ➔ HND",
-      "eta_time": "2026-12-18 04:20",
-      "arr_ts": 1797538800,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
-    },
-    {
-      "flight_number": "JL30",
-      "registration": "JA869J",
-      "aircraft": "B789",
-      "origin": "DEL",
-      "destination": "HND",
-      "route": "DEL ➔ HND",
-      "eta_time": "2026-12-18 05:08",
-      "arr_ts": 1797541728,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
-    },
     {
       "flight_number": "TR894",
       "registration": "9V-OJJ",
@@ -36,9 +12,9 @@
       "origin": "SIN",
       "destination": "NRT",
       "route": "SIN ➔ NRT",
-      "eta_time": "2026-12-18 06:03",
-      "arr_ts": 1797545037,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/871935_1794097003.jpg?v=0",
+      "eta_time": "2026-12-18 06:00",
+      "arr_ts": 1797544839,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2046662_1795693725.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-ojj"
     },
     {
@@ -48,8 +24,8 @@
       "origin": "BOM",
       "destination": "NRT",
       "route": "BOM ➔ NRT",
-      "eta_time": "2026-12-18 06:35",
-      "arr_ts": 1797546919,
+      "eta_time": "2026-12-18 06:32",
+      "arr_ts": 1797546739,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
     },
@@ -60,8 +36,8 @@
       "origin": "HKG",
       "destination": "NRT",
       "route": "HKG ➔ NRT",
-      "eta_time": "2026-12-18 06:44",
-      "arr_ts": 1797547486,
+      "eta_time": "2026-12-18 06:46",
+      "arr_ts": 1797547585,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
@@ -72,8 +48,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-18 09:46",
-      "arr_ts": 1797558399,
+      "eta_time": "2026-12-18 09:48",
+      "arr_ts": 1797558538,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1470501_1793540045.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyr"
     },
@@ -96,8 +72,8 @@
       "origin": "JFK",
       "destination": "HND",
       "route": "JFK ➔ HND",
-      "eta_time": "2026-12-18 15:41",
-      "arr_ts": 1797579661,
+      "eta_time": "2026-12-18 15:49",
+      "arr_ts": 1797580182,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     },
