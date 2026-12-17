@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T11:08:09+08:00",
-  "generated_at_text": "2026-12-17 11:08:09",
+  "generated_at": "2026-12-17T12:08:08+08:00",
+  "generated_at_text": "2026-12-17 12:08:08",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 6,
@@ -12,8 +12,8 @@
       "origin": "NGO",
       "destination": "TPE",
       "route": "NGO ➔ TPE",
-      "eta_time": "2026-12-17 12:10",
-      "arr_ts": 1797480650,
+      "eta_time": "2026-12-17 12:11",
+      "arr_ts": 1797480713,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
@@ -24,8 +24,8 @@
       "origin": "GMP",
       "destination": "KHH",
       "route": "GMP ➔ KHH",
-      "eta_time": "2026-12-17 14:10",
-      "arr_ts": 1797487800,
+      "eta_time": "2026-12-17 13:58",
+      "arr_ts": 1797487095,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -48,8 +48,8 @@
       "origin": "DWC",
       "destination": "TPE",
       "route": "DWC ➔ TPE",
-      "eta_time": "2026-12-17 19:35",
-      "arr_ts": 1797507300,
+      "eta_time": "2026-12-17 20:23",
+      "arr_ts": 1797510239,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1901559_1795194345.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/a6-efw"
     },
