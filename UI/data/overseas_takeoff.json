@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-17T19:23:50+08:00",
-  "generated_at_text": "2026-12-17 19:23:50",
+  "generated_at": "2026-12-17T19:34:01+08:00",
+  "generated_at_text": "2026-12-17 19:34:01",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "KZ203",
-      "registration": "JA12KZ",
-      "aircraft": "B748",
-      "origin": "NRT",
-      "destination": "HKG",
-      "route": "NRT ➔ HKG",
-      "event_time": "2026-12-17 19:17",
-      "event_ts": 1797506220,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA12KZ"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
