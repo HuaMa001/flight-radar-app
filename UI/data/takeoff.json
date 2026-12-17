@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-18T06:54:03+08:00",
-  "generated_at_text": "2026-12-18 06:54:03",
+  "generated_at": "2026-12-18T07:04:39+08:00",
+  "generated_at_text": "2026-12-18 07:04:39",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 5,
+  "flight_count": 4,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "IT234",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "TPE",
-      "destination": "CTS",
-      "route": "TPE ➔ CTS",
-      "event_time": "2026-12-18 06:48",
-      "event_ts": 1797547680,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1549834_1795428201.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-50033"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI164",
