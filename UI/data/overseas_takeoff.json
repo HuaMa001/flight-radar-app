@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-17T17:04:15+08:00",
-  "generated_at_text": "2026-12-17 17:04:15",
+  "generated_at": "2026-12-17T17:14:02+08:00",
+  "generated_at_text": "2026-12-17 17:14:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
@@ -18,6 +18,19 @@
       "event_ts": 1797498600,
       "image_url": "https://cdn.jetphotos.com/640cb/6/555480_1794556756.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/N780BA"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "JL753",
+      "registration": "JA861J",
+      "aircraft": "B789",
+      "origin": "NRT",
+      "destination": "BLR",
+      "route": "NRT ➔ BLR",
+      "event_time": "2026-12-17 17:25",
+      "event_ts": 1797499500,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA861J"
     }
   ],
   "airports": [
