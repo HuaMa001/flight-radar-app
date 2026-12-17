@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T07:09:06+08:00",
-  "generated_at_text": "2026-12-17 07:09:06",
+  "generated_at": "2026-12-17T08:08:06+08:00",
+  "generated_at_text": "2026-12-17 08:08:06",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 7,
@@ -12,10 +12,22 @@
       "origin": "CGK",
       "destination": "HND",
       "route": "CGK ➔ HND",
-      "eta_time": "2026-12-17 08:05",
-      "arr_ts": 1797465911,
+      "eta_time": "2026-12-17 08:09",
+      "arr_ts": 1797466199,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1638577_1794880734.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/pk-gpy"
+    },
+    {
+      "flight_number": "NH662",
+      "registration": "JA614A",
+      "aircraft": "B763",
+      "origin": "NGS",
+      "destination": "HND",
+      "route": "NGS ➔ HND",
+      "eta_time": "2026-12-17 08:44",
+      "arr_ts": 1797468281,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
     },
     {
       "flight_number": "KZ49",
@@ -24,8 +36,8 @@
       "origin": "MXP",
       "destination": "NRT",
       "route": "MXP ➔ NRT",
-      "eta_time": "2026-12-17 10:09",
-      "arr_ts": 1797473370,
+      "eta_time": "2026-12-17 10:20",
+      "arr_ts": 1797474019,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
@@ -48,8 +60,8 @@
       "origin": "CDG",
       "destination": "HND",
       "route": "CDG ➔ HND",
-      "eta_time": "2026-12-17 15:02",
-      "arr_ts": 1797490943,
+      "eta_time": "2026-12-17 15:10",
+      "arr_ts": 1797491431,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     },
@@ -60,8 +72,8 @@
       "origin": "LAX",
       "destination": "NRT",
       "route": "LAX ➔ NRT",
-      "eta_time": "2026-12-17 15:18",
-      "arr_ts": 1797491919,
+      "eta_time": "2026-12-17 15:27",
+      "arr_ts": 1797492436,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     },
@@ -73,21 +85,9 @@
       "destination": "HND",
       "route": "IAD ➔ HND",
       "eta_time": "2026-12-17 15:34",
-      "arr_ts": 1797492887,
+      "arr_ts": 1797492840,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1450805_1787405464.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja875a"
-    },
-    {
-      "flight_number": "XJ606",
-      "registration": "HS-XTR",
-      "aircraft": "A333",
-      "origin": "DMK",
-      "destination": "NRT",
-      "route": "DMK ➔ NRT",
-      "eta_time": "2026-12-17 18:15",
-      "arr_ts": 1797502500,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-xtr"
     }
   ],
   "airports": [
