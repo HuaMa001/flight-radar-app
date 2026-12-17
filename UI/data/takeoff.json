@@ -1,11 +1,24 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-17T19:53:51+08:00",
-  "generated_at_text": "2026-12-17 19:53:51",
+  "generated_at": "2026-12-17T20:04:11+08:00",
+  "generated_at_text": "2026-12-17 20:04:11",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "IT602",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "TPE",
+      "destination": "ICN",
+      "route": "TPE ➔ ICN",
+      "event_time": "2026-12-17 20:11",
+      "event_ts": 1797509460,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1549834_1795428201.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-50033"
+    },
     {
       "direction": "takeoff",
       "flight_number": "EK9869",
