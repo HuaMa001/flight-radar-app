@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-17T21:08:55+08:00",
-  "generated_at_text": "2026-12-17 21:08:55",
+  "generated_at": "2026-12-17T22:09:03+08:00",
+  "generated_at_text": "2026-12-17 22:09:03",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 4,
+  "arrival_count": 3,
   "flights": [
-    {
-      "flight_number": "HD36",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-17 21:10",
-      "arr_ts": 1797513008,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
-    },
     {
       "flight_number": "NH880",
       "registration": "JA923A",
@@ -24,8 +12,8 @@
       "origin": "SYD",
       "destination": "HND",
       "route": "SYD ➔ HND",
-      "eta_time": "2026-12-18 04:21",
-      "arr_ts": 1797538874,
+      "eta_time": "2026-12-18 04:16",
+      "arr_ts": 1797538589,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
     },
@@ -48,8 +36,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-18 09:45",
-      "arr_ts": 1797558300,
+      "eta_time": "2026-12-18 09:34",
+      "arr_ts": 1797557655,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1470501_1793540045.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyr"
     }
