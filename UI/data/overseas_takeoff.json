@@ -1,11 +1,25 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-17T16:09:37+08:00",
-  "generated_at_text": "2026-12-17 16:09:37",
+  "generated_at": "2026-12-17T16:13:54+08:00",
+  "generated_at_text": "2026-12-17 16:13:54",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "JL753",
+      "registration": "JA861J",
+      "aircraft": "B789",
+      "origin": "NRT",
+      "destination": "BLR",
+      "route": "NRT ➔ BLR",
+      "event_time": "2026-12-17 17:25",
+      "event_ts": 1797499500,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA861J"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
