@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-17T19:43:51+08:00",
-  "generated_at_text": "2026-12-17 19:43:51",
+  "generated_at": "2026-12-17T19:53:51+08:00",
+  "generated_at_text": "2026-12-17 19:53:51",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "CA470",
-      "registration": "B-5390",
-      "aircraft": "B738",
-      "origin": "TSA",
-      "destination": "CKG",
-      "route": "TSA ➔ CKG",
-      "event_time": "2026-12-17 19:35",
-      "event_ts": 1797507300,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1755755_1794703476.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-5390"
+      "flight_number": "EK9869",
+      "registration": "A6-EFW",
+      "aircraft": "B77L",
+      "origin": "TPE",
+      "destination": "HAN",
+      "route": "TPE ➔ HAN",
+      "event_time": "2026-12-17 21:45",
+      "event_ts": 1797515100,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1901559_1795194345.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/A6-EFW"
     }
   ]
 }
