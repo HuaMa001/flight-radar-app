@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-17T14:53:58+08:00",
-  "generated_at_text": "2026-12-17 14:53:58",
+  "generated_at": "2026-12-17T15:04:12+08:00",
+  "generated_at_text": "2026-12-17 15:04:12",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "BC519",
-      "registration": "JA73NE",
-      "aircraft": "B738",
+      "flight_number": "NH33",
+      "registration": "JA614A",
+      "aircraft": "B763",
       "origin": "HND",
-      "destination": "OKA",
-      "route": "HND ➔ OKA",
-      "event_time": "2026-12-17 14:46",
-      "event_ts": 1797489960,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/751449_1790077816.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA73NE"
+      "destination": "ITM",
+      "route": "HND ➔ ITM",
+      "event_time": "2026-12-17 15:10",
+      "event_ts": 1797491400,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA614A"
     }
   ],
   "airports": [
