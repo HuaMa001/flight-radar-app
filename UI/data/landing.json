@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T15:09:09+08:00",
-  "generated_at_text": "2026-12-17 15:09:09",
+  "generated_at": "2026-12-17T16:05:19+08:00",
+  "generated_at_text": "2026-12-17 16:05:19",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 10,
+  "arrival_count": 12,
   "flights": [
     {
       "flight_number": "IT237",
@@ -12,10 +12,22 @@
       "origin": "HKD",
       "destination": "TPE",
       "route": "HKD ➔ TPE",
-      "eta_time": "2026-12-17 17:00",
-      "arr_ts": 1797498037,
+      "eta_time": "2026-12-17 16:57",
+      "arr_ts": 1797497852,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
+    },
+    {
+      "flight_number": "CA469",
+      "registration": "B-5390",
+      "aircraft": "B738",
+      "origin": "CKG",
+      "destination": "TSA",
+      "route": "CKG ➔ TSA",
+      "eta_time": "2026-12-17 17:50",
+      "arr_ts": 1797501005,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1755755_1794703476.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-5390"
     },
     {
       "flight_number": "CI101",
@@ -24,22 +36,10 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-17 17:58",
-      "arr_ts": 1797501488,
+      "eta_time": "2026-12-17 18:03",
+      "arr_ts": 1797501786,
       "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
-    },
-    {
-      "flight_number": "BR115",
-      "registration": "B-17812",
-      "aircraft": "B78X",
-      "origin": "CTS",
-      "destination": "TPE",
-      "route": "CTS ➔ TPE",
-      "eta_time": "2026-12-17 18:55",
-      "arr_ts": 1797504900,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
     {
       "flight_number": "EK9868",
@@ -48,10 +48,22 @@
       "origin": "DWC",
       "destination": "TPE",
       "route": "DWC ➔ TPE",
-      "eta_time": "2026-12-17 19:05",
-      "arr_ts": 1797505527,
+      "eta_time": "2026-12-17 18:58",
+      "arr_ts": 1797505093,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1901559_1795194345.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/a6-efw"
+    },
+    {
+      "flight_number": "BR115",
+      "registration": "B-17812",
+      "aircraft": "B78X",
+      "origin": "CTS",
+      "destination": "TPE",
+      "route": "CTS ➔ TPE",
+      "eta_time": "2026-12-17 19:11",
+      "arr_ts": 1797505889,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
     {
       "flight_number": "CI522",
@@ -96,8 +108,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-18 05:30",
-      "arr_ts": 1797543000,
+      "eta_time": "2026-12-18 05:13",
+      "arr_ts": 1797541987,
       "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
@@ -112,6 +124,18 @@
       "arr_ts": 1797543900,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
+    },
+    {
+      "flight_number": "BR72",
+      "registration": "B-16715",
+      "aircraft": "B77W",
+      "origin": "MUC",
+      "destination": "TPE",
+      "route": "MUC ➔ TPE",
+      "eta_time": "2026-12-18 06:30",
+      "arr_ts": 1797546600,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     },
     {
       "flight_number": "JX102",
