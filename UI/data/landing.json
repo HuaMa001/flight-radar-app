@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T00:10:40+08:00",
-  "generated_at_text": "2026-12-18 00:10:40",
+  "generated_at": "2026-12-18T01:07:03+08:00",
+  "generated_at_text": "2026-12-18 01:07:03",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 6,
@@ -12,8 +12,8 @@
       "origin": "ICN",
       "destination": "TPE",
       "route": "ICN ➔ TPE",
-      "eta_time": "2026-12-18 02:01",
-      "arr_ts": 1797530494,
+      "eta_time": "2026-12-18 02:02",
+      "arr_ts": 1797530553,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
@@ -25,7 +25,7 @@
       "destination": "TPE",
       "route": "SYD ➔ TPE",
       "eta_time": "2026-12-18 04:15",
-      "arr_ts": 1797538559,
+      "arr_ts": 1797538509,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1541170_1794418589.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
@@ -48,9 +48,9 @@
       "origin": "SFO",
       "destination": "TPE",
       "route": "SFO ➔ TPE",
-      "eta_time": "2026-12-18 05:45",
-      "arr_ts": 1797543906,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1315111_1795428138.jpg?v=0",
+      "eta_time": "2026-12-18 05:52",
+      "arr_ts": 1797544375,
+      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
     {
@@ -60,8 +60,8 @@
       "origin": "MUC",
       "destination": "TPE",
       "route": "MUC ➔ TPE",
-      "eta_time": "2026-12-18 06:54",
-      "arr_ts": 1797548084,
+      "eta_time": "2026-12-18 06:09",
+      "arr_ts": 1797545372,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     },
@@ -72,8 +72,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-18 08:02",
-      "arr_ts": 1797552121,
+      "eta_time": "2026-12-18 07:50",
+      "arr_ts": 1797551443,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     }
