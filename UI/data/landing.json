@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-17T18:08:53+08:00",
-  "generated_at_text": "2026-12-17 18:08:53",
+  "generated_at": "2026-12-17T19:09:35+08:00",
+  "generated_at_text": "2026-12-17 19:09:35",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 9,
   "flights": [
     {
-      "flight_number": "CI101",
-      "registration": "B-18916",
-      "aircraft": "A359",
-      "origin": "NRT",
+      "flight_number": "BR115",
+      "registration": "B-17812",
+      "aircraft": "B78X",
+      "origin": "CTS",
       "destination": "TPE",
-      "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-17 18:10",
-      "arr_ts": 1797502236,
-      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
+      "route": "CTS ➔ TPE",
+      "eta_time": "2026-12-17 19:31",
+      "arr_ts": 1797507086,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
     {
       "flight_number": "EK9868",
@@ -24,22 +24,10 @@
       "origin": "DWC",
       "destination": "TPE",
       "route": "DWC ➔ TPE",
-      "eta_time": "2026-12-17 19:06",
-      "arr_ts": 1797505571,
+      "eta_time": "2026-12-17 19:35",
+      "arr_ts": 1797507300,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1901559_1795194345.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/a6-efw"
-    },
-    {
-      "flight_number": "BR115",
-      "registration": "B-17812",
-      "aircraft": "B78X",
-      "origin": "CTS",
-      "destination": "TPE",
-      "route": "CTS ➔ TPE",
-      "eta_time": "2026-12-17 19:27",
-      "arr_ts": 1797506873,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
     {
       "flight_number": "CI522",
@@ -48,8 +36,8 @@
       "origin": "CAN",
       "destination": "TPE",
       "route": "CAN ➔ TPE",
-      "eta_time": "2026-12-17 19:35",
-      "arr_ts": 1797507300,
+      "eta_time": "2026-12-17 19:52",
+      "arr_ts": 1797508362,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
@@ -96,8 +84,8 @@
       "origin": "SFO",
       "destination": "TPE",
       "route": "SFO ➔ TPE",
-      "eta_time": "2026-12-18 05:44",
-      "arr_ts": 1797543864,
+      "eta_time": "2026-12-18 05:42",
+      "arr_ts": 1797543767,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
@@ -112,6 +100,18 @@
       "arr_ts": 1797546600,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
+    },
+    {
+      "flight_number": "JX102",
+      "registration": "B-58553",
+      "aircraft": "A35K",
+      "origin": "PRG",
+      "destination": "TPE",
+      "route": "PRG ➔ TPE",
+      "eta_time": "2026-12-18 07:10",
+      "arr_ts": 1797549000,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     }
   ]
 }

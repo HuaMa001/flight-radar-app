@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T18:08:53+08:00",
-  "generated_at_text": "2026-12-17 18:08:53",
+  "generated_at": "2026-12-17T19:09:35+08:00",
+  "generated_at_text": "2026-12-17 19:09:35",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 4,
+  "arrival_count": 3,
   "flights": [
     {
       "flight_number": "NH712",
@@ -12,8 +12,8 @@
       "origin": "CTS",
       "destination": "NGO",
       "route": "CTS ➔ NGO",
-      "eta_time": "2026-12-17 19:43",
-      "arr_ts": 1797507802,
+      "eta_time": "2026-12-17 19:41",
+      "arr_ts": 1797507715,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
     },
@@ -28,18 +28,6 @@
       "arr_ts": 1797538800,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
-    },
-    {
-      "flight_number": "VN348",
-      "registration": "VN-A897",
-      "aircraft": "A359",
-      "origin": "HAN",
-      "destination": "NGO",
-      "route": "HAN ➔ NGO",
-      "eta_time": "2026-12-18 05:30",
-      "arr_ts": 1797543000,
-      "image_url": "https://t.plnspttrs.net/32257/2014274_15666b9ef9_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/vn-a897"
     },
     {
       "flight_number": "LH716",
