@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-18T02:05:14+08:00",
-  "generated_at_text": "2026-12-18 02:05:14",
+  "generated_at": "2026-12-18T03:09:17+08:00",
+  "generated_at_text": "2026-12-18 03:09:17",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 6,
   "flights": [
-    {
-      "flight_number": "IT603",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "ICN",
-      "destination": "TPE",
-      "route": "ICN ➔ TPE",
-      "eta_time": "2026-12-18 02:07",
-      "arr_ts": 1797530862,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
-    },
     {
       "flight_number": "CI52",
       "registration": "B-18918",
@@ -24,8 +12,8 @@
       "origin": "SYD",
       "destination": "TPE",
       "route": "SYD ➔ TPE",
-      "eta_time": "2026-12-18 04:12",
-      "arr_ts": 1797538346,
+      "eta_time": "2026-12-18 04:11",
+      "arr_ts": 1797538272,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1541170_1794418589.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
@@ -36,22 +24,10 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-18 05:46",
-      "arr_ts": 1797544017,
+      "eta_time": "2026-12-18 05:57",
+      "arr_ts": 1797544667,
       "image_url": "https://cdn.jetphotos.com/640cb/6/2038092_1795746990.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
-    },
-    {
-      "flight_number": "CI3",
-      "registration": "B-18007",
-      "aircraft": "B77W",
-      "origin": "SFO",
-      "destination": "TPE",
-      "route": "SFO ➔ TPE",
-      "eta_time": "2026-12-18 06:06",
-      "arr_ts": 1797545171,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1315111_1795428138.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
     {
       "flight_number": "BR72",
@@ -60,10 +36,22 @@
       "origin": "MUC",
       "destination": "TPE",
       "route": "MUC ➔ TPE",
-      "eta_time": "2026-12-18 06:09",
-      "arr_ts": 1797545380,
+      "eta_time": "2026-12-18 06:01",
+      "arr_ts": 1797544914,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
+    },
+    {
+      "flight_number": "CI3",
+      "registration": "B-18007",
+      "aircraft": "B77W",
+      "origin": "SFO",
+      "destination": "TPE",
+      "route": "SFO ➔ TPE",
+      "eta_time": "2026-12-18 06:18",
+      "arr_ts": 1797545883,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1315111_1795428138.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
     {
       "flight_number": "JX102",
@@ -72,10 +60,22 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-18 07:31",
-      "arr_ts": 1797550318,
+      "eta_time": "2026-12-18 07:16",
+      "arr_ts": 1797549365,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
+    },
+    {
+      "flight_number": "CI165",
+      "registration": "B-18101",
+      "aircraft": "A21N",
+      "origin": "ICN",
+      "destination": "KHH",
+      "route": "ICN ➔ KHH",
+      "eta_time": "2026-12-18 14:15",
+      "arr_ts": 1797574500,
+      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     }
   ]
 }
