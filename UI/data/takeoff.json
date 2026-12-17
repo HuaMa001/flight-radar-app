@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-17T21:04:05+08:00",
-  "generated_at_text": "2026-12-17 21:04:05",
+  "generated_at": "2026-12-17T21:13:52+08:00",
+  "generated_at_text": "2026-12-17 21:13:52",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "HAN",
       "route": "TPE ➔ HAN",
-      "event_time": "2026-12-17 21:45",
-      "event_ts": 1797515100,
+      "event_time": "2026-12-17 21:22",
+      "event_ts": 1797513720,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1901559_1795194345.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/A6-EFW"
     }
