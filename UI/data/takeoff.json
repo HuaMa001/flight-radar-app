@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-17T10:13:58+08:00",
-  "generated_at_text": "2026-12-17 10:13:58",
+  "generated_at": "2026-12-17T10:23:50+08:00",
+  "generated_at_text": "2026-12-17 10:23:50",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "CTS",
       "route": "TPE ➔ CTS",
-      "event_time": "2026-12-17 10:12",
-      "event_ts": 1797473520,
+      "event_time": "2026-12-17 10:28",
+      "event_ts": 1797474480,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/B-17812"
     }
