@@ -1,23 +1,36 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-17T10:43:55+08:00",
-  "generated_at_text": "2026-12-17 10:43:55",
+  "generated_at": "2026-12-17T10:54:05+08:00",
+  "generated_at_text": "2026-12-17 10:54:05",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 3,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "NH829",
-      "registration": "JA894A",
-      "aircraft": "B789",
-      "origin": "NRT",
-      "destination": "BOM",
-      "route": "NRT ➔ BOM",
-      "event_time": "2026-12-17 10:43",
-      "event_ts": 1797475380,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA894A"
+      "flight_number": "GA875",
+      "registration": "PK-GPY",
+      "aircraft": "A333",
+      "origin": "HND",
+      "destination": "CGK",
+      "route": "HND ➔ CGK",
+      "event_time": "2026-12-17 10:45",
+      "event_ts": 1797475500,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1638577_1794880734.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/PK-GPY"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "NH110",
+      "registration": "JA784A",
+      "aircraft": "B77W",
+      "origin": "HND",
+      "destination": "JFK",
+      "route": "HND ➔ JFK",
+      "event_time": "2026-12-17 10:48",
+      "event_ts": 1797475680,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA784A"
     },
     {
       "direction": "takeoff",
@@ -27,8 +40,8 @@
       "origin": "HND",
       "destination": "DEL",
       "route": "HND ➔ DEL",
-      "event_time": "2026-12-17 10:45",
-      "event_ts": 1797475500,
+      "event_time": "2026-12-17 10:48",
+      "event_ts": 1797475680,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA869J"
     }

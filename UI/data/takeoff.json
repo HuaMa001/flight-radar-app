@@ -1,9 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-17T10:43:55+08:00",
-  "generated_at_text": "2026-12-17 10:43:55",
+  "generated_at": "2026-12-17T10:54:05+08:00",
+  "generated_at_text": "2026-12-17 10:54:05",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 0,
-  "flights": []
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "CX489",
+      "registration": "B-KQL",
+      "aircraft": "B77W",
+      "origin": "TPE",
+      "destination": "HKG",
+      "route": "TPE ➔ HKG",
+      "event_time": "2026-12-17 10:52",
+      "event_ts": 1797475920,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/374431_1792585726.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-KQL"
+    }
+  ]
 }
