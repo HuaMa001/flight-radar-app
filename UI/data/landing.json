@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-17T16:05:19+08:00",
-  "generated_at_text": "2026-12-17 16:05:19",
+  "generated_at": "2026-12-17T17:09:09+08:00",
+  "generated_at_text": "2026-12-17 17:09:09",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 12,
+  "arrival_count": 11,
   "flights": [
     {
-      "flight_number": "IT237",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "HKD",
+      "flight_number": "CI101",
+      "registration": "B-18916",
+      "aircraft": "A359",
+      "origin": "NRT",
       "destination": "TPE",
-      "route": "HKD ➔ TPE",
-      "eta_time": "2026-12-17 16:57",
-      "arr_ts": 1797497852,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
+      "route": "NRT ➔ TPE",
+      "eta_time": "2026-12-17 17:58",
+      "arr_ts": 1797501517,
+      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
     {
       "flight_number": "CA469",
@@ -24,22 +24,10 @@
       "origin": "CKG",
       "destination": "TSA",
       "route": "CKG ➔ TSA",
-      "eta_time": "2026-12-17 17:50",
-      "arr_ts": 1797501005,
+      "eta_time": "2026-12-17 18:02",
+      "arr_ts": 1797501733,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1755755_1794703476.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-5390"
-    },
-    {
-      "flight_number": "CI101",
-      "registration": "B-18916",
-      "aircraft": "A359",
-      "origin": "NRT",
-      "destination": "TPE",
-      "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-17 18:03",
-      "arr_ts": 1797501786,
-      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
     {
       "flight_number": "EK9868",
@@ -48,8 +36,8 @@
       "origin": "DWC",
       "destination": "TPE",
       "route": "DWC ➔ TPE",
-      "eta_time": "2026-12-17 18:58",
-      "arr_ts": 1797505093,
+      "eta_time": "2026-12-17 19:01",
+      "arr_ts": 1797505310,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1901559_1795194345.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/a6-efw"
     },
@@ -60,8 +48,8 @@
       "origin": "CTS",
       "destination": "TPE",
       "route": "CTS ➔ TPE",
-      "eta_time": "2026-12-17 19:11",
-      "arr_ts": 1797505889,
+      "eta_time": "2026-12-17 19:25",
+      "arr_ts": 1797506757,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
@@ -108,8 +96,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-18 05:13",
-      "arr_ts": 1797541987,
+      "eta_time": "2026-12-18 05:15",
+      "arr_ts": 1797542133,
       "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
@@ -120,8 +108,8 @@
       "origin": "SFO",
       "destination": "TPE",
       "route": "SFO ➔ TPE",
-      "eta_time": "2026-12-18 05:45",
-      "arr_ts": 1797543900,
+      "eta_time": "2026-12-18 05:37",
+      "arr_ts": 1797543437,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
