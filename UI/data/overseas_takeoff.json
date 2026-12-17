@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-17T17:34:07+08:00",
-  "generated_at_text": "2026-12-17 17:34:07",
+  "generated_at": "2026-12-17T17:43:55+08:00",
+  "generated_at_text": "2026-12-17 17:43:55",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 3,
+  "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
@@ -14,36 +14,10 @@
       "origin": "NRT",
       "destination": "BLR",
       "route": "NRT ➔ BLR",
-      "event_time": "2026-12-17 17:31",
-      "event_ts": 1797499860,
+      "event_time": "2026-12-17 17:41",
+      "event_ts": 1797500460,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA861J"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "HD31",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "HND",
-      "destination": "CTS",
-      "route": "HND ➔ CTS",
-      "event_time": "2026-12-17 17:32",
-      "event_ts": 1797499920,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA607A"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "5Y4531",
-      "registration": "N780BA",
-      "aircraft": "BLCF",
-      "origin": "NGO",
-      "destination": "ANC",
-      "route": "NGO ➔ ANC",
-      "event_time": "2026-12-17 17:42",
-      "event_ts": 1797500520,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/555480_1794556756.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/N780BA"
     }
   ],
   "airports": [
