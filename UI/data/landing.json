@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-17T09:08:20+08:00",
-  "generated_at_text": "2026-12-17 09:08:20",
+  "generated_at": "2026-12-17T10:09:00+08:00",
+  "generated_at_text": "2026-12-17 10:09:00",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 5,
   "flights": [
-    {
-      "flight_number": "CX488",
-      "registration": "B-KQL",
-      "aircraft": "B77W",
-      "origin": "HKG",
-      "destination": "TPE",
-      "route": "HKG ➔ TPE",
-      "eta_time": "2026-12-17 09:30",
-      "arr_ts": 1797471029,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/374431_1792585726.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-kql"
-    },
     {
       "flight_number": "CI151",
       "registration": "B-18311",
@@ -24,8 +12,8 @@
       "origin": "NGO",
       "destination": "TPE",
       "route": "NGO ➔ TPE",
-      "eta_time": "2026-12-17 12:15",
-      "arr_ts": 1797480900,
+      "eta_time": "2026-12-17 12:13",
+      "arr_ts": 1797480794,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
@@ -64,6 +52,18 @@
       "arr_ts": 1797507300,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1901559_1795194345.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/a6-efw"
+    },
+    {
+      "flight_number": "CI52",
+      "registration": "B-18918",
+      "aircraft": "A359",
+      "origin": "SYD",
+      "destination": "TPE",
+      "route": "SYD ➔ TPE",
+      "eta_time": "2026-12-18 04:20",
+      "arr_ts": 1797538800,
+      "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     }
   ]
 }
