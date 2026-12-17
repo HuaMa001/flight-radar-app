@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-18T07:43:58+08:00",
-  "generated_at_text": "2026-12-18 07:43:58",
+  "generated_at": "2026-12-18T07:54:15+08:00",
+  "generated_at_text": "2026-12-18 07:54:15",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 3,
@@ -40,8 +40,8 @@
       "origin": "TPE",
       "destination": "HAN",
       "route": "TPE ➔ HAN",
-      "event_time": "2026-12-18 08:15",
-      "event_ts": 1797552900,
+      "event_time": "2026-12-18 08:16",
+      "event_ts": 1797552960,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18311"
     }

@@ -1,36 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-18T07:43:58+08:00",
-  "generated_at_text": "2026-12-18 07:43:58",
+  "generated_at": "2026-12-18T07:54:15+08:00",
+  "generated_at_text": "2026-12-18 07:54:15",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "NH703",
-      "registration": "JA609A",
-      "aircraft": "B763",
-      "origin": "NGO",
-      "destination": "CTS",
-      "route": "NGO ➔ CTS",
-      "event_time": "2026-12-18 07:38",
-      "event_ts": 1797550680,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1677341_1795662575.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA609A"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "JL47",
-      "registration": "JA869J",
-      "aircraft": "B789",
+      "flight_number": "BC303",
+      "registration": "JA73AB",
+      "aircraft": "B738",
       "origin": "HND",
-      "destination": "HEL",
-      "route": "HND ➔ HEL",
-      "event_time": "2026-12-18 07:39",
-      "event_ts": 1797550740,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA869J"
+      "destination": "KOJ",
+      "route": "HND ➔ KOJ",
+      "event_time": "2026-12-18 07:46",
+      "event_ts": 1797551160,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA73AB"
     }
   ],
   "airports": [
