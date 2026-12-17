@@ -1,21 +1,33 @@
 {
-  "generated_at": "2026-12-17T19:09:35+08:00",
-  "generated_at_text": "2026-12-17 19:09:35",
+  "generated_at": "2026-12-17T20:09:00+08:00",
+  "generated_at_text": "2026-12-17 20:09:00",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 3,
+  "arrival_count": 4,
   "flights": [
     {
-      "flight_number": "NH712",
-      "registration": "JA609A",
+      "flight_number": "NU46",
+      "registration": "JA06RK",
+      "aircraft": "B738",
+      "origin": "OKA",
+      "destination": "NGO",
+      "route": "OKA ➔ NGO",
+      "eta_time": "2026-12-17 20:59",
+      "arr_ts": 1797512367,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1805073_1793986470.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja06rk"
+    },
+    {
+      "flight_number": "HD36",
+      "registration": "JA607A",
       "aircraft": "B763",
       "origin": "CTS",
-      "destination": "NGO",
-      "route": "CTS ➔ NGO",
-      "eta_time": "2026-12-17 19:41",
-      "arr_ts": 1797507715,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
+      "destination": "HND",
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-17 21:12",
+      "arr_ts": 1797513163,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
     },
     {
       "flight_number": "NH880",
@@ -24,8 +36,8 @@
       "origin": "SYD",
       "destination": "HND",
       "route": "SYD ➔ HND",
-      "eta_time": "2026-12-18 04:20",
-      "arr_ts": 1797538800,
+      "eta_time": "2026-12-18 04:25",
+      "arr_ts": 1797539122,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
     },
