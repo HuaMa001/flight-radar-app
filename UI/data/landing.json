@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T03:09:17+08:00",
-  "generated_at_text": "2026-12-18 03:09:17",
+  "generated_at": "2026-12-18T04:09:33+08:00",
+  "generated_at_text": "2026-12-18 04:09:33",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 6,
+  "arrival_count": 7,
   "flights": [
     {
       "flight_number": "CI52",
@@ -12,22 +12,10 @@
       "origin": "SYD",
       "destination": "TPE",
       "route": "SYD ➔ TPE",
-      "eta_time": "2026-12-18 04:11",
-      "arr_ts": 1797538272,
+      "eta_time": "2026-12-18 04:08",
+      "arr_ts": 1797538116,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1541170_1794418589.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
-    },
-    {
-      "flight_number": "JX1",
-      "registration": "B-58554",
-      "aircraft": "A35K",
-      "origin": "LAX",
-      "destination": "TPE",
-      "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-18 05:57",
-      "arr_ts": 1797544667,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/2038092_1795746990.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
     {
       "flight_number": "BR72",
@@ -36,10 +24,22 @@
       "origin": "MUC",
       "destination": "TPE",
       "route": "MUC ➔ TPE",
-      "eta_time": "2026-12-18 06:01",
-      "arr_ts": 1797544914,
+      "eta_time": "2026-12-18 05:59",
+      "arr_ts": 1797544768,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
+    },
+    {
+      "flight_number": "JX1",
+      "registration": "B-58554",
+      "aircraft": "A35K",
+      "origin": "LAX",
+      "destination": "TPE",
+      "route": "LAX ➔ TPE",
+      "eta_time": "2026-12-18 06:03",
+      "arr_ts": 1797545034,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/2038092_1795746990.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
     {
       "flight_number": "CI3",
@@ -48,8 +48,8 @@
       "origin": "SFO",
       "destination": "TPE",
       "route": "SFO ➔ TPE",
-      "eta_time": "2026-12-18 06:18",
-      "arr_ts": 1797545883,
+      "eta_time": "2026-12-18 06:23",
+      "arr_ts": 1797546232,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1315111_1795428138.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
@@ -60,8 +60,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-18 07:16",
-      "arr_ts": 1797549365,
+      "eta_time": "2026-12-18 07:13",
+      "arr_ts": 1797549188,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
@@ -76,6 +76,18 @@
       "arr_ts": 1797574500,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
+      "flight_number": "CI792",
+      "registration": "B-18311",
+      "aircraft": "A333",
+      "origin": "HAN",
+      "destination": "TPE",
+      "route": "HAN ➔ TPE",
+      "eta_time": "2026-12-18 15:10",
+      "arr_ts": 1797577800,
+      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     }
   ]
 }
