@@ -1,11 +1,24 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-18T13:04:24+08:00",
-  "generated_at_text": "2026-12-18 13:04:24",
+  "generated_at": "2026-12-18T13:13:59+08:00",
+  "generated_at_text": "2026-12-18 13:13:59",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "BC307",
+      "registration": "JA73AB",
+      "aircraft": "B738",
+      "origin": "HND",
+      "destination": "KOJ",
+      "route": "HND ➔ KOJ",
+      "event_time": "2026-12-18 13:13",
+      "event_ts": 1797570780,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA73AB"
+    },
     {
       "direction": "takeoff",
       "flight_number": "BC519",
