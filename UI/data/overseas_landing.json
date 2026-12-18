@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T07:09:35+08:00",
-  "generated_at_text": "2026-12-18 07:09:35",
+  "generated_at": "2026-12-18T08:09:12+08:00",
+  "generated_at_text": "2026-12-18 08:09:12",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 4,
+  "arrival_count": 6,
   "flights": [
     {
       "flight_number": "NH50",
@@ -12,10 +12,22 @@
       "origin": "CTS",
       "destination": "HND",
       "route": "CTS ➔ HND",
-      "eta_time": "2026-12-18 08:18",
-      "arr_ts": 1797553115,
+      "eta_time": "2026-12-18 08:15",
+      "arr_ts": 1797552905,
       "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
+    },
+    {
+      "flight_number": "LH716",
+      "registration": "D-ABYR",
+      "aircraft": "B748",
+      "origin": "FRA",
+      "destination": "HND",
+      "route": "FRA ➔ HND",
+      "eta_time": "2026-12-18 10:00",
+      "arr_ts": 1797559244,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1470501_1793540045.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyr"
     },
     {
       "flight_number": "JL754",
@@ -24,8 +36,8 @@
       "origin": "BLR",
       "destination": "NRT",
       "route": "BLR ➔ NRT",
-      "eta_time": "2026-12-18 13:07",
-      "arr_ts": 1797570467,
+      "eta_time": "2026-12-18 12:52",
+      "arr_ts": 1797569549,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     },
@@ -36,8 +48,8 @@
       "origin": "JFK",
       "destination": "HND",
       "route": "JFK ➔ HND",
-      "eta_time": "2026-12-18 16:04",
-      "arr_ts": 1797581083,
+      "eta_time": "2026-12-18 16:00",
+      "arr_ts": 1797580820,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     },
@@ -48,10 +60,22 @@
       "origin": "DXB",
       "destination": "NRT",
       "route": "DXB ➔ NRT",
-      "eta_time": "2026-12-18 16:20",
-      "arr_ts": 1797582000,
+      "eta_time": "2026-12-18 16:43",
+      "arr_ts": 1797583392,
       "image_url": "https://cdn.jetphotos.com/640cb/6/588233_1795564572.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/a6-eeu"
+    },
+    {
+      "flight_number": "NH125",
+      "registration": "JA880A",
+      "aircraft": "B789",
+      "origin": "LAX",
+      "destination": "HND",
+      "route": "LAX ➔ HND",
+      "eta_time": "2026-12-18 19:19",
+      "arr_ts": 1797592786,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     }
   ],
   "airports": [
