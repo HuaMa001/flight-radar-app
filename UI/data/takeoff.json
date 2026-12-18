@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-18T08:13:55+08:00",
-  "generated_at_text": "2026-12-18 08:13:55",
+  "generated_at": "2026-12-18T08:23:55+08:00",
+  "generated_at_text": "2026-12-18 08:23:55",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 3,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "CI160",
-      "registration": "B-18918",
-      "aircraft": "A359",
+      "flight_number": "CI156",
+      "registration": "B-18007",
+      "aircraft": "B77W",
       "origin": "TPE",
-      "destination": "ICN",
-      "route": "TPE ➔ ICN",
-      "event_time": "2026-12-18 08:04",
-      "event_ts": 1797552240,
-      "image_url": "https://t.plnspttrs.net/26169/2020539_5e553ae341_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18918"
+      "destination": "KIX",
+      "route": "TPE ➔ KIX",
+      "event_time": "2026-12-18 08:23",
+      "event_ts": 1797553380,
+      "image_url": "https://t.plnspttrs.net/47754/2020070_b62f6032d3_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18007"
     },
     {
       "direction": "takeoff",
@@ -27,23 +27,10 @@
       "origin": "TPE",
       "destination": "HAN",
       "route": "TPE ➔ HAN",
-      "event_time": "2026-12-18 08:16",
-      "event_ts": 1797552960,
+      "event_time": "2026-12-18 08:35",
+      "event_ts": 1797554100,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18311"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "CI156",
-      "registration": "B-18007",
-      "aircraft": "B77W",
-      "origin": "TPE",
-      "destination": "KIX",
-      "route": "TPE ➔ KIX",
-      "event_time": "2026-12-18 08:27",
-      "event_ts": 1797553620,
-      "image_url": "https://t.plnspttrs.net/47754/2020070_b62f6032d3_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18007"
     }
   ]
 }
