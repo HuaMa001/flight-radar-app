@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-18T17:04:16+08:00",
-  "generated_at_text": "2026-12-18 17:04:16",
+  "generated_at": "2026-12-18T17:14:00+08:00",
+  "generated_at_text": "2026-12-18 17:14:00",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "NRT",
       "destination": "SIN",
       "route": "NRT ➔ SIN",
-      "event_time": "2026-12-18 17:00",
-      "event_ts": 1797584400,
+      "event_time": "2026-12-18 17:11",
+      "event_ts": 1797585060,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA894A"
     }
