@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-18T17:08:28+08:00",
-  "generated_at_text": "2026-12-18 17:08:28",
+  "generated_at": "2026-12-18T18:08:01+08:00",
+  "generated_at_text": "2026-12-18 18:08:01",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 8,
+  "arrival_count": 7,
   "flights": [
-    {
-      "flight_number": "JX801",
-      "registration": "B-58554",
-      "aircraft": "A35K",
-      "origin": "NRT",
-      "destination": "TPE",
-      "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-18 17:14",
-      "arr_ts": 1797585277,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
-    },
     {
       "flight_number": "JX803",
       "registration": "B-58553",
@@ -25,7 +13,7 @@
       "destination": "TPE",
       "route": "NRT ➔ TPE",
       "eta_time": "2026-12-18 19:20",
-      "arr_ts": 1797592833,
+      "arr_ts": 1797592839,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
@@ -84,8 +72,8 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-19 04:51",
-      "arr_ts": 1797627095,
+      "eta_time": "2026-12-19 04:52",
+      "arr_ts": 1797627175,
       "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
@@ -96,8 +84,8 @@
       "origin": "SFO",
       "destination": "TPE",
       "route": "SFO ➔ TPE",
-      "eta_time": "2026-12-19 05:01",
-      "arr_ts": 1797627684,
+      "eta_time": "2026-12-19 05:05",
+      "arr_ts": 1797627946,
       "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     }

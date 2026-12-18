@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T17:08:28+08:00",
-  "generated_at_text": "2026-12-18 17:08:28",
+  "generated_at": "2026-12-18T18:08:01+08:00",
+  "generated_at_text": "2026-12-18 18:08:01",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 6,
+  "arrival_count": 7,
   "flights": [
     {
       "flight_number": "5Y4316",
@@ -12,8 +12,8 @@
       "origin": "ANC",
       "destination": "NGO",
       "route": "ANC ➔ NGO",
-      "eta_time": "2026-12-18 18:20",
-      "arr_ts": 1797589216,
+      "eta_time": "2026-12-18 18:22",
+      "arr_ts": 1797589355,
       "image_url": "https://cdn.jetphotos.com/640cb/5/436908_1793450181.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n718ba"
     },
@@ -25,7 +25,7 @@
       "destination": "NRT",
       "route": "TPE ➔ NRT",
       "eta_time": "2026-12-18 18:32",
-      "arr_ts": 1797589964,
+      "arr_ts": 1797589933,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
@@ -36,8 +36,8 @@
       "origin": "HKG",
       "destination": "NRT",
       "route": "HKG ➔ NRT",
-      "eta_time": "2026-12-18 19:16",
-      "arr_ts": 1797592579,
+      "eta_time": "2026-12-18 19:11",
+      "arr_ts": 1797592278,
       "image_url": "https://t.plnspttrs.net/18765/2017562_70aef19525_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-lrj"
     },
@@ -48,8 +48,8 @@
       "origin": "LAX",
       "destination": "HND",
       "route": "LAX ➔ HND",
-      "eta_time": "2026-12-18 19:36",
-      "arr_ts": 1797593768,
+      "eta_time": "2026-12-18 19:33",
+      "arr_ts": 1797593631,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     },
@@ -60,10 +60,22 @@
       "origin": "KUL",
       "destination": "HND",
       "route": "KUL ➔ HND",
-      "eta_time": "2026-12-18 21:34",
-      "arr_ts": 1797600857,
+      "eta_time": "2026-12-18 21:38",
+      "arr_ts": 1797601095,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1214738_1789086775.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxz"
+    },
+    {
+      "flight_number": "TR804",
+      "registration": "9V-OJJ",
+      "aircraft": "B789",
+      "origin": "SIN",
+      "destination": "HND",
+      "route": "SIN ➔ HND",
+      "eta_time": "2026-12-19 00:00",
+      "arr_ts": 1797609600,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/871935_1794097003.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-ojj"
     },
     {
       "flight_number": "LH716",
