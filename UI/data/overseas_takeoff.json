@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-18T22:13:55+08:00",
-  "generated_at_text": "2026-12-18 22:13:55",
+  "generated_at": "2026-12-18T22:24:01+08:00",
+  "generated_at_text": "2026-12-18 22:24:01",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "HND",
       "destination": "KUL",
       "route": "HND ➔ KUL",
-      "event_time": "2026-12-18 22:55",
-      "event_ts": 1797605700,
+      "event_time": "2026-12-18 23:05",
+      "event_ts": 1797606300,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1214738_1789086775.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/9M-XXZ"
     }
