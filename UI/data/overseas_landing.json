@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-18T16:09:17+08:00",
-  "generated_at_text": "2026-12-18 16:09:17",
+  "generated_at": "2026-12-18T17:08:28+08:00",
+  "generated_at_text": "2026-12-18 17:08:28",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 8,
+  "arrival_count": 6,
   "flights": [
-    {
-      "flight_number": "EK318",
-      "registration": "A6-EEU",
-      "aircraft": "A388",
-      "origin": "DXB",
-      "destination": "NRT",
-      "route": "DXB ➔ NRT",
-      "eta_time": "2026-12-18 16:20",
-      "arr_ts": 1797582000,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/588233_1795564572.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/a6-eeu"
-    },
-    {
-      "flight_number": "NH109",
-      "registration": "JA784A",
-      "aircraft": "B77W",
-      "origin": "JFK",
-      "destination": "HND",
-      "route": "JFK ➔ HND",
-      "eta_time": "2026-12-18 16:32",
-      "arr_ts": 1797582751,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
-    },
     {
       "flight_number": "5Y4316",
       "registration": "N718BA",
@@ -36,8 +12,8 @@
       "origin": "ANC",
       "destination": "NGO",
       "route": "ANC ➔ NGO",
-      "eta_time": "2026-12-18 18:21",
-      "arr_ts": 1797589316,
+      "eta_time": "2026-12-18 18:20",
+      "arr_ts": 1797589216,
       "image_url": "https://cdn.jetphotos.com/640cb/5/436908_1793450181.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n718ba"
     },
@@ -48,8 +24,8 @@
       "origin": "TPE",
       "destination": "NRT",
       "route": "TPE ➔ NRT",
-      "eta_time": "2026-12-18 18:47",
-      "arr_ts": 1797590831,
+      "eta_time": "2026-12-18 18:32",
+      "arr_ts": 1797589964,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
@@ -60,8 +36,8 @@
       "origin": "HKG",
       "destination": "NRT",
       "route": "HKG ➔ NRT",
-      "eta_time": "2026-12-18 19:15",
-      "arr_ts": 1797592539,
+      "eta_time": "2026-12-18 19:16",
+      "arr_ts": 1797592579,
       "image_url": "https://t.plnspttrs.net/18765/2017562_70aef19525_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-lrj"
     },
@@ -72,8 +48,8 @@
       "origin": "LAX",
       "destination": "HND",
       "route": "LAX ➔ HND",
-      "eta_time": "2026-12-18 19:42",
-      "arr_ts": 1797594139,
+      "eta_time": "2026-12-18 19:36",
+      "arr_ts": 1797593768,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     },
@@ -84,8 +60,8 @@
       "origin": "KUL",
       "destination": "HND",
       "route": "KUL ➔ HND",
-      "eta_time": "2026-12-18 21:36",
-      "arr_ts": 1797600975,
+      "eta_time": "2026-12-18 21:34",
+      "arr_ts": 1797600857,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1214738_1789086775.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxz"
     },

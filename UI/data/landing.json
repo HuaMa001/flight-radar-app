@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-18T16:09:17+08:00",
-  "generated_at_text": "2026-12-18 16:09:17",
+  "generated_at": "2026-12-18T17:08:28+08:00",
+  "generated_at_text": "2026-12-18 17:08:28",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 9,
+  "arrival_count": 8,
   "flights": [
-    {
-      "flight_number": "IT235",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "CTS",
-      "destination": "TPE",
-      "route": "CTS ➔ TPE",
-      "eta_time": "2026-12-18 16:40",
-      "arr_ts": 1797583244,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
-    },
     {
       "flight_number": "JX801",
       "registration": "B-58554",
@@ -24,8 +12,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-18 17:15",
-      "arr_ts": 1797585331,
+      "eta_time": "2026-12-18 17:14",
+      "arr_ts": 1797585277,
       "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
@@ -36,8 +24,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-18 19:03",
-      "arr_ts": 1797591816,
+      "eta_time": "2026-12-18 19:20",
+      "arr_ts": 1797592833,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
@@ -96,8 +84,8 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-19 05:20",
-      "arr_ts": 1797628800,
+      "eta_time": "2026-12-19 04:51",
+      "arr_ts": 1797627095,
       "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
@@ -108,8 +96,8 @@
       "origin": "SFO",
       "destination": "TPE",
       "route": "SFO ➔ TPE",
-      "eta_time": "2026-12-19 05:40",
-      "arr_ts": 1797630000,
+      "eta_time": "2026-12-19 05:01",
+      "arr_ts": 1797627684,
       "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     }
