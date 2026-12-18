@@ -1,46 +1,10 @@
 {
-  "generated_at": "2026-12-18T12:09:07+08:00",
-  "generated_at_text": "2026-12-18 12:09:07",
+  "generated_at": "2026-12-18T13:09:39+08:00",
+  "generated_at_text": "2026-12-18 13:09:39",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 9,
   "flights": [
-    {
-      "flight_number": "NH710",
-      "registration": "JA609A",
-      "aircraft": "B763",
-      "origin": "CTS",
-      "destination": "NGO",
-      "route": "CTS ➔ NGO",
-      "eta_time": "2026-12-18 12:07",
-      "arr_ts": 1797566837,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
-    },
-    {
-      "flight_number": "BC304",
-      "registration": "JA73AB",
-      "aircraft": "B738",
-      "origin": "KOJ",
-      "destination": "HND",
-      "route": "KOJ ➔ HND",
-      "eta_time": "2026-12-18 12:13",
-      "arr_ts": 1797567190,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja73ab"
-    },
-    {
-      "flight_number": "JL754",
-      "registration": "JA861J",
-      "aircraft": "B789",
-      "origin": "BLR",
-      "destination": "NRT",
-      "route": "BLR ➔ NRT",
-      "eta_time": "2026-12-18 12:26",
-      "arr_ts": 1797567962,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
-    },
     {
       "flight_number": "JL906",
       "registration": "JA15XJ",
@@ -48,10 +12,22 @@
       "origin": "OKA",
       "destination": "HND",
       "route": "OKA ➔ HND",
-      "eta_time": "2026-12-18 13:13",
-      "arr_ts": 1797570809,
+      "eta_time": "2026-12-18 13:10",
+      "arr_ts": 1797570652,
       "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
+    },
+    {
+      "flight_number": "JX802",
+      "registration": "B-58553",
+      "aircraft": "A35K",
+      "origin": "TPE",
+      "destination": "NRT",
+      "route": "TPE ➔ NRT",
+      "eta_time": "2026-12-18 13:20",
+      "arr_ts": 1797571200,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
     {
       "flight_number": "NU42",
@@ -60,22 +36,22 @@
       "origin": "OKA",
       "destination": "NGO",
       "route": "OKA ➔ NGO",
-      "eta_time": "2026-12-18 13:24",
-      "arr_ts": 1797571499,
+      "eta_time": "2026-12-18 13:30",
+      "arr_ts": 1797571825,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2166300_1793648738.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja05rk"
     },
     {
-      "flight_number": "NH109",
-      "registration": "JA784A",
-      "aircraft": "B77W",
-      "origin": "JFK",
+      "flight_number": "NH254",
+      "registration": "JA614A",
+      "aircraft": "B763",
+      "origin": "FUK",
       "destination": "HND",
-      "route": "JFK ➔ HND",
-      "eta_time": "2026-12-18 16:14",
-      "arr_ts": 1797581671,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
+      "route": "FUK ➔ HND",
+      "eta_time": "2026-12-18 13:52",
+      "arr_ts": 1797573168,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
     },
     {
       "flight_number": "EK318",
@@ -84,10 +60,22 @@
       "origin": "DXB",
       "destination": "NRT",
       "route": "DXB ➔ NRT",
-      "eta_time": "2026-12-18 16:39",
-      "arr_ts": 1797583151,
+      "eta_time": "2026-12-18 16:20",
+      "arr_ts": 1797582029,
       "image_url": "https://cdn.jetphotos.com/640cb/6/588233_1795564572.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/a6-eeu"
+    },
+    {
+      "flight_number": "NH109",
+      "registration": "JA784A",
+      "aircraft": "B77W",
+      "origin": "JFK",
+      "destination": "HND",
+      "route": "JFK ➔ HND",
+      "eta_time": "2026-12-18 16:29",
+      "arr_ts": 1797582554,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     },
     {
       "flight_number": "5Y4316",
@@ -97,7 +85,7 @@
       "destination": "NGO",
       "route": "ANC ➔ NGO",
       "eta_time": "2026-12-18 18:09",
-      "arr_ts": 1797588592,
+      "arr_ts": 1797588596,
       "image_url": "https://cdn.jetphotos.com/640cb/5/436908_1793450181.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n718ba"
     },
@@ -108,10 +96,22 @@
       "origin": "LAX",
       "destination": "HND",
       "route": "LAX ➔ HND",
-      "eta_time": "2026-12-18 19:27",
-      "arr_ts": 1797593276,
+      "eta_time": "2026-12-18 19:23",
+      "arr_ts": 1797593001,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
+    },
+    {
+      "flight_number": "D7522",
+      "registration": "9M-XXZ",
+      "aircraft": "A333",
+      "origin": "KUL",
+      "destination": "HND",
+      "route": "KUL ➔ HND",
+      "eta_time": "2026-12-18 21:40",
+      "arr_ts": 1797601200,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1214738_1789086775.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxz"
     }
   ],
   "airports": [
