@@ -1,11 +1,37 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-18T08:23:55+08:00",
-  "generated_at_text": "2026-12-18 08:23:55",
+  "generated_at": "2026-12-18T08:35:11+08:00",
+  "generated_at_text": "2026-12-18 08:35:11",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 3,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "JX800",
+      "registration": "B-58554",
+      "aircraft": "A35K",
+      "origin": "TPE",
+      "destination": "NRT",
+      "route": "TPE ➔ NRT",
+      "event_time": "2026-12-18 08:25",
+      "event_ts": 1797553500,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/2038092_1795746990.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-58554"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "BR106",
+      "registration": "B-17812",
+      "aircraft": "B78X",
+      "origin": "TPE",
+      "destination": "FUK",
+      "route": "TPE ➔ FUK",
+      "event_time": "2026-12-18 08:33",
+      "event_ts": 1797553980,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-17812"
+    },
     {
       "direction": "takeoff",
       "flight_number": "CI156",
@@ -14,23 +40,10 @@
       "origin": "TPE",
       "destination": "KIX",
       "route": "TPE ➔ KIX",
-      "event_time": "2026-12-18 08:23",
-      "event_ts": 1797553380,
+      "event_time": "2026-12-18 08:46",
+      "event_ts": 1797554760,
       "image_url": "https://t.plnspttrs.net/47754/2020070_b62f6032d3_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18007"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "CI791",
-      "registration": "B-18311",
-      "aircraft": "A333",
-      "origin": "TPE",
-      "destination": "HAN",
-      "route": "TPE ➔ HAN",
-      "event_time": "2026-12-18 08:35",
-      "event_ts": 1797554100,
-      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18311"
     }
   ]
 }
