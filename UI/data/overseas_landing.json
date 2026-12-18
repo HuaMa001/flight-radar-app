@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-18T15:08:05+08:00",
-  "generated_at_text": "2026-12-18 15:08:05",
+  "generated_at": "2026-12-18T16:09:17+08:00",
+  "generated_at_text": "2026-12-18 16:09:17",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 7,
+  "arrival_count": 8,
   "flights": [
-    {
-      "flight_number": "HD84",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "AKJ",
-      "destination": "HND",
-      "route": "AKJ ➔ HND",
-      "eta_time": "2026-12-18 15:15",
-      "arr_ts": 1797578144,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
-    },
     {
       "flight_number": "EK318",
       "registration": "A6-EEU",
@@ -24,8 +12,8 @@
       "origin": "DXB",
       "destination": "NRT",
       "route": "DXB ➔ NRT",
-      "eta_time": "2026-12-18 16:02",
-      "arr_ts": 1797580939,
+      "eta_time": "2026-12-18 16:20",
+      "arr_ts": 1797582000,
       "image_url": "https://cdn.jetphotos.com/640cb/6/588233_1795564572.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/a6-eeu"
     },
@@ -36,8 +24,8 @@
       "origin": "JFK",
       "destination": "HND",
       "route": "JFK ➔ HND",
-      "eta_time": "2026-12-18 16:25",
-      "arr_ts": 1797582349,
+      "eta_time": "2026-12-18 16:32",
+      "arr_ts": 1797582751,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     },
@@ -54,14 +42,26 @@
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n718ba"
     },
     {
+      "flight_number": "KZ242",
+      "registration": "JA12KZ",
+      "aircraft": "B748",
+      "origin": "TPE",
+      "destination": "NRT",
+      "route": "TPE ➔ NRT",
+      "eta_time": "2026-12-18 18:47",
+      "arr_ts": 1797590831,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
+    },
+    {
       "flight_number": "CX500",
       "registration": "B-LRJ",
       "aircraft": "A359",
       "origin": "HKG",
       "destination": "NRT",
       "route": "HKG ➔ NRT",
-      "eta_time": "2026-12-18 19:20",
-      "arr_ts": 1797592800,
+      "eta_time": "2026-12-18 19:15",
+      "arr_ts": 1797592539,
       "image_url": "https://t.plnspttrs.net/18765/2017562_70aef19525_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-lrj"
     },
@@ -72,8 +72,8 @@
       "origin": "LAX",
       "destination": "HND",
       "route": "LAX ➔ HND",
-      "eta_time": "2026-12-18 19:38",
-      "arr_ts": 1797593881,
+      "eta_time": "2026-12-18 19:42",
+      "arr_ts": 1797594139,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     },
@@ -84,10 +84,22 @@
       "origin": "KUL",
       "destination": "HND",
       "route": "KUL ➔ HND",
-      "eta_time": "2026-12-18 21:40",
-      "arr_ts": 1797601200,
+      "eta_time": "2026-12-18 21:36",
+      "arr_ts": 1797600975,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1214738_1789086775.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxz"
+    },
+    {
+      "flight_number": "LH716",
+      "registration": "D-ABYS",
+      "aircraft": "B748",
+      "origin": "FRA",
+      "destination": "HND",
+      "route": "FRA ➔ HND",
+      "eta_time": "2026-12-19 09:45",
+      "arr_ts": 1797644700,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1667644_1795574372.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abys"
     }
   ],
   "airports": [
