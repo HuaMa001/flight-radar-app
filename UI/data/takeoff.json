@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-19T07:12:55+08:00",
-  "generated_at_text": "2026-12-19 07:12:55",
+  "generated_at": "2026-12-19T07:23:59+08:00",
+  "generated_at_text": "2026-12-19 07:23:59",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 3,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "CI184",
-      "registration": "B-18101",
-      "aircraft": "A21N",
-      "origin": "KHH",
-      "destination": "GMP",
-      "route": "KHH ➔ GMP",
-      "event_time": "2026-12-19 07:10",
-      "event_ts": 1797635400,
-      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18101"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI601",
@@ -31,6 +18,19 @@
       "event_ts": 1797636060,
       "image_url": "https://t.plnspttrs.net/26169/2020539_5e553ae341_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18918"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "CI184",
+      "registration": "B-18101",
+      "aircraft": "A21N",
+      "origin": "KHH",
+      "destination": "GMP",
+      "route": "KHH ➔ GMP",
+      "event_time": "2026-12-19 07:22",
+      "event_ts": 1797636120,
+      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18101"
     },
     {
       "direction": "takeoff",
