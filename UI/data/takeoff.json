@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-18T21:43:57+08:00",
-  "generated_at_text": "2026-12-18 21:43:57",
+  "generated_at": "2026-12-18T21:54:48+08:00",
+  "generated_at_text": "2026-12-18 21:54:48",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
@@ -16,8 +16,21 @@
       "route": "TPE ➔ PRG",
       "event_time": "2026-12-18 22:20",
       "event_ts": 1797603600,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
+      "image_url": "https://t.plnspttrs.net/20085/2019634_8558328a4b_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-58553"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "CI8",
+      "registration": "B-18007",
+      "aircraft": "B77W",
+      "origin": "TPE",
+      "destination": "LAX",
+      "route": "TPE ➔ LAX",
+      "event_time": "2026-12-18 23:50",
+      "event_ts": 1797609000,
+      "image_url": "https://t.plnspttrs.net/47754/2020070_b62f6032d3_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18007"
     }
   ]
 }
