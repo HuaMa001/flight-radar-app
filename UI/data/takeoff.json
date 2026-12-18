@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-18T07:54:15+08:00",
-  "generated_at_text": "2026-12-18 07:54:15",
+  "generated_at": "2026-12-18T08:04:17+08:00",
+  "generated_at_text": "2026-12-18 08:04:17",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 3,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "CI160",
-      "registration": "B-18918",
-      "aircraft": "A359",
-      "origin": "TPE",
-      "destination": "ICN",
-      "route": "TPE ➔ ICN",
-      "event_time": "2026-12-18 07:56",
-      "event_ts": 1797551760,
-      "image_url": "https://t.plnspttrs.net/26169/2020539_5e553ae341_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18918"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI156",
@@ -31,6 +18,19 @@
       "event_ts": 1797552300,
       "image_url": "https://t.plnspttrs.net/47754/2020070_b62f6032d3_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18007"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "CI160",
+      "registration": "B-18918",
+      "aircraft": "A359",
+      "origin": "TPE",
+      "destination": "ICN",
+      "route": "TPE ➔ ICN",
+      "event_time": "2026-12-18 08:13",
+      "event_ts": 1797552780,
+      "image_url": "https://t.plnspttrs.net/26169/2020539_5e553ae341_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18918"
     },
     {
       "direction": "takeoff",
