@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-19T00:14:58+08:00",
-  "generated_at_text": "2026-12-19 00:14:58",
+  "generated_at": "2026-12-19T00:23:58+08:00",
+  "generated_at_text": "2026-12-19 00:23:58",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "LAX",
       "route": "TPE ➔ LAX",
-      "event_time": "2026-12-19 00:16",
-      "event_ts": 1797610560,
+      "event_time": "2026-12-19 00:31",
+      "event_ts": 1797611460,
       "image_url": "https://t.plnspttrs.net/47754/2020070_b62f6032d3_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18007"
     }
