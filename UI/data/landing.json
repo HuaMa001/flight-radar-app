@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T21:09:07+08:00",
-  "generated_at_text": "2026-12-18 21:09:07",
+  "generated_at": "2026-12-18T22:09:07+08:00",
+  "generated_at_text": "2026-12-18 22:09:07",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 6,
+  "arrival_count": 7,
   "flights": [
     {
       "flight_number": "CI117",
@@ -12,8 +12,8 @@
       "origin": "FUK",
       "destination": "TPE",
       "route": "FUK ➔ TPE",
-      "eta_time": "2026-12-18 22:34",
-      "arr_ts": 1797604448,
+      "eta_time": "2026-12-18 22:32",
+      "arr_ts": 1797604339,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
@@ -24,8 +24,8 @@
       "origin": "KIX",
       "destination": "KHH",
       "route": "KIX ➔ KHH",
-      "eta_time": "2026-12-18 22:46",
-      "arr_ts": 1797605168,
+      "eta_time": "2026-12-18 22:44",
+      "arr_ts": 1797605070,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -36,10 +36,22 @@
       "origin": "ICN",
       "destination": "TPE",
       "route": "ICN ➔ TPE",
-      "eta_time": "2026-12-18 22:56",
-      "arr_ts": 1797605790,
+      "eta_time": "2026-12-18 22:52",
+      "arr_ts": 1797605570,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
+    },
+    {
+      "flight_number": "IT233",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "OKA",
+      "destination": "TPE",
+      "route": "OKA ➔ TPE",
+      "eta_time": "2026-12-18 23:09",
+      "arr_ts": 1797606574,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
     {
       "flight_number": "BR195",
@@ -48,8 +60,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-19 00:05",
-      "arr_ts": 1797609934,
+      "eta_time": "2026-12-19 00:13",
+      "arr_ts": 1797610402,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
@@ -60,9 +72,9 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-19 04:53",
-      "arr_ts": 1797627193,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/956709_1795103624.jpg?v=0",
+      "eta_time": "2026-12-19 04:56",
+      "arr_ts": 1797627419,
+      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
     {
@@ -73,7 +85,7 @@
       "destination": "TPE",
       "route": "SFO ➔ TPE",
       "eta_time": "2026-12-19 05:16",
-      "arr_ts": 1797628617,
+      "arr_ts": 1797628578,
       "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     }
