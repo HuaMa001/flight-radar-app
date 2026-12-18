@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-18T23:09:18+08:00",
-  "generated_at_text": "2026-12-18 23:09:18",
+  "generated_at": "2026-12-19T00:09:38+08:00",
+  "generated_at_text": "2026-12-19 00:09:38",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 4,
+  "arrival_count": 2,
   "flights": [
-    {
-      "flight_number": "TR804",
-      "registration": "9V-OJJ",
-      "aircraft": "B789",
-      "origin": "SIN",
-      "destination": "HND",
-      "route": "SIN ➔ HND",
-      "eta_time": "2026-12-19 00:06",
-      "arr_ts": 1797609983,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2046662_1795693725.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-ojj"
-    },
-    {
-      "flight_number": "NH844",
-      "registration": "JA923A",
-      "aircraft": "B789",
-      "origin": "SIN",
-      "destination": "HND",
-      "route": "SIN ➔ HND",
-      "eta_time": "2026-12-19 04:36",
-      "arr_ts": 1797626175,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
-    },
     {
       "flight_number": "LH716",
       "registration": "D-ABYS",
@@ -36,8 +12,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-19 10:10",
-      "arr_ts": 1797646259,
+      "eta_time": "2026-12-19 09:51",
+      "arr_ts": 1797645108,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1667644_1795574372.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abys"
     },

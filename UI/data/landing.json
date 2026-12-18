@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-18T23:09:18+08:00",
-  "generated_at_text": "2026-12-18 23:09:18",
+  "generated_at": "2026-12-19T00:09:38+08:00",
+  "generated_at_text": "2026-12-19 00:09:38",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 4,
   "flights": [
-    {
-      "flight_number": "IT233",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "OKA",
-      "destination": "TPE",
-      "route": "OKA ➔ TPE",
-      "eta_time": "2026-12-18 23:23",
-      "arr_ts": 1797607419,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
-    },
     {
       "flight_number": "BR195",
       "registration": "B-17812",
@@ -25,7 +13,7 @@
       "destination": "TPE",
       "route": "NRT ➔ TPE",
       "eta_time": "2026-12-19 00:12",
-      "arr_ts": 1797610335,
+      "arr_ts": 1797610374,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
@@ -36,9 +24,9 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-19 05:03",
-      "arr_ts": 1797627828,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/956709_1795103624.jpg?v=0",
+      "eta_time": "2026-12-19 05:01",
+      "arr_ts": 1797627713,
+      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
     {
@@ -52,6 +40,18 @@
       "arr_ts": 1797628578,
       "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
+    },
+    {
+      "flight_number": "CI602",
+      "registration": "B-18918",
+      "aircraft": "A359",
+      "origin": "HKG",
+      "destination": "TPE",
+      "route": "HKG ➔ TPE",
+      "eta_time": "2026-12-19 12:05",
+      "arr_ts": 1797653100,
+      "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     }
   ]
 }
