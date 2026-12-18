@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-18T17:14:00+08:00",
-  "generated_at_text": "2026-12-18 17:14:00",
+  "generated_at": "2026-12-18T17:24:00+08:00",
+  "generated_at_text": "2026-12-18 17:24:00",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "NH801",
-      "registration": "JA894A",
+      "flight_number": "JL68",
+      "registration": "JA861J",
       "aircraft": "B789",
       "origin": "NRT",
-      "destination": "SIN",
-      "route": "NRT ➔ SIN",
-      "event_time": "2026-12-18 17:11",
-      "event_ts": 1797585060,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA894A"
+      "destination": "SEA",
+      "route": "NRT ➔ SEA",
+      "event_time": "2026-12-18 17:24",
+      "event_ts": 1797585840,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA861J"
     }
   ],
   "airports": [
