@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-18T09:44:00+08:00",
-  "generated_at_text": "2026-12-18 09:44:00",
+  "generated_at": "2026-12-18T09:53:54+08:00",
+  "generated_at_text": "2026-12-18 09:53:54",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH249",
-      "registration": "JA614A",
-      "aircraft": "B763",
-      "origin": "HND",
-      "destination": "FUK",
-      "route": "HND ➔ FUK",
-      "event_time": "2026-12-18 09:43",
-      "event_ts": 1797558180,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA614A"
-    },
     {
       "direction": "takeoff",
       "flight_number": "NH114",
