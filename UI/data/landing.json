@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T10:09:30+08:00",
-  "generated_at_text": "2026-12-18 10:09:30",
+  "generated_at": "2026-12-18T11:09:15+08:00",
+  "generated_at_text": "2026-12-18 11:09:15",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 5,
+  "arrival_count": 6,
   "flights": [
     {
       "flight_number": "KZ241",
@@ -12,8 +12,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-18 13:00",
-      "arr_ts": 1797570023,
+      "eta_time": "2026-12-18 13:12",
+      "arr_ts": 1797570764,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
@@ -64,6 +64,18 @@
       "arr_ts": 1797577800,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
+    },
+    {
+      "flight_number": "CI21",
+      "registration": "B-18916",
+      "aircraft": "A359",
+      "origin": "SEA",
+      "destination": "TPE",
+      "route": "SEA ➔ TPE",
+      "eta_time": "2026-12-19 05:20",
+      "arr_ts": 1797628800,
+      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     }
   ]
 }
