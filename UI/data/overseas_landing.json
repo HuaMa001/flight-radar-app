@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-18T18:08:01+08:00",
-  "generated_at_text": "2026-12-18 18:08:01",
+  "generated_at": "2026-12-18T19:09:13+08:00",
+  "generated_at_text": "2026-12-18 19:09:13",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 7,
   "flights": [
-    {
-      "flight_number": "5Y4316",
-      "registration": "N718BA",
-      "aircraft": "BLCF",
-      "origin": "ANC",
-      "destination": "NGO",
-      "route": "ANC ➔ NGO",
-      "eta_time": "2026-12-18 18:22",
-      "arr_ts": 1797589355,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/436908_1793450181.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/n718ba"
-    },
-    {
-      "flight_number": "KZ242",
-      "registration": "JA12KZ",
-      "aircraft": "B748",
-      "origin": "TPE",
-      "destination": "NRT",
-      "route": "TPE ➔ NRT",
-      "eta_time": "2026-12-18 18:32",
-      "arr_ts": 1797589933,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
-    },
     {
       "flight_number": "CX500",
       "registration": "B-LRJ",
@@ -36,10 +12,22 @@
       "origin": "HKG",
       "destination": "NRT",
       "route": "HKG ➔ NRT",
-      "eta_time": "2026-12-18 19:11",
-      "arr_ts": 1797592278,
+      "eta_time": "2026-12-18 19:20",
+      "arr_ts": 1797592800,
       "image_url": "https://t.plnspttrs.net/18765/2017562_70aef19525_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-lrj"
+    },
+    {
+      "flight_number": "NH38",
+      "registration": "JA609A",
+      "aircraft": "B763",
+      "origin": "ITM",
+      "destination": "HND",
+      "route": "ITM ➔ HND",
+      "eta_time": "2026-12-18 19:33",
+      "arr_ts": 1797593592,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
     },
     {
       "flight_number": "NH125",
@@ -48,10 +36,22 @@
       "origin": "LAX",
       "destination": "HND",
       "route": "LAX ➔ HND",
-      "eta_time": "2026-12-18 19:33",
-      "arr_ts": 1797593631,
+      "eta_time": "2026-12-18 19:40",
+      "arr_ts": 1797594055,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
+    },
+    {
+      "flight_number": "JL918",
+      "registration": "JA15XJ",
+      "aircraft": "A359",
+      "origin": "OKA",
+      "destination": "HND",
+      "route": "OKA ➔ HND",
+      "eta_time": "2026-12-18 20:42",
+      "arr_ts": 1797597733,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
     },
     {
       "flight_number": "D7522",
@@ -61,7 +61,7 @@
       "destination": "HND",
       "route": "KUL ➔ HND",
       "eta_time": "2026-12-18 21:38",
-      "arr_ts": 1797601095,
+      "arr_ts": 1797601082,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1214738_1789086775.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxz"
     },
@@ -72,8 +72,8 @@
       "origin": "SIN",
       "destination": "HND",
       "route": "SIN ➔ HND",
-      "eta_time": "2026-12-19 00:00",
-      "arr_ts": 1797609600,
+      "eta_time": "2026-12-19 00:05",
+      "arr_ts": 1797609947,
       "image_url": "https://cdn.jetphotos.com/640cb/5/871935_1794097003.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-ojj"
     },
