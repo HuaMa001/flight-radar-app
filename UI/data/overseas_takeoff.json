@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-19T01:23:58+08:00",
-  "generated_at_text": "2026-12-19 01:23:58",
+  "generated_at": "2026-12-19T01:34:08+08:00",
+  "generated_at_text": "2026-12-19 01:34:08",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "TR805",
-      "registration": "9V-OJJ",
-      "aircraft": "B789",
-      "origin": "HND",
-      "destination": "SIN",
-      "route": "HND ➔ SIN",
-      "event_time": "2026-12-19 01:15",
-      "event_ts": 1797614100,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2046662_1795693725.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/9V-OJJ"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
