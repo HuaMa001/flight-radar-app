@@ -1,58 +1,10 @@
 {
-  "generated_at": "2026-12-18T14:09:03+08:00",
-  "generated_at_text": "2026-12-18 14:09:03",
+  "generated_at": "2026-12-18T15:08:05+08:00",
+  "generated_at_text": "2026-12-18 15:08:05",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 9,
+  "arrival_count": 7,
   "flights": [
-    {
-      "flight_number": "CI165",
-      "registration": "B-18101",
-      "aircraft": "A21N",
-      "origin": "ICN",
-      "destination": "KHH",
-      "route": "ICN ➔ KHH",
-      "eta_time": "2026-12-18 14:07",
-      "arr_ts": 1797574036,
-      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
-    },
-    {
-      "flight_number": "BR105",
-      "registration": "B-17812",
-      "aircraft": "B78X",
-      "origin": "FUK",
-      "destination": "TPE",
-      "route": "FUK ➔ TPE",
-      "eta_time": "2026-12-18 14:09",
-      "arr_ts": 1797574153,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
-    },
-    {
-      "flight_number": "CI161",
-      "registration": "B-18918",
-      "aircraft": "A359",
-      "origin": "ICN",
-      "destination": "TPE",
-      "route": "ICN ➔ TPE",
-      "eta_time": "2026-12-18 14:15",
-      "arr_ts": 1797574545,
-      "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
-    },
-    {
-      "flight_number": "CI157",
-      "registration": "B-18007",
-      "aircraft": "B77W",
-      "origin": "KIX",
-      "destination": "TPE",
-      "route": "KIX ➔ TPE",
-      "eta_time": "2026-12-18 14:59",
-      "arr_ts": 1797577195,
-      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
-    },
     {
       "flight_number": "CI792",
       "registration": "B-18311",
@@ -61,7 +13,7 @@
       "destination": "TPE",
       "route": "HAN ➔ TPE",
       "eta_time": "2026-12-18 15:20",
-      "arr_ts": 1797578403,
+      "arr_ts": 1797578437,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
@@ -72,8 +24,8 @@
       "origin": "CTS",
       "destination": "TPE",
       "route": "CTS ➔ TPE",
-      "eta_time": "2026-12-18 16:38",
-      "arr_ts": 1797583082,
+      "eta_time": "2026-12-18 16:42",
+      "arr_ts": 1797583337,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
@@ -84,10 +36,34 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-18 17:02",
-      "arr_ts": 1797584565,
+      "eta_time": "2026-12-18 17:13",
+      "arr_ts": 1797585229,
       "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
+    },
+    {
+      "flight_number": "CI163",
+      "registration": "B-18918",
+      "aircraft": "A359",
+      "origin": "ICN",
+      "destination": "TPE",
+      "route": "ICN ➔ TPE",
+      "eta_time": "2026-12-18 22:15",
+      "arr_ts": 1797603300,
+      "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
+    },
+    {
+      "flight_number": "CI177",
+      "registration": "B-18101",
+      "aircraft": "A21N",
+      "origin": "KIX",
+      "destination": "KHH",
+      "route": "KIX ➔ KHH",
+      "eta_time": "2026-12-18 22:45",
+      "arr_ts": 1797605100,
+      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
     {
       "flight_number": "CI21",
