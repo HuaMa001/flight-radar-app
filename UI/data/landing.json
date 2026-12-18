@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-18T11:09:15+08:00",
-  "generated_at_text": "2026-12-18 11:09:15",
+  "generated_at": "2026-12-18T12:09:07+08:00",
+  "generated_at_text": "2026-12-18 12:09:07",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 6,
+  "arrival_count": 7,
   "flights": [
     {
-      "flight_number": "KZ241",
-      "registration": "JA12KZ",
-      "aircraft": "B748",
-      "origin": "NRT",
+      "flight_number": "BR105",
+      "registration": "B-17812",
+      "aircraft": "B78X",
+      "origin": "FUK",
       "destination": "TPE",
-      "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-18 13:12",
-      "arr_ts": 1797570764,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
+      "route": "FUK ➔ TPE",
+      "eta_time": "2026-12-18 13:50",
+      "arr_ts": 1797573000,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
     {
       "flight_number": "CI165",
@@ -24,8 +24,8 @@
       "origin": "ICN",
       "destination": "KHH",
       "route": "ICN ➔ KHH",
-      "eta_time": "2026-12-18 14:15",
-      "arr_ts": 1797574500,
+      "eta_time": "2026-12-18 14:09",
+      "arr_ts": 1797574155,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -36,8 +36,8 @@
       "origin": "ICN",
       "destination": "TPE",
       "route": "ICN ➔ TPE",
-      "eta_time": "2026-12-18 14:20",
-      "arr_ts": 1797574800,
+      "eta_time": "2026-12-18 14:11",
+      "arr_ts": 1797574302,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
@@ -64,6 +64,18 @@
       "arr_ts": 1797577800,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
+    },
+    {
+      "flight_number": "IT235",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "CTS",
+      "destination": "TPE",
+      "route": "CTS ➔ TPE",
+      "eta_time": "2026-12-18 15:35",
+      "arr_ts": 1797579300,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
     {
       "flight_number": "CI21",
