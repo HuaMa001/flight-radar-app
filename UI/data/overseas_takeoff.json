@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-18T10:04:16+08:00",
-  "generated_at_text": "2026-12-18 10:04:16",
+  "generated_at": "2026-12-18T10:13:57+08:00",
+  "generated_at_text": "2026-12-18 10:13:57",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH841",
-      "registration": "JA923A",
-      "aircraft": "B789",
-      "origin": "HND",
-      "destination": "SIN",
-      "route": "HND ➔ SIN",
-      "event_time": "2026-12-18 10:06",
-      "event_ts": 1797559560,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA923A"
-    },
     {
       "direction": "takeoff",
       "flight_number": "NH114",
