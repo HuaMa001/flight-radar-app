@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-18T10:54:02+08:00",
-  "generated_at_text": "2026-12-18 10:54:02",
+  "generated_at": "2026-12-18T11:04:13+08:00",
+  "generated_at_text": "2026-12-18 11:04:13",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "HND",
       "destination": "FRA",
       "route": "HND ➔ FRA",
-      "event_time": "2026-12-18 12:21",
-      "event_ts": 1797567660,
+      "event_time": "2026-12-18 11:55",
+      "event_ts": 1797566100,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1470501_1793540045.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/D-ABYR"
     }
