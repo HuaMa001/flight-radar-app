@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T20:09:12+08:00",
-  "generated_at_text": "2026-12-19 20:09:12",
+  "generated_at": "2026-12-19T21:09:06+08:00",
+  "generated_at_text": "2026-12-19 21:09:06",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 7,
@@ -12,9 +12,9 @@
       "origin": "HNA",
       "destination": "TPE",
       "route": "HNA ➔ TPE",
-      "eta_time": "2026-12-19 21:20",
-      "arr_ts": 1797686428,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "eta_time": "2026-12-19 21:27",
+      "arr_ts": 1797686822,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1549834_1795428201.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
     {
@@ -24,8 +24,8 @@
       "origin": "PVG",
       "destination": "TPE",
       "route": "PVG ➔ TPE",
-      "eta_time": "2026-12-19 21:55",
-      "arr_ts": 1797688500,
+      "eta_time": "2026-12-19 21:41",
+      "arr_ts": 1797687699,
       "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
@@ -36,8 +36,8 @@
       "origin": "KIX",
       "destination": "KHH",
       "route": "KIX ➔ KHH",
-      "eta_time": "2026-12-19 22:52",
-      "arr_ts": 1797691945,
+      "eta_time": "2026-12-19 22:48",
+      "arr_ts": 1797691693,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -72,8 +72,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-20 05:33",
-      "arr_ts": 1797715994,
+      "eta_time": "2026-12-20 05:47",
+      "arr_ts": 1797716856,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
@@ -84,8 +84,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-20 09:00",
-      "arr_ts": 1797728427,
+      "eta_time": "2026-12-20 07:56",
+      "arr_ts": 1797724614,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     }
