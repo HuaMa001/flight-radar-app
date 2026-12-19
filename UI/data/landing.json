@@ -1,46 +1,10 @@
 {
-  "generated_at": "2026-12-20T06:08:10+08:00",
-  "generated_at_text": "2026-12-20 06:08:10",
+  "generated_at": "2026-12-20T07:10:23+08:00",
+  "generated_at_text": "2026-12-20 07:10:23",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 6,
+  "arrival_count": 4,
   "flights": [
-    {
-      "flight_number": "JX1",
-      "registration": "B-58554",
-      "aircraft": "A35K",
-      "origin": "LAX",
-      "destination": "TPE",
-      "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-20 06:17",
-      "arr_ts": 1797718671,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/2038092_1795746990.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
-    },
-    {
-      "flight_number": "CI7",
-      "registration": "B-18007",
-      "aircraft": "B77W",
-      "origin": "LAX",
-      "destination": "TPE",
-      "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-20 06:20",
-      "arr_ts": 1797718818,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1315111_1795428138.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
-    },
-    {
-      "flight_number": "BR11",
-      "registration": "B-16715",
-      "aircraft": "B77W",
-      "origin": "LAX",
-      "destination": "TPE",
-      "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-20 06:31",
-      "arr_ts": 1797719492,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
-    },
     {
       "flight_number": "JX102",
       "registration": "B-58553",
@@ -48,8 +12,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-20 07:32",
-      "arr_ts": 1797723152,
+      "eta_time": "2026-12-20 07:27",
+      "arr_ts": 1797722860,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
@@ -64,6 +28,18 @@
       "arr_ts": 1797747300,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
+      "flight_number": "CI157",
+      "registration": "B-18007",
+      "aircraft": "B77W",
+      "origin": "KIX",
+      "destination": "TPE",
+      "route": "KIX ➔ TPE",
+      "eta_time": "2026-12-20 15:00",
+      "arr_ts": 1797750000,
+      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
     {
       "flight_number": "CI153",

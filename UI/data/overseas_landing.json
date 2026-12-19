@@ -1,21 +1,33 @@
 {
-  "generated_at": "2026-12-20T06:08:10+08:00",
-  "generated_at_text": "2026-12-20 06:08:10",
+  "generated_at": "2026-12-20T07:10:23+08:00",
+  "generated_at_text": "2026-12-20 07:10:23",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 4,
+  "arrival_count": 5,
   "flights": [
     {
-      "flight_number": "KZ228",
-      "registration": "JA12KZ",
-      "aircraft": "B748",
-      "origin": "PVG",
+      "flight_number": "NH802",
+      "registration": "JA894A",
+      "aircraft": "B789",
+      "origin": "SIN",
       "destination": "NRT",
-      "route": "PVG ➔ NRT",
-      "eta_time": "2026-12-20 06:45",
-      "arr_ts": 1797720325,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
+      "route": "SIN ➔ NRT",
+      "eta_time": "2026-12-20 12:53",
+      "arr_ts": 1797742398,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
+    },
+    {
+      "flight_number": "NH109",
+      "registration": "JA784A",
+      "aircraft": "B77W",
+      "origin": "JFK",
+      "destination": "HND",
+      "route": "JFK ➔ HND",
+      "eta_time": "2026-12-20 15:37",
+      "arr_ts": 1797752244,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     },
     {
       "flight_number": "SQ11",
@@ -24,8 +36,8 @@
       "origin": "LAX",
       "destination": "NRT",
       "route": "LAX ➔ NRT",
-      "eta_time": "2026-12-20 15:58",
-      "arr_ts": 1797753509,
+      "eta_time": "2026-12-20 16:00",
+      "arr_ts": 1797753610,
       "image_url": "https://cdn.jetphotos.com/640cb/6/490061_1795341024.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-swi"
     },
@@ -48,8 +60,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-20 16:26",
-      "arr_ts": 1797755188,
+      "eta_time": "2026-12-20 16:33",
+      "arr_ts": 1797755597,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     }
