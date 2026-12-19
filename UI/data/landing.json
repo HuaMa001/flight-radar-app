@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T16:08:20+08:00",
-  "generated_at_text": "2026-12-19 16:08:20",
+  "generated_at": "2026-12-19T17:09:22+08:00",
+  "generated_at_text": "2026-12-19 17:09:22",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 8,
@@ -60,8 +60,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-20 04:54",
-      "arr_ts": 1797713680,
+      "eta_time": "2026-12-20 05:00",
+      "arr_ts": 1797714050,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     },
@@ -72,8 +72,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-20 05:03",
-      "arr_ts": 1797714215,
+      "eta_time": "2026-12-20 05:09",
+      "arr_ts": 1797714593,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
@@ -84,8 +84,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-20 05:08",
-      "arr_ts": 1797714506,
+      "eta_time": "2026-12-20 05:17",
+      "arr_ts": 1797715021,
       "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },

@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-19T16:08:20+08:00",
-  "generated_at_text": "2026-12-19 16:08:20",
+  "generated_at": "2026-12-19T17:09:22+08:00",
+  "generated_at_text": "2026-12-19 17:09:22",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 6,
+  "arrival_count": 4,
   "flights": [
-    {
-      "flight_number": "NH1104",
-      "registration": "JA609A",
-      "aircraft": "B763",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-19 16:37",
-      "arr_ts": 1797669467,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
-    },
-    {
-      "flight_number": "NH596",
-      "registration": "JA614A",
-      "aircraft": "B763",
-      "origin": "MYJ",
-      "destination": "HND",
-      "route": "MYJ ➔ HND",
-      "eta_time": "2026-12-19 16:58",
-      "arr_ts": 1797670725,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
-    },
     {
       "flight_number": "JL516",
       "registration": "JA15XJ",
@@ -36,8 +12,8 @@
       "origin": "CTS",
       "destination": "HND",
       "route": "CTS ➔ HND",
-      "eta_time": "2026-12-19 17:10",
-      "arr_ts": 1797671401,
+      "eta_time": "2026-12-19 17:11",
+      "arr_ts": 1797671482,
       "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
     },
@@ -48,8 +24,8 @@
       "origin": "BKK",
       "destination": "NRT",
       "route": "BKK ➔ NRT",
-      "eta_time": "2026-12-19 17:59",
-      "arr_ts": 1797674392,
+      "eta_time": "2026-12-19 18:00",
+      "arr_ts": 1797674425,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
@@ -60,8 +36,8 @@
       "origin": "KUL",
       "destination": "HND",
       "route": "KUL ➔ HND",
-      "eta_time": "2026-12-19 21:17",
-      "arr_ts": 1797686273,
+      "eta_time": "2026-12-19 21:12",
+      "arr_ts": 1797685958,
       "image_url": "https://cdn.jetphotos.com/640cb/5/553068_1795600735.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxf"
     },
