@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-19T08:09:36+08:00",
-  "generated_at_text": "2026-12-19 08:09:36",
+  "generated_at": "2026-12-19T09:08:16+08:00",
+  "generated_at_text": "2026-12-19 09:08:16",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 3,
+  "arrival_count": 4,
   "flights": [
+    {
+      "flight_number": "5Y4226",
+      "registration": "N431GT",
+      "aircraft": "B744",
+      "origin": "ICN",
+      "destination": "TPE",
+      "route": "ICN ➔ TPE",
+      "eta_time": "2026-12-19 11:11",
+      "arr_ts": 1797649905,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1007794_1794752098.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/n431gt"
+    },
     {
       "flight_number": "CI602",
       "registration": "B-18918",
