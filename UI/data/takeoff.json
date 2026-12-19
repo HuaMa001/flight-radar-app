@@ -1,9 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-19T12:04:06+08:00",
-  "generated_at_text": "2026-12-19 12:04:06",
+  "generated_at": "2026-12-19T12:15:01+08:00",
+  "generated_at_text": "2026-12-19 12:15:01",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 0,
-  "flights": []
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "CI521",
+      "registration": "B-18918",
+      "aircraft": "A359",
+      "origin": "TPE",
+      "destination": "CAN",
+      "route": "TPE ➔ CAN",
+      "event_time": "2026-12-19 14:05",
+      "event_ts": 1797660300,
+      "image_url": "https://t.plnspttrs.net/26169/2020539_5e553ae341_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18918"
+    }
+  ]
 }
