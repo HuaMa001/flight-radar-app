@@ -1,46 +1,10 @@
 {
-  "generated_at": "2026-12-19T13:09:11+08:00",
-  "generated_at_text": "2026-12-19 13:09:11",
+  "generated_at": "2026-12-19T14:09:32+08:00",
+  "generated_at_text": "2026-12-19 14:09:32",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 8,
+  "arrival_count": 5,
   "flights": [
-    {
-      "flight_number": "JL48",
-      "registration": "JA869J",
-      "aircraft": "B789",
-      "origin": "HEL",
-      "destination": "HND",
-      "route": "HEL ➔ HND",
-      "eta_time": "2026-12-19 13:25",
-      "arr_ts": 1797657900,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
-    },
-    {
-      "flight_number": "NH802",
-      "registration": "JA894A",
-      "aircraft": "B789",
-      "origin": "SIN",
-      "destination": "NRT",
-      "route": "SIN ➔ NRT",
-      "eta_time": "2026-12-19 13:30",
-      "arr_ts": 1797658200,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
-    },
-    {
-      "flight_number": "NU42",
-      "registration": "JA07RK",
-      "aircraft": "B738",
-      "origin": "OKA",
-      "destination": "NGO",
-      "route": "OKA ➔ NGO",
-      "eta_time": "2026-12-19 13:51",
-      "arr_ts": 1797659465,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2339594_1794924959.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja07rk"
-    },
     {
       "flight_number": "JL67",
       "registration": "JA861J",
@@ -48,8 +12,8 @@
       "origin": "SEA",
       "destination": "NRT",
       "route": "SEA ➔ NRT",
-      "eta_time": "2026-12-19 14:26",
-      "arr_ts": 1797661576,
+      "eta_time": "2026-12-19 14:30",
+      "arr_ts": 1797661820,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     },
@@ -60,8 +24,8 @@
       "origin": "IAH",
       "destination": "HND",
       "route": "IAH ➔ HND",
-      "eta_time": "2026-12-19 14:49",
-      "arr_ts": 1797662975,
+      "eta_time": "2026-12-19 14:57",
+      "arr_ts": 1797663462,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1450805_1787405464.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja875a"
     },
@@ -72,8 +36,8 @@
       "origin": "SIN",
       "destination": "NRT",
       "route": "SIN ➔ NRT",
-      "eta_time": "2026-12-19 15:41",
-      "arr_ts": 1797666113,
+      "eta_time": "2026-12-19 15:46",
+      "arr_ts": 1797666417,
       "image_url": "https://cdn.jetphotos.com/640cb/6/490061_1795341024.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-swi"
     },
@@ -84,8 +48,8 @@
       "origin": "BKK",
       "destination": "NRT",
       "route": "BKK ➔ NRT",
-      "eta_time": "2026-12-19 18:14",
-      "arr_ts": 1797675256,
+      "eta_time": "2026-12-19 18:00",
+      "arr_ts": 1797674415,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
