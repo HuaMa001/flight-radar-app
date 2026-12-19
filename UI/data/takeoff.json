@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-20T00:04:12+08:00",
-  "generated_at_text": "2026-12-20 00:04:12",
+  "generated_at": "2026-12-20T00:13:55+08:00",
+  "generated_at_text": "2026-12-20 00:13:55",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 2,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "CI51",
-      "registration": "B-18918",
-      "aircraft": "A359",
-      "origin": "TPE",
-      "destination": "SYD",
-      "route": "TPE ➔ SYD",
-      "event_time": "2026-12-20 00:07",
-      "event_ts": 1797696420,
-      "image_url": "https://t.plnspttrs.net/26169/2020539_5e553ae341_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18918"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI22",
@@ -31,6 +18,19 @@
       "event_ts": 1797696720,
       "image_url": "https://t.plnspttrs.net/05424/2020025_5b99f3099c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18916"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "CI51",
+      "registration": "B-18918",
+      "aircraft": "A359",
+      "origin": "TPE",
+      "destination": "SYD",
+      "route": "TPE ➔ SYD",
+      "event_time": "2026-12-20 00:29",
+      "event_ts": 1797697740,
+      "image_url": "https://t.plnspttrs.net/26169/2020539_5e553ae341_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18918"
     }
   ]
 }
