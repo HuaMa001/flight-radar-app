@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-19T22:24:10+08:00",
-  "generated_at_text": "2026-12-19 22:24:10",
+  "generated_at": "2026-12-19T22:34:19+08:00",
+  "generated_at_text": "2026-12-19 22:34:19",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
@@ -18,6 +18,19 @@
       "event_ts": 1797692100,
       "image_url": "https://cdn.jetphotos.com/640cb/5/553068_1795600735.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/9M-XXF"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "NH203",
+      "registration": "JA875A",
+      "aircraft": "B789",
+      "origin": "HND",
+      "destination": "FRA",
+      "route": "HND ➔ FRA",
+      "event_time": "2026-12-19 23:40",
+      "event_ts": 1797694800,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1450805_1787405464.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA875A"
     }
   ],
   "airports": [
