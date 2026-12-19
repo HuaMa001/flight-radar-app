@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-19T18:34:01+08:00",
-  "generated_at_text": "2026-12-19 18:34:01",
+  "generated_at": "2026-12-19T18:43:59+08:00",
+  "generated_at_text": "2026-12-19 18:43:59",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "JL527",
-      "registration": "JA15XJ",
-      "aircraft": "A359",
-      "origin": "HND",
-      "destination": "CTS",
-      "route": "HND ➔ CTS",
-      "event_time": "2026-12-19 18:36",
-      "event_ts": 1797676560,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/752894_1795621532.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA15XJ"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
