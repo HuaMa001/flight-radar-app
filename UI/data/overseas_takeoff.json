@@ -1,11 +1,38 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-19T07:53:48+08:00",
-  "generated_at_text": "2026-12-19 07:53:48",
+  "generated_at": "2026-12-19T08:04:21+08:00",
+  "generated_at_text": "2026-12-19 08:04:21",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 2,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "NH245",
+      "registration": "JA614A",
+      "aircraft": "B763",
+      "origin": "HND",
+      "destination": "FUK",
+      "route": "HND ➔ FUK",
+      "event_time": "2026-12-19 08:06",
+      "event_ts": 1797638760,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA614A"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "NH223",
+      "registration": "JA880A",
+      "aircraft": "B789",
+      "origin": "HND",
+      "destination": "FRA",
+      "route": "HND ➔ FRA",
+      "event_time": "2026-12-19 09:40",
+      "event_ts": 1797644400,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA880A"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
