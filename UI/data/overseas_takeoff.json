@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-20T07:34:11+08:00",
-  "generated_at_text": "2026-12-20 07:34:11",
+  "generated_at": "2026-12-20T07:43:57+08:00",
+  "generated_at_text": "2026-12-20 07:43:57",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 2,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "JL47",
-      "registration": "JA869J",
-      "aircraft": "B789",
-      "origin": "HND",
-      "destination": "HEL",
-      "route": "HND ➔ HEL",
-      "event_time": "2026-12-20 07:27",
-      "event_ts": 1797722820,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA869J"
-    },
     {
       "direction": "takeoff",
       "flight_number": "SQ631",
@@ -31,6 +18,19 @@
       "event_ts": 1797723420,
       "image_url": "https://cdn.jetphotos.com/640cb/5/865159_1795836055.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/9V-SWJ"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "JL907",
+      "registration": "JA15XJ",
+      "aircraft": "A359",
+      "origin": "HND",
+      "destination": "OKA",
+      "route": "HND ➔ OKA",
+      "event_time": "2026-12-20 07:42",
+      "event_ts": 1797723720,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/752894_1795621532.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA15XJ"
     }
   ],
   "airports": [
