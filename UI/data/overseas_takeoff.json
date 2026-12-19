@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-19T09:54:02+08:00",
-  "generated_at_text": "2026-12-19 09:54:02",
+  "generated_at": "2026-12-19T10:05:12+08:00",
+  "generated_at_text": "2026-12-19 10:05:12",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH223",
-      "registration": "JA880A",
-      "aircraft": "B789",
-      "origin": "HND",
-      "destination": "FRA",
-      "route": "HND ➔ FRA",
-      "event_time": "2026-12-19 09:50",
-      "event_ts": 1797645000,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA880A"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
