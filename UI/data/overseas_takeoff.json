@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-19T15:04:14+08:00",
-  "generated_at_text": "2026-12-19 15:04:14",
+  "generated_at": "2026-12-19T15:14:01+08:00",
+  "generated_at_text": "2026-12-19 15:14:01",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "JL93",
-      "registration": "JA869J",
-      "aircraft": "B789",
-      "origin": "HND",
-      "destination": "GMP",
-      "route": "HND ➔ GMP",
-      "event_time": "2026-12-19 15:04",
-      "event_ts": 1797663840,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA869J"
-    },
     {
       "direction": "takeoff",
       "flight_number": "NH801",
