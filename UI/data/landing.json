@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-19T23:08:11+08:00",
-  "generated_at_text": "2026-12-19 23:08:11",
+  "generated_at": "2026-12-20T00:08:20+08:00",
+  "generated_at_text": "2026-12-20 00:08:20",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 5,
+  "arrival_count": 4,
   "flights": [
-    {
-      "flight_number": "BR872",
-      "registration": "B-17812",
-      "aircraft": "B78X",
-      "origin": "HKG",
-      "destination": "TPE",
-      "route": "HKG ➔ TPE",
-      "eta_time": "2026-12-19 23:57",
-      "arr_ts": 1797695829,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
-    },
     {
       "flight_number": "BR11",
       "registration": "B-16715",
@@ -48,9 +36,9 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-20 05:54",
-      "arr_ts": 1797717254,
-      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
+      "eta_time": "2026-12-20 06:14",
+      "arr_ts": 1797718493,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1315111_1795428138.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
     {
@@ -60,8 +48,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-20 07:35",
-      "arr_ts": 1797723305,
+      "eta_time": "2026-12-20 07:53",
+      "arr_ts": 1797724420,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     }

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T23:08:11+08:00",
-  "generated_at_text": "2026-12-19 23:08:11",
+  "generated_at": "2026-12-20T00:08:20+08:00",
+  "generated_at_text": "2026-12-20 00:08:20",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 3,
@@ -12,22 +12,10 @@
       "origin": "SIN",
       "destination": "HND",
       "route": "SIN ➔ HND",
-      "eta_time": "2026-12-20 05:20",
-      "arr_ts": 1797715200,
+      "eta_time": "2026-12-20 05:07",
+      "arr_ts": 1797714442,
       "image_url": "https://cdn.jetphotos.com/640cb/5/484287_1795183766.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-swj"
-    },
-    {
-      "flight_number": "NZ95",
-      "registration": "ZK-NZE",
-      "aircraft": "B789",
-      "origin": "AKL",
-      "destination": "NRT",
-      "route": "AKL ➔ NRT",
-      "eta_time": "2026-12-20 05:43",
-      "arr_ts": 1797716625,
-      "image_url": "https://t.plnspttrs.net/24009/2019667_bfc04fec87_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/zk-nze"
     },
     {
       "flight_number": "NH856",
@@ -36,10 +24,22 @@
       "origin": "CGK",
       "destination": "HND",
       "route": "CGK ➔ HND",
-      "eta_time": "2026-12-20 05:55",
-      "arr_ts": 1797717355,
+      "eta_time": "2026-12-20 05:38",
+      "arr_ts": 1797716312,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
+    },
+    {
+      "flight_number": "NZ95",
+      "registration": "ZK-NZE",
+      "aircraft": "B789",
+      "origin": "AKL",
+      "destination": "NRT",
+      "route": "AKL ➔ NRT",
+      "eta_time": "2026-12-20 05:38",
+      "arr_ts": 1797716318,
+      "image_url": "https://t.plnspttrs.net/24009/2019667_bfc04fec87_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/zk-nze"
     }
   ],
   "airports": [
