@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-20T05:08:59+08:00",
-  "generated_at_text": "2026-12-20 05:08:59",
+  "generated_at": "2026-12-20T06:08:10+08:00",
+  "generated_at_text": "2026-12-20 06:08:10",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 7,
+  "arrival_count": 4,
   "flights": [
-    {
-      "flight_number": "NH856",
-      "registration": "JA923A",
-      "aircraft": "B789",
-      "origin": "CGK",
-      "destination": "HND",
-      "route": "CGK ➔ HND",
-      "eta_time": "2026-12-20 05:25",
-      "arr_ts": 1797715518,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
-    },
-    {
-      "flight_number": "NZ95",
-      "registration": "ZK-NZE",
-      "aircraft": "B789",
-      "origin": "AKL",
-      "destination": "NRT",
-      "route": "AKL ➔ NRT",
-      "eta_time": "2026-12-20 05:34",
-      "arr_ts": 1797716099,
-      "image_url": "https://t.plnspttrs.net/24009/2019667_bfc04fec87_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/zk-nze"
-    },
     {
       "flight_number": "KZ228",
       "registration": "JA12KZ",
@@ -37,21 +13,21 @@
       "destination": "NRT",
       "route": "PVG ➔ NRT",
       "eta_time": "2026-12-20 06:45",
-      "arr_ts": 1797720306,
+      "arr_ts": 1797720325,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
     {
-      "flight_number": "NH109",
-      "registration": "JA784A",
+      "flight_number": "SQ11",
+      "registration": "9V-SWI",
       "aircraft": "B77W",
-      "origin": "JFK",
-      "destination": "HND",
-      "route": "JFK ➔ HND",
-      "eta_time": "2026-12-20 15:46",
-      "arr_ts": 1797752780,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
+      "origin": "LAX",
+      "destination": "NRT",
+      "route": "LAX ➔ NRT",
+      "eta_time": "2026-12-20 15:58",
+      "arr_ts": 1797753509,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/490061_1795341024.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-swi"
     },
     {
       "flight_number": "EK318",
@@ -72,22 +48,10 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-20 16:36",
-      "arr_ts": 1797755783,
+      "eta_time": "2026-12-20 16:26",
+      "arr_ts": 1797755188,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
-    },
-    {
-      "flight_number": "SQ11",
-      "registration": "9V-SWI",
-      "aircraft": "B77W",
-      "origin": "LAX",
-      "destination": "NRT",
-      "route": "LAX ➔ NRT",
-      "eta_time": "2026-12-20 16:40",
-      "arr_ts": 1797756000,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/490061_1795341024.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-swi"
     }
   ],
   "airports": [
