@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T03:09:07+08:00",
-  "generated_at_text": "2026-12-20 03:09:07",
+  "generated_at": "2026-12-20T04:09:26+08:00",
+  "generated_at_text": "2026-12-20 04:09:26",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 5,
+  "arrival_count": 6,
   "flights": [
     {
       "flight_number": "SQ636",
@@ -12,8 +12,8 @@
       "origin": "SIN",
       "destination": "HND",
       "route": "SIN ➔ HND",
-      "eta_time": "2026-12-20 05:05",
-      "arr_ts": 1797714344,
+      "eta_time": "2026-12-20 05:02",
+      "arr_ts": 1797714165,
       "image_url": "https://cdn.jetphotos.com/640cb/5/484287_1795183766.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-swj"
     },
@@ -24,8 +24,8 @@
       "origin": "CGK",
       "destination": "HND",
       "route": "CGK ➔ HND",
-      "eta_time": "2026-12-20 05:33",
-      "arr_ts": 1797716021,
+      "eta_time": "2026-12-20 05:32",
+      "arr_ts": 1797715972,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
     },
@@ -37,9 +37,21 @@
       "destination": "NRT",
       "route": "AKL ➔ NRT",
       "eta_time": "2026-12-20 05:37",
-      "arr_ts": 1797716242,
+      "arr_ts": 1797716239,
       "image_url": "https://t.plnspttrs.net/24009/2019667_bfc04fec87_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/zk-nze"
+    },
+    {
+      "flight_number": "KZ228",
+      "registration": "JA12KZ",
+      "aircraft": "B748",
+      "origin": "PVG",
+      "destination": "NRT",
+      "route": "PVG ➔ NRT",
+      "eta_time": "2026-12-20 06:45",
+      "arr_ts": 1797720300,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
     {
       "flight_number": "NH109",
@@ -48,8 +60,8 @@
       "origin": "JFK",
       "destination": "HND",
       "route": "JFK ➔ HND",
-      "eta_time": "2026-12-20 15:50",
-      "arr_ts": 1797753023,
+      "eta_time": "2026-12-20 15:40",
+      "arr_ts": 1797752438,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     },
@@ -60,8 +72,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-20 16:55",
-      "arr_ts": 1797756900,
+      "eta_time": "2026-12-20 16:34",
+      "arr_ts": 1797755680,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     }
