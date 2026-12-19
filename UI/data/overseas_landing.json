@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-19T10:10:14+08:00",
-  "generated_at_text": "2026-12-19 10:10:14",
+  "generated_at": "2026-12-19T11:08:13+08:00",
+  "generated_at_text": "2026-12-19 11:08:13",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 6,
+  "arrival_count": 9,
   "flights": [
-    {
-      "flight_number": "LH716",
-      "registration": "D-ABYS",
-      "aircraft": "B748",
-      "origin": "FRA",
-      "destination": "HND",
-      "route": "FRA ➔ HND",
-      "eta_time": "2026-12-19 10:17",
-      "arr_ts": 1797646665,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1667644_1795574372.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abys"
-    },
     {
       "flight_number": "HD16",
       "registration": "JA607A",
@@ -24,10 +12,34 @@
       "origin": "CTS",
       "destination": "HND",
       "route": "CTS ➔ HND",
-      "eta_time": "2026-12-19 11:00",
-      "arr_ts": 1797649200,
+      "eta_time": "2026-12-19 11:34",
+      "arr_ts": 1797651251,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
+    },
+    {
+      "flight_number": "JL506",
+      "registration": "JA15XJ",
+      "aircraft": "A359",
+      "origin": "CTS",
+      "destination": "HND",
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-19 11:36",
+      "arr_ts": 1797651410,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
+    },
+    {
+      "flight_number": "NH250",
+      "registration": "JA614A",
+      "aircraft": "B763",
+      "origin": "FUK",
+      "destination": "HND",
+      "route": "FUK ➔ HND",
+      "eta_time": "2026-12-19 12:12",
+      "arr_ts": 1797653579,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
     },
     {
       "flight_number": "NH802",
@@ -36,10 +48,22 @@
       "origin": "SIN",
       "destination": "NRT",
       "route": "SIN ➔ NRT",
-      "eta_time": "2026-12-19 12:42",
-      "arr_ts": 1797655346,
+      "eta_time": "2026-12-19 12:43",
+      "arr_ts": 1797655416,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
+    },
+    {
+      "flight_number": "JL48",
+      "registration": "JA869J",
+      "aircraft": "B789",
+      "origin": "HEL",
+      "destination": "HND",
+      "route": "HEL ➔ HND",
+      "eta_time": "2026-12-19 13:13",
+      "arr_ts": 1797657183,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
     },
     {
       "flight_number": "JL67",
@@ -48,10 +72,22 @@
       "origin": "SEA",
       "destination": "NRT",
       "route": "SEA ➔ NRT",
-      "eta_time": "2026-12-19 14:21",
-      "arr_ts": 1797661291,
+      "eta_time": "2026-12-19 14:23",
+      "arr_ts": 1797661408,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
+    },
+    {
+      "flight_number": "NH113",
+      "registration": "JA875A",
+      "aircraft": "B789",
+      "origin": "IAH",
+      "destination": "HND",
+      "route": "IAH ➔ HND",
+      "eta_time": "2026-12-19 14:46",
+      "arr_ts": 1797662792,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1450805_1787405464.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja875a"
     },
     {
       "flight_number": "SQ12",
@@ -60,8 +96,8 @@
       "origin": "SIN",
       "destination": "NRT",
       "route": "SIN ➔ NRT",
-      "eta_time": "2026-12-19 15:51",
-      "arr_ts": 1797666688,
+      "eta_time": "2026-12-19 15:53",
+      "arr_ts": 1797666796,
       "image_url": "https://cdn.jetphotos.com/640cb/6/490061_1795341024.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-swi"
     },
