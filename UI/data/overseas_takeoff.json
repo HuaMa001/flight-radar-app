@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-19T14:13:51+08:00",
-  "generated_at_text": "2026-12-19 14:13:51",
+  "generated_at": "2026-12-19T14:23:55+08:00",
+  "generated_at_text": "2026-12-19 14:23:55",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "HND",
       "destination": "OKA",
       "route": "HND ➔ OKA",
-      "event_time": "2026-12-19 14:45",
-      "event_ts": 1797662700,
+      "event_time": "2026-12-19 14:35",
+      "event_ts": 1797662100,
       "image_url": null,
       "fr24_url": "https://www.flightradar24.com/BC519"
     }
