@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-19T09:04:16+08:00",
-  "generated_at_text": "2026-12-19 09:04:16",
+  "generated_at": "2026-12-19T09:14:15+08:00",
+  "generated_at_text": "2026-12-19 09:14:15",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 2,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "PVG",
       "route": "TPE ➔ PVG",
-      "event_time": "2026-12-19 08:55",
-      "event_ts": 1797641700,
+      "event_time": "2026-12-19 09:10",
+      "event_ts": 1797642600,
       "image_url": "https://t.plnspttrs.net/05424/2020025_5b99f3099c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18916"
     },
@@ -27,8 +27,8 @@
       "origin": "TPE",
       "destination": "BKK",
       "route": "TPE ➔ BKK",
-      "event_time": "2026-12-19 09:04",
-      "event_ts": 1797642240,
+      "event_time": "2026-12-19 09:19",
+      "event_ts": 1797643140,
       "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/B-16706"
     }
