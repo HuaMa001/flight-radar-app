@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-19T18:04:13+08:00",
-  "generated_at_text": "2026-12-19 18:04:13",
+  "generated_at": "2026-12-19T18:14:00+08:00",
+  "generated_at_text": "2026-12-19 18:14:00",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH617",
-      "registration": "JA614A",
-      "aircraft": "B763",
-      "origin": "HND",
-      "destination": "KMI",
-      "route": "HND ➔ KMI",
-      "event_time": "2026-12-19 18:07",
-      "event_ts": 1797674820,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA614A"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
