@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T01:09:04+08:00",
-  "generated_at_text": "2026-12-20 01:09:04",
+  "generated_at": "2026-12-20T02:09:02+08:00",
+  "generated_at_text": "2026-12-20 02:09:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 4,
@@ -36,9 +36,9 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-20 06:11",
-      "arr_ts": 1797718319,
-      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
+      "eta_time": "2026-12-20 06:15",
+      "arr_ts": 1797718517,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1315111_1795428138.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
     {
@@ -48,8 +48,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-20 07:33",
-      "arr_ts": 1797723236,
+      "eta_time": "2026-12-20 07:21",
+      "arr_ts": 1797722493,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     }

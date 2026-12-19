@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T01:09:04+08:00",
-  "generated_at_text": "2026-12-20 01:09:04",
+  "generated_at": "2026-12-20T02:09:02+08:00",
+  "generated_at_text": "2026-12-20 02:09:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 3,
+  "arrival_count": 5,
   "flights": [
     {
       "flight_number": "SQ636",
@@ -12,10 +12,22 @@
       "origin": "SIN",
       "destination": "HND",
       "route": "SIN ➔ HND",
-      "eta_time": "2026-12-20 05:03",
-      "arr_ts": 1797714238,
+      "eta_time": "2026-12-20 04:59",
+      "arr_ts": 1797713996,
       "image_url": "https://cdn.jetphotos.com/640cb/5/484287_1795183766.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-swj"
+    },
+    {
+      "flight_number": "NH856",
+      "registration": "JA923A",
+      "aircraft": "B789",
+      "origin": "CGK",
+      "destination": "HND",
+      "route": "CGK ➔ HND",
+      "eta_time": "2026-12-20 05:30",
+      "arr_ts": 1797715814,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
     },
     {
       "flight_number": "NZ95",
@@ -24,10 +36,22 @@
       "origin": "AKL",
       "destination": "NRT",
       "route": "AKL ➔ NRT",
-      "eta_time": "2026-12-20 05:39",
-      "arr_ts": 1797716376,
+      "eta_time": "2026-12-20 05:38",
+      "arr_ts": 1797716291,
       "image_url": "https://t.plnspttrs.net/24009/2019667_bfc04fec87_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/zk-nze"
+    },
+    {
+      "flight_number": "NH109",
+      "registration": "JA784A",
+      "aircraft": "B77W",
+      "origin": "JFK",
+      "destination": "HND",
+      "route": "JFK ➔ HND",
+      "eta_time": "2026-12-20 16:40",
+      "arr_ts": 1797756000,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     },
     {
       "flight_number": "NH224",
