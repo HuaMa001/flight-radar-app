@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-19T11:08:13+08:00",
-  "generated_at_text": "2026-12-19 11:08:13",
+  "generated_at": "2026-12-19T12:08:58+08:00",
+  "generated_at_text": "2026-12-19 12:08:58",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 6,
+  "arrival_count": 5,
   "flights": [
-    {
-      "flight_number": "5Y4226",
-      "registration": "N431GT",
-      "aircraft": "B744",
-      "origin": "ICN",
-      "destination": "TPE",
-      "route": "ICN ➔ TPE",
-      "eta_time": "2026-12-19 11:10",
-      "arr_ts": 1797649830,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1007794_1794752098.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/n431gt"
-    },
-    {
-      "flight_number": "IT655",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "CJU",
-      "destination": "TPE",
-      "route": "CJU ➔ TPE",
-      "eta_time": "2026-12-19 11:29",
-      "arr_ts": 1797650943,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
-    },
     {
       "flight_number": "CI602",
       "registration": "B-18918",
@@ -36,22 +12,10 @@
       "origin": "HKG",
       "destination": "TPE",
       "route": "HKG ➔ TPE",
-      "eta_time": "2026-12-19 12:05",
-      "arr_ts": 1797653100,
+      "eta_time": "2026-12-19 12:29",
+      "arr_ts": 1797654548,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
-    },
-    {
-      "flight_number": "CI185",
-      "registration": "B-18101",
-      "aircraft": "A21N",
-      "origin": "GMP",
-      "destination": "KHH",
-      "route": "GMP ➔ KHH",
-      "eta_time": "2026-12-19 14:10",
-      "arr_ts": 1797660600,
-      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
     {
       "flight_number": "CI502",
@@ -66,16 +30,40 @@
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
     {
+      "flight_number": "CI185",
+      "registration": "B-18101",
+      "aircraft": "A21N",
+      "origin": "GMP",
+      "destination": "KHH",
+      "route": "GMP ➔ KHH",
+      "eta_time": "2026-12-19 14:18",
+      "arr_ts": 1797661098,
+      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
       "flight_number": "MH366",
       "registration": "9M-MTM",
       "aircraft": "A333",
       "origin": "KUL",
       "destination": "TPE",
       "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-19 14:19",
-      "arr_ts": 1797661176,
+      "eta_time": "2026-12-19 14:26",
+      "arr_ts": 1797661575,
       "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
+    },
+    {
+      "flight_number": "CI7",
+      "registration": "B-18007",
+      "aircraft": "B77W",
+      "origin": "LAX",
+      "destination": "TPE",
+      "route": "LAX ➔ TPE",
+      "eta_time": "2026-12-20 05:20",
+      "arr_ts": 1797715200,
+      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     }
   ]
 }
