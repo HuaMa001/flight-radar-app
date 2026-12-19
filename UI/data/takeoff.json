@@ -1,9 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-19T10:23:55+08:00",
-  "generated_at_text": "2026-12-19 10:23:55",
+  "generated_at": "2026-12-19T10:34:26+08:00",
+  "generated_at_text": "2026-12-19 10:34:26",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 0,
-  "flights": []
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "BR867",
+      "registration": "B-17812",
+      "aircraft": "B78X",
+      "origin": "TPE",
+      "destination": "HKG",
+      "route": "TPE ➔ HKG",
+      "event_time": "2026-12-19 10:44",
+      "event_ts": 1797648240,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-17812"
+    }
+  ]
 }
