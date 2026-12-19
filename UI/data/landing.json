@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T09:08:16+08:00",
-  "generated_at_text": "2026-12-19 09:08:16",
+  "generated_at": "2026-12-19T10:10:14+08:00",
+  "generated_at_text": "2026-12-19 10:10:14",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 4,
+  "arrival_count": 6,
   "flights": [
     {
       "flight_number": "5Y4226",
@@ -12,10 +12,22 @@
       "origin": "ICN",
       "destination": "TPE",
       "route": "ICN ➔ TPE",
-      "eta_time": "2026-12-19 11:11",
-      "arr_ts": 1797649905,
+      "eta_time": "2026-12-19 11:20",
+      "arr_ts": 1797650449,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1007794_1794752098.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n431gt"
+    },
+    {
+      "flight_number": "IT655",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "CJU",
+      "destination": "TPE",
+      "route": "CJU ➔ TPE",
+      "eta_time": "2026-12-19 11:27",
+      "arr_ts": 1797650839,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
     {
       "flight_number": "CI602",
@@ -52,6 +64,18 @@
       "arr_ts": 1797660900,
       "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
+    },
+    {
+      "flight_number": "MH366",
+      "registration": "9M-MTM",
+      "aircraft": "A333",
+      "origin": "KUL",
+      "destination": "TPE",
+      "route": "KUL ➔ TPE",
+      "eta_time": "2026-12-19 14:31",
+      "arr_ts": 1797661889,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
     }
   ]
 }
