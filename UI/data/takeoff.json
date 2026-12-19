@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-19T09:44:00+08:00",
-  "generated_at_text": "2026-12-19 09:44:00",
+  "generated_at": "2026-12-19T09:54:02+08:00",
+  "generated_at_text": "2026-12-19 09:54:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "PVG",
       "route": "TPE ➔ PVG",
-      "event_time": "2026-12-19 09:43",
-      "event_ts": 1797644580,
+      "event_time": "2026-12-19 09:52",
+      "event_ts": 1797645120,
       "image_url": "https://t.plnspttrs.net/05424/2020025_5b99f3099c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18916"
     }
