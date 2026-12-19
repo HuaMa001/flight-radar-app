@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-20T00:34:05+08:00",
-  "generated_at_text": "2026-12-20 00:34:05",
+  "generated_at": "2026-12-20T00:43:57+08:00",
+  "generated_at_text": "2026-12-20 00:43:57",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "CI51",
-      "registration": "B-18918",
-      "aircraft": "A359",
-      "origin": "TPE",
-      "destination": "SYD",
-      "route": "TPE ➔ SYD",
-      "event_time": "2026-12-20 00:36",
-      "event_ts": 1797698160,
-      "image_url": "https://t.plnspttrs.net/26169/2020539_5e553ae341_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18918"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI22",
