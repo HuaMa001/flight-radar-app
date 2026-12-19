@@ -1,10 +1,34 @@
 {
-  "generated_at": "2026-12-19T18:09:07+08:00",
-  "generated_at_text": "2026-12-19 18:09:07",
+  "generated_at": "2026-12-19T19:09:07+08:00",
+  "generated_at_text": "2026-12-19 19:09:07",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 1,
+  "arrival_count": 4,
   "flights": [
+    {
+      "flight_number": "JL94",
+      "registration": "JA869J",
+      "aircraft": "B789",
+      "origin": "GMP",
+      "destination": "HND",
+      "route": "GMP ➔ HND",
+      "eta_time": "2026-12-19 20:36",
+      "arr_ts": 1797683816,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
+    },
+    {
+      "flight_number": "HD36",
+      "registration": "JA607A",
+      "aircraft": "B763",
+      "origin": "CTS",
+      "destination": "HND",
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-19 20:40",
+      "arr_ts": 1797684000,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
+    },
     {
       "flight_number": "D7522",
       "registration": "9M-XXF",
@@ -12,10 +36,22 @@
       "origin": "KUL",
       "destination": "HND",
       "route": "KUL ➔ HND",
-      "eta_time": "2026-12-19 21:14",
-      "arr_ts": 1797686086,
+      "eta_time": "2026-12-19 21:15",
+      "arr_ts": 1797686134,
       "image_url": "https://cdn.jetphotos.com/640cb/5/553068_1795600735.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxf"
+    },
+    {
+      "flight_number": "NZ95",
+      "registration": "ZK-NZE",
+      "aircraft": "B789",
+      "origin": "AKL",
+      "destination": "NRT",
+      "route": "AKL ➔ NRT",
+      "eta_time": "2026-12-20 06:05",
+      "arr_ts": 1797717900,
+      "image_url": "https://t.plnspttrs.net/24009/2019667_bfc04fec87_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/zk-nze"
     }
   ],
   "airports": [
