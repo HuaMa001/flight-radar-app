@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-19T15:09:10+08:00",
-  "generated_at_text": "2026-12-19 15:09:10",
+  "generated_at": "2026-12-19T16:08:20+08:00",
+  "generated_at_text": "2026-12-19 16:08:20",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 6,
   "flights": [
-    {
-      "flight_number": "SQ12",
-      "registration": "9V-SWI",
-      "aircraft": "B77W",
-      "origin": "SIN",
-      "destination": "NRT",
-      "route": "SIN ➔ NRT",
-      "eta_time": "2026-12-19 15:47",
-      "arr_ts": 1797666431,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/490061_1795341024.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-swi"
-    },
-    {
-      "flight_number": "HD26",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-19 16:02",
-      "arr_ts": 1797667339,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
-    },
     {
       "flight_number": "NH1104",
       "registration": "JA609A",
@@ -36,10 +12,34 @@
       "origin": "CTS",
       "destination": "HND",
       "route": "CTS ➔ HND",
-      "eta_time": "2026-12-19 16:25",
-      "arr_ts": 1797668700,
+      "eta_time": "2026-12-19 16:37",
+      "arr_ts": 1797669467,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
+    },
+    {
+      "flight_number": "NH596",
+      "registration": "JA614A",
+      "aircraft": "B763",
+      "origin": "MYJ",
+      "destination": "HND",
+      "route": "MYJ ➔ HND",
+      "eta_time": "2026-12-19 16:58",
+      "arr_ts": 1797670725,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
+    },
+    {
+      "flight_number": "JL516",
+      "registration": "JA15XJ",
+      "aircraft": "A359",
+      "origin": "CTS",
+      "destination": "HND",
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-19 17:10",
+      "arr_ts": 1797671401,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
     },
     {
       "flight_number": "KZ262",
@@ -48,8 +48,8 @@
       "origin": "BKK",
       "destination": "NRT",
       "route": "BKK ➔ NRT",
-      "eta_time": "2026-12-19 18:03",
-      "arr_ts": 1797674586,
+      "eta_time": "2026-12-19 17:59",
+      "arr_ts": 1797674392,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
@@ -60,8 +60,8 @@
       "origin": "KUL",
       "destination": "HND",
       "route": "KUL ➔ HND",
-      "eta_time": "2026-12-19 21:28",
-      "arr_ts": 1797686930,
+      "eta_time": "2026-12-19 21:17",
+      "arr_ts": 1797686273,
       "image_url": "https://cdn.jetphotos.com/640cb/5/553068_1795600735.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxf"
     },
