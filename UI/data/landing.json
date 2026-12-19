@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-19T12:08:58+08:00",
-  "generated_at_text": "2026-12-19 12:08:58",
+  "generated_at": "2026-12-19T13:09:11+08:00",
+  "generated_at_text": "2026-12-19 13:09:11",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 5,
   "flights": [
-    {
-      "flight_number": "CI602",
-      "registration": "B-18918",
-      "aircraft": "A359",
-      "origin": "HKG",
-      "destination": "TPE",
-      "route": "HKG ➔ TPE",
-      "eta_time": "2026-12-19 12:29",
-      "arr_ts": 1797654548,
-      "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
-    },
     {
       "flight_number": "CI502",
       "registration": "B-18916",
@@ -36,8 +24,8 @@
       "origin": "GMP",
       "destination": "KHH",
       "route": "GMP ➔ KHH",
-      "eta_time": "2026-12-19 14:18",
-      "arr_ts": 1797661098,
+      "eta_time": "2026-12-19 14:19",
+      "arr_ts": 1797661146,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -48,10 +36,22 @@
       "origin": "KUL",
       "destination": "TPE",
       "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-19 14:26",
-      "arr_ts": 1797661575,
+      "eta_time": "2026-12-19 14:22",
+      "arr_ts": 1797661379,
       "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
+    },
+    {
+      "flight_number": "CI522",
+      "registration": "B-18918",
+      "aircraft": "A359",
+      "origin": "CAN",
+      "destination": "TPE",
+      "route": "CAN ➔ TPE",
+      "eta_time": "2026-12-19 19:35",
+      "arr_ts": 1797680100,
+      "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
     {
       "flight_number": "CI7",
