@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-19T19:09:07+08:00",
-  "generated_at_text": "2026-12-19 19:09:07",
+  "generated_at": "2026-12-19T20:09:12+08:00",
+  "generated_at_text": "2026-12-19 20:09:12",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 8,
+  "arrival_count": 7,
   "flights": [
-    {
-      "flight_number": "CI522",
-      "registration": "B-18918",
-      "aircraft": "A359",
-      "origin": "CAN",
-      "destination": "TPE",
-      "route": "CAN ➔ TPE",
-      "eta_time": "2026-12-19 19:29",
-      "arr_ts": 1797679796,
-      "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
-    },
     {
       "flight_number": "IT259",
       "registration": "B-50033",
@@ -24,8 +12,8 @@
       "origin": "HNA",
       "destination": "TPE",
       "route": "HNA ➔ TPE",
-      "eta_time": "2026-12-19 21:12",
-      "arr_ts": 1797685945,
+      "eta_time": "2026-12-19 21:20",
+      "arr_ts": 1797686428,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
@@ -48,8 +36,8 @@
       "origin": "KIX",
       "destination": "KHH",
       "route": "KIX ➔ KHH",
-      "eta_time": "2026-12-19 22:45",
-      "arr_ts": 1797691500,
+      "eta_time": "2026-12-19 22:52",
+      "arr_ts": 1797691945,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -74,7 +62,7 @@
       "route": "LAX ➔ TPE",
       "eta_time": "2026-12-20 05:17",
       "arr_ts": 1797715021,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
+      "image_url": "https://cdn.jetphotos.com/640cb/6/2038092_1795746990.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
     {
@@ -84,8 +72,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-20 05:23",
-      "arr_ts": 1797715409,
+      "eta_time": "2026-12-20 05:33",
+      "arr_ts": 1797715994,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
@@ -96,8 +84,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-20 09:08",
-      "arr_ts": 1797728890,
+      "eta_time": "2026-12-20 09:00",
+      "arr_ts": 1797728427,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     }

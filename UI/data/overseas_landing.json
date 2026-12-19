@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T19:09:07+08:00",
-  "generated_at_text": "2026-12-19 19:09:07",
+  "generated_at": "2026-12-19T20:09:12+08:00",
+  "generated_at_text": "2026-12-19 20:09:12",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 4,
@@ -12,8 +12,8 @@
       "origin": "GMP",
       "destination": "HND",
       "route": "GMP ➔ HND",
-      "eta_time": "2026-12-19 20:36",
-      "arr_ts": 1797683816,
+      "eta_time": "2026-12-19 20:29",
+      "arr_ts": 1797683360,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
     },
@@ -24,8 +24,8 @@
       "origin": "CTS",
       "destination": "HND",
       "route": "CTS ➔ HND",
-      "eta_time": "2026-12-19 20:40",
-      "arr_ts": 1797684000,
+      "eta_time": "2026-12-19 20:32",
+      "arr_ts": 1797683566,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
     },
@@ -36,8 +36,8 @@
       "origin": "KUL",
       "destination": "HND",
       "route": "KUL ➔ HND",
-      "eta_time": "2026-12-19 21:15",
-      "arr_ts": 1797686134,
+      "eta_time": "2026-12-19 21:14",
+      "arr_ts": 1797686057,
       "image_url": "https://cdn.jetphotos.com/640cb/5/553068_1795600735.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxf"
     },
@@ -48,8 +48,8 @@
       "origin": "AKL",
       "destination": "NRT",
       "route": "AKL ➔ NRT",
-      "eta_time": "2026-12-20 06:05",
-      "arr_ts": 1797717900,
+      "eta_time": "2026-12-20 05:46",
+      "arr_ts": 1797716783,
       "image_url": "https://t.plnspttrs.net/24009/2019667_bfc04fec87_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/zk-nze"
     }
