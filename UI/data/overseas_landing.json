@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T02:09:02+08:00",
-  "generated_at_text": "2026-12-20 02:09:02",
+  "generated_at": "2026-12-20T03:09:07+08:00",
+  "generated_at_text": "2026-12-20 03:09:07",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 5,
@@ -12,8 +12,8 @@
       "origin": "SIN",
       "destination": "HND",
       "route": "SIN ➔ HND",
-      "eta_time": "2026-12-20 04:59",
-      "arr_ts": 1797713996,
+      "eta_time": "2026-12-20 05:05",
+      "arr_ts": 1797714344,
       "image_url": "https://cdn.jetphotos.com/640cb/5/484287_1795183766.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-swj"
     },
@@ -24,8 +24,8 @@
       "origin": "CGK",
       "destination": "HND",
       "route": "CGK ➔ HND",
-      "eta_time": "2026-12-20 05:30",
-      "arr_ts": 1797715814,
+      "eta_time": "2026-12-20 05:33",
+      "arr_ts": 1797716021,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
     },
@@ -36,8 +36,8 @@
       "origin": "AKL",
       "destination": "NRT",
       "route": "AKL ➔ NRT",
-      "eta_time": "2026-12-20 05:38",
-      "arr_ts": 1797716291,
+      "eta_time": "2026-12-20 05:37",
+      "arr_ts": 1797716242,
       "image_url": "https://t.plnspttrs.net/24009/2019667_bfc04fec87_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/zk-nze"
     },
@@ -48,8 +48,8 @@
       "origin": "JFK",
       "destination": "HND",
       "route": "JFK ➔ HND",
-      "eta_time": "2026-12-20 16:40",
-      "arr_ts": 1797756000,
+      "eta_time": "2026-12-20 15:50",
+      "arr_ts": 1797753023,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     },
