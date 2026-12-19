@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-19T14:34:03+08:00",
-  "generated_at_text": "2026-12-19 14:34:03",
+  "generated_at": "2026-12-19T14:43:57+08:00",
+  "generated_at_text": "2026-12-19 14:43:57",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 3,
   "flights": [
     {
       "direction": "takeoff",
@@ -31,6 +31,19 @@
       "event_ts": 1797665100,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18101"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "CI503",
+      "registration": "B-18916",
+      "aircraft": "A359",
+      "origin": "TPE",
+      "destination": "PVG",
+      "route": "TPE ➔ PVG",
+      "event_time": "2026-12-19 16:35",
+      "event_ts": 1797669300,
+      "image_url": "https://t.plnspttrs.net/05424/2020025_5b99f3099c_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18916"
     }
   ]
 }

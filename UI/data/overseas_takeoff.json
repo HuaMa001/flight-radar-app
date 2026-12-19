@@ -1,23 +1,49 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-19T14:34:03+08:00",
-  "generated_at_text": "2026-12-19 14:34:03",
+  "generated_at": "2026-12-19T14:43:57+08:00",
+  "generated_at_text": "2026-12-19 14:43:57",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
+  "flight_count": 3,
   "flights": [
     {
       "direction": "takeoff",
       "flight_number": "BC519",
-      "registration": "未知",
-      "aircraft": "737",
+      "registration": "JA73AB",
+      "aircraft": "B738",
       "origin": "HND",
       "destination": "OKA",
       "route": "HND ➔ OKA",
       "event_time": "2026-12-19 14:35",
       "event_ts": 1797662100,
-      "image_url": null,
-      "fr24_url": "https://www.flightradar24.com/BC519"
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA73AB"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "NU47",
+      "registration": "JA07RK",
+      "aircraft": "B738",
+      "origin": "NGO",
+      "destination": "OKA",
+      "route": "NGO ➔ OKA",
+      "event_time": "2026-12-19 14:35",
+      "event_ts": 1797662100,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1759791_1795326837.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA07RK"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "BC519",
+      "registration": "JA73AB",
+      "aircraft": "B738",
+      "origin": "HND",
+      "destination": "OKA",
+      "route": "HND ➔ OKA",
+      "event_time": "2026-12-19 14:39",
+      "event_ts": 1797662340,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA73AB"
     }
   ],
   "airports": [
