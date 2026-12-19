@@ -1,11 +1,24 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-19T15:34:04+08:00",
-  "generated_at_text": "2026-12-19 15:34:04",
+  "generated_at": "2026-12-19T15:44:00+08:00",
+  "generated_at_text": "2026-12-19 15:44:00",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 3,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "MH367",
+      "registration": "9M-MTM",
+      "aircraft": "A333",
+      "origin": "TPE",
+      "destination": "KUL",
+      "route": "TPE ➔ KUL",
+      "event_time": "2026-12-19 15:39",
+      "event_ts": 1797665940,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/9M-MTM"
+    },
     {
       "direction": "takeoff",
       "flight_number": "CI176",
