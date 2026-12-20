@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-21T07:04:06+08:00",
-  "generated_at_text": "2026-12-21 07:04:06",
+  "generated_at": "2026-12-21T07:13:51+08:00",
+  "generated_at_text": "2026-12-21 07:13:51",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH603",
-      "registration": "JA609A",
-      "aircraft": "B763",
-      "origin": "HND",
-      "destination": "KMI",
-      "route": "HND ➔ KMI",
-      "event_time": "2026-12-21 07:07",
-      "event_ts": 1797808020,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1677341_1795662575.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA609A"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
