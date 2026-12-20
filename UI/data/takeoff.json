@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-20T16:13:55+08:00",
-  "generated_at_text": "2026-12-20 16:13:55",
+  "generated_at": "2026-12-20T16:23:54+08:00",
+  "generated_at_text": "2026-12-20 16:23:54",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "5Y8999",
-      "registration": "N453PA",
-      "aircraft": "B744",
-      "origin": "TPE",
-      "destination": "ICN",
-      "route": "TPE ➔ ICN",
-      "event_time": "2026-12-20 16:10",
-      "event_ts": 1797754200,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1757904_1795143431.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/N453PA"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI503",
@@ -27,8 +14,8 @@
       "origin": "TPE",
       "destination": "PVG",
       "route": "TPE ➔ PVG",
-      "event_time": "2026-12-20 16:35",
-      "event_ts": 1797755700,
+      "event_time": "2026-12-20 16:51",
+      "event_ts": 1797756660,
       "image_url": "https://t.plnspttrs.net/47754/2020070_b62f6032d3_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18007"
     }
