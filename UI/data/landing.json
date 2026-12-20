@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-20T15:08:15+08:00",
-  "generated_at_text": "2026-12-20 15:08:15",
+  "generated_at": "2026-12-20T16:08:16+08:00",
+  "generated_at_text": "2026-12-20 16:08:16",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 8,
   "flights": [
-    {
-      "flight_number": "CI157",
-      "registration": "B-18007",
-      "aircraft": "B77W",
-      "origin": "KIX",
-      "destination": "TPE",
-      "route": "KIX ➔ TPE",
-      "eta_time": "2026-12-20 15:20",
-      "arr_ts": 1797751258,
-      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
-    },
     {
       "flight_number": "5Y8999",
       "registration": "N453PA",
@@ -24,8 +12,8 @@
       "origin": "ICN",
       "destination": "TPE",
       "route": "ICN ➔ TPE",
-      "eta_time": "2026-12-20 15:59",
-      "arr_ts": 1797753563,
+      "eta_time": "2026-12-20 16:12",
+      "arr_ts": 1797754376,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1757904_1795143431.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n453pa"
     },
@@ -36,8 +24,8 @@
       "origin": "KIX",
       "destination": "TPE",
       "route": "KIX ➔ TPE",
-      "eta_time": "2026-12-20 17:03",
-      "arr_ts": 1797757392,
+      "eta_time": "2026-12-20 17:05",
+      "arr_ts": 1797757530,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
@@ -48,8 +36,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-20 17:34",
-      "arr_ts": 1797759249,
+      "eta_time": "2026-12-20 17:41",
+      "arr_ts": 1797759701,
       "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
@@ -60,10 +48,22 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-20 18:45",
-      "arr_ts": 1797763500,
+      "eta_time": "2026-12-20 19:00",
+      "arr_ts": 1797764458,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
+    },
+    {
+      "flight_number": "CI504",
+      "registration": "B-18007",
+      "aircraft": "B77W",
+      "origin": "PVG",
+      "destination": "TPE",
+      "route": "PVG ➔ TPE",
+      "eta_time": "2026-12-20 21:55",
+      "arr_ts": 1797774900,
+      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
     {
       "flight_number": "CI177",
