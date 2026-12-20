@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T10:08:21+08:00",
-  "generated_at_text": "2026-12-20 10:08:21",
+  "generated_at": "2026-12-20T11:09:14+08:00",
+  "generated_at_text": "2026-12-20 11:09:14",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 5,
@@ -12,8 +12,8 @@
       "origin": "HSG",
       "destination": "TPE",
       "route": "HSG ➔ TPE",
-      "eta_time": "2026-12-20 13:05",
-      "arr_ts": 1797743100,
+      "eta_time": "2026-12-20 13:06",
+      "arr_ts": 1797743166,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
