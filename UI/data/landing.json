@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-20T08:09:26+08:00",
-  "generated_at_text": "2026-12-20 08:09:26",
+  "generated_at": "2026-12-20T09:09:15+08:00",
+  "generated_at_text": "2026-12-20 09:09:15",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 3,
+  "arrival_count": 4,
   "flights": [
+    {
+      "flight_number": "CX488",
+      "registration": "B-KQN",
+      "aircraft": "B77W",
+      "origin": "HKG",
+      "destination": "TPE",
+      "route": "HKG ➔ TPE",
+      "eta_time": "2026-12-20 10:05",
+      "arr_ts": 1797732325,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1469854_1795916174.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-kqn"
+    },
     {
       "flight_number": "CI165",
       "registration": "B-18101",
