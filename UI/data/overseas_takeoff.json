@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-20T21:13:55+08:00",
-  "generated_at_text": "2026-12-20 21:13:55",
+  "generated_at": "2026-12-20T21:23:49+08:00",
+  "generated_at_text": "2026-12-20 21:23:49",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "EK319",
-      "registration": "A6-EEU",
-      "aircraft": "A388",
-      "origin": "NRT",
-      "destination": "DXB",
-      "route": "NRT ➔ DXB",
-      "event_time": "2026-12-20 21:10",
-      "event_ts": 1797772200,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/588233_1795564572.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/A6-EEU"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
