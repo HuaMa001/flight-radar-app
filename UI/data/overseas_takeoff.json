@@ -1,11 +1,25 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-20T11:23:51+08:00",
-  "generated_at_text": "2026-12-20 11:23:51",
+  "generated_at": "2026-12-20T11:34:08+08:00",
+  "generated_at_text": "2026-12-20 11:34:08",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "NZ94",
+      "registration": "ZK-NZE",
+      "aircraft": "B789",
+      "origin": "NRT",
+      "destination": "AKL",
+      "route": "NRT ➔ AKL",
+      "event_time": "2026-12-20 13:30",
+      "event_ts": 1797744600,
+      "image_url": "https://t.plnspttrs.net/24009/2019667_bfc04fec87_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/ZK-NZE"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
