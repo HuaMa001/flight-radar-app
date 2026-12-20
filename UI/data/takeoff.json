@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-20T08:23:59+08:00",
-  "generated_at_text": "2026-12-20 08:23:59",
+  "generated_at": "2026-12-20T08:35:09+08:00",
+  "generated_at_text": "2026-12-20 08:35:09",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 2,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "KIX",
       "route": "TPE ➔ KIX",
-      "event_time": "2026-12-20 08:27",
-      "event_ts": 1797726420,
+      "event_time": "2026-12-20 08:35",
+      "event_ts": 1797726900,
       "image_url": "https://t.plnspttrs.net/47754/2020070_b62f6032d3_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18007"
     },
