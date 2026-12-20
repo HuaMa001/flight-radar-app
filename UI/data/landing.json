@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-20T09:09:15+08:00",
-  "generated_at_text": "2026-12-20 09:09:15",
+  "generated_at": "2026-12-20T10:08:21+08:00",
+  "generated_at_text": "2026-12-20 10:08:21",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 4,
+  "arrival_count": 5,
   "flights": [
     {
-      "flight_number": "CX488",
-      "registration": "B-KQN",
-      "aircraft": "B77W",
-      "origin": "HKG",
+      "flight_number": "IT247",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "HSG",
       "destination": "TPE",
-      "route": "HKG ➔ TPE",
-      "eta_time": "2026-12-20 10:05",
-      "arr_ts": 1797732325,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1469854_1795916174.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-kqn"
+      "route": "HSG ➔ TPE",
+      "eta_time": "2026-12-20 13:05",
+      "arr_ts": 1797743100,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
     {
       "flight_number": "CI165",
@@ -52,6 +52,18 @@
       "arr_ts": 1797756600,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
+    },
+    {
+      "flight_number": "CI52",
+      "registration": "B-18918",
+      "aircraft": "A359",
+      "origin": "SYD",
+      "destination": "TPE",
+      "route": "SYD ➔ TPE",
+      "eta_time": "2026-12-21 04:20",
+      "arr_ts": 1797798000,
+      "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     }
   ]
 }
