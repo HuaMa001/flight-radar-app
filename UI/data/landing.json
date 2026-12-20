@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-20T19:08:07+08:00",
-  "generated_at_text": "2026-12-20 19:08:07",
+  "generated_at": "2026-12-20T20:05:16+08:00",
+  "generated_at_text": "2026-12-20 20:05:16",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 8,
+  "arrival_count": 7,
   "flights": [
-    {
-      "flight_number": "JX803",
-      "registration": "B-58553",
-      "aircraft": "A35K",
-      "origin": "NRT",
-      "destination": "TPE",
-      "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-20 19:23",
-      "arr_ts": 1797765789,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
-    },
     {
       "flight_number": "BR216",
       "registration": "B-16715",
@@ -24,8 +12,8 @@
       "origin": "SIN",
       "destination": "TPE",
       "route": "SIN ➔ TPE",
-      "eta_time": "2026-12-20 21:03",
-      "arr_ts": 1797771787,
+      "eta_time": "2026-12-20 21:02",
+      "arr_ts": 1797771748,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     },
@@ -36,8 +24,8 @@
       "origin": "KIX",
       "destination": "TPE",
       "route": "KIX ➔ TPE",
-      "eta_time": "2026-12-20 21:37",
-      "arr_ts": 1797773845,
+      "eta_time": "2026-12-20 21:43",
+      "arr_ts": 1797774193,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
@@ -48,8 +36,8 @@
       "origin": "BKK",
       "destination": "TPE",
       "route": "BKK ➔ TPE",
-      "eta_time": "2026-12-20 21:53",
-      "arr_ts": 1797774805,
+      "eta_time": "2026-12-20 21:49",
+      "arr_ts": 1797774578,
       "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
@@ -72,8 +60,8 @@
       "origin": "KIX",
       "destination": "KHH",
       "route": "KIX ➔ KHH",
-      "eta_time": "2026-12-20 22:45",
-      "arr_ts": 1797777900,
+      "eta_time": "2026-12-20 22:57",
+      "arr_ts": 1797778635,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -84,8 +72,8 @@
       "origin": "SYD",
       "destination": "TPE",
       "route": "SYD ➔ TPE",
-      "eta_time": "2026-12-21 04:20",
-      "arr_ts": 1797798000,
+      "eta_time": "2026-12-21 04:15",
+      "arr_ts": 1797797736,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
@@ -96,8 +84,8 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-21 05:00",
-      "arr_ts": 1797800459,
+      "eta_time": "2026-12-21 05:10",
+      "arr_ts": 1797801013,
       "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     }
