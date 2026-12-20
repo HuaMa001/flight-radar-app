@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-20T20:34:12+08:00",
-  "generated_at_text": "2026-12-20 20:34:12",
+  "generated_at": "2026-12-20T20:43:57+08:00",
+  "generated_at_text": "2026-12-20 20:43:57",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "NRT",
       "destination": "DXB",
       "route": "NRT ➔ DXB",
-      "event_time": "2026-12-20 21:20",
-      "event_ts": 1797772800,
+      "event_time": "2026-12-20 21:10",
+      "event_ts": 1797772200,
       "image_url": "https://cdn.jetphotos.com/640cb/6/588233_1795564572.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/A6-EEU"
     }
