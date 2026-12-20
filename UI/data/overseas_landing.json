@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-21T00:09:12+08:00",
-  "generated_at_text": "2026-12-21 00:09:12",
+  "generated_at": "2026-12-21T01:09:04+08:00",
+  "generated_at_text": "2026-12-21 01:09:04",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 5,
+  "arrival_count": 6,
   "flights": [
+    {
+      "flight_number": "NH892",
+      "registration": "JA923A",
+      "aircraft": "B789",
+      "origin": "SGN",
+      "destination": "HND",
+      "route": "SGN ➔ HND",
+      "eta_time": "2026-12-21 05:57",
+      "arr_ts": 1797803834,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
+    },
     {
       "flight_number": "K4550",
       "registration": "N794CK",
@@ -12,8 +24,8 @@
       "origin": "ORD",
       "destination": "NRT",
       "route": "ORD ➔ NRT",
-      "eta_time": "2026-12-21 07:05",
-      "arr_ts": 1797807938,
+      "eta_time": "2026-12-21 07:06",
+      "arr_ts": 1797807967,
       "image_url": "https://cdn.jetphotos.com/640cb/6/654788_1793872918.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n794ck"
     },
@@ -24,8 +36,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-21 07:26",
-      "arr_ts": 1797809204,
+      "eta_time": "2026-12-21 07:28",
+      "arr_ts": 1797809295,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1450805_1787405464.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja875a"
     },
@@ -36,8 +48,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-21 09:06",
-      "arr_ts": 1797815166,
+      "eta_time": "2026-12-21 09:22",
+      "arr_ts": 1797816167,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1470501_1793540045.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyr"
     },
@@ -48,8 +60,8 @@
       "origin": "HEL",
       "destination": "HND",
       "route": "HEL ➔ HND",
-      "eta_time": "2026-12-21 12:41",
-      "arr_ts": 1797828086,
+      "eta_time": "2026-12-21 13:30",
+      "arr_ts": 1797831044,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
     },
