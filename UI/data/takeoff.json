@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-20T09:34:02+08:00",
-  "generated_at_text": "2026-12-20 09:34:02",
+  "generated_at": "2026-12-20T09:43:57+08:00",
+  "generated_at_text": "2026-12-20 09:43:57",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 2,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "CAN",
       "route": "TPE ➔ CAN",
-      "event_time": "2026-12-20 09:31",
-      "event_ts": 1797730260,
+      "event_time": "2026-12-20 09:46",
+      "event_ts": 1797731160,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/B-17812"
     },
@@ -27,8 +27,8 @@
       "origin": "TPE",
       "destination": "KIX",
       "route": "TPE ➔ KIX",
-      "event_time": "2026-12-20 09:45",
-      "event_ts": 1797731100,
+      "event_time": "2026-12-20 10:11",
+      "event_ts": 1797732660,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18311"
     }
