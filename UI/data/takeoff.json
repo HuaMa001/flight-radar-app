@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-21T07:13:51+08:00",
-  "generated_at_text": "2026-12-21 07:13:51",
+  "generated_at": "2026-12-21T07:23:48+08:00",
+  "generated_at_text": "2026-12-21 07:23:48",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "CI164",
-      "registration": "B-18101",
-      "aircraft": "A21N",
-      "origin": "KHH",
+      "flight_number": "BR170",
+      "registration": "B-16706",
+      "aircraft": "B77W",
+      "origin": "TPE",
       "destination": "ICN",
-      "route": "KHH ➔ ICN",
-      "event_time": "2026-12-21 07:29",
-      "event_ts": 1797809340,
-      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18101"
+      "route": "TPE ➔ ICN",
+      "event_time": "2026-12-21 07:18",
+      "event_ts": 1797808680,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-16706"
     }
   ]
 }
