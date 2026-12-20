@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-20T10:34:05+08:00",
-  "generated_at_text": "2026-12-20 10:34:05",
+  "generated_at": "2026-12-20T10:44:10+08:00",
+  "generated_at_text": "2026-12-20 10:44:10",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "HD21",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "HND",
-      "destination": "CTS",
-      "route": "HND ➔ CTS",
-      "event_time": "2026-12-20 10:35",
-      "event_ts": 1797734100,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA607A"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",

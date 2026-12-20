@@ -1,23 +1,9 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-20T10:34:05+08:00",
-  "generated_at_text": "2026-12-20 10:34:05",
+  "generated_at": "2026-12-20T10:44:10+08:00",
+  "generated_at_text": "2026-12-20 10:44:10",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "BR215",
-      "registration": "B-16715",
-      "aircraft": "B77W",
-      "origin": "TPE",
-      "destination": "SIN",
-      "route": "TPE ➔ SIN",
-      "event_time": "2026-12-20 10:37",
-      "event_ts": 1797734220,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-16715"
-    }
-  ]
+  "flight_count": 0,
+  "flights": []
 }
