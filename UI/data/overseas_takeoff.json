@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-20T07:53:54+08:00",
-  "generated_at_text": "2026-12-20 07:53:54",
+  "generated_at": "2026-12-20T08:04:18+08:00",
+  "generated_at_text": "2026-12-20 08:04:18",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "NRT",
       "destination": "FRA",
       "route": "NRT ➔ FRA",
-      "event_time": "2026-12-20 09:50",
-      "event_ts": 1797731400,
+      "event_time": "2026-12-20 09:40",
+      "event_ts": 1797730800,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA861J"
     }
