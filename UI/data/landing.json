@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-20T21:09:20+08:00",
-  "generated_at_text": "2026-12-20 21:09:20",
+  "generated_at": "2026-12-20T22:08:16+08:00",
+  "generated_at_text": "2026-12-20 22:08:16",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 8,
+  "arrival_count": 5,
   "flights": [
     {
-      "flight_number": "BR216",
-      "registration": "B-16715",
+      "flight_number": "CI504",
+      "registration": "B-18007",
       "aircraft": "B77W",
-      "origin": "SIN",
+      "origin": "PVG",
       "destination": "TPE",
-      "route": "SIN ➔ TPE",
-      "eta_time": "2026-12-20 21:09",
-      "arr_ts": 1797772158,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/745496_1796025800.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
+      "route": "PVG ➔ TPE",
+      "eta_time": "2026-12-20 22:32",
+      "arr_ts": 1797777178,
+      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
     {
       "flight_number": "BR872",
@@ -24,46 +24,10 @@
       "origin": "HKG",
       "destination": "TPE",
       "route": "HKG ➔ TPE",
-      "eta_time": "2026-12-20 21:25",
-      "arr_ts": 1797773100,
+      "eta_time": "2026-12-20 22:38",
+      "arr_ts": 1797777490,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
-    },
-    {
-      "flight_number": "IT213",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "KIX",
-      "destination": "TPE",
-      "route": "KIX ➔ TPE",
-      "eta_time": "2026-12-20 21:44",
-      "arr_ts": 1797774260,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
-    },
-    {
-      "flight_number": "BR76",
-      "registration": "B-16706",
-      "aircraft": "B77W",
-      "origin": "BKK",
-      "destination": "TPE",
-      "route": "BKK ➔ TPE",
-      "eta_time": "2026-12-20 21:49",
-      "arr_ts": 1797774583,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
-    },
-    {
-      "flight_number": "CI504",
-      "registration": "B-18007",
-      "aircraft": "B77W",
-      "origin": "PVG",
-      "destination": "TPE",
-      "route": "PVG ➔ TPE",
-      "eta_time": "2026-12-20 22:14",
-      "arr_ts": 1797776073,
-      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
     {
       "flight_number": "CI177",
@@ -73,7 +37,7 @@
       "destination": "KHH",
       "route": "KIX ➔ KHH",
       "eta_time": "2026-12-20 23:09",
-      "arr_ts": 1797779382,
+      "arr_ts": 1797779391,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -84,8 +48,8 @@
       "origin": "SYD",
       "destination": "TPE",
       "route": "SYD ➔ TPE",
-      "eta_time": "2026-12-21 04:08",
-      "arr_ts": 1797797319,
+      "eta_time": "2026-12-21 04:19",
+      "arr_ts": 1797797974,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
@@ -96,8 +60,8 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-21 05:06",
-      "arr_ts": 1797800792,
+      "eta_time": "2026-12-21 05:07",
+      "arr_ts": 1797800838,
       "image_url": "https://cdn.jetphotos.com/640cb/6/472630_1796023792.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     }
