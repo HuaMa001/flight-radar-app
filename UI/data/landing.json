@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-20T23:10:13+08:00",
-  "generated_at_text": "2026-12-20 23:10:13",
+  "generated_at": "2026-12-21T00:09:12+08:00",
+  "generated_at_text": "2026-12-21 00:09:12",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 3,
+  "arrival_count": 2,
   "flights": [
-    {
-      "flight_number": "CI177",
-      "registration": "B-18101",
-      "aircraft": "A21N",
-      "origin": "KIX",
-      "destination": "KHH",
-      "route": "KIX ➔ KHH",
-      "eta_time": "2026-12-20 23:11",
-      "arr_ts": 1797779472,
-      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
-    },
     {
       "flight_number": "CI52",
       "registration": "B-18918",
@@ -24,8 +12,8 @@
       "origin": "SYD",
       "destination": "TPE",
       "route": "SYD ➔ TPE",
-      "eta_time": "2026-12-21 04:27",
-      "arr_ts": 1797798457,
+      "eta_time": "2026-12-21 04:23",
+      "arr_ts": 1797798186,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
@@ -36,9 +24,9 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-21 05:00",
-      "arr_ts": 1797800431,
-      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
+      "eta_time": "2026-12-21 05:10",
+      "arr_ts": 1797801047,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/472630_1796023792.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     }
   ]
