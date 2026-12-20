@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-20T13:23:50+08:00",
-  "generated_at_text": "2026-12-20 13:23:50",
+  "generated_at": "2026-12-20T13:34:02+08:00",
+  "generated_at_text": "2026-12-20 13:34:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 2,
@@ -14,8 +14,8 @@
       "origin": "NRT",
       "destination": "AKL",
       "route": "NRT ➔ AKL",
-      "event_time": "2026-12-20 13:30",
-      "event_ts": 1797744600,
+      "event_time": "2026-12-20 13:49",
+      "event_ts": 1797745740,
       "image_url": "https://t.plnspttrs.net/24009/2019667_bfc04fec87_280.jpg",
       "fr24_url": "https://www.flightradar24.com/ZK-NZE"
     },
@@ -27,8 +27,8 @@
       "origin": "HND",
       "destination": "OKA",
       "route": "HND ➔ OKA",
-      "event_time": "2026-12-20 14:45",
-      "event_ts": 1797749100,
+      "event_time": "2026-12-20 14:35",
+      "event_ts": 1797748500,
       "image_url": null,
       "fr24_url": "https://www.flightradar24.com/BC519"
     }
