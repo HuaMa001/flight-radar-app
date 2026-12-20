@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T18:09:08+08:00",
-  "generated_at_text": "2026-12-20 18:09:08",
+  "generated_at": "2026-12-20T19:08:07+08:00",
+  "generated_at_text": "2026-12-20 19:08:07",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 6,
+  "arrival_count": 8,
   "flights": [
     {
       "flight_number": "JX803",
@@ -12,8 +12,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-20 19:17",
-      "arr_ts": 1797765435,
+      "eta_time": "2026-12-20 19:23",
+      "arr_ts": 1797765789,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
@@ -25,9 +25,33 @@
       "destination": "TPE",
       "route": "SIN ➔ TPE",
       "eta_time": "2026-12-20 21:03",
-      "arr_ts": 1797771813,
+      "arr_ts": 1797771787,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
+    },
+    {
+      "flight_number": "IT213",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "KIX",
+      "destination": "TPE",
+      "route": "KIX ➔ TPE",
+      "eta_time": "2026-12-20 21:37",
+      "arr_ts": 1797773845,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
+    },
+    {
+      "flight_number": "BR76",
+      "registration": "B-16706",
+      "aircraft": "B77W",
+      "origin": "BKK",
+      "destination": "TPE",
+      "route": "BKK ➔ TPE",
+      "eta_time": "2026-12-20 21:53",
+      "arr_ts": 1797774805,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
     {
       "flight_number": "CI504",
@@ -72,8 +96,8 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-21 05:02",
-      "arr_ts": 1797800550,
+      "eta_time": "2026-12-21 05:00",
+      "arr_ts": 1797800459,
       "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     }
