@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T11:09:14+08:00",
-  "generated_at_text": "2026-12-20 11:09:14",
+  "generated_at": "2026-12-20T12:08:21+08:00",
+  "generated_at_text": "2026-12-20 12:08:21",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 5,
+  "arrival_count": 6,
   "flights": [
     {
       "flight_number": "IT247",
@@ -12,8 +12,8 @@
       "origin": "HSG",
       "destination": "TPE",
       "route": "HSG ➔ TPE",
-      "eta_time": "2026-12-20 13:06",
-      "arr_ts": 1797743166,
+      "eta_time": "2026-12-20 13:18",
+      "arr_ts": 1797743890,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
@@ -24,8 +24,8 @@
       "origin": "ICN",
       "destination": "KHH",
       "route": "ICN ➔ KHH",
-      "eta_time": "2026-12-20 14:15",
-      "arr_ts": 1797747300,
+      "eta_time": "2026-12-20 14:30",
+      "arr_ts": 1797748258,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -64,6 +64,18 @@
       "arr_ts": 1797798000,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
+    },
+    {
+      "flight_number": "CI21",
+      "registration": "B-18916",
+      "aircraft": "A359",
+      "origin": "SEA",
+      "destination": "TPE",
+      "route": "SEA ➔ TPE",
+      "eta_time": "2026-12-21 05:20",
+      "arr_ts": 1797801600,
+      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     }
   ]
 }
