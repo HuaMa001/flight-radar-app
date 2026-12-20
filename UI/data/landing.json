@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T05:09:07+08:00",
-  "generated_at_text": "2026-12-21 05:09:07",
+  "generated_at": "2026-12-21T06:09:14+08:00",
+  "generated_at_text": "2026-12-21 06:09:14",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 3,
@@ -12,8 +12,8 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-21 06:10",
-      "arr_ts": 1797804623,
+      "eta_time": "2026-12-21 06:18",
+      "arr_ts": 1797805113,
       "image_url": "https://cdn.jetphotos.com/640cb/6/472630_1796023792.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
