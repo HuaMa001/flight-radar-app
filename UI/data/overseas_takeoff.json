@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-21T18:04:34+08:00",
-  "generated_at_text": "2026-12-21 18:04:34",
+  "generated_at": "2026-12-21T18:13:59+08:00",
+  "generated_at_text": "2026-12-21 18:13:59",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "JL68",
-      "registration": "JA861J",
-      "aircraft": "B789",
-      "origin": "NRT",
-      "destination": "SEA",
-      "route": "NRT ➔ SEA",
-      "event_time": "2026-12-21 17:56",
-      "event_ts": 1797846960,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA861J"
-    },
     {
       "direction": "takeoff",
       "flight_number": "JL51",
