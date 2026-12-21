@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-21T18:08:56+08:00",
-  "generated_at_text": "2026-12-21 18:08:56",
+  "generated_at": "2026-12-21T19:09:12+08:00",
+  "generated_at_text": "2026-12-21 19:09:12",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 2,
+  "arrival_count": 3,
   "flights": [
+    {
+      "flight_number": "JL524",
+      "registration": "JA15XJ",
+      "aircraft": "A359",
+      "origin": "CTS",
+      "destination": "HND",
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-21 20:15",
+      "arr_ts": 1797855300,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
+    },
     {
       "flight_number": "NH105",
       "registration": "JA880A",
