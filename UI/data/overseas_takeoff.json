@@ -1,11 +1,25 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-21T15:53:53+08:00",
-  "generated_at_text": "2026-12-21 15:53:53",
+  "generated_at": "2026-12-21T16:04:15+08:00",
+  "generated_at_text": "2026-12-21 16:04:15",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "K4529",
+      "registration": "N708CK",
+      "aircraft": "B744",
+      "origin": "NRT",
+      "destination": "ANC",
+      "route": "NRT ➔ ANC",
+      "event_time": "2026-12-21 16:10",
+      "event_ts": 1797840600,
+      "image_url": "https://t.plnspttrs.net/47661/1966828_be486abedb_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/N708CK"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
