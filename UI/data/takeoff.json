@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-21T08:25:00+08:00",
-  "generated_at_text": "2026-12-21 08:25:00",
+  "generated_at": "2026-12-21T08:34:03+08:00",
+  "generated_at_text": "2026-12-21 08:34:03",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 2,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "BR184",
-      "registration": "B-17812",
-      "aircraft": "B78X",
-      "origin": "TPE",
-      "destination": "NRT",
-      "route": "TPE ➔ NRT",
-      "event_time": "2026-12-21 08:34",
-      "event_ts": 1797813240,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-17812"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI152",
@@ -31,6 +18,19 @@
       "event_ts": 1797817500,
       "image_url": "https://t.plnspttrs.net/26169/2020539_5e553ae341_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18918"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "CI81",
+      "registration": "B-18916",
+      "aircraft": "A359",
+      "origin": "TPE",
+      "destination": "LHR",
+      "route": "TPE ➔ LHR",
+      "event_time": "2026-12-21 10:25",
+      "event_ts": 1797819900,
+      "image_url": "https://t.plnspttrs.net/05424/2020025_5b99f3099c_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18916"
     }
   ]
 }
