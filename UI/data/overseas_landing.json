@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-21T13:09:09+08:00",
-  "generated_at_text": "2026-12-21 13:09:09",
+  "generated_at": "2026-12-21T14:10:10+08:00",
+  "generated_at_text": "2026-12-21 14:10:10",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 5,
   "flights": [
-    {
-      "flight_number": "JL48",
-      "registration": "JA869J",
-      "aircraft": "B789",
-      "origin": "HEL",
-      "destination": "HND",
-      "route": "HEL ➔ HND",
-      "eta_time": "2026-12-21 13:25",
-      "arr_ts": 1797830700,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
-    },
     {
       "flight_number": "K4528",
       "registration": "N708CK",
@@ -24,8 +12,8 @@
       "origin": "LAX",
       "destination": "NRT",
       "route": "LAX ➔ NRT",
-      "eta_time": "2026-12-21 14:06",
-      "arr_ts": 1797833173,
+      "eta_time": "2026-12-21 14:10",
+      "arr_ts": 1797833459,
       "image_url": "https://cdn.jetphotos.com/640cb/5/402234_1794741907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n708ck"
     },
@@ -36,10 +24,22 @@
       "origin": "CGK",
       "destination": "NRT",
       "route": "CGK ➔ NRT",
-      "eta_time": "2026-12-21 14:11",
-      "arr_ts": 1797833476,
+      "eta_time": "2026-12-21 14:40",
+      "arr_ts": 1797835200,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
+    },
+    {
+      "flight_number": "JL512",
+      "registration": "JA15XJ",
+      "aircraft": "A359",
+      "origin": "CTS",
+      "destination": "HND",
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-21 14:54",
+      "arr_ts": 1797836045,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
     },
     {
       "flight_number": "JL408",
@@ -48,8 +48,8 @@
       "origin": "FRA",
       "destination": "NRT",
       "route": "FRA ➔ NRT",
-      "eta_time": "2026-12-21 15:48",
-      "arr_ts": 1797839337,
+      "eta_time": "2026-12-21 15:45",
+      "arr_ts": 1797839128,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     },
