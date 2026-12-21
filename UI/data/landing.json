@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-22T04:09:19+08:00",
-  "generated_at_text": "2026-12-22 04:09:19",
+  "generated_at": "2026-12-22T05:09:08+08:00",
+  "generated_at_text": "2026-12-22 05:09:08",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 7,
   "flights": [
-    {
-      "flight_number": "BR27",
-      "registration": "B-16715",
-      "aircraft": "B77W",
-      "origin": "SFO",
-      "destination": "TPE",
-      "route": "SFO ➔ TPE",
-      "eta_time": "2026-12-22 05:27",
-      "arr_ts": 1797888471,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/745496_1796025800.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
-    },
     {
       "flight_number": "CI31",
       "registration": "B-18007",
@@ -24,10 +12,22 @@
       "origin": "YVR",
       "destination": "TPE",
       "route": "YVR ➔ TPE",
-      "eta_time": "2026-12-22 05:28",
-      "arr_ts": 1797888504,
+      "eta_time": "2026-12-22 05:34",
+      "arr_ts": 1797888875,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1315111_1795428138.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
+    },
+    {
+      "flight_number": "BR27",
+      "registration": "B-16715",
+      "aircraft": "B77W",
+      "origin": "SFO",
+      "destination": "TPE",
+      "route": "SFO ➔ TPE",
+      "eta_time": "2026-12-22 05:38",
+      "arr_ts": 1797889087,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/745496_1796025800.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     },
     {
       "flight_number": "JX11",
@@ -36,8 +36,8 @@
       "origin": "SFO",
       "destination": "TPE",
       "route": "SFO ➔ TPE",
-      "eta_time": "2026-12-22 06:20",
-      "arr_ts": 1797891634,
+      "eta_time": "2026-12-22 06:21",
+      "arr_ts": 1797891707,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1200983_1796081842.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
@@ -48,8 +48,8 @@
       "origin": "BKK",
       "destination": "TPE",
       "route": "BKK ➔ TPE",
-      "eta_time": "2026-12-22 06:57",
-      "arr_ts": 1797893865,
+      "eta_time": "2026-12-22 06:56",
+      "arr_ts": 1797893806,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
