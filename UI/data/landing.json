@@ -1,10 +1,34 @@
 {
-  "generated_at": "2026-12-21T10:09:32+08:00",
-  "generated_at_text": "2026-12-21 10:09:32",
+  "generated_at": "2026-12-21T11:10:26+08:00",
+  "generated_at_text": "2026-12-21 11:10:26",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 3,
+  "arrival_count": 6,
   "flights": [
+    {
+      "flight_number": "IT743",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "KMI",
+      "destination": "TPE",
+      "route": "KMI ➔ TPE",
+      "eta_time": "2026-12-21 12:06",
+      "arr_ts": 1797825968,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
+    },
+    {
+      "flight_number": "BR169",
+      "registration": "B-16706",
+      "aircraft": "B77W",
+      "origin": "ICN",
+      "destination": "TPE",
+      "route": "ICN ➔ TPE",
+      "eta_time": "2026-12-21 13:30",
+      "arr_ts": 1797831000,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
+    },
     {
       "flight_number": "CI165",
       "registration": "B-18101",
@@ -40,6 +64,18 @@
       "arr_ts": 1797852900,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
+    },
+    {
+      "flight_number": "CI31",
+      "registration": "B-18007",
+      "aircraft": "B77W",
+      "origin": "YVR",
+      "destination": "TPE",
+      "route": "YVR ➔ TPE",
+      "eta_time": "2026-12-22 05:40",
+      "arr_ts": 1797889200,
+      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     }
   ]
 }
