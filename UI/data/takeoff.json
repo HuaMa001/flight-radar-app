@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-21T10:04:33+08:00",
-  "generated_at_text": "2026-12-21 10:04:33",
+  "generated_at": "2026-12-21T10:13:57+08:00",
+  "generated_at_text": "2026-12-21 10:13:57",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "CI152",
-      "registration": "B-18918",
-      "aircraft": "A359",
-      "origin": "TPE",
-      "destination": "KIX",
-      "route": "TPE ➔ KIX",
-      "event_time": "2026-12-21 10:08",
-      "event_ts": 1797818880,
-      "image_url": "https://t.plnspttrs.net/31625/2021956_c3f8909e99_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18918"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI81",
@@ -27,9 +14,9 @@
       "origin": "TPE",
       "destination": "LHR",
       "route": "TPE ➔ LHR",
-      "event_time": "2026-12-21 10:25",
-      "event_ts": 1797819900,
-      "image_url": "https://t.plnspttrs.net/17958/2021963_f14cc7d20d_280.jpg",
+      "event_time": "2026-12-21 10:38",
+      "event_ts": 1797820680,
+      "image_url": "https://t.plnspttrs.net/05424/2020025_5b99f3099c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18916"
     }
   ]
