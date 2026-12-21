@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-21T16:09:20+08:00",
-  "generated_at_text": "2026-12-21 16:09:20",
+  "generated_at": "2026-12-21T17:08:17+08:00",
+  "generated_at_text": "2026-12-21 17:08:17",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 4,
   "flights": [
     {
-      "flight_number": "IT202",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "TPE",
-      "destination": "NRT",
-      "route": "TPE ➔ NRT",
-      "eta_time": "2026-12-21 16:15",
-      "arr_ts": 1797840924,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
+      "flight_number": "NH596",
+      "registration": "JA614A",
+      "aircraft": "B763",
+      "origin": "MYJ",
+      "destination": "HND",
+      "route": "MYJ ➔ HND",
+      "eta_time": "2026-12-21 17:16",
+      "arr_ts": 1797844593,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
     },
     {
-      "flight_number": "NH1104",
-      "registration": "JA609A",
+      "flight_number": "HD60",
+      "registration": "JA607A",
       "aircraft": "B763",
-      "origin": "CTS",
+      "origin": "HKD",
       "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-21 16:33",
-      "arr_ts": 1797842027,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
+      "route": "HKD ➔ HND",
+      "eta_time": "2026-12-21 17:39",
+      "arr_ts": 1797845989,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
     },
     {
       "flight_number": "NH105",
@@ -36,22 +36,22 @@
       "origin": "LAX",
       "destination": "HND",
       "route": "LAX ➔ HND",
-      "eta_time": "2026-12-22 04:30",
-      "arr_ts": 1797885000,
+      "eta_time": "2026-12-22 03:58",
+      "arr_ts": 1797883081,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     },
     {
-      "flight_number": "KZ173",
-      "registration": "JA12KZ",
-      "aircraft": "B748",
-      "origin": "DFW",
+      "flight_number": "CI104",
+      "registration": "B-18918",
+      "aircraft": "A359",
+      "origin": "TPE",
       "destination": "NRT",
-      "route": "DFW ➔ NRT",
-      "eta_time": "2026-12-22 05:15",
-      "arr_ts": 1797887700,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
+      "route": "TPE ➔ NRT",
+      "eta_time": "2026-12-22 15:35",
+      "arr_ts": 1797924900,
+      "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     }
   ],
   "airports": [
