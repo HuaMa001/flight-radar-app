@@ -1,46 +1,10 @@
 {
-  "generated_at": "2026-12-21T14:10:10+08:00",
-  "generated_at_text": "2026-12-21 14:10:10",
+  "generated_at": "2026-12-21T15:09:28+08:00",
+  "generated_at_text": "2026-12-21 15:09:28",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 5,
   "flights": [
-    {
-      "flight_number": "K4528",
-      "registration": "N708CK",
-      "aircraft": "B744",
-      "origin": "LAX",
-      "destination": "NRT",
-      "route": "LAX ➔ NRT",
-      "eta_time": "2026-12-21 14:10",
-      "arr_ts": 1797833459,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/402234_1794741907.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/n708ck"
-    },
-    {
-      "flight_number": "NH836",
-      "registration": "JA894A",
-      "aircraft": "B789",
-      "origin": "CGK",
-      "destination": "NRT",
-      "route": "CGK ➔ NRT",
-      "eta_time": "2026-12-21 14:40",
-      "arr_ts": 1797835200,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
-    },
-    {
-      "flight_number": "JL512",
-      "registration": "JA15XJ",
-      "aircraft": "A359",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-21 14:54",
-      "arr_ts": 1797836045,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
-    },
     {
       "flight_number": "JL408",
       "registration": "JA861J",
@@ -48,10 +12,46 @@
       "origin": "FRA",
       "destination": "NRT",
       "route": "FRA ➔ NRT",
-      "eta_time": "2026-12-21 15:45",
-      "arr_ts": 1797839128,
+      "eta_time": "2026-12-21 15:38",
+      "arr_ts": 1797838681,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
+    },
+    {
+      "flight_number": "IT202",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "TPE",
+      "destination": "NRT",
+      "route": "TPE ➔ NRT",
+      "eta_time": "2026-12-21 16:17",
+      "arr_ts": 1797841046,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
+    },
+    {
+      "flight_number": "NH1104",
+      "registration": "JA609A",
+      "aircraft": "B763",
+      "origin": "CTS",
+      "destination": "HND",
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-21 16:25",
+      "arr_ts": 1797841500,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
+    },
+    {
+      "flight_number": "NH105",
+      "registration": "JA880A",
+      "aircraft": "B789",
+      "origin": "LAX",
+      "destination": "HND",
+      "route": "LAX ➔ HND",
+      "eta_time": "2026-12-22 04:30",
+      "arr_ts": 1797885000,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     },
     {
       "flight_number": "KZ173",
