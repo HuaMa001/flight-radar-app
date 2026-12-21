@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-21T21:04:18+08:00",
-  "generated_at_text": "2026-12-21 21:04:18",
+  "generated_at": "2026-12-21T21:13:58+08:00",
+  "generated_at_text": "2026-12-21 21:13:58",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH207",
-      "registration": "JA875A",
-      "aircraft": "B789",
-      "origin": "HND",
-      "destination": "MXP",
-      "route": "HND ➔ MXP",
-      "event_time": "2026-12-21 21:02",
-      "event_ts": 1797858120,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1450805_1787405464.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA875A"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
