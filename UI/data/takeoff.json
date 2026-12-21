@@ -1,9 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-21T10:43:59+08:00",
-  "generated_at_text": "2026-12-21 10:43:59",
+  "generated_at": "2026-12-21T10:53:54+08:00",
+  "generated_at_text": "2026-12-21 10:53:54",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 0,
-  "flights": []
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "CI81",
+      "registration": "B-18916",
+      "aircraft": "A359",
+      "origin": "TPE",
+      "destination": "LHR",
+      "route": "TPE ➔ LHR",
+      "event_time": "2026-12-21 10:58",
+      "event_ts": 1797821880,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/472630_1796023792.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-18916"
+    }
+  ]
 }
