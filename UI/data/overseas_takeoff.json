@@ -1,11 +1,24 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-21T16:24:12+08:00",
-  "generated_at_text": "2026-12-21 16:24:12",
+  "generated_at": "2026-12-21T16:34:03+08:00",
+  "generated_at_text": "2026-12-21 16:34:03",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 3,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "JL523",
+      "registration": "JA15XJ",
+      "aircraft": "A359",
+      "origin": "HND",
+      "destination": "CTS",
+      "route": "HND ➔ CTS",
+      "event_time": "2026-12-21 16:27",
+      "event_ts": 1797841620,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/903863_1796039198.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA15XJ"
+    },
     {
       "direction": "takeoff",
       "flight_number": "NH891",
@@ -14,8 +27,8 @@
       "origin": "HND",
       "destination": "SGN",
       "route": "HND ➔ SGN",
-      "event_time": "2026-12-21 16:30",
-      "event_ts": 1797841800,
+      "event_time": "2026-12-21 16:33",
+      "event_ts": 1797841980,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA923A"
     },
