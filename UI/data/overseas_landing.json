@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T22:04:16+08:00",
-  "generated_at_text": "2026-12-21 22:04:16",
+  "generated_at": "2026-12-21T23:07:44+08:00",
+  "generated_at_text": "2026-12-21 23:07:44",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 3,
@@ -12,8 +12,8 @@
       "origin": "LAX",
       "destination": "HND",
       "route": "LAX ➔ HND",
-      "eta_time": "2026-12-22 04:02",
-      "arr_ts": 1797883320,
+      "eta_time": "2026-12-22 04:07",
+      "arr_ts": 1797883624,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     },
@@ -24,8 +24,8 @@
       "origin": "DFW",
       "destination": "NRT",
       "route": "DFW ➔ NRT",
-      "eta_time": "2026-12-22 05:24",
-      "arr_ts": 1797888287,
+      "eta_time": "2026-12-22 05:35",
+      "arr_ts": 1797888918,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
