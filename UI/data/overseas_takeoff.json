@@ -1,11 +1,24 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-21T14:05:16+08:00",
-  "generated_at_text": "2026-12-21 14:05:16",
+  "generated_at": "2026-12-21T14:14:11+08:00",
+  "generated_at_text": "2026-12-21 14:14:11",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "HD59",
+      "registration": "JA607A",
+      "aircraft": "B763",
+      "origin": "HND",
+      "destination": "HKD",
+      "route": "HND ➔ HKD",
+      "event_time": "2026-12-21 14:05",
+      "event_ts": 1797833100,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA607A"
+    },
     {
       "direction": "takeoff",
       "flight_number": "BC519",
