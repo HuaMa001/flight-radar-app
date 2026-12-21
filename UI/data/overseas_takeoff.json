@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-21T16:04:15+08:00",
-  "generated_at_text": "2026-12-21 16:04:15",
+  "generated_at": "2026-12-21T16:14:17+08:00",
+  "generated_at_text": "2026-12-21 16:14:17",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 1,
@@ -16,7 +16,7 @@
       "route": "NRT ➔ ANC",
       "event_time": "2026-12-21 16:10",
       "event_ts": 1797840600,
-      "image_url": "https://t.plnspttrs.net/47661/1966828_be486abedb_280.jpg",
+      "image_url": "https://cdn.jetphotos.com/640cb/5/402234_1794741907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/N708CK"
     }
   ],
