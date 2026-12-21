@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T01:08:30+08:00",
-  "generated_at_text": "2026-12-22 01:08:30",
+  "generated_at": "2026-12-22T02:09:40+08:00",
+  "generated_at_text": "2026-12-22 02:09:40",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 4,
@@ -12,9 +12,9 @@
       "origin": "SFO",
       "destination": "TPE",
       "route": "SFO ➔ TPE",
-      "eta_time": "2026-12-22 05:01",
-      "arr_ts": 1797886885,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
+      "eta_time": "2026-12-22 05:24",
+      "arr_ts": 1797888285,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/745496_1796025800.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     },
     {
@@ -24,8 +24,8 @@
       "origin": "YVR",
       "destination": "TPE",
       "route": "YVR ➔ TPE",
-      "eta_time": "2026-12-22 05:29",
-      "arr_ts": 1797888592,
+      "eta_time": "2026-12-22 05:26",
+      "arr_ts": 1797888364,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1315111_1795428138.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
@@ -36,9 +36,9 @@
       "origin": "SFO",
       "destination": "TPE",
       "route": "SFO ➔ TPE",
-      "eta_time": "2026-12-22 05:46",
-      "arr_ts": 1797889592,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
+      "eta_time": "2026-12-22 06:17",
+      "arr_ts": 1797891420,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1200983_1796081842.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
     {
