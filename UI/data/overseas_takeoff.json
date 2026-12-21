@@ -1,23 +1,36 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-21T16:14:17+08:00",
-  "generated_at_text": "2026-12-21 16:14:17",
+  "generated_at": "2026-12-21T16:24:12+08:00",
+  "generated_at_text": "2026-12-21 16:24:12",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "K4529",
-      "registration": "N708CK",
-      "aircraft": "B744",
-      "origin": "NRT",
-      "destination": "ANC",
-      "route": "NRT ➔ ANC",
-      "event_time": "2026-12-21 16:10",
-      "event_ts": 1797840600,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/402234_1794741907.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/N708CK"
+      "flight_number": "NH891",
+      "registration": "JA923A",
+      "aircraft": "B789",
+      "origin": "HND",
+      "destination": "SGN",
+      "route": "HND ➔ SGN",
+      "event_time": "2026-12-21 16:30",
+      "event_ts": 1797841800,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA923A"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "JL51",
+      "registration": "JA869J",
+      "aircraft": "B789",
+      "origin": "HND",
+      "destination": "SYD",
+      "route": "HND ➔ SYD",
+      "event_time": "2026-12-21 18:15",
+      "event_ts": 1797848100,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA869J"
     }
   ],
   "airports": [
