@@ -1,23 +1,9 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-21T23:34:15+08:00",
-  "generated_at_text": "2026-12-21 23:34:15",
+  "generated_at": "2026-12-21T23:44:06+08:00",
+  "generated_at_text": "2026-12-21 23:44:06",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "BR71",
-      "registration": "B-16706",
-      "aircraft": "B77W",
-      "origin": "TPE",
-      "destination": "MUC",
-      "route": "TPE ➔ MUC",
-      "event_time": "2026-12-21 23:44",
-      "event_ts": 1797867840,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-16706"
-    }
-  ]
+  "flight_count": 0,
+  "flights": []
 }
