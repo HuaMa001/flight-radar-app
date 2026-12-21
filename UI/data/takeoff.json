@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-21T21:13:58+08:00",
-  "generated_at_text": "2026-12-21 21:13:58",
+  "generated_at": "2026-12-21T21:23:59+08:00",
+  "generated_at_text": "2026-12-21 21:23:59",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "BR205",
-      "registration": "B-17812",
-      "aircraft": "B78X",
-      "origin": "TPE",
-      "destination": "BKK",
-      "route": "TPE ➔ BKK",
-      "event_time": "2026-12-21 21:08",
-      "event_ts": 1797858480,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-17812"
-    },
     {
       "direction": "takeoff",
       "flight_number": "JX101",
