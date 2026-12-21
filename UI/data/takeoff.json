@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-22T06:43:58+08:00",
-  "generated_at_text": "2026-12-22 06:43:58",
+  "generated_at": "2026-12-22T06:53:51+08:00",
+  "generated_at_text": "2026-12-22 06:53:51",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 3,
   "flights": [
     {
       "direction": "takeoff",
@@ -31,6 +31,19 @@
       "event_ts": 1797898500,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18311"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "CI501",
+      "registration": "B-18007",
+      "aircraft": "B77W",
+      "origin": "TPE",
+      "destination": "PVG",
+      "route": "TPE ➔ PVG",
+      "event_time": "2026-12-22 08:45",
+      "event_ts": 1797900300,
+      "image_url": "https://t.plnspttrs.net/47069/2021962_1f18392385_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18007"
     }
   ]
 }
