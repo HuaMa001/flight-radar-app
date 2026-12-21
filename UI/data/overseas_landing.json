@@ -1,33 +1,21 @@
 {
-  "generated_at": "2026-12-21T07:08:03+08:00",
-  "generated_at_text": "2026-12-21 07:08:03",
+  "generated_at": "2026-12-21T08:09:25+08:00",
+  "generated_at_text": "2026-12-21 08:09:25",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 6,
+  "arrival_count": 5,
   "flights": [
     {
-      "flight_number": "NH204",
-      "registration": "JA875A",
-      "aircraft": "B789",
-      "origin": "FRA",
+      "flight_number": "HD12",
+      "registration": "JA607A",
+      "aircraft": "B763",
+      "origin": "CTS",
       "destination": "HND",
-      "route": "FRA ➔ HND",
-      "eta_time": "2026-12-21 07:19",
-      "arr_ts": 1797808773,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1450805_1787405464.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja875a"
-    },
-    {
-      "flight_number": "K4550",
-      "registration": "N794CK",
-      "aircraft": "B77L",
-      "origin": "ORD",
-      "destination": "NRT",
-      "route": "ORD ➔ NRT",
-      "eta_time": "2026-12-21 07:29",
-      "arr_ts": 1797809348,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/654788_1793872918.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/n794ck"
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-21 08:43",
+      "arr_ts": 1797813796,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
     },
     {
       "flight_number": "LH716",
@@ -36,8 +24,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-21 09:36",
-      "arr_ts": 1797816983,
+      "eta_time": "2026-12-21 09:38",
+      "arr_ts": 1797817093,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1470501_1793540045.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyr"
     },
@@ -48,22 +36,22 @@
       "origin": "HEL",
       "destination": "HND",
       "route": "HEL ➔ HND",
-      "eta_time": "2026-12-21 12:56",
-      "arr_ts": 1797829000,
+      "eta_time": "2026-12-21 12:53",
+      "arr_ts": 1797828839,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
     },
     {
-      "flight_number": "K4528",
-      "registration": "N708CK",
-      "aircraft": "B744",
-      "origin": "LAX",
+      "flight_number": "NH836",
+      "registration": "JA894A",
+      "aircraft": "B789",
+      "origin": "CGK",
       "destination": "NRT",
-      "route": "LAX ➔ NRT",
-      "eta_time": "2026-12-21 13:43",
-      "arr_ts": 1797831801,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/402234_1794741907.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/n708ck"
+      "route": "CGK ➔ NRT",
+      "eta_time": "2026-12-21 14:10",
+      "arr_ts": 1797833417,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
     },
     {
       "flight_number": "JL408",
@@ -72,8 +60,8 @@
       "origin": "FRA",
       "destination": "NRT",
       "route": "FRA ➔ NRT",
-      "eta_time": "2026-12-21 15:40",
-      "arr_ts": 1797838856,
+      "eta_time": "2026-12-21 15:49",
+      "arr_ts": 1797839390,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     }
