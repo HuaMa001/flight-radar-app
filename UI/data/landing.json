@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T15:09:28+08:00",
-  "generated_at_text": "2026-12-21 15:09:28",
+  "generated_at": "2026-12-21T16:09:20+08:00",
+  "generated_at_text": "2026-12-21 16:09:20",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 8,
@@ -12,8 +12,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-21 16:12",
-      "arr_ts": 1797840759,
+      "eta_time": "2026-12-21 16:29",
+      "arr_ts": 1797841783,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
@@ -24,8 +24,8 @@
       "origin": "KIX",
       "destination": "TPE",
       "route": "KIX ➔ TPE",
-      "eta_time": "2026-12-21 16:45",
-      "arr_ts": 1797842726,
+      "eta_time": "2026-12-21 16:51",
+      "arr_ts": 1797843069,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
@@ -36,8 +36,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-21 16:55",
-      "arr_ts": 1797843357,
+      "eta_time": "2026-12-21 16:57",
+      "arr_ts": 1797843428,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },

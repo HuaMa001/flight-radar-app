@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-21T15:09:28+08:00",
-  "generated_at_text": "2026-12-21 15:09:28",
+  "generated_at": "2026-12-21T16:09:20+08:00",
+  "generated_at_text": "2026-12-21 16:09:20",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 5,
+  "arrival_count": 4,
   "flights": [
-    {
-      "flight_number": "JL408",
-      "registration": "JA861J",
-      "aircraft": "B789",
-      "origin": "FRA",
-      "destination": "NRT",
-      "route": "FRA ➔ NRT",
-      "eta_time": "2026-12-21 15:38",
-      "arr_ts": 1797838681,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
-    },
     {
       "flight_number": "IT202",
       "registration": "B-50033",
@@ -24,8 +12,8 @@
       "origin": "TPE",
       "destination": "NRT",
       "route": "TPE ➔ NRT",
-      "eta_time": "2026-12-21 16:17",
-      "arr_ts": 1797841046,
+      "eta_time": "2026-12-21 16:15",
+      "arr_ts": 1797840924,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
@@ -36,8 +24,8 @@
       "origin": "CTS",
       "destination": "HND",
       "route": "CTS ➔ HND",
-      "eta_time": "2026-12-21 16:25",
-      "arr_ts": 1797841500,
+      "eta_time": "2026-12-21 16:33",
+      "arr_ts": 1797842027,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
     },
