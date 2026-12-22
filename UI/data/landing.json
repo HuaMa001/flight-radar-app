@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-22T09:08:36+08:00",
-  "generated_at_text": "2026-12-22 09:08:36",
+  "generated_at": "2026-12-22T10:09:15+08:00",
+  "generated_at_text": "2026-12-22 10:09:15",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 5,
+  "arrival_count": 6,
   "flights": [
+    {
+      "flight_number": "MH366",
+      "registration": "9M-MTM",
+      "aircraft": "A333",
+      "origin": "KUL",
+      "destination": "TPE",
+      "route": "KUL ➔ TPE",
+      "eta_time": "2026-12-22 14:10",
+      "arr_ts": 1797919800,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
+    },
     {
       "flight_number": "CI185",
       "registration": "B-18101",
@@ -48,9 +60,9 @@
       "origin": "LHR",
       "destination": "TPE",
       "route": "LHR ➔ TPE",
-      "eta_time": "2026-12-22 18:37",
-      "arr_ts": 1797935833,
-      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
+      "eta_time": "2026-12-22 18:41",
+      "arr_ts": 1797936119,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/472630_1796023792.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
     {
