@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-23T00:09:33+08:00",
-  "generated_at_text": "2026-12-23 00:09:33",
+  "generated_at": "2026-12-23T01:08:34+08:00",
+  "generated_at_text": "2026-12-23 01:08:34",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 4,
   "flights": [
+    {
+      "flight_number": "JX102",
+      "registration": "B-58553",
+      "aircraft": "A35K",
+      "origin": "PRG",
+      "destination": "TPE",
+      "route": "PRG ➔ TPE",
+      "eta_time": "2026-12-23 06:52",
+      "arr_ts": 1797979925,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2571401_1796293551.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
+    },
     {
       "flight_number": "BR72",
       "registration": "B-16706",
@@ -13,21 +25,9 @@
       "destination": "TPE",
       "route": "MUC ➔ TPE",
       "eta_time": "2026-12-23 06:58",
-      "arr_ts": 1797980286,
+      "arr_ts": 1797980336,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
-    },
-    {
-      "flight_number": "JX102",
-      "registration": "B-58553",
-      "aircraft": "A35K",
-      "origin": "PRG",
-      "destination": "TPE",
-      "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-23 07:43",
-      "arr_ts": 1797983008,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2571401_1796293551.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
     {
       "flight_number": "AK178",
