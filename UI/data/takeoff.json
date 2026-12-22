@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-23T00:24:04+08:00",
-  "generated_at_text": "2026-12-23 00:24:04",
+  "generated_at": "2026-12-23T00:34:10+08:00",
+  "generated_at_text": "2026-12-23 00:34:10",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "CI32",
-      "registration": "B-18007",
-      "aircraft": "B77W",
-      "origin": "TPE",
-      "destination": "YVR",
-      "route": "TPE ➔ YVR",
-      "event_time": "2026-12-23 00:24",
-      "event_ts": 1797956640,
-      "image_url": "https://t.plnspttrs.net/47069/2021962_1f18392385_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18007"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI22",
@@ -27,8 +14,8 @@
       "origin": "TPE",
       "destination": "SEA",
       "route": "TPE ➔ SEA",
-      "event_time": "2026-12-23 00:26",
-      "event_ts": 1797956760,
+      "event_time": "2026-12-23 00:37",
+      "event_ts": 1797957420,
       "image_url": "https://t.plnspttrs.net/17958/2021963_f14cc7d20d_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18916"
     }
