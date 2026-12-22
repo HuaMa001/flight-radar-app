@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-22T14:09:32+08:00",
-  "generated_at_text": "2026-12-22 14:09:32",
+  "generated_at": "2026-12-22T15:09:14+08:00",
+  "generated_at_text": "2026-12-22 15:09:14",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 8,
+  "arrival_count": 9,
   "flights": [
-    {
-      "flight_number": "CI185",
-      "registration": "B-18101",
-      "aircraft": "A21N",
-      "origin": "GMP",
-      "destination": "KHH",
-      "route": "GMP ➔ KHH",
-      "eta_time": "2026-12-22 14:10",
-      "arr_ts": 1797919800,
-      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
-    },
-    {
-      "flight_number": "CI502",
-      "registration": "B-18007",
-      "aircraft": "B77W",
-      "origin": "PVG",
-      "destination": "TPE",
-      "route": "PVG ➔ TPE",
-      "eta_time": "2026-12-22 14:45",
-      "arr_ts": 1797921953,
-      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
-    },
     {
       "flight_number": "MH366",
       "registration": "9M-MTM",
@@ -36,8 +12,8 @@
       "origin": "KUL",
       "destination": "TPE",
       "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-22 15:52",
-      "arr_ts": 1797925937,
+      "eta_time": "2026-12-22 15:53",
+      "arr_ts": 1797925980,
       "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
     },
@@ -48,8 +24,8 @@
       "origin": "HAN",
       "destination": "TPE",
       "route": "HAN ➔ TPE",
-      "eta_time": "2026-12-22 16:10",
-      "arr_ts": 1797927021,
+      "eta_time": "2026-12-22 16:15",
+      "arr_ts": 1797927314,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
@@ -60,8 +36,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-22 16:31",
-      "arr_ts": 1797928274,
+      "eta_time": "2026-12-22 16:28",
+      "arr_ts": 1797928100,
       "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
@@ -72,8 +48,8 @@
       "origin": "LHR",
       "destination": "TPE",
       "route": "LHR ➔ TPE",
-      "eta_time": "2026-12-22 18:14",
-      "arr_ts": 1797934449,
+      "eta_time": "2026-12-22 18:09",
+      "arr_ts": 1797934188,
       "image_url": "https://cdn.jetphotos.com/640cb/6/486816_1796230094.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
@@ -88,6 +64,42 @@
       "arr_ts": 1797944100,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
+    },
+    {
+      "flight_number": "CI504",
+      "registration": "B-18007",
+      "aircraft": "B77W",
+      "origin": "PVG",
+      "destination": "TPE",
+      "route": "PVG ➔ TPE",
+      "eta_time": "2026-12-22 21:55",
+      "arr_ts": 1797947700,
+      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
+    },
+    {
+      "flight_number": "CI177",
+      "registration": "B-18101",
+      "aircraft": "A21N",
+      "origin": "KIX",
+      "destination": "KHH",
+      "route": "KIX ➔ KHH",
+      "eta_time": "2026-12-22 22:45",
+      "arr_ts": 1797950700,
+      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
+      "flight_number": "BR72",
+      "registration": "B-16706",
+      "aircraft": "B77W",
+      "origin": "MUC",
+      "destination": "TPE",
+      "route": "MUC ➔ TPE",
+      "eta_time": "2026-12-23 06:30",
+      "arr_ts": 1797978600,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
     {
       "flight_number": "JX102",

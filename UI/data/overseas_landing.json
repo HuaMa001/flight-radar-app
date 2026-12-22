@@ -1,46 +1,10 @@
 {
-  "generated_at": "2026-12-22T14:09:32+08:00",
-  "generated_at_text": "2026-12-22 14:09:32",
+  "generated_at": "2026-12-22T15:09:14+08:00",
+  "generated_at_text": "2026-12-22 15:09:14",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 8,
+  "arrival_count": 7,
   "flights": [
-    {
-      "flight_number": "NH836",
-      "registration": "JA894A",
-      "aircraft": "B789",
-      "origin": "CGK",
-      "destination": "NRT",
-      "route": "CGK ➔ NRT",
-      "eta_time": "2026-12-22 14:08",
-      "arr_ts": 1797919690,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
-    },
-    {
-      "flight_number": "HD24",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-22 14:10",
-      "arr_ts": 1797919800,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
-    },
-    {
-      "flight_number": "5Y4316",
-      "registration": "N780BA",
-      "aircraft": "BLCF",
-      "origin": "ANC",
-      "destination": "NGO",
-      "route": "ANC ➔ NGO",
-      "eta_time": "2026-12-22 14:18",
-      "arr_ts": 1797920310,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/555480_1794556756.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/n780ba"
-    },
     {
       "flight_number": "JL67",
       "registration": "JA861J",
@@ -48,10 +12,22 @@
       "origin": "SEA",
       "destination": "NRT",
       "route": "SEA ➔ NRT",
-      "eta_time": "2026-12-22 15:20",
-      "arr_ts": 1797924035,
+      "eta_time": "2026-12-22 15:21",
+      "arr_ts": 1797924068,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
+    },
+    {
+      "flight_number": "JL516",
+      "registration": "JA15XJ",
+      "aircraft": "A359",
+      "origin": "CTS",
+      "destination": "HND",
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-22 16:35",
+      "arr_ts": 1797928500,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
     },
     {
       "flight_number": "JL52",
@@ -60,8 +36,8 @@
       "origin": "SYD",
       "destination": "HND",
       "route": "SYD ➔ HND",
-      "eta_time": "2026-12-22 16:34",
-      "arr_ts": 1797928493,
+      "eta_time": "2026-12-22 16:39",
+      "arr_ts": 1797928761,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
     },
@@ -72,8 +48,8 @@
       "origin": "LHR",
       "destination": "HND",
       "route": "LHR ➔ HND",
-      "eta_time": "2026-12-22 17:25",
-      "arr_ts": 1797931500,
+      "eta_time": "2026-12-22 17:27",
+      "arr_ts": 1797931668,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     },
@@ -100,6 +76,18 @@
       "arr_ts": 1797990300,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1470501_1793540045.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyr"
+    },
+    {
+      "flight_number": "KE703",
+      "registration": "HL7628",
+      "aircraft": "A388",
+      "origin": "ICN",
+      "destination": "NRT",
+      "route": "ICN ➔ NRT",
+      "eta_time": "2026-12-23 11:25",
+      "arr_ts": 1797996300,
+      "image_url": "https://t.plnspttrs.net/21608/1957507_43aac0c671_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/hl7628"
     }
   ],
   "airports": [
