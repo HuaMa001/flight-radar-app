@@ -1,38 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-22T16:44:00+08:00",
-  "generated_at_text": "2026-12-22 16:44:00",
+  "generated_at": "2026-12-22T16:54:02+08:00",
+  "generated_at_text": "2026-12-22 16:54:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "JL773",
-      "registration": "JA861J",
-      "aircraft": "B789",
-      "origin": "NRT",
-      "destination": "MEL",
-      "route": "NRT ➔ MEL",
-      "event_time": "2026-12-22 16:55",
-      "event_ts": 1797929700,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA861J"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "NH835",
-      "registration": "JA894A",
-      "aircraft": "B789",
-      "origin": "NRT",
-      "destination": "CGK",
-      "route": "NRT ➔ CGK",
-      "event_time": "2026-12-22 17:00",
-      "event_ts": 1797930000,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/903156_1796042189.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA894A"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
