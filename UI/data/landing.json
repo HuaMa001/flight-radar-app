@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T01:08:34+08:00",
-  "generated_at_text": "2026-12-23 01:08:34",
+  "generated_at": "2026-12-23T02:08:15+08:00",
+  "generated_at_text": "2026-12-23 02:08:15",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 4,
@@ -12,8 +12,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-23 06:52",
-      "arr_ts": 1797979925,
+      "eta_time": "2026-12-23 06:57",
+      "arr_ts": 1797980267,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2571401_1796293551.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
@@ -25,7 +25,7 @@
       "destination": "TPE",
       "route": "MUC ➔ TPE",
       "eta_time": "2026-12-23 06:58",
-      "arr_ts": 1797980336,
+      "arr_ts": 1797980304,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
