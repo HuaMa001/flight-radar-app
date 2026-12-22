@@ -1,23 +1,9 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-22T10:25:01+08:00",
-  "generated_at_text": "2026-12-22 10:25:01",
+  "generated_at": "2026-12-22T10:34:20+08:00",
+  "generated_at_text": "2026-12-22 10:34:20",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "BR116",
-      "registration": "B-17812",
-      "aircraft": "B78X",
-      "origin": "TPE",
-      "destination": "CTS",
-      "route": "TPE ➔ CTS",
-      "event_time": "2026-12-22 10:28",
-      "event_ts": 1797906480,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-17812"
-    }
-  ]
+  "flight_count": 0,
+  "flights": []
 }
