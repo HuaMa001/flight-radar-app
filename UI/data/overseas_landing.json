@@ -1,46 +1,10 @@
 {
-  "generated_at": "2026-12-22T18:08:31+08:00",
-  "generated_at_text": "2026-12-22 18:08:31",
+  "generated_at": "2026-12-22T19:10:48+08:00",
+  "generated_at_text": "2026-12-22 19:10:48",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 8,
   "flights": [
-    {
-      "flight_number": "NH264",
-      "registration": "JA609A",
-      "aircraft": "B763",
-      "origin": "FUK",
-      "destination": "HND",
-      "route": "FUK ➔ HND",
-      "eta_time": "2026-12-22 18:11",
-      "arr_ts": 1797934293,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
-    },
-    {
-      "flight_number": "HD32",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-22 18:42",
-      "arr_ts": 1797936150,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
-    },
-    {
-      "flight_number": "BC618",
-      "registration": "JA73AB",
-      "aircraft": "B738",
-      "origin": "SHI",
-      "destination": "HND",
-      "route": "SHI ➔ HND",
-      "eta_time": "2026-12-22 18:46",
-      "arr_ts": 1797936395,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja73ab"
-    },
     {
       "flight_number": "NH266",
       "registration": "JA614A",
@@ -48,8 +12,8 @@
       "origin": "FUK",
       "destination": "HND",
       "route": "FUK ➔ HND",
-      "eta_time": "2026-12-22 19:28",
-      "arr_ts": 1797938882,
+      "eta_time": "2026-12-22 19:17",
+      "arr_ts": 1797938238,
       "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
     },
@@ -60,10 +24,22 @@
       "origin": "TPE",
       "destination": "NGO",
       "route": "TPE ➔ NGO",
-      "eta_time": "2026-12-22 19:50",
-      "arr_ts": 1797940200,
+      "eta_time": "2026-12-22 20:54",
+      "arr_ts": 1797944045,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
+    },
+    {
+      "flight_number": "JL974",
+      "registration": "JA05RK",
+      "aircraft": "B738",
+      "origin": "ISG",
+      "destination": "HND",
+      "route": "ISG ➔ HND",
+      "eta_time": "2026-12-22 20:59",
+      "arr_ts": 1797944364,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2166300_1793648738.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja05rk"
     },
     {
       "flight_number": "NH208",
@@ -72,10 +48,34 @@
       "origin": "MXP",
       "destination": "HND",
       "route": "MXP ➔ HND",
-      "eta_time": "2026-12-23 05:47",
-      "arr_ts": 1797976078,
+      "eta_time": "2026-12-23 05:25",
+      "arr_ts": 1797974735,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1450805_1787405464.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja875a"
+    },
+    {
+      "flight_number": "K4556",
+      "registration": "N794CK",
+      "aircraft": "B77L",
+      "origin": "ORD",
+      "destination": "NRT",
+      "route": "ORD ➔ NRT",
+      "eta_time": "2026-12-23 07:00",
+      "arr_ts": 1797980400,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/654788_1793872918.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/n794ck"
+    },
+    {
+      "flight_number": "KZ101",
+      "registration": "JA12KZ",
+      "aircraft": "B748",
+      "origin": "LAX",
+      "destination": "NRT",
+      "route": "LAX ➔ NRT",
+      "eta_time": "2026-12-23 09:00",
+      "arr_ts": 1797987600,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
     {
       "flight_number": "LH716",
