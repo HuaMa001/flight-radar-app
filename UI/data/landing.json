@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-22T11:09:12+08:00",
-  "generated_at_text": "2026-12-22 11:09:12",
+  "generated_at": "2026-12-22T12:09:16+08:00",
+  "generated_at_text": "2026-12-22 12:09:16",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 6,
+  "arrival_count": 7,
   "flights": [
     {
-      "flight_number": "MH366",
-      "registration": "9M-MTM",
-      "aircraft": "A333",
-      "origin": "KUL",
+      "flight_number": "IT247",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "HSG",
       "destination": "TPE",
-      "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-22 14:10",
-      "arr_ts": 1797919800,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
+      "route": "HSG ➔ TPE",
+      "eta_time": "2026-12-22 13:51",
+      "arr_ts": 1797918667,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
     {
       "flight_number": "CI185",
@@ -24,8 +24,8 @@
       "origin": "GMP",
       "destination": "KHH",
       "route": "GMP ➔ KHH",
-      "eta_time": "2026-12-22 14:10",
-      "arr_ts": 1797919800,
+      "eta_time": "2026-12-22 13:52",
+      "arr_ts": 1797918721,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -54,14 +54,26 @@
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
     {
+      "flight_number": "MH366",
+      "registration": "9M-MTM",
+      "aircraft": "A333",
+      "origin": "KUL",
+      "destination": "TPE",
+      "route": "KUL ➔ TPE",
+      "eta_time": "2026-12-22 15:48",
+      "arr_ts": 1797925711,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
+    },
+    {
       "flight_number": "CI82",
       "registration": "B-18916",
       "aircraft": "A359",
       "origin": "LHR",
       "destination": "TPE",
       "route": "LHR ➔ TPE",
-      "eta_time": "2026-12-22 18:38",
-      "arr_ts": 1797935891,
+      "eta_time": "2026-12-22 18:35",
+      "arr_ts": 1797935758,
       "image_url": "https://cdn.jetphotos.com/640cb/6/486816_1796230094.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
