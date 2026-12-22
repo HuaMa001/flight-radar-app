@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-22T12:09:16+08:00",
-  "generated_at_text": "2026-12-22 12:09:16",
+  "generated_at": "2026-12-22T13:09:12+08:00",
+  "generated_at_text": "2026-12-22 13:09:12",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 7,
+  "arrival_count": 8,
   "flights": [
-    {
-      "flight_number": "IT247",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "HSG",
-      "destination": "TPE",
-      "route": "HSG ➔ TPE",
-      "eta_time": "2026-12-22 13:51",
-      "arr_ts": 1797918667,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
-    },
     {
       "flight_number": "CI185",
       "registration": "B-18101",
@@ -24,10 +12,22 @@
       "origin": "GMP",
       "destination": "KHH",
       "route": "GMP ➔ KHH",
-      "eta_time": "2026-12-22 13:52",
-      "arr_ts": 1797918721,
+      "eta_time": "2026-12-22 13:56",
+      "arr_ts": 1797919006,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
+      "flight_number": "IT247",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "HSG",
+      "destination": "TPE",
+      "route": "HSG ➔ TPE",
+      "eta_time": "2026-12-22 14:02",
+      "arr_ts": 1797919360,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
     {
       "flight_number": "CI502",
@@ -60,10 +60,22 @@
       "origin": "KUL",
       "destination": "TPE",
       "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-22 15:48",
-      "arr_ts": 1797925711,
+      "eta_time": "2026-12-22 15:50",
+      "arr_ts": 1797925833,
       "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
+    },
+    {
+      "flight_number": "JX801",
+      "registration": "B-58554",
+      "aircraft": "A35K",
+      "origin": "NRT",
+      "destination": "TPE",
+      "route": "NRT ➔ TPE",
+      "eta_time": "2026-12-22 16:50",
+      "arr_ts": 1797929400,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
     {
       "flight_number": "CI82",
@@ -72,8 +84,8 @@
       "origin": "LHR",
       "destination": "TPE",
       "route": "LHR ➔ TPE",
-      "eta_time": "2026-12-22 18:35",
-      "arr_ts": 1797935758,
+      "eta_time": "2026-12-22 18:19",
+      "arr_ts": 1797934748,
       "image_url": "https://cdn.jetphotos.com/640cb/6/486816_1796230094.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
