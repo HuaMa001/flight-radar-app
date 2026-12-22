@@ -1,37 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-23T07:44:13+08:00",
-  "generated_at_text": "2026-12-23 07:44:13",
+  "generated_at": "2026-12-23T07:54:17+08:00",
+  "generated_at_text": "2026-12-23 07:54:17",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 4,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "JL47",
-      "registration": "JA869J",
-      "aircraft": "B789",
-      "origin": "HND",
-      "destination": "HEL",
-      "route": "HND ➔ HEL",
-      "event_time": "2026-12-23 07:39",
-      "event_ts": 1797982740,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA869J"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "JL505",
-      "registration": "JA15XJ",
-      "aircraft": "A359",
-      "origin": "HND",
-      "destination": "CTS",
-      "route": "HND ➔ CTS",
-      "event_time": "2026-12-23 07:43",
-      "event_ts": 1797982980,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/903863_1796039198.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA15XJ"
-    },
     {
       "direction": "takeoff",
       "flight_number": "NH861",
@@ -47,6 +21,19 @@
     },
     {
       "direction": "takeoff",
+      "flight_number": "BC303",
+      "registration": "JA73AB",
+      "aircraft": "B738",
+      "origin": "HND",
+      "destination": "KOJ",
+      "route": "HND ➔ KOJ",
+      "event_time": "2026-12-23 07:54",
+      "event_ts": 1797983640,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA73AB"
+    },
+    {
+      "direction": "takeoff",
       "flight_number": "CI151",
       "registration": "B-18311",
       "aircraft": "A333",
@@ -57,6 +44,19 @@
       "event_ts": 1797987000,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18311"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "NH223",
+      "registration": "JA875A",
+      "aircraft": "B789",
+      "origin": "HND",
+      "destination": "FRA",
+      "route": "HND ➔ FRA",
+      "event_time": "2026-12-23 09:40",
+      "event_ts": 1797990000,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1450805_1787405464.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA875A"
     }
   ],
   "airports": [
