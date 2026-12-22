@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-22T15:09:14+08:00",
-  "generated_at_text": "2026-12-22 15:09:14",
+  "generated_at": "2026-12-22T16:04:17+08:00",
+  "generated_at_text": "2026-12-22 16:04:17",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "arrival_count": 7,
   "flights": [
-    {
-      "flight_number": "JL67",
-      "registration": "JA861J",
-      "aircraft": "B789",
-      "origin": "SEA",
-      "destination": "NRT",
-      "route": "SEA ➔ NRT",
-      "eta_time": "2026-12-22 15:21",
-      "arr_ts": 1797924068,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
-    },
     {
       "flight_number": "JL516",
       "registration": "JA15XJ",
@@ -24,8 +12,8 @@
       "origin": "CTS",
       "destination": "HND",
       "route": "CTS ➔ HND",
-      "eta_time": "2026-12-22 16:35",
-      "arr_ts": 1797928500,
+      "eta_time": "2026-12-22 16:31",
+      "arr_ts": 1797928274,
       "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
     },
@@ -36,8 +24,8 @@
       "origin": "SYD",
       "destination": "HND",
       "route": "SYD ➔ HND",
-      "eta_time": "2026-12-22 16:39",
-      "arr_ts": 1797928761,
+      "eta_time": "2026-12-22 16:34",
+      "arr_ts": 1797928482,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
     },
@@ -48,10 +36,22 @@
       "origin": "LHR",
       "destination": "HND",
       "route": "LHR ➔ HND",
-      "eta_time": "2026-12-22 17:27",
-      "arr_ts": 1797931668,
+      "eta_time": "2026-12-22 17:29",
+      "arr_ts": 1797931777,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
+    },
+    {
+      "flight_number": "NU44",
+      "registration": "JA06RK",
+      "aircraft": "B738",
+      "origin": "OKA",
+      "destination": "NGO",
+      "route": "OKA ➔ NGO",
+      "eta_time": "2026-12-22 17:31",
+      "arr_ts": 1797931861,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1805073_1793986470.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja06rk"
     },
     {
       "flight_number": "NH208",

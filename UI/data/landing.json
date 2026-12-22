@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-22T15:09:14+08:00",
-  "generated_at_text": "2026-12-22 15:09:14",
+  "generated_at": "2026-12-22T16:04:17+08:00",
+  "generated_at_text": "2026-12-22 16:04:17",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 9,
+  "arrival_count": 10,
   "flights": [
-    {
-      "flight_number": "MH366",
-      "registration": "9M-MTM",
-      "aircraft": "A333",
-      "origin": "KUL",
-      "destination": "TPE",
-      "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-22 15:53",
-      "arr_ts": 1797925980,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
-    },
     {
       "flight_number": "CI792",
       "registration": "B-18311",
@@ -24,8 +12,8 @@
       "origin": "HAN",
       "destination": "TPE",
       "route": "HAN ➔ TPE",
-      "eta_time": "2026-12-22 16:15",
-      "arr_ts": 1797927314,
+      "eta_time": "2026-12-22 16:31",
+      "arr_ts": 1797928292,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
@@ -36,10 +24,22 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-22 16:28",
-      "arr_ts": 1797928100,
+      "eta_time": "2026-12-22 16:35",
+      "arr_ts": 1797928542,
       "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
+    },
+    {
+      "flight_number": "BR870",
+      "registration": "B-16715",
+      "aircraft": "B77W",
+      "origin": "HKG",
+      "destination": "TPE",
+      "route": "HKG ➔ TPE",
+      "eta_time": "2026-12-22 17:10",
+      "arr_ts": 1797930600,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     },
     {
       "flight_number": "CI82",
@@ -49,9 +49,21 @@
       "destination": "TPE",
       "route": "LHR ➔ TPE",
       "eta_time": "2026-12-22 18:09",
-      "arr_ts": 1797934188,
+      "arr_ts": 1797934159,
       "image_url": "https://cdn.jetphotos.com/640cb/6/486816_1796230094.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
+    },
+    {
+      "flight_number": "BR115",
+      "registration": "B-17812",
+      "aircraft": "B78X",
+      "origin": "CTS",
+      "destination": "TPE",
+      "route": "CTS ➔ TPE",
+      "eta_time": "2026-12-22 19:10",
+      "arr_ts": 1797937837,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
     {
       "flight_number": "CI105",
