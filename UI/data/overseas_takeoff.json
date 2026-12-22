@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-23T07:04:19+08:00",
-  "generated_at_text": "2026-12-23 07:04:19",
+  "generated_at": "2026-12-23T07:14:03+08:00",
+  "generated_at_text": "2026-12-23 07:14:03",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 4,
+  "flight_count": 3,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH603",
-      "registration": "JA614A",
-      "aircraft": "B763",
-      "origin": "HND",
-      "destination": "KMI",
-      "route": "HND ➔ KMI",
-      "event_time": "2026-12-23 07:04",
-      "event_ts": 1797980640,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1120437_1795875187.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA614A"
-    },
     {
       "direction": "takeoff",
       "flight_number": "JL47",

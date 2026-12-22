@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-23T07:04:19+08:00",
-  "generated_at_text": "2026-12-23 07:04:19",
+  "generated_at": "2026-12-23T07:14:03+08:00",
+  "generated_at_text": "2026-12-23 07:14:03",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 3,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "IT236",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "TPE",
-      "destination": "HKD",
-      "route": "TPE ➔ HKD",
-      "event_time": "2026-12-23 06:55",
-      "event_ts": 1797980100,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1549834_1795428201.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-50033"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI164",
@@ -27,10 +14,36 @@
       "origin": "KHH",
       "destination": "ICN",
       "route": "KHH ➔ ICN",
-      "event_time": "2026-12-23 07:05",
-      "event_ts": 1797980700,
+      "event_time": "2026-12-23 07:14",
+      "event_ts": 1797981240,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18101"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "IT236",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "TPE",
+      "destination": "HKD",
+      "route": "TPE ➔ HKD",
+      "event_time": "2026-12-23 07:14",
+      "event_ts": 1797981240,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1549834_1795428201.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-50033"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "CI761",
+      "registration": "B-18918",
+      "aircraft": "A359",
+      "origin": "TPE",
+      "destination": "CGK",
+      "route": "TPE ➔ CGK",
+      "event_time": "2026-12-23 09:10",
+      "event_ts": 1797988200,
+      "image_url": "https://t.plnspttrs.net/31625/2021956_c3f8909e99_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18918"
     }
   ]
 }
