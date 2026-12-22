@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-23T05:09:06+08:00",
-  "generated_at_text": "2026-12-23 05:09:06",
+  "generated_at": "2026-12-23T06:09:20+08:00",
+  "generated_at_text": "2026-12-23 06:09:20",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 7,
+  "arrival_count": 6,
   "flights": [
-    {
-      "flight_number": "BR262",
-      "registration": "B-16715",
-      "aircraft": "B77W",
-      "origin": "MNL",
-      "destination": "TPE",
-      "route": "MNL ➔ TPE",
-      "eta_time": "2026-12-23 05:37",
-      "arr_ts": 1797975475,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
-    },
     {
       "flight_number": "BR206",
       "registration": "B-17812",
@@ -25,7 +13,7 @@
       "destination": "TPE",
       "route": "BKK ➔ TPE",
       "eta_time": "2026-12-23 06:57",
-      "arr_ts": 1797980238,
+      "arr_ts": 1797980269,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
@@ -36,8 +24,8 @@
       "origin": "MUC",
       "destination": "TPE",
       "route": "MUC ➔ TPE",
-      "eta_time": "2026-12-23 07:00",
-      "arr_ts": 1797980458,
+      "eta_time": "2026-12-23 07:03",
+      "arr_ts": 1797980588,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
@@ -48,8 +36,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-23 07:22",
-      "arr_ts": 1797981730,
+      "eta_time": "2026-12-23 07:19",
+      "arr_ts": 1797981586,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2571401_1796293551.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
@@ -60,8 +48,8 @@
       "origin": "KUL",
       "destination": "TPE",
       "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-23 08:00",
-      "arr_ts": 1797984055,
+      "eta_time": "2026-12-23 08:03",
+      "arr_ts": 1797984199,
       "image_url": "https://t.plnspttrs.net/41718/1976654_4a1a43dd59_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-vaa"
     },
