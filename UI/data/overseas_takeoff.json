@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-23T07:25:05+08:00",
-  "generated_at_text": "2026-12-23 07:25:05",
+  "generated_at": "2026-12-23T07:34:09+08:00",
+  "generated_at_text": "2026-12-23 07:34:09",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 3,
@@ -14,8 +14,8 @@
       "origin": "HND",
       "destination": "HEL",
       "route": "HND ➔ HEL",
-      "event_time": "2026-12-23 07:20",
-      "event_ts": 1797981600,
+      "event_time": "2026-12-23 07:36",
+      "event_ts": 1797982560,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA869J"
     },
