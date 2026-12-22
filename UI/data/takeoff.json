@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-22T08:13:58+08:00",
-  "generated_at_text": "2026-12-22 08:13:58",
+  "generated_at": "2026-12-22T08:24:02+08:00",
+  "generated_at_text": "2026-12-22 08:24:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 2,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "HAN",
       "route": "TPE ➔ HAN",
-      "event_time": "2026-12-22 08:15",
-      "event_ts": 1797898500,
+      "event_time": "2026-12-22 08:33",
+      "event_ts": 1797899580,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18311"
     },
@@ -27,8 +27,8 @@
       "origin": "TPE",
       "destination": "PVG",
       "route": "TPE ➔ PVG",
-      "event_time": "2026-12-22 08:45",
-      "event_ts": 1797900300,
+      "event_time": "2026-12-22 08:47",
+      "event_ts": 1797900420,
       "image_url": "https://t.plnspttrs.net/47069/2021962_1f18392385_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18007"
     }
