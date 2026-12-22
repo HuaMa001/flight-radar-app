@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-22T19:34:11+08:00",
-  "generated_at_text": "2026-12-22 19:34:11",
+  "generated_at": "2026-12-22T19:44:02+08:00",
+  "generated_at_text": "2026-12-22 19:44:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH835",
-      "registration": "JA894A",
-      "aircraft": "B789",
-      "origin": "NRT",
-      "destination": "CGK",
-      "route": "NRT ➔ CGK",
-      "event_time": "2026-12-22 19:31",
-      "event_ts": 1797939060,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/903156_1796042189.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA894A"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
