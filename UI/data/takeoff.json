@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-23T16:43:57+08:00",
-  "generated_at_text": "2026-12-23 16:43:57",
+  "generated_at": "2026-12-23T16:55:01+08:00",
+  "generated_at_text": "2026-12-23 16:55:01",
   "timezone": "Asia/Taipei",
   "monitor_count": 128,
   "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "BR871",
-      "registration": "B-17812",
-      "aircraft": "B78X",
+      "flight_number": "FD231",
+      "registration": "HS-ABR",
+      "aircraft": "A320",
       "origin": "TPE",
-      "destination": "HKG",
-      "route": "TPE ➔ HKG",
-      "event_time": "2026-12-23 16:53",
-      "event_ts": 1798015980,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-17812"
+      "destination": "DMK",
+      "route": "TPE ➔ DMK",
+      "event_time": "2026-12-23 18:50",
+      "event_ts": 1798023000,
+      "image_url": "https://t.plnspttrs.net/04395/2015602_5a49acfe54_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/HS-ABR"
     }
   ]
 }
