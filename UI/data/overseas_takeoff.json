@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-23T09:43:59+08:00",
-  "generated_at_text": "2026-12-23 09:43:59",
+  "generated_at": "2026-12-23T09:54:01+08:00",
+  "generated_at_text": "2026-12-23 09:54:01",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH249",
-      "registration": "JA609A",
-      "aircraft": "B763",
-      "origin": "HND",
-      "destination": "FUK",
-      "route": "HND ➔ FUK",
-      "event_time": "2026-12-23 09:36",
-      "event_ts": 1797989760,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1677341_1795662575.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA609A"
-    },
     {
       "direction": "takeoff",
       "flight_number": "NH223",
