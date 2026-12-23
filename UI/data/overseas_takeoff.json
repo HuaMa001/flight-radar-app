@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-23T13:13:58+08:00",
-  "generated_at_text": "2026-12-23 13:13:58",
+  "generated_at": "2026-12-23T13:24:01+08:00",
+  "generated_at_text": "2026-12-23 13:24:01",
   "timezone": "Asia/Taipei",
   "monitor_count": 127,
   "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "JL517",
-      "registration": "JA15XJ",
-      "aircraft": "A359",
-      "origin": "HND",
-      "destination": "CTS",
-      "route": "HND ➔ CTS",
-      "event_time": "2026-12-23 13:11",
-      "event_ts": 1798002660,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/903863_1796039198.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA15XJ"
+      "flight_number": "KE704",
+      "registration": "HL7628",
+      "aircraft": "A388",
+      "origin": "NRT",
+      "destination": "ICN",
+      "route": "NRT ➔ ICN",
+      "event_time": "2026-12-23 13:14",
+      "event_ts": 1798002840,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/843277_1785684757.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/HL7628"
     },
     {
       "direction": "takeoff",
