@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-23T23:25:01+08:00",
-  "generated_at_text": "2026-12-23 23:25:01",
+  "generated_at": "2026-12-23T23:34:11+08:00",
+  "generated_at_text": "2026-12-23 23:34:11",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "D7523",
-      "registration": "9M-XXZ",
-      "aircraft": "A333",
-      "origin": "HND",
-      "destination": "KUL",
-      "route": "HND ➔ KUL",
-      "event_time": "2026-12-23 23:17",
-      "event_ts": 1798039020,
-      "image_url": "https://t.plnspttrs.net/23051/1947019_5b39faeb98_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/9M-XXZ"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
