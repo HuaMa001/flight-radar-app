@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-23T10:14:08+08:00",
-  "generated_at_text": "2026-12-23 10:14:08",
+  "generated_at": "2026-12-23T10:24:07+08:00",
+  "generated_at_text": "2026-12-23 10:24:07",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 2,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "BR712",
-      "registration": "B-16706",
-      "aircraft": "B77W",
-      "origin": "TPE",
-      "destination": "PVG",
-      "route": "TPE ➔ PVG",
-      "event_time": "2026-12-23 10:05",
-      "event_ts": 1797991500,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-16706"
-    },
     {
       "direction": "takeoff",
       "flight_number": "BR215",
@@ -27,10 +14,23 @@
       "origin": "TPE",
       "destination": "SIN",
       "route": "TPE ➔ SIN",
-      "event_time": "2026-12-23 10:13",
-      "event_ts": 1797991980,
+      "event_time": "2026-12-23 10:28",
+      "event_ts": 1797992880,
       "image_url": "https://cdn.jetphotos.com/640cb/5/745496_1796025800.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/B-16715"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "BR712",
+      "registration": "B-16706",
+      "aircraft": "B77W",
+      "origin": "TPE",
+      "destination": "PVG",
+      "route": "TPE ➔ PVG",
+      "event_time": "2026-12-23 10:34",
+      "event_ts": 1797993240,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-16706"
     }
   ]
 }
