@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-24T02:09:15+08:00",
-  "generated_at_text": "2026-12-24 02:09:15",
+  "generated_at": "2026-12-24T03:09:12+08:00",
+  "generated_at_text": "2026-12-24 03:09:12",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
   "arrival_count": 5,
   "flights": [
-    {
-      "flight_number": "IT603",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "ICN",
-      "destination": "TPE",
-      "route": "ICN ➔ TPE",
-      "eta_time": "2026-12-24 02:15",
-      "arr_ts": 1798049700,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
-    },
     {
       "flight_number": "CI31",
       "registration": "B-18007",
@@ -24,8 +12,8 @@
       "origin": "YVR",
       "destination": "TPE",
       "route": "YVR ➔ TPE",
-      "eta_time": "2026-12-24 05:29",
-      "arr_ts": 1798061382,
+      "eta_time": "2026-12-24 05:28",
+      "arr_ts": 1798061330,
       "image_url": "https://cdn.jetphotos.com/640cb/6/755201_1796218705.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
@@ -37,7 +25,7 @@
       "destination": "TPE",
       "route": "LAX ➔ TPE",
       "eta_time": "2026-12-24 05:47",
-      "arr_ts": 1798062451,
+      "arr_ts": 1798062465,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1018194_1796220910.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
@@ -48,8 +36,8 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-24 06:33",
-      "arr_ts": 1798065203,
+      "eta_time": "2026-12-24 06:31",
+      "arr_ts": 1798065072,
       "image_url": "https://cdn.jetphotos.com/640cb/6/967993_1796358605.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
@@ -64,6 +52,18 @@
       "arr_ts": 1798077000,
       "image_url": "https://cdn.jetphotos.com/640cb/5/458622_1797917838.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/hl7732"
+    },
+    {
+      "flight_number": "CI185",
+      "registration": "B-18101",
+      "aircraft": "A21N",
+      "origin": "GMP",
+      "destination": "KHH",
+      "route": "GMP ➔ KHH",
+      "eta_time": "2026-12-24 14:10",
+      "arr_ts": 1798092600,
+      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     }
   ]
 }

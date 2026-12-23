@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T02:09:15+08:00",
-  "generated_at_text": "2026-12-24 02:09:15",
+  "generated_at": "2026-12-24T03:09:12+08:00",
+  "generated_at_text": "2026-12-24 03:09:12",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
   "arrival_count": 4,
@@ -12,8 +12,8 @@
       "origin": "BKK",
       "destination": "HND",
       "route": "BKK ➔ HND",
-      "eta_time": "2026-12-24 05:53",
-      "arr_ts": 1798062803,
+      "eta_time": "2026-12-24 05:57",
+      "arr_ts": 1798063034,
       "image_url": "https://cdn.jetphotos.com/640cb/5/584417_1795018547.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-tkq"
     },
@@ -24,8 +24,8 @@
       "origin": "HEL",
       "destination": "HND",
       "route": "HEL ➔ HND",
-      "eta_time": "2026-12-24 12:55",
-      "arr_ts": 1798088131,
+      "eta_time": "2026-12-24 12:57",
+      "arr_ts": 1798088231,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
     },
@@ -36,8 +36,8 @@
       "origin": "JFK",
       "destination": "HND",
       "route": "JFK ➔ HND",
-      "eta_time": "2026-12-24 16:40",
-      "arr_ts": 1798101600,
+      "eta_time": "2026-12-24 15:41",
+      "arr_ts": 1798098094,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     },
