@@ -1,11 +1,24 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-23T12:13:53+08:00",
-  "generated_at_text": "2026-12-23 12:13:53",
+  "generated_at": "2026-12-23T12:24:00+08:00",
+  "generated_at_text": "2026-12-23 12:24:00",
   "timezone": "Asia/Taipei",
   "monitor_count": 126,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "LH717",
+      "registration": "D-ABYR",
+      "aircraft": "B748",
+      "origin": "HND",
+      "destination": "FRA",
+      "route": "HND ➔ FRA",
+      "event_time": "2026-12-23 12:21",
+      "event_ts": 1797999660,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/2609108_1796099328.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/D-ABYR"
+    },
     {
       "direction": "takeoff",
       "flight_number": "KE704",
