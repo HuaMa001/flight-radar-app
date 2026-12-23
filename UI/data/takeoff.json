@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-23T15:23:52+08:00",
-  "generated_at_text": "2026-12-23 15:23:52",
+  "generated_at": "2026-12-23T15:34:06+08:00",
+  "generated_at_text": "2026-12-23 15:34:06",
   "timezone": "Asia/Taipei",
   "monitor_count": 128,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "KHH",
       "destination": "KIX",
       "route": "KHH ➔ KIX",
-      "event_time": "2026-12-23 15:26",
-      "event_ts": 1798010760,
+      "event_time": "2026-12-23 15:25",
+      "event_ts": 1798010700,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18101"
     }
