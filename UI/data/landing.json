@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-24T05:05:19+08:00",
-  "generated_at_text": "2026-12-24 05:05:19",
+  "generated_at": "2026-12-24T06:10:20+08:00",
+  "generated_at_text": "2026-12-24 06:10:20",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
-  "arrival_count": 6,
+  "arrival_count": 5,
   "flights": [
-    {
-      "flight_number": "CI31",
-      "registration": "B-18007",
-      "aircraft": "B77W",
-      "origin": "YVR",
-      "destination": "TPE",
-      "route": "YVR ➔ TPE",
-      "eta_time": "2026-12-24 05:31",
-      "arr_ts": 1798061469,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/755201_1796218705.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
-    },
-    {
-      "flight_number": "JX1",
-      "registration": "B-58554",
-      "aircraft": "A35K",
-      "origin": "LAX",
-      "destination": "TPE",
-      "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-24 05:46",
-      "arr_ts": 1798062388,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
-    },
     {
       "flight_number": "CI21",
       "registration": "B-18916",
@@ -36,8 +12,8 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-24 06:41",
-      "arr_ts": 1798065667,
+      "eta_time": "2026-12-24 06:38",
+      "arr_ts": 1798065520,
       "image_url": "https://cdn.jetphotos.com/640cb/6/967993_1796358605.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
@@ -49,7 +25,7 @@
       "destination": "TPE",
       "route": "HAN ➔ TPE",
       "eta_time": "2026-12-24 07:06",
-      "arr_ts": 1798067171,
+      "arr_ts": 1798067200,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1757904_1795143431.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n453pa"
     },
@@ -76,6 +52,18 @@
       "arr_ts": 1798092600,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
+      "flight_number": "CI782",
+      "registration": "B-18007",
+      "aircraft": "B77W",
+      "origin": "SGN",
+      "destination": "TPE",
+      "route": "SGN ➔ TPE",
+      "eta_time": "2026-12-24 15:15",
+      "arr_ts": 1798096500,
+      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     }
   ]
 }
