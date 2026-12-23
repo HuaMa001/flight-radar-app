@@ -1,46 +1,10 @@
 {
-  "generated_at": "2026-12-23T14:09:10+08:00",
-  "generated_at_text": "2026-12-23 14:09:10",
+  "generated_at": "2026-12-23T15:09:16+08:00",
+  "generated_at_text": "2026-12-23 15:09:16",
   "timezone": "Asia/Taipei",
   "monitor_count": 127,
-  "arrival_count": 11,
+  "arrival_count": 9,
   "flights": [
-    {
-      "flight_number": "CI165",
-      "registration": "B-18101",
-      "aircraft": "A21N",
-      "origin": "ICN",
-      "destination": "KHH",
-      "route": "ICN ➔ KHH",
-      "eta_time": "2026-12-23 14:15",
-      "arr_ts": 1798006500,
-      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
-    },
-    {
-      "flight_number": "MH366",
-      "registration": "9M-MTM",
-      "aircraft": "A333",
-      "origin": "KUL",
-      "destination": "TPE",
-      "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-23 14:44",
-      "arr_ts": 1798008251,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
-    },
-    {
-      "flight_number": "BR105",
-      "registration": "B-17812",
-      "aircraft": "B78X",
-      "origin": "FUK",
-      "destination": "TPE",
-      "route": "FUK ➔ TPE",
-      "eta_time": "2026-12-23 14:59",
-      "arr_ts": 1798009192,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
-    },
     {
       "flight_number": "BR711",
       "registration": "B-16706",
@@ -48,8 +12,8 @@
       "origin": "PVG",
       "destination": "TPE",
       "route": "PVG ➔ TPE",
-      "eta_time": "2026-12-23 15:17",
-      "arr_ts": 1798010266,
+      "eta_time": "2026-12-23 15:21",
+      "arr_ts": 1798010490,
       "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
@@ -60,8 +24,8 @@
       "origin": "HKD",
       "destination": "TPE",
       "route": "HKD ➔ TPE",
-      "eta_time": "2026-12-23 15:59",
-      "arr_ts": 1798012780,
+      "eta_time": "2026-12-23 15:58",
+      "arr_ts": 1798012718,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
@@ -72,8 +36,8 @@
       "origin": "KIX",
       "destination": "TPE",
       "route": "KIX ➔ TPE",
-      "eta_time": "2026-12-23 17:15",
-      "arr_ts": 1798017300,
+      "eta_time": "2026-12-23 17:29",
+      "arr_ts": 1798018173,
       "image_url": "https://t.plnspttrs.net/41718/1976654_4a1a43dd59_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-vaa"
     },
@@ -100,6 +64,18 @@
       "arr_ts": 1798030800,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
+    },
+    {
+      "flight_number": "CI177",
+      "registration": "B-18101",
+      "aircraft": "A21N",
+      "origin": "KIX",
+      "destination": "KHH",
+      "route": "KIX ➔ KHH",
+      "eta_time": "2026-12-23 22:45",
+      "arr_ts": 1798037100,
+      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
     {
       "flight_number": "CI21",
