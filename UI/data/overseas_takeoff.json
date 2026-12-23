@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-23T22:24:22+08:00",
-  "generated_at_text": "2026-12-23 22:24:22",
+  "generated_at": "2026-12-23T22:34:08+08:00",
+  "generated_at_text": "2026-12-23 22:34:08",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "KZ134",
-      "registration": "JA12KZ",
-      "aircraft": "B748",
-      "origin": "NRT",
-      "destination": "ANC",
-      "route": "NRT ➔ ANC",
-      "event_time": "2026-12-23 22:18",
-      "event_ts": 1798035480,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/720905_1796073656.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA12KZ"
-    },
     {
       "direction": "takeoff",
       "flight_number": "D7523",
