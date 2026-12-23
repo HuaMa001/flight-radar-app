@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T04:08:51+08:00",
-  "generated_at_text": "2026-12-24 04:08:51",
+  "generated_at": "2026-12-24T05:05:19+08:00",
+  "generated_at_text": "2026-12-24 05:05:19",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
-  "arrival_count": 5,
+  "arrival_count": 6,
   "flights": [
     {
       "flight_number": "CI31",
@@ -12,8 +12,8 @@
       "origin": "YVR",
       "destination": "TPE",
       "route": "YVR ➔ TPE",
-      "eta_time": "2026-12-24 05:32",
-      "arr_ts": 1798061531,
+      "eta_time": "2026-12-24 05:31",
+      "arr_ts": 1798061469,
       "image_url": "https://cdn.jetphotos.com/640cb/6/755201_1796218705.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
@@ -24,9 +24,9 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-24 05:49",
-      "arr_ts": 1798062544,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1018194_1796220910.jpg?v=0",
+      "eta_time": "2026-12-24 05:46",
+      "arr_ts": 1798062388,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
     {
@@ -36,10 +36,22 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-24 06:36",
-      "arr_ts": 1798065363,
+      "eta_time": "2026-12-24 06:41",
+      "arr_ts": 1798065667,
       "image_url": "https://cdn.jetphotos.com/640cb/6/967993_1796358605.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
+    },
+    {
+      "flight_number": "5Y4523",
+      "registration": "N453PA",
+      "aircraft": "B744",
+      "origin": "HAN",
+      "destination": "TPE",
+      "route": "HAN ➔ TPE",
+      "eta_time": "2026-12-24 07:06",
+      "arr_ts": 1798067171,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1757904_1795143431.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/n453pa"
     },
     {
       "flight_number": "KE2021",
