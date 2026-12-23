@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-23T23:55:05+08:00",
-  "generated_at_text": "2026-12-23 23:55:05",
+  "generated_at": "2026-12-24T00:04:16+08:00",
+  "generated_at_text": "2026-12-24 00:04:16",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
@@ -14,23 +14,10 @@
       "origin": "TPE",
       "destination": "FRA",
       "route": "TPE ➔ FRA",
-      "event_time": "2026-12-23 23:56",
-      "event_ts": 1798041360,
+      "event_time": "2026-12-24 00:00",
+      "event_ts": 1798041600,
       "image_url": "https://t.plnspttrs.net/31625/2021956_c3f8909e99_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18918"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "BR28",
-      "registration": "B-16715",
-      "aircraft": "B77W",
-      "origin": "TPE",
-      "destination": "SFO",
-      "route": "TPE ➔ SFO",
-      "event_time": "2026-12-24 00:07",
-      "event_ts": 1798042020,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1204056_1796365533.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-16715"
     }
   ]
 }
