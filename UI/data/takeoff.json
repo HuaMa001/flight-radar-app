@@ -1,36 +1,9 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-23T18:44:56+08:00",
-  "generated_at_text": "2026-12-23 18:44:56",
+  "generated_at": "2026-12-23T18:54:00+08:00",
+  "generated_at_text": "2026-12-23 18:54:00",
   "timezone": "Asia/Taipei",
   "monitor_count": 128,
-  "flight_count": 2,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "AK179",
-      "registration": "9M-VAA",
-      "aircraft": "A21N",
-      "origin": "TPE",
-      "destination": "KUL",
-      "route": "TPE ➔ KUL",
-      "event_time": "2026-12-23 18:34",
-      "event_ts": 1798022040,
-      "image_url": "https://t.plnspttrs.net/41718/1976654_4a1a43dd59_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/9M-VAA"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "FD231",
-      "registration": "HS-ABR",
-      "aircraft": "A320",
-      "origin": "TPE",
-      "destination": "DMK",
-      "route": "TPE ➔ DMK",
-      "event_time": "2026-12-23 18:41",
-      "event_ts": 1798022460,
-      "image_url": "https://t.plnspttrs.net/04395/2015602_5a49acfe54_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/HS-ABR"
-    }
-  ]
+  "flight_count": 0,
+  "flights": []
 }
