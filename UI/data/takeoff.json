@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-23T09:54:01+08:00",
-  "generated_at_text": "2026-12-23 09:54:01",
+  "generated_at": "2026-12-23T10:04:16+08:00",
+  "generated_at_text": "2026-12-23 10:04:16",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 2,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "CGK",
       "route": "TPE ➔ CGK",
-      "event_time": "2026-12-23 09:48",
-      "event_ts": 1797990480,
+      "event_time": "2026-12-23 09:58",
+      "event_ts": 1797991080,
       "image_url": "https://t.plnspttrs.net/31625/2021956_c3f8909e99_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18918"
     },
@@ -27,8 +27,8 @@
       "origin": "TPE",
       "destination": "SIN",
       "route": "TPE ➔ SIN",
-      "event_time": "2026-12-23 10:06",
-      "event_ts": 1797991560,
+      "event_time": "2026-12-23 10:08",
+      "event_ts": 1797991680,
       "image_url": "https://cdn.jetphotos.com/640cb/5/745496_1796025800.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/B-16715"
     }
