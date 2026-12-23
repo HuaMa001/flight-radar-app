@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-23T22:09:18+08:00",
-  "generated_at_text": "2026-12-23 22:09:18",
+  "generated_at": "2026-12-23T23:09:10+08:00",
+  "generated_at_text": "2026-12-23 23:09:10",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
-  "arrival_count": 5,
+  "arrival_count": 3,
   "flights": [
-    {
-      "flight_number": "VN586",
-      "registration": "VN-A327",
-      "aircraft": "A321",
-      "origin": "HAN",
-      "destination": "KHH",
-      "route": "HAN ➔ KHH",
-      "eta_time": "2026-12-23 22:15",
-      "arr_ts": 1798035300,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/499286_1793174800.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/vn-a327"
-    },
-    {
-      "flight_number": "CI177",
-      "registration": "B-18101",
-      "aircraft": "A21N",
-      "origin": "KIX",
-      "destination": "KHH",
-      "route": "KIX ➔ KHH",
-      "eta_time": "2026-12-23 22:29",
-      "arr_ts": 1798036178,
-      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
-    },
     {
       "flight_number": "CI31",
       "registration": "B-18007",
@@ -36,8 +12,8 @@
       "origin": "YVR",
       "destination": "TPE",
       "route": "YVR ➔ TPE",
-      "eta_time": "2026-12-24 05:08",
-      "arr_ts": 1798060096,
+      "eta_time": "2026-12-24 05:17",
+      "arr_ts": 1798060635,
       "image_url": "https://cdn.jetphotos.com/640cb/6/755201_1796218705.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
@@ -60,9 +36,9 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-24 06:16",
-      "arr_ts": 1798064175,
-      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
+      "eta_time": "2026-12-24 06:12",
+      "arr_ts": 1798063958,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/967993_1796358605.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     }
   ]
