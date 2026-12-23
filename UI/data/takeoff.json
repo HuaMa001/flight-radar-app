@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-23T09:04:19+08:00",
-  "generated_at_text": "2026-12-23 09:04:19",
+  "generated_at": "2026-12-23T09:14:09+08:00",
+  "generated_at_text": "2026-12-23 09:14:09",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 3,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "BR106",
-      "registration": "B-17812",
-      "aircraft": "B78X",
-      "origin": "TPE",
-      "destination": "FUK",
-      "route": "TPE ➔ FUK",
-      "event_time": "2026-12-23 09:09",
-      "event_ts": 1797988140,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-17812"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI761",
@@ -34,6 +21,19 @@
     },
     {
       "direction": "takeoff",
+      "flight_number": "BR106",
+      "registration": "B-17812",
+      "aircraft": "B78X",
+      "origin": "TPE",
+      "destination": "FUK",
+      "route": "TPE ➔ FUK",
+      "event_time": "2026-12-23 09:17",
+      "event_ts": 1797988620,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-17812"
+    },
+    {
+      "direction": "takeoff",
       "flight_number": "AK178",
       "registration": "9M-VAA",
       "aircraft": "A21N",
@@ -42,7 +42,7 @@
       "route": "TPE ➔ KIX",
       "event_time": "2026-12-23 09:20",
       "event_ts": 1797988800,
-      "image_url": "https://t.plnspttrs.net/41718/1976654_4a1a43dd59_280.jpg",
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1340957_1794728222.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/9M-VAA"
     }
   ]
