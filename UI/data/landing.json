@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T09:09:24+08:00",
-  "generated_at_text": "2026-12-23 09:09:24",
+  "generated_at": "2026-12-23T10:08:21+08:00",
+  "generated_at_text": "2026-12-23 10:08:21",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 4,
+  "arrival_count": 6,
   "flights": [
     {
       "flight_number": "CI151",
@@ -12,10 +12,34 @@
       "origin": "NGO",
       "destination": "TPE",
       "route": "NGO ➔ TPE",
-      "eta_time": "2026-12-23 11:40",
-      "arr_ts": 1797997209,
+      "eta_time": "2026-12-23 12:05",
+      "arr_ts": 1797998719,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
+    },
+    {
+      "flight_number": "TG632",
+      "registration": "HS-TKQ",
+      "aircraft": "B77W",
+      "origin": "BKK",
+      "destination": "TPE",
+      "route": "BKK ➔ TPE",
+      "eta_time": "2026-12-23 13:13",
+      "arr_ts": 1798002783,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/584417_1795018547.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-tkq"
+    },
+    {
+      "flight_number": "MH366",
+      "registration": "9M-MTM",
+      "aircraft": "A333",
+      "origin": "KUL",
+      "destination": "TPE",
+      "route": "KUL ➔ TPE",
+      "eta_time": "2026-12-23 14:10",
+      "arr_ts": 1798006200,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
     },
     {
       "flight_number": "CI165",

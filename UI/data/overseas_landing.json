@@ -1,33 +1,21 @@
 {
-  "generated_at": "2026-12-23T09:09:24+08:00",
-  "generated_at_text": "2026-12-23 09:09:24",
+  "generated_at": "2026-12-23T10:08:21+08:00",
+  "generated_at_text": "2026-12-23 10:08:21",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 6,
+  "arrival_count": 5,
   "flights": [
     {
-      "flight_number": "KZ101",
-      "registration": "JA12KZ",
-      "aircraft": "B748",
-      "origin": "LAX",
-      "destination": "NRT",
-      "route": "LAX ➔ NRT",
-      "eta_time": "2026-12-23 09:27",
-      "arr_ts": 1797989228,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
-    },
-    {
-      "flight_number": "LH716",
-      "registration": "D-ABYR",
-      "aircraft": "B748",
-      "origin": "FRA",
+      "flight_number": "NH608",
+      "registration": "JA614A",
+      "aircraft": "B763",
+      "origin": "KMI",
       "destination": "HND",
-      "route": "FRA ➔ HND",
-      "eta_time": "2026-12-23 09:54",
-      "arr_ts": 1797990895,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1470501_1793540045.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyr"
+      "route": "KMI ➔ HND",
+      "eta_time": "2026-12-23 10:51",
+      "arr_ts": 1797994309,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
     },
     {
       "flight_number": "KE703",
@@ -36,10 +24,22 @@
       "origin": "ICN",
       "destination": "NRT",
       "route": "ICN ➔ NRT",
-      "eta_time": "2026-12-23 11:25",
-      "arr_ts": 1797996300,
+      "eta_time": "2026-12-23 11:21",
+      "arr_ts": 1797996105,
       "image_url": "https://t.plnspttrs.net/21608/1957507_43aac0c671_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/hl7628"
+    },
+    {
+      "flight_number": "JL972",
+      "registration": "JA05RK",
+      "aircraft": "B738",
+      "origin": "ISG",
+      "destination": "HND",
+      "route": "ISG ➔ HND",
+      "eta_time": "2026-12-23 12:19",
+      "arr_ts": 1797999577,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2166300_1793648738.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja05rk"
     },
     {
       "flight_number": "NH836",
@@ -48,8 +48,8 @@
       "origin": "CGK",
       "destination": "NRT",
       "route": "CGK ➔ NRT",
-      "eta_time": "2026-12-23 14:32",
-      "arr_ts": 1798007543,
+      "eta_time": "2026-12-23 14:34",
+      "arr_ts": 1798007651,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
     },
@@ -60,22 +60,10 @@
       "origin": "CDG",
       "destination": "HND",
       "route": "CDG ➔ HND",
-      "eta_time": "2026-12-23 14:57",
-      "arr_ts": 1798009029,
+      "eta_time": "2026-12-23 14:53",
+      "arr_ts": 1798008802,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
-    },
-    {
-      "flight_number": "JL774",
-      "registration": "JA861J",
-      "aircraft": "B789",
-      "origin": "MEL",
-      "destination": "NRT",
-      "route": "MEL ➔ NRT",
-      "eta_time": "2026-12-23 15:10",
-      "arr_ts": 1798009854,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     }
   ],
   "airports": [
