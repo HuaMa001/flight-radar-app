@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-24T00:09:13+08:00",
-  "generated_at_text": "2026-12-24 00:09:13",
+  "generated_at": "2026-12-24T01:09:32+08:00",
+  "generated_at_text": "2026-12-24 01:09:32",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
   "arrival_count": 3,
   "flights": [
-    {
-      "flight_number": "TR804",
-      "registration": "9V-OJJ",
-      "aircraft": "B789",
-      "origin": "SIN",
-      "destination": "HND",
-      "route": "SIN ➔ HND",
-      "eta_time": "2026-12-24 00:11",
-      "arr_ts": 1798042260,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/774634_1796288233.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-ojj"
-    },
     {
       "flight_number": "TG682",
       "registration": "HS-TKQ",
@@ -24,8 +12,8 @@
       "origin": "BKK",
       "destination": "HND",
       "route": "BKK ➔ HND",
-      "eta_time": "2026-12-24 05:55",
-      "arr_ts": 1798062900,
+      "eta_time": "2026-12-24 05:58",
+      "arr_ts": 1798063119,
       "image_url": "https://cdn.jetphotos.com/640cb/5/584417_1795018547.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-tkq"
     },
@@ -37,9 +25,21 @@
       "destination": "HND",
       "route": "HEL ➔ HND",
       "eta_time": "2026-12-24 13:07",
-      "arr_ts": 1798088866,
+      "arr_ts": 1798088854,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
+    },
+    {
+      "flight_number": "NH224",
+      "registration": "JA875A",
+      "aircraft": "B789",
+      "origin": "FRA",
+      "destination": "HND",
+      "route": "FRA ➔ HND",
+      "eta_time": "2026-12-24 16:55",
+      "arr_ts": 1798102500,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1450805_1787405464.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja875a"
     }
   ],
   "airports": [
