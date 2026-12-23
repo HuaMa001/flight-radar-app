@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-23T11:04:12+08:00",
-  "generated_at_text": "2026-12-23 11:04:12",
+  "generated_at": "2026-12-23T11:14:01+08:00",
+  "generated_at_text": "2026-12-23 11:14:01",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
@@ -14,10 +14,23 @@
       "origin": "HND",
       "destination": "FRA",
       "route": "HND ➔ FRA",
-      "event_time": "2026-12-23 12:05",
-      "event_ts": 1797998700,
+      "event_time": "2026-12-23 11:55",
+      "event_ts": 1797998100,
       "image_url": "https://cdn.jetphotos.com/640cb/6/2609108_1796099328.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/D-ABYR"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "KE704",
+      "registration": "HL7628",
+      "aircraft": "A388",
+      "origin": "NRT",
+      "destination": "ICN",
+      "route": "NRT ➔ ICN",
+      "event_time": "2026-12-23 13:10",
+      "event_ts": 1798002600,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/843277_1785684757.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/HL7628"
     }
   ],
   "airports": [
