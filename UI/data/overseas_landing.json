@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T01:09:32+08:00",
-  "generated_at_text": "2026-12-24 01:09:32",
+  "generated_at": "2026-12-24T02:09:15+08:00",
+  "generated_at_text": "2026-12-24 02:09:15",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
-  "arrival_count": 3,
+  "arrival_count": 4,
   "flights": [
     {
       "flight_number": "TG682",
@@ -12,8 +12,8 @@
       "origin": "BKK",
       "destination": "HND",
       "route": "BKK ➔ HND",
-      "eta_time": "2026-12-24 05:58",
-      "arr_ts": 1798063119,
+      "eta_time": "2026-12-24 05:53",
+      "arr_ts": 1798062803,
       "image_url": "https://cdn.jetphotos.com/640cb/5/584417_1795018547.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-tkq"
     },
@@ -24,10 +24,22 @@
       "origin": "HEL",
       "destination": "HND",
       "route": "HEL ➔ HND",
-      "eta_time": "2026-12-24 13:07",
-      "arr_ts": 1798088854,
+      "eta_time": "2026-12-24 12:55",
+      "arr_ts": 1798088131,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
+    },
+    {
+      "flight_number": "NH109",
+      "registration": "JA784A",
+      "aircraft": "B77W",
+      "origin": "JFK",
+      "destination": "HND",
+      "route": "JFK ➔ HND",
+      "eta_time": "2026-12-24 16:40",
+      "arr_ts": 1798101600,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     },
     {
       "flight_number": "NH224",

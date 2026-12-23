@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T01:09:32+08:00",
-  "generated_at_text": "2026-12-24 01:09:32",
+  "generated_at": "2026-12-24T02:09:15+08:00",
+  "generated_at_text": "2026-12-24 02:09:15",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
-  "arrival_count": 4,
+  "arrival_count": 5,
   "flights": [
     {
       "flight_number": "IT603",
@@ -12,22 +12,10 @@
       "origin": "ICN",
       "destination": "TPE",
       "route": "ICN ➔ TPE",
-      "eta_time": "2026-12-24 01:57",
-      "arr_ts": 1798048643,
+      "eta_time": "2026-12-24 02:15",
+      "arr_ts": 1798049700,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
-    },
-    {
-      "flight_number": "CI21",
-      "registration": "B-18916",
-      "aircraft": "A359",
-      "origin": "SEA",
-      "destination": "TPE",
-      "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-24 05:20",
-      "arr_ts": 1798060800,
-      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
     {
       "flight_number": "CI31",
@@ -36,8 +24,8 @@
       "origin": "YVR",
       "destination": "TPE",
       "route": "YVR ➔ TPE",
-      "eta_time": "2026-12-24 05:25",
-      "arr_ts": 1798061119,
+      "eta_time": "2026-12-24 05:29",
+      "arr_ts": 1798061382,
       "image_url": "https://cdn.jetphotos.com/640cb/6/755201_1796218705.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
@@ -48,10 +36,34 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-24 05:28",
-      "arr_ts": 1798061289,
+      "eta_time": "2026-12-24 05:47",
+      "arr_ts": 1798062451,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1018194_1796220910.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
+    },
+    {
+      "flight_number": "CI21",
+      "registration": "B-18916",
+      "aircraft": "A359",
+      "origin": "SEA",
+      "destination": "TPE",
+      "route": "SEA ➔ TPE",
+      "eta_time": "2026-12-24 06:33",
+      "arr_ts": 1798065203,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/967993_1796358605.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
+    },
+    {
+      "flight_number": "KE2021",
+      "registration": "HL7732",
+      "aircraft": "B772",
+      "origin": "ICN",
+      "destination": "TPE",
+      "route": "ICN ➔ TPE",
+      "eta_time": "2026-12-24 09:50",
+      "arr_ts": 1798077000,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/458622_1797917838.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/hl7732"
     }
   ]
 }
