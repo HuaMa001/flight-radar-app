@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T10:08:21+08:00",
-  "generated_at_text": "2026-12-23 10:08:21",
+  "generated_at": "2026-12-23T11:07:07+08:00",
+  "generated_at_text": "2026-12-23 11:07:07",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 6,
+  "arrival_count": 8,
   "flights": [
     {
       "flight_number": "CI151",
@@ -12,8 +12,8 @@
       "origin": "NGO",
       "destination": "TPE",
       "route": "NGO ➔ TPE",
-      "eta_time": "2026-12-23 12:05",
-      "arr_ts": 1797998719,
+      "eta_time": "2026-12-23 12:08",
+      "arr_ts": 1797998909,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
@@ -24,22 +24,10 @@
       "origin": "BKK",
       "destination": "TPE",
       "route": "BKK ➔ TPE",
-      "eta_time": "2026-12-23 13:13",
-      "arr_ts": 1798002783,
+      "eta_time": "2026-12-23 13:06",
+      "arr_ts": 1798002374,
       "image_url": "https://cdn.jetphotos.com/640cb/5/584417_1795018547.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-tkq"
-    },
-    {
-      "flight_number": "MH366",
-      "registration": "9M-MTM",
-      "aircraft": "A333",
-      "origin": "KUL",
-      "destination": "TPE",
-      "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-23 14:10",
-      "arr_ts": 1798006200,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
     },
     {
       "flight_number": "CI165",
@@ -52,6 +40,18 @@
       "arr_ts": 1798006500,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
+      "flight_number": "MH366",
+      "registration": "9M-MTM",
+      "aircraft": "A333",
+      "origin": "KUL",
+      "destination": "TPE",
+      "route": "KUL ➔ TPE",
+      "eta_time": "2026-12-23 14:37",
+      "arr_ts": 1798007821,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
     },
     {
       "flight_number": "AK179",
@@ -76,6 +76,30 @@
       "arr_ts": 1798030800,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
+    },
+    {
+      "flight_number": "CI21",
+      "registration": "B-18916",
+      "aircraft": "A359",
+      "origin": "SEA",
+      "destination": "TPE",
+      "route": "SEA ➔ TPE",
+      "eta_time": "2026-12-24 05:20",
+      "arr_ts": 1798060800,
+      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
+    },
+    {
+      "flight_number": "CI31",
+      "registration": "B-18007",
+      "aircraft": "B77W",
+      "origin": "YVR",
+      "destination": "TPE",
+      "route": "YVR ➔ TPE",
+      "eta_time": "2026-12-24 05:40",
+      "arr_ts": 1798062000,
+      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     }
   ]
 }
