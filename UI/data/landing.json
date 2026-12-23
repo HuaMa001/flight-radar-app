@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T13:09:24+08:00",
-  "generated_at_text": "2026-12-23 13:09:24",
+  "generated_at": "2026-12-23T14:09:10+08:00",
+  "generated_at_text": "2026-12-23 14:09:10",
   "timezone": "Asia/Taipei",
   "monitor_count": 127,
-  "arrival_count": 10,
+  "arrival_count": 11,
   "flights": [
     {
       "flight_number": "CI165",
@@ -12,8 +12,8 @@
       "origin": "ICN",
       "destination": "KHH",
       "route": "ICN ➔ KHH",
-      "eta_time": "2026-12-23 13:59",
-      "arr_ts": 1798005584,
+      "eta_time": "2026-12-23 14:15",
+      "arr_ts": 1798006500,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -24,8 +24,8 @@
       "origin": "KUL",
       "destination": "TPE",
       "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-23 14:41",
-      "arr_ts": 1798008060,
+      "eta_time": "2026-12-23 14:44",
+      "arr_ts": 1798008251,
       "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
     },
@@ -36,10 +36,22 @@
       "origin": "FUK",
       "destination": "TPE",
       "route": "FUK ➔ TPE",
-      "eta_time": "2026-12-23 14:58",
-      "arr_ts": 1798009090,
+      "eta_time": "2026-12-23 14:59",
+      "arr_ts": 1798009192,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
+    },
+    {
+      "flight_number": "BR711",
+      "registration": "B-16706",
+      "aircraft": "B77W",
+      "origin": "PVG",
+      "destination": "TPE",
+      "route": "PVG ➔ TPE",
+      "eta_time": "2026-12-23 15:17",
+      "arr_ts": 1798010266,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
     {
       "flight_number": "IT237",
@@ -48,8 +60,8 @@
       "origin": "HKD",
       "destination": "TPE",
       "route": "HKD ➔ TPE",
-      "eta_time": "2026-12-23 15:54",
-      "arr_ts": 1798012462,
+      "eta_time": "2026-12-23 15:59",
+      "arr_ts": 1798012780,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
