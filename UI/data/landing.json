@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-23T12:08:26+08:00",
-  "generated_at_text": "2026-12-23 12:08:26",
+  "generated_at": "2026-12-23T13:09:24+08:00",
+  "generated_at_text": "2026-12-23 13:09:24",
   "timezone": "Asia/Taipei",
-  "monitor_count": 126,
+  "monitor_count": 127,
   "arrival_count": 10,
   "flights": [
-    {
-      "flight_number": "CI151",
-      "registration": "B-18311",
-      "aircraft": "A333",
-      "origin": "NGO",
-      "destination": "TPE",
-      "route": "NGO ➔ TPE",
-      "eta_time": "2026-12-23 12:06",
-      "arr_ts": 1797998760,
-      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
-    },
-    {
-      "flight_number": "TG632",
-      "registration": "HS-TKQ",
-      "aircraft": "B77W",
-      "origin": "BKK",
-      "destination": "TPE",
-      "route": "BKK ➔ TPE",
-      "eta_time": "2026-12-23 13:06",
-      "arr_ts": 1798002413,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/584417_1795018547.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-tkq"
-    },
     {
       "flight_number": "CI165",
       "registration": "B-18101",
@@ -36,8 +12,8 @@
       "origin": "ICN",
       "destination": "KHH",
       "route": "ICN ➔ KHH",
-      "eta_time": "2026-12-23 13:54",
-      "arr_ts": 1798005246,
+      "eta_time": "2026-12-23 13:59",
+      "arr_ts": 1798005584,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -48,10 +24,22 @@
       "origin": "KUL",
       "destination": "TPE",
       "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-23 14:40",
-      "arr_ts": 1798008039,
+      "eta_time": "2026-12-23 14:41",
+      "arr_ts": 1798008060,
       "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
+    },
+    {
+      "flight_number": "BR105",
+      "registration": "B-17812",
+      "aircraft": "B78X",
+      "origin": "FUK",
+      "destination": "TPE",
+      "route": "FUK ➔ TPE",
+      "eta_time": "2026-12-23 14:58",
+      "arr_ts": 1798009090,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
     {
       "flight_number": "IT237",
@@ -60,8 +48,8 @@
       "origin": "HKD",
       "destination": "TPE",
       "route": "HKD ➔ TPE",
-      "eta_time": "2026-12-23 15:48",
-      "arr_ts": 1798012101,
+      "eta_time": "2026-12-23 15:54",
+      "arr_ts": 1798012462,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
@@ -76,6 +64,18 @@
       "arr_ts": 1798017300,
       "image_url": "https://t.plnspttrs.net/41718/1976654_4a1a43dd59_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-vaa"
+    },
+    {
+      "flight_number": "FD231",
+      "registration": "HS-ABR",
+      "aircraft": "A320",
+      "origin": "OKA",
+      "destination": "TPE",
+      "route": "OKA ➔ TPE",
+      "eta_time": "2026-12-23 17:40",
+      "arr_ts": 1798018800,
+      "image_url": "https://t.plnspttrs.net/04395/2015602_5a49acfe54_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-abr"
     },
     {
       "flight_number": "CI762",
