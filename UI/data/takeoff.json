@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-23T09:14:09+08:00",
-  "generated_at_text": "2026-12-23 09:14:09",
+  "generated_at": "2026-12-23T09:24:10+08:00",
+  "generated_at_text": "2026-12-23 09:24:10",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "flight_count": 3,
+  "flight_count": 2,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "CI761",
-      "registration": "B-18918",
-      "aircraft": "A359",
-      "origin": "TPE",
-      "destination": "CGK",
-      "route": "TPE ➔ CGK",
-      "event_time": "2026-12-23 09:14",
-      "event_ts": 1797988440,
-      "image_url": "https://t.plnspttrs.net/31625/2021956_c3f8909e99_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18918"
-    },
     {
       "direction": "takeoff",
       "flight_number": "BR106",
@@ -27,23 +14,23 @@
       "origin": "TPE",
       "destination": "FUK",
       "route": "TPE ➔ FUK",
-      "event_time": "2026-12-23 09:17",
-      "event_ts": 1797988620,
+      "event_time": "2026-12-23 09:32",
+      "event_ts": 1797989520,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/B-17812"
     },
     {
       "direction": "takeoff",
-      "flight_number": "AK178",
-      "registration": "9M-VAA",
-      "aircraft": "A21N",
+      "flight_number": "CI761",
+      "registration": "B-18918",
+      "aircraft": "A359",
       "origin": "TPE",
-      "destination": "KIX",
-      "route": "TPE ➔ KIX",
-      "event_time": "2026-12-23 09:20",
-      "event_ts": 1797988800,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1340957_1794728222.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/9M-VAA"
+      "destination": "CGK",
+      "route": "TPE ➔ CGK",
+      "event_time": "2026-12-23 09:36",
+      "event_ts": 1797989760,
+      "image_url": "https://t.plnspttrs.net/31625/2021956_c3f8909e99_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18918"
     }
   ]
 }
