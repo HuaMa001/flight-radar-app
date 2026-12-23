@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-23T12:34:17+08:00",
-  "generated_at_text": "2026-12-23 12:34:17",
+  "generated_at": "2026-12-23T12:44:59+08:00",
+  "generated_at_text": "2026-12-23 12:44:59",
   "timezone": "Asia/Taipei",
   "monitor_count": 126,
   "flight_count": 2,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH1103",
-      "registration": "JA614A",
-      "aircraft": "B763",
-      "origin": "HND",
-      "destination": "CTS",
-      "route": "HND ➔ CTS",
-      "event_time": "2026-12-23 12:26",
-      "event_ts": 1797999960,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1120437_1795875187.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA614A"
-    },
     {
       "direction": "takeoff",
       "flight_number": "KE704",
@@ -31,6 +18,19 @@
       "event_ts": 1798002600,
       "image_url": "https://cdn.jetphotos.com/640cb/5/843277_1785684757.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/HL7628"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "BC519",
+      "registration": "未知",
+      "aircraft": "737",
+      "origin": "HND",
+      "destination": "OKA",
+      "route": "HND ➔ OKA",
+      "event_time": "2026-12-23 14:35",
+      "event_ts": 1798007700,
+      "image_url": null,
+      "fr24_url": "https://www.flightradar24.com/BC519"
     }
   ],
   "airports": [
