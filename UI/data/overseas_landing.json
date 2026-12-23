@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-23T07:09:26+08:00",
-  "generated_at_text": "2026-12-23 07:09:26",
+  "generated_at": "2026-12-23T08:08:35+08:00",
+  "generated_at_text": "2026-12-23 08:08:35",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 7,
+  "arrival_count": 8,
   "flights": [
-    {
-      "flight_number": "K4556",
-      "registration": "N794CK",
-      "aircraft": "B77L",
-      "origin": "ORD",
-      "destination": "NRT",
-      "route": "ORD ➔ NRT",
-      "eta_time": "2026-12-23 07:13",
-      "arr_ts": 1797981180,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/654788_1793872918.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/n794ck"
-    },
     {
       "flight_number": "HD12",
       "registration": "JA607A",
@@ -24,10 +12,22 @@
       "origin": "CTS",
       "destination": "HND",
       "route": "CTS ➔ HND",
-      "eta_time": "2026-12-23 08:35",
-      "arr_ts": 1797986100,
+      "eta_time": "2026-12-23 08:23",
+      "arr_ts": 1797985404,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
+    },
+    {
+      "flight_number": "NH662",
+      "registration": "JA609A",
+      "aircraft": "B763",
+      "origin": "NGS",
+      "destination": "HND",
+      "route": "NGS ➔ HND",
+      "eta_time": "2026-12-23 08:52",
+      "arr_ts": 1797987145,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
     },
     {
       "flight_number": "KZ101",
@@ -36,8 +36,8 @@
       "origin": "LAX",
       "destination": "NRT",
       "route": "LAX ➔ NRT",
-      "eta_time": "2026-12-23 09:22",
-      "arr_ts": 1797988943,
+      "eta_time": "2026-12-23 09:25",
+      "arr_ts": 1797989139,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
@@ -48,8 +48,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-23 09:47",
-      "arr_ts": 1797990478,
+      "eta_time": "2026-12-23 09:56",
+      "arr_ts": 1797991005,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1470501_1793540045.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyr"
     },
@@ -66,14 +66,26 @@
       "fr24_url": "https://www.flightradar24.com/data/aircraft/hl7628"
     },
     {
+      "flight_number": "NH836",
+      "registration": "JA894A",
+      "aircraft": "B789",
+      "origin": "CGK",
+      "destination": "NRT",
+      "route": "CGK ➔ NRT",
+      "eta_time": "2026-12-23 14:41",
+      "arr_ts": 1798008072,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
+    },
+    {
       "flight_number": "NH216",
       "registration": "JA880A",
       "aircraft": "B789",
       "origin": "CDG",
       "destination": "HND",
       "route": "CDG ➔ HND",
-      "eta_time": "2026-12-23 14:53",
-      "arr_ts": 1798008803,
+      "eta_time": "2026-12-23 15:04",
+      "arr_ts": 1798009469,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     },
@@ -84,8 +96,8 @@
       "origin": "MEL",
       "destination": "NRT",
       "route": "MEL ➔ NRT",
-      "eta_time": "2026-12-23 15:15",
-      "arr_ts": 1798010127,
+      "eta_time": "2026-12-23 15:13",
+      "arr_ts": 1798009983,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     }
