@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-23T18:24:02+08:00",
-  "generated_at_text": "2026-12-23 18:24:02",
+  "generated_at": "2026-12-23T18:34:09+08:00",
+  "generated_at_text": "2026-12-23 18:34:09",
   "timezone": "Asia/Taipei",
   "monitor_count": 128,
   "flight_count": 2,
@@ -27,8 +27,8 @@
       "origin": "TPE",
       "destination": "DMK",
       "route": "TPE ➔ DMK",
-      "event_time": "2026-12-23 18:50",
-      "event_ts": 1798023000,
+      "event_time": "2026-12-23 18:40",
+      "event_ts": 1798022400,
       "image_url": "https://t.plnspttrs.net/04395/2015602_5a49acfe54_280.jpg",
       "fr24_url": "https://www.flightradar24.com/HS-ABR"
     }
