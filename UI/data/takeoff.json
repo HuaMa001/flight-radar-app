@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-23T20:55:09+08:00",
-  "generated_at_text": "2026-12-23 20:55:09",
+  "generated_at": "2026-12-23T21:04:21+08:00",
+  "generated_at_text": "2026-12-23 21:04:21",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "PRG",
       "route": "TPE ➔ PRG",
-      "event_time": "2026-12-23 22:20",
-      "event_ts": 1798035600,
+      "event_time": "2026-12-23 22:30",
+      "event_ts": 1798036200,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2571401_1796293551.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/B-58553"
     }
