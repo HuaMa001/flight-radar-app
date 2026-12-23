@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-23T16:10:16+08:00",
-  "generated_at_text": "2026-12-23 16:10:16",
+  "generated_at": "2026-12-23T17:09:25+08:00",
+  "generated_at_text": "2026-12-23 17:09:25",
   "timezone": "Asia/Taipei",
   "monitor_count": 128,
-  "arrival_count": 7,
+  "arrival_count": 9,
   "flights": [
+    {
+      "flight_number": "FD231",
+      "registration": "HS-ABR",
+      "aircraft": "A320",
+      "origin": "OKA",
+      "destination": "TPE",
+      "route": "OKA ➔ TPE",
+      "eta_time": "2026-12-23 17:27",
+      "arr_ts": 1798018031,
+      "image_url": "https://t.plnspttrs.net/04395/2015602_5a49acfe54_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-abr"
+    },
     {
       "flight_number": "AK179",
       "registration": "9M-VAA",
@@ -12,8 +24,8 @@
       "origin": "KIX",
       "destination": "TPE",
       "route": "KIX ➔ TPE",
-      "eta_time": "2026-12-23 17:48",
-      "arr_ts": 1798019324,
+      "eta_time": "2026-12-23 17:45",
+      "arr_ts": 1798019122,
       "image_url": "https://t.plnspttrs.net/41718/1976654_4a1a43dd59_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-vaa"
     },
@@ -24,10 +36,22 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-23 19:06",
-      "arr_ts": 1798023984,
+      "eta_time": "2026-12-23 19:10",
+      "arr_ts": 1798024219,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
+    },
+    {
+      "flight_number": "BR216",
+      "registration": "B-16715",
+      "aircraft": "B77W",
+      "origin": "SIN",
+      "destination": "TPE",
+      "route": "SIN ➔ TPE",
+      "eta_time": "2026-12-23 20:51",
+      "arr_ts": 1798030296,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     },
     {
       "flight_number": "CI762",
@@ -36,8 +60,8 @@
       "origin": "CGK",
       "destination": "TPE",
       "route": "CGK ➔ TPE",
-      "eta_time": "2026-12-23 21:00",
-      "arr_ts": 1798030800,
+      "eta_time": "2026-12-23 21:35",
+      "arr_ts": 1798032911,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
@@ -54,18 +78,6 @@
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
     {
-      "flight_number": "JX1",
-      "registration": "B-58554",
-      "aircraft": "A35K",
-      "origin": "LAX",
-      "destination": "TPE",
-      "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-24 05:31",
-      "arr_ts": 1798061500,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
-    },
-    {
       "flight_number": "CI31",
       "registration": "B-18007",
       "aircraft": "B77W",
@@ -76,6 +88,18 @@
       "arr_ts": 1798062000,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
+    },
+    {
+      "flight_number": "JX1",
+      "registration": "B-58554",
+      "aircraft": "A35K",
+      "origin": "LAX",
+      "destination": "TPE",
+      "route": "LAX ➔ TPE",
+      "eta_time": "2026-12-24 05:49",
+      "arr_ts": 1798062559,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
     {
       "flight_number": "CI21",
