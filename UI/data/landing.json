@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T08:08:35+08:00",
-  "generated_at_text": "2026-12-23 08:08:35",
+  "generated_at": "2026-12-23T09:09:24+08:00",
+  "generated_at_text": "2026-12-23 09:09:24",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
-  "arrival_count": 2,
+  "arrival_count": 4,
   "flights": [
     {
       "flight_number": "CI151",
@@ -12,8 +12,8 @@
       "origin": "NGO",
       "destination": "TPE",
       "route": "NGO ➔ TPE",
-      "eta_time": "2026-12-23 12:15",
-      "arr_ts": 1797999300,
+      "eta_time": "2026-12-23 11:40",
+      "arr_ts": 1797997209,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
@@ -28,6 +28,30 @@
       "arr_ts": 1798006500,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
+      "flight_number": "AK179",
+      "registration": "9M-VAA",
+      "aircraft": "A21N",
+      "origin": "KIX",
+      "destination": "TPE",
+      "route": "KIX ➔ TPE",
+      "eta_time": "2026-12-23 17:15",
+      "arr_ts": 1798017300,
+      "image_url": "https://t.plnspttrs.net/41718/1976654_4a1a43dd59_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-vaa"
+    },
+    {
+      "flight_number": "CI762",
+      "registration": "B-18918",
+      "aircraft": "A359",
+      "origin": "CGK",
+      "destination": "TPE",
+      "route": "CGK ➔ TPE",
+      "eta_time": "2026-12-23 21:00",
+      "arr_ts": 1798030800,
+      "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     }
   ]
 }
