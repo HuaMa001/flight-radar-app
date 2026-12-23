@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-23T20:09:17+08:00",
-  "generated_at_text": "2026-12-23 20:09:17",
+  "generated_at": "2026-12-23T21:08:24+08:00",
+  "generated_at_text": "2026-12-23 21:08:24",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
-  "arrival_count": 8,
+  "arrival_count": 7,
   "flights": [
-    {
-      "flight_number": "BR216",
-      "registration": "B-16715",
-      "aircraft": "B77W",
-      "origin": "SIN",
-      "destination": "TPE",
-      "route": "SIN ➔ TPE",
-      "eta_time": "2026-12-23 20:56",
-      "arr_ts": 1798030580,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
-    },
     {
       "flight_number": "CI762",
       "registration": "B-18918",
@@ -24,9 +12,9 @@
       "origin": "CGK",
       "destination": "TPE",
       "route": "CGK ➔ TPE",
-      "eta_time": "2026-12-23 21:22",
-      "arr_ts": 1798032166,
-      "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
+      "eta_time": "2026-12-23 21:24",
+      "arr_ts": 1798032296,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/754179_1796371431.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
     {
@@ -36,8 +24,8 @@
       "origin": "HKG",
       "destination": "TPE",
       "route": "HKG ➔ TPE",
-      "eta_time": "2026-12-23 21:25",
-      "arr_ts": 1798032300,
+      "eta_time": "2026-12-23 21:38",
+      "arr_ts": 1798033085,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
@@ -48,8 +36,8 @@
       "origin": "HAN",
       "destination": "KHH",
       "route": "HAN ➔ KHH",
-      "eta_time": "2026-12-23 21:40",
-      "arr_ts": 1798033200,
+      "eta_time": "2026-12-23 22:17",
+      "arr_ts": 1798035478,
       "image_url": "https://cdn.jetphotos.com/640cb/6/499286_1793174800.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/vn-a327"
     },
@@ -60,8 +48,8 @@
       "origin": "KIX",
       "destination": "KHH",
       "route": "KIX ➔ KHH",
-      "eta_time": "2026-12-23 22:27",
-      "arr_ts": 1798036061,
+      "eta_time": "2026-12-23 22:26",
+      "arr_ts": 1798035988,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -72,22 +60,10 @@
       "origin": "YVR",
       "destination": "TPE",
       "route": "YVR ➔ TPE",
-      "eta_time": "2026-12-24 05:13",
-      "arr_ts": 1798060387,
+      "eta_time": "2026-12-24 05:11",
+      "arr_ts": 1798060266,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
-    },
-    {
-      "flight_number": "JX1",
-      "registration": "B-58554",
-      "aircraft": "A35K",
-      "origin": "LAX",
-      "destination": "TPE",
-      "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-24 05:38",
-      "arr_ts": 1798061916,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1018194_1796220910.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
     {
       "flight_number": "CI21",
@@ -96,10 +72,22 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-24 06:14",
-      "arr_ts": 1798064067,
+      "eta_time": "2026-12-24 05:20",
+      "arr_ts": 1798060800,
       "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
+    },
+    {
+      "flight_number": "JX1",
+      "registration": "B-58554",
+      "aircraft": "A35K",
+      "origin": "LAX",
+      "destination": "TPE",
+      "route": "LAX ➔ TPE",
+      "eta_time": "2026-12-24 05:27",
+      "arr_ts": 1798061245,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1018194_1796220910.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     }
   ]
 }
