@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-23T21:08:24+08:00",
-  "generated_at_text": "2026-12-23 21:08:24",
+  "generated_at": "2026-12-23T22:09:18+08:00",
+  "generated_at_text": "2026-12-23 22:09:18",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
-  "arrival_count": 5,
+  "arrival_count": 3,
   "flights": [
-    {
-      "flight_number": "HD38",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-23 21:31",
-      "arr_ts": 1798032706,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
-    },
-    {
-      "flight_number": "D7522",
-      "registration": "9M-XXZ",
-      "aircraft": "A333",
-      "origin": "KUL",
-      "destination": "HND",
-      "route": "KUL ➔ HND",
-      "eta_time": "2026-12-23 21:44",
-      "arr_ts": 1798033454,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1214738_1789086775.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxz"
-    },
     {
       "flight_number": "JL530",
       "registration": "JA15XJ",
@@ -36,8 +12,8 @@
       "origin": "CTS",
       "destination": "HND",
       "route": "CTS ➔ HND",
-      "eta_time": "2026-12-23 22:16",
-      "arr_ts": 1798035417,
+      "eta_time": "2026-12-23 22:27",
+      "arr_ts": 1798036061,
       "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
     },
@@ -48,9 +24,9 @@
       "origin": "SIN",
       "destination": "HND",
       "route": "SIN ➔ HND",
-      "eta_time": "2026-12-24 00:13",
-      "arr_ts": 1798042403,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/871935_1794097003.jpg?v=0",
+      "eta_time": "2026-12-24 00:17",
+      "arr_ts": 1798042620,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/774634_1796288233.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-ojj"
     },
     {
