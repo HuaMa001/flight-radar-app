@@ -1,9 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-23T12:53:59+08:00",
-  "generated_at_text": "2026-12-23 12:53:59",
+  "generated_at": "2026-12-23T13:04:20+08:00",
+  "generated_at_text": "2026-12-23 13:04:20",
   "timezone": "Asia/Taipei",
-  "monitor_count": 126,
-  "flight_count": 0,
-  "flights": []
+  "monitor_count": 127,
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "FD230",
+      "registration": "HS-ABR",
+      "aircraft": "A320",
+      "origin": "TPE",
+      "destination": "OKA",
+      "route": "TPE ➔ OKA",
+      "event_time": "2026-12-23 13:30",
+      "event_ts": 1798003800,
+      "image_url": "https://t.plnspttrs.net/04395/2015602_5a49acfe54_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/HS-ABR"
+    }
+  ]
 }
