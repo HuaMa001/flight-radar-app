@@ -1,11 +1,25 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-24T05:24:05+08:00",
-  "generated_at_text": "2026-12-24 05:24:05",
+  "generated_at": "2026-12-24T05:35:14+08:00",
+  "generated_at_text": "2026-12-24 05:35:14",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "JL971",
+      "registration": "JA07RK",
+      "aircraft": "B738",
+      "origin": "HND",
+      "destination": "ISG",
+      "route": "HND ➔ ISG",
+      "event_time": "2026-12-24 05:29",
+      "event_ts": 1798061340,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1456516_1796231241.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA07RK"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
