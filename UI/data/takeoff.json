@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-23T10:04:16+08:00",
-  "generated_at_text": "2026-12-23 10:04:16",
+  "generated_at": "2026-12-23T10:14:08+08:00",
+  "generated_at_text": "2026-12-23 10:14:08",
   "timezone": "Asia/Taipei",
   "monitor_count": 125,
   "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "CI761",
-      "registration": "B-18918",
-      "aircraft": "A359",
+      "flight_number": "BR712",
+      "registration": "B-16706",
+      "aircraft": "B77W",
       "origin": "TPE",
-      "destination": "CGK",
-      "route": "TPE ➔ CGK",
-      "event_time": "2026-12-23 09:58",
-      "event_ts": 1797991080,
-      "image_url": "https://t.plnspttrs.net/31625/2021956_c3f8909e99_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18918"
+      "destination": "PVG",
+      "route": "TPE ➔ PVG",
+      "event_time": "2026-12-23 10:05",
+      "event_ts": 1797991500,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-16706"
     },
     {
       "direction": "takeoff",
@@ -27,8 +27,8 @@
       "origin": "TPE",
       "destination": "SIN",
       "route": "TPE ➔ SIN",
-      "event_time": "2026-12-23 10:08",
-      "event_ts": 1797991680,
+      "event_time": "2026-12-23 10:13",
+      "event_ts": 1797991980,
       "image_url": "https://cdn.jetphotos.com/640cb/5/745496_1796025800.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/B-16715"
     }
