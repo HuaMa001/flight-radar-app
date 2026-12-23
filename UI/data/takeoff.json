@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-24T06:54:02+08:00",
-  "generated_at_text": "2026-12-24 06:54:02",
+  "generated_at": "2026-12-24T07:10:40+08:00",
+  "generated_at_text": "2026-12-24 07:10:40",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
-  "flight_count": 2,
+  "flight_count": 3,
   "flights": [
     {
       "direction": "takeoff",
@@ -27,10 +27,23 @@
       "origin": "TPE",
       "destination": "SGN",
       "route": "TPE ➔ SGN",
-      "event_time": "2026-12-24 07:30",
-      "event_ts": 1798068600,
+      "event_time": "2026-12-24 07:38",
+      "event_ts": 1798069080,
       "image_url": "https://t.plnspttrs.net/47069/2021962_1f18392385_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18007"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "CI771",
+      "registration": "B-18311",
+      "aircraft": "A333",
+      "origin": "TPE",
+      "destination": "DPS",
+      "route": "TPE ➔ DPS",
+      "event_time": "2026-12-24 09:05",
+      "event_ts": 1798074300,
+      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18311"
     }
   ]
 }
