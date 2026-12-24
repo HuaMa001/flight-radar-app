@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-24T17:44:57+08:00",
-  "generated_at_text": "2026-12-24 17:44:57",
+  "generated_at": "2026-12-24T17:54:09+08:00",
+  "generated_at_text": "2026-12-24 17:54:09",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "5Y4523",
-      "registration": "N453PA",
-      "aircraft": "B744",
-      "origin": "TPE",
-      "destination": "ANC",
-      "route": "TPE ➔ ANC",
-      "event_time": "2026-12-24 17:40",
-      "event_ts": 1798105200,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1757904_1795143431.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/N453PA"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI503",
@@ -27,8 +14,8 @@
       "origin": "TPE",
       "destination": "PVG",
       "route": "TPE ➔ PVG",
-      "event_time": "2026-12-24 17:43",
-      "event_ts": 1798105380,
+      "event_time": "2026-12-24 17:52",
+      "event_ts": 1798105920,
       "image_url": "https://t.plnspttrs.net/47069/2021962_1f18392385_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18007"
     }
