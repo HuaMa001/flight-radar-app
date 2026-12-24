@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-25T06:53:59+08:00",
-  "generated_at_text": "2026-12-25 06:53:59",
+  "generated_at": "2026-12-25T07:04:18+08:00",
+  "generated_at_text": "2026-12-25 07:04:18",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "KHH",
       "destination": "ICN",
       "route": "KHH ➔ ICN",
-      "event_time": "2026-12-25 07:05",
-      "event_ts": 1798153500,
+      "event_time": "2026-12-25 07:06",
+      "event_ts": 1798153560,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18101"
     }
