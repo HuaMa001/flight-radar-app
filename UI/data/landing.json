@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-24T07:05:23+08:00",
-  "generated_at_text": "2026-12-24 07:05:23",
+  "generated_at": "2026-12-24T08:05:18+08:00",
+  "generated_at_text": "2026-12-24 08:05:18",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
   "arrival_count": 4,
   "flights": [
-    {
-      "flight_number": "CI21",
-      "registration": "B-18916",
-      "aircraft": "A359",
-      "origin": "SEA",
-      "destination": "TPE",
-      "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-24 07:20",
-      "arr_ts": 1798068000,
-      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
-    },
     {
       "flight_number": "KE2021",
       "registration": "HL7732",
@@ -24,8 +12,8 @@
       "origin": "ICN",
       "destination": "TPE",
       "route": "ICN ➔ TPE",
-      "eta_time": "2026-12-24 09:50",
-      "arr_ts": 1798077000,
+      "eta_time": "2026-12-24 09:36",
+      "arr_ts": 1798076173,
       "image_url": "https://cdn.jetphotos.com/640cb/5/458622_1797917838.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/hl7732"
     },
@@ -52,6 +40,18 @@
       "arr_ts": 1798096500,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
+    },
+    {
+      "flight_number": "CI101",
+      "registration": "B-18916",
+      "aircraft": "A359",
+      "origin": "NRT",
+      "destination": "TPE",
+      "route": "NRT ➔ TPE",
+      "eta_time": "2026-12-24 17:45",
+      "arr_ts": 1798105500,
+      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     }
   ]
 }
