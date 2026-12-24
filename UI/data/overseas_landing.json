@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T04:09:26+08:00",
-  "generated_at_text": "2026-12-25 04:09:26",
+  "generated_at": "2026-12-25T05:09:22+08:00",
+  "generated_at_text": "2026-12-25 05:09:22",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "arrival_count": 5,
+  "arrival_count": 6,
   "flights": [
     {
       "flight_number": "KZ143",
@@ -12,10 +12,22 @@
       "origin": "ORD",
       "destination": "NRT",
       "route": "ORD ➔ NRT",
-      "eta_time": "2026-12-25 05:18",
-      "arr_ts": 1798147118,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1589666_1796526027.jpg?v=0",
+      "eta_time": "2026-12-25 05:22",
+      "arr_ts": 1798147365,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
+    },
+    {
+      "flight_number": "FX5324",
+      "registration": "N884FD",
+      "aircraft": "B77L",
+      "origin": "KIX",
+      "destination": "NRT",
+      "route": "KIX ➔ NRT",
+      "eta_time": "2026-12-25 05:46",
+      "arr_ts": 1798148787,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/515609_1795285247.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/n884fd"
     },
     {
       "flight_number": "NH204",
@@ -24,8 +36,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-25 07:08",
-      "arr_ts": 1798153690,
+      "eta_time": "2026-12-25 07:09",
+      "arr_ts": 1798153741,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     },
@@ -36,8 +48,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-25 09:41",
-      "arr_ts": 1798162889,
+      "eta_time": "2026-12-25 09:31",
+      "arr_ts": 1798162269,
       "image_url": "https://cdn.jetphotos.com/640cb/5/813922_1796039079.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyt"
     },
@@ -48,8 +60,8 @@
       "origin": "CDG",
       "destination": "HND",
       "route": "CDG ➔ HND",
-      "eta_time": "2026-12-25 14:41",
-      "arr_ts": 1798180872,
+      "eta_time": "2026-12-25 14:49",
+      "arr_ts": 1798181345,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
     },
@@ -60,8 +72,8 @@
       "origin": "FRA",
       "destination": "NRT",
       "route": "FRA ➔ NRT",
-      "eta_time": "2026-12-25 15:43",
-      "arr_ts": 1798184615,
+      "eta_time": "2026-12-25 15:41",
+      "arr_ts": 1798184483,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     }
