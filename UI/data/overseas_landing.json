@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-24T21:09:18+08:00",
-  "generated_at_text": "2026-12-24 21:09:18",
+  "generated_at": "2026-12-24T22:10:24+08:00",
+  "generated_at_text": "2026-12-24 22:10:24",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "arrival_count": 4,
+  "arrival_count": 3,
   "flights": [
-    {
-      "flight_number": "NU48",
-      "registration": "JA07RK",
-      "aircraft": "B738",
-      "origin": "OKA",
-      "destination": "NGO",
-      "route": "OKA ➔ NGO",
-      "eta_time": "2026-12-24 21:29",
-      "arr_ts": 1798118956,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2339594_1794924959.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja07rk"
-    },
-    {
-      "flight_number": "BC26",
-      "registration": "JA73AB",
-      "aircraft": "B738",
-      "origin": "FUK",
-      "destination": "HND",
-      "route": "FUK ➔ HND",
-      "eta_time": "2026-12-24 21:52",
-      "arr_ts": 1798120346,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja73ab"
-    },
     {
       "flight_number": "KZ143",
       "registration": "JA12KZ",
@@ -36,10 +12,22 @@
       "origin": "ORD",
       "destination": "NRT",
       "route": "ORD ➔ NRT",
-      "eta_time": "2026-12-25 04:58",
-      "arr_ts": 1798145880,
+      "eta_time": "2026-12-25 04:53",
+      "arr_ts": 1798145634,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
+    },
+    {
+      "flight_number": "NH204",
+      "registration": "JA880A",
+      "aircraft": "B789",
+      "origin": "FRA",
+      "destination": "HND",
+      "route": "FRA ➔ HND",
+      "eta_time": "2026-12-25 07:22",
+      "arr_ts": 1798154579,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     },
     {
       "flight_number": "LH716",
@@ -48,8 +36,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-25 09:45",
-      "arr_ts": 1798163100,
+      "eta_time": "2026-12-25 09:22",
+      "arr_ts": 1798161764,
       "image_url": "https://cdn.jetphotos.com/640cb/6/683187_1794851731.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyt"
     }
