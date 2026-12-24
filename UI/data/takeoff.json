@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-24T16:13:59+08:00",
-  "generated_at_text": "2026-12-24 16:13:59",
+  "generated_at": "2026-12-24T16:24:58+08:00",
+  "generated_at_text": "2026-12-24 16:24:58",
   "timezone": "Asia/Taipei",
   "monitor_count": 134,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "IT662",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "KHH",
-      "destination": "GMP",
-      "route": "KHH ➔ GMP",
-      "event_time": "2026-12-24 16:11",
-      "event_ts": 1798099860,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1549834_1795428201.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-50033"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI503",
@@ -27,8 +14,8 @@
       "origin": "TPE",
       "destination": "PVG",
       "route": "TPE ➔ PVG",
-      "event_time": "2026-12-24 16:35",
-      "event_ts": 1798101300,
+      "event_time": "2026-12-24 16:53",
+      "event_ts": 1798102380,
       "image_url": "https://t.plnspttrs.net/47069/2021962_1f18392385_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18007"
     }
