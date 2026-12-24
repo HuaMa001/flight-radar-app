@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T18:10:18+08:00",
-  "generated_at_text": "2026-12-24 18:10:18",
+  "generated_at": "2026-12-24T18:21:11+08:00",
+  "generated_at_text": "2026-12-24 18:21:11",
   "timezone": "Asia/Taipei",
-  "monitor_count": 135,
+  "monitor_count": 136,
   "arrival_count": 7,
   "flights": [
     {
@@ -13,7 +13,7 @@
       "destination": "HND",
       "route": "CTS ➔ HND",
       "eta_time": "2026-12-24 18:27",
-      "arr_ts": 1798108062,
+      "arr_ts": 1798108064,
       "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
     },
@@ -36,8 +36,8 @@
       "origin": "CTS",
       "destination": "HND",
       "route": "CTS ➔ HND",
-      "eta_time": "2026-12-24 19:10",
-      "arr_ts": 1798110643,
+      "eta_time": "2026-12-24 19:11",
+      "arr_ts": 1798110709,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
     },
@@ -60,8 +60,8 @@
       "origin": "ORD",
       "destination": "NRT",
       "route": "ORD ➔ NRT",
-      "eta_time": "2026-12-25 04:56",
-      "arr_ts": 1798145807,
+      "eta_time": "2026-12-25 04:51",
+      "arr_ts": 1798145508,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
