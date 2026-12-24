@@ -1,23 +1,36 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-24T08:44:01+08:00",
-  "generated_at_text": "2026-12-24 08:44:01",
+  "generated_at": "2026-12-24T08:54:03+08:00",
+  "generated_at_text": "2026-12-24 08:54:03",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
-  "flight_count": 3,
+  "flight_count": 5,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "VN587",
-      "registration": "VN-A327",
-      "aircraft": "A321",
-      "origin": "KHH",
-      "destination": "HAN",
-      "route": "KHH ➔ HAN",
-      "event_time": "2026-12-24 08:40",
-      "event_ts": 1798072800,
-      "image_url": "https://t.plnspttrs.net/39266/2005281_fe48e05d1e_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/VN-A327"
+      "flight_number": "BR211",
+      "registration": "B-16706",
+      "aircraft": "B77W",
+      "origin": "TPE",
+      "destination": "BKK",
+      "route": "TPE ➔ BKK",
+      "event_time": "2026-12-24 08:45",
+      "event_ts": 1798073100,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-16706"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "JX233",
+      "registration": "B-58554",
+      "aircraft": "A35K",
+      "origin": "TPE",
+      "destination": "HKG",
+      "route": "TPE ➔ HKG",
+      "event_time": "2026-12-24 08:46",
+      "event_ts": 1798073160,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1018194_1796220910.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-58554"
     },
     {
       "direction": "takeoff",
@@ -44,6 +57,19 @@
       "event_ts": 1798075800,
       "image_url": "https://t.plnspttrs.net/17958/2021963_f14cc7d20d_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18916"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "CX489",
+      "registration": "B-KQM",
+      "aircraft": "B77W",
+      "origin": "TPE",
+      "destination": "HKG",
+      "route": "TPE ➔ HKG",
+      "event_time": "2026-12-24 10:45",
+      "event_ts": 1798080300,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1147148_1797611168.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-KQM"
     }
   ]
 }
