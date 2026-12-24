@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T03:09:12+08:00",
-  "generated_at_text": "2026-12-25 03:09:12",
+  "generated_at": "2026-12-25T04:09:26+08:00",
+  "generated_at_text": "2026-12-25 04:09:26",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
   "arrival_count": 5,
@@ -12,9 +12,9 @@
       "origin": "ORD",
       "destination": "NRT",
       "route": "ORD ➔ NRT",
-      "eta_time": "2026-12-25 05:09",
-      "arr_ts": 1798146583,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
+      "eta_time": "2026-12-25 05:18",
+      "arr_ts": 1798147118,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1589666_1796526027.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
     {
@@ -24,8 +24,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-25 07:12",
-      "arr_ts": 1798153966,
+      "eta_time": "2026-12-25 07:08",
+      "arr_ts": 1798153690,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     },
@@ -36,8 +36,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-25 09:34",
-      "arr_ts": 1798162455,
+      "eta_time": "2026-12-25 09:41",
+      "arr_ts": 1798162889,
       "image_url": "https://cdn.jetphotos.com/640cb/5/813922_1796039079.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyt"
     },
@@ -48,8 +48,8 @@
       "origin": "CDG",
       "destination": "HND",
       "route": "CDG ➔ HND",
-      "eta_time": "2026-12-25 14:44",
-      "arr_ts": 1798181077,
+      "eta_time": "2026-12-25 14:41",
+      "arr_ts": 1798180872,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
     },
@@ -60,8 +60,8 @@
       "origin": "FRA",
       "destination": "NRT",
       "route": "FRA ➔ NRT",
-      "eta_time": "2026-12-25 16:05",
-      "arr_ts": 1798185900,
+      "eta_time": "2026-12-25 15:43",
+      "arr_ts": 1798184615,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     }
