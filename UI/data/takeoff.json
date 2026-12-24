@@ -1,11 +1,24 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-24T08:10:21+08:00",
-  "generated_at_text": "2026-12-24 08:10:21",
+  "generated_at": "2026-12-24T08:23:59+08:00",
+  "generated_at_text": "2026-12-24 08:23:59",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
-  "flight_count": 2,
+  "flight_count": 3,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "BR184",
+      "registration": "B-17812",
+      "aircraft": "B78X",
+      "origin": "TPE",
+      "destination": "NRT",
+      "route": "TPE ➔ NRT",
+      "event_time": "2026-12-24 08:23",
+      "event_ts": 1798071780,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-17812"
+    },
     {
       "direction": "takeoff",
       "flight_number": "CI771",
