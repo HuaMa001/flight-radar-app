@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-24T11:04:19+08:00",
-  "generated_at_text": "2026-12-24 11:04:19",
+  "generated_at": "2026-12-24T11:13:59+08:00",
+  "generated_at_text": "2026-12-24 11:13:59",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
   "flight_count": 2,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "CX489",
-      "registration": "B-KQM",
-      "aircraft": "B77W",
-      "origin": "TPE",
-      "destination": "HKG",
-      "route": "TPE ➔ HKG",
-      "event_time": "2026-12-24 11:04",
-      "event_ts": 1798081440,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1147148_1797611168.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-KQM"
-    },
     {
       "direction": "takeoff",
       "flight_number": "KE2022",
@@ -31,6 +18,19 @@
       "event_ts": 1798081500,
       "image_url": "https://cdn.jetphotos.com/640cb/5/458622_1797917838.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/HL7732"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "CX489",
+      "registration": "B-KQM",
+      "aircraft": "B77W",
+      "origin": "TPE",
+      "destination": "HKG",
+      "route": "TPE ➔ HKG",
+      "event_time": "2026-12-24 11:17",
+      "event_ts": 1798082220,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1147148_1797611168.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-KQM"
     }
   ]
 }
