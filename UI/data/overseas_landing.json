@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-25T06:10:15+08:00",
-  "generated_at_text": "2026-12-25 06:10:15",
+  "generated_at": "2026-12-25T07:10:15+08:00",
+  "generated_at_text": "2026-12-25 07:10:15",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "arrival_count": 4,
+  "arrival_count": 7,
   "flights": [
+    {
+      "flight_number": "JL232",
+      "registration": "JA05RK",
+      "aircraft": "B738",
+      "origin": "OKJ",
+      "destination": "HND",
+      "route": "OKJ ➔ HND",
+      "eta_time": "2026-12-25 07:19",
+      "arr_ts": 1798154360,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2166300_1793648738.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja05rk"
+    },
     {
       "flight_number": "NH204",
       "registration": "JA880A",
@@ -12,10 +24,34 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-25 07:00",
-      "arr_ts": 1798153256,
+      "eta_time": "2026-12-25 07:45",
+      "arr_ts": 1798155900,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
+    },
+    {
+      "flight_number": "JL500",
+      "registration": "JA15XJ",
+      "aircraft": "A359",
+      "origin": "CTS",
+      "destination": "HND",
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-25 08:19",
+      "arr_ts": 1798157953,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
+    },
+    {
+      "flight_number": "HD12",
+      "registration": "JA607A",
+      "aircraft": "B763",
+      "origin": "CTS",
+      "destination": "HND",
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-25 08:27",
+      "arr_ts": 1798158456,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
     },
     {
       "flight_number": "LH716",
@@ -24,8 +60,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-25 09:21",
-      "arr_ts": 1798161712,
+      "eta_time": "2026-12-25 09:32",
+      "arr_ts": 1798162347,
       "image_url": "https://cdn.jetphotos.com/640cb/6/683187_1794851731.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyt"
     },
@@ -36,8 +72,8 @@
       "origin": "CDG",
       "destination": "HND",
       "route": "CDG ➔ HND",
-      "eta_time": "2026-12-25 14:45",
-      "arr_ts": 1798181134,
+      "eta_time": "2026-12-25 14:43",
+      "arr_ts": 1798180986,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
     },
@@ -48,8 +84,8 @@
       "origin": "FRA",
       "destination": "NRT",
       "route": "FRA ➔ NRT",
-      "eta_time": "2026-12-25 15:49",
-      "arr_ts": 1798184968,
+      "eta_time": "2026-12-25 15:57",
+      "arr_ts": 1798185479,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     }

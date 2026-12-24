@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-25T06:10:15+08:00",
-  "generated_at_text": "2026-12-25 06:10:15",
+  "generated_at": "2026-12-25T07:10:15+08:00",
+  "generated_at_text": "2026-12-25 07:10:15",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "arrival_count": 5,
+  "arrival_count": 3,
   "flights": [
-    {
-      "flight_number": "BR27",
-      "registration": "B-16715",
-      "aircraft": "B77W",
-      "origin": "SFO",
-      "destination": "TPE",
-      "route": "SFO ➔ TPE",
-      "eta_time": "2026-12-25 06:21",
-      "arr_ts": 1798150915,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1204056_1796365533.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
-    },
-    {
-      "flight_number": "CI62",
-      "registration": "B-18918",
-      "aircraft": "A359",
-      "origin": "FRA",
-      "destination": "TPE",
-      "route": "FRA ➔ TPE",
-      "eta_time": "2026-12-25 06:22",
-      "arr_ts": 1798150943,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/754179_1796371431.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
-    },
     {
       "flight_number": "JX102",
       "registration": "B-58553",
@@ -36,9 +12,9 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-25 06:44",
-      "arr_ts": 1798152270,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2571401_1796293551.jpg?v=0",
+      "eta_time": "2026-12-25 07:10",
+      "arr_ts": 1798153800,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
     {
