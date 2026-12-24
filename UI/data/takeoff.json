@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-24T11:13:59+08:00",
-  "generated_at_text": "2026-12-24 11:13:59",
+  "generated_at": "2026-12-24T11:23:57+08:00",
+  "generated_at_text": "2026-12-24 11:23:57",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "KE2022",
-      "registration": "HL7732",
-      "aircraft": "B772",
-      "origin": "TPE",
-      "destination": "ICN",
-      "route": "TPE ➔ ICN",
-      "event_time": "2026-12-24 11:05",
-      "event_ts": 1798081500,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/458622_1797917838.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/HL7732"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CX489",
