@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-24T20:04:13+08:00",
-  "generated_at_text": "2026-12-24 20:04:13",
+  "generated_at": "2026-12-24T20:13:54+08:00",
+  "generated_at_text": "2026-12-24 20:13:54",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "HND",
       "destination": "CTS",
       "route": "HND ➔ CTS",
-      "event_time": "2026-12-24 20:10",
-      "event_ts": 1798114200,
+      "event_time": "2026-12-24 20:12",
+      "event_ts": 1798114320,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA607A"
     }
