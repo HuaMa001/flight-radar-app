@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T08:05:18+08:00",
-  "generated_at_text": "2026-12-24 08:05:18",
+  "generated_at": "2026-12-24T09:09:09+08:00",
+  "generated_at_text": "2026-12-24 09:09:09",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
-  "arrival_count": 4,
+  "arrival_count": 5,
   "flights": [
     {
       "flight_number": "KE2021",
@@ -12,10 +12,22 @@
       "origin": "ICN",
       "destination": "TPE",
       "route": "ICN ➔ TPE",
-      "eta_time": "2026-12-24 09:36",
-      "arr_ts": 1798076173,
+      "eta_time": "2026-12-24 09:34",
+      "arr_ts": 1798076066,
       "image_url": "https://cdn.jetphotos.com/640cb/5/458622_1797917838.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/hl7732"
+    },
+    {
+      "flight_number": "CX488",
+      "registration": "B-KQM",
+      "aircraft": "B77W",
+      "origin": "HKG",
+      "destination": "TPE",
+      "route": "HKG ➔ TPE",
+      "eta_time": "2026-12-24 09:55",
+      "arr_ts": 1798077320,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1147148_1797611168.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-kqm"
     },
     {
       "flight_number": "CI185",
@@ -30,18 +42,6 @@
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
     {
-      "flight_number": "CI782",
-      "registration": "B-18007",
-      "aircraft": "B77W",
-      "origin": "SGN",
-      "destination": "TPE",
-      "route": "SGN ➔ TPE",
-      "eta_time": "2026-12-24 15:15",
-      "arr_ts": 1798096500,
-      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
-    },
-    {
       "flight_number": "CI101",
       "registration": "B-18916",
       "aircraft": "A359",
@@ -52,6 +52,18 @@
       "arr_ts": 1798105500,
       "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
+    },
+    {
+      "flight_number": "CI772",
+      "registration": "B-18311",
+      "aircraft": "A333",
+      "origin": "DPS",
+      "destination": "TPE",
+      "route": "DPS ➔ TPE",
+      "eta_time": "2026-12-24 21:00",
+      "arr_ts": 1798117200,
+      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     }
   ]
 }
