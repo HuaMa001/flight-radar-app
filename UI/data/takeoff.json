@@ -1,37 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-24T09:13:58+08:00",
-  "generated_at_text": "2026-12-24 09:13:58",
+  "generated_at": "2026-12-24T09:23:59+08:00",
+  "generated_at_text": "2026-12-24 09:23:59",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
-  "flight_count": 5,
+  "flight_count": 4,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "BR211",
-      "registration": "B-16706",
-      "aircraft": "B77W",
-      "origin": "TPE",
-      "destination": "BKK",
-      "route": "TPE ➔ BKK",
-      "event_time": "2026-12-24 09:09",
-      "event_ts": 1798074540,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-16706"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "CI100",
-      "registration": "B-18916",
-      "aircraft": "A359",
-      "origin": "TPE",
-      "destination": "NRT",
-      "route": "TPE ➔ NRT",
-      "event_time": "2026-12-24 09:31",
-      "event_ts": 1798075860,
-      "image_url": "https://t.plnspttrs.net/17958/2021963_f14cc7d20d_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18916"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI771",
@@ -44,6 +18,19 @@
       "event_ts": 1798076220,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18311"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "CI100",
+      "registration": "B-18916",
+      "aircraft": "A359",
+      "origin": "TPE",
+      "destination": "NRT",
+      "route": "TPE ➔ NRT",
+      "event_time": "2026-12-24 09:41",
+      "event_ts": 1798076460,
+      "image_url": "https://t.plnspttrs.net/17958/2021963_f14cc7d20d_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18916"
     },
     {
       "direction": "takeoff",
