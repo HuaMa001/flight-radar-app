@@ -1,11 +1,24 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-24T13:35:05+08:00",
-  "generated_at_text": "2026-12-24 13:35:05",
+  "generated_at": "2026-12-24T13:44:01+08:00",
+  "generated_at_text": "2026-12-24 13:44:01",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "JL973",
+      "registration": "JA07RK",
+      "aircraft": "B738",
+      "origin": "HND",
+      "destination": "ISG",
+      "route": "HND ➔ ISG",
+      "event_time": "2026-12-24 13:36",
+      "event_ts": 1798090560,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1456516_1796231241.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA07RK"
+    },
     {
       "direction": "takeoff",
       "flight_number": "BC519",
