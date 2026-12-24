@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-25T07:04:18+08:00",
-  "generated_at_text": "2026-12-25 07:04:18",
+  "generated_at": "2026-12-25T07:14:22+08:00",
+  "generated_at_text": "2026-12-25 07:14:22",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
@@ -14,10 +14,23 @@
       "origin": "KHH",
       "destination": "ICN",
       "route": "KHH ➔ ICN",
-      "event_time": "2026-12-25 07:06",
-      "event_ts": 1798153560,
+      "event_time": "2026-12-25 07:05",
+      "event_ts": 1798153500,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18101"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "CI771",
+      "registration": "B-18311",
+      "aircraft": "A333",
+      "origin": "TPE",
+      "destination": "DPS",
+      "route": "TPE ➔ DPS",
+      "event_time": "2026-12-25 09:05",
+      "event_ts": 1798160700,
+      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18311"
     }
   ]
 }
