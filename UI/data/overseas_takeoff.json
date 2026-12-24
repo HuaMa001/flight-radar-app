@@ -1,11 +1,25 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-24T17:13:55+08:00",
-  "generated_at_text": "2026-12-24 17:13:55",
+  "generated_at": "2026-12-24T17:24:04+08:00",
+  "generated_at_text": "2026-12-24 17:24:04",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "MU540",
+      "registration": "B-6538",
+      "aircraft": "A332",
+      "origin": "HND",
+      "destination": "PVG",
+      "route": "HND ➔ PVG",
+      "event_time": "2026-12-24 19:15",
+      "event_ts": 1798110900,
+      "image_url": "https://t.plnspttrs.net/25150/2018471_1f376b6677_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-6538"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
