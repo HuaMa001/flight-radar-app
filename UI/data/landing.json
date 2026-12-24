@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-24T23:09:03+08:00",
-  "generated_at_text": "2026-12-24 23:09:03",
+  "generated_at": "2026-12-25T00:10:44+08:00",
+  "generated_at_text": "2026-12-25 00:10:44",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "arrival_count": 4,
+  "arrival_count": 3,
   "flights": [
-    {
-      "flight_number": "JX805",
-      "registration": "B-58554",
-      "aircraft": "A35K",
-      "origin": "NRT",
-      "destination": "TPE",
-      "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-24 23:36",
-      "arr_ts": 1798126560,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
-    },
     {
       "flight_number": "BR27",
       "registration": "B-16715",
@@ -36,8 +24,8 @@
       "origin": "FRA",
       "destination": "TPE",
       "route": "FRA ➔ TPE",
-      "eta_time": "2026-12-25 06:27",
-      "arr_ts": 1798151275,
+      "eta_time": "2026-12-25 06:32",
+      "arr_ts": 1798151524,
       "image_url": "https://cdn.jetphotos.com/640cb/5/754179_1796371431.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
@@ -48,8 +36,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-25 06:51",
-      "arr_ts": 1798152668,
+      "eta_time": "2026-12-25 06:45",
+      "arr_ts": 1798152313,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2571401_1796293551.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     }
