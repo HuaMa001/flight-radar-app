@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-25T05:24:01+08:00",
-  "generated_at_text": "2026-12-25 05:24:01",
+  "generated_at": "2026-12-25T05:34:31+08:00",
+  "generated_at_text": "2026-12-25 05:34:31",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "BC1",
-      "registration": "JA73AB",
-      "aircraft": "B738",
-      "origin": "HND",
-      "destination": "FUK",
-      "route": "HND ➔ FUK",
-      "event_time": "2026-12-25 05:30",
-      "event_ts": 1798147800,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA73AB"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
