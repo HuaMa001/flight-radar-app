@@ -1,45 +1,21 @@
 {
-  "generated_at": "2026-12-24T19:09:31+08:00",
-  "generated_at_text": "2026-12-24 19:09:31",
+  "generated_at": "2026-12-24T20:09:10+08:00",
+  "generated_at_text": "2026-12-24 20:09:10",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "arrival_count": 6,
+  "arrival_count": 4,
   "flights": [
     {
-      "flight_number": "NH76",
-      "registration": "JA609A",
-      "aircraft": "B763",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-24 19:10",
-      "arr_ts": 1798110651,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
-    },
-    {
-      "flight_number": "NH854",
-      "registration": "JA874A",
-      "aircraft": "B788",
-      "origin": "TSA",
-      "destination": "HND",
-      "route": "TSA ➔ HND",
-      "eta_time": "2026-12-24 19:30",
-      "arr_ts": 1798111800,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2227417_1796293941.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja874a"
-    },
-    {
-      "flight_number": "JL134",
-      "registration": "JA869J",
-      "aircraft": "B789",
-      "origin": "ITM",
-      "destination": "HND",
-      "route": "ITM ➔ HND",
-      "eta_time": "2026-12-24 19:54",
-      "arr_ts": 1798113277,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
+      "flight_number": "NU48",
+      "registration": "JA07RK",
+      "aircraft": "B738",
+      "origin": "OKA",
+      "destination": "NGO",
+      "route": "OKA ➔ NGO",
+      "eta_time": "2026-12-24 21:28",
+      "arr_ts": 1798118884,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2339594_1794924959.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja07rk"
     },
     {
       "flight_number": "KZ143",
@@ -49,7 +25,7 @@
       "destination": "NRT",
       "route": "ORD ➔ NRT",
       "eta_time": "2026-12-25 04:59",
-      "arr_ts": 1798145961,
+      "arr_ts": 1798145952,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
@@ -60,8 +36,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-25 07:11",
-      "arr_ts": 1798153903,
+      "eta_time": "2026-12-25 07:26",
+      "arr_ts": 1798154795,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     },

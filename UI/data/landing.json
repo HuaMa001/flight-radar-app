@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T19:09:31+08:00",
-  "generated_at_text": "2026-12-24 19:09:31",
+  "generated_at": "2026-12-24T20:09:10+08:00",
+  "generated_at_text": "2026-12-24 20:09:10",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "arrival_count": 6,
+  "arrival_count": 8,
   "flights": [
     {
       "flight_number": "CI772",
@@ -12,9 +12,9 @@
       "origin": "DPS",
       "destination": "TPE",
       "route": "DPS ➔ TPE",
-      "eta_time": "2026-12-24 21:00",
-      "arr_ts": 1798117222,
-      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
+      "eta_time": "2026-12-24 20:57",
+      "arr_ts": 1798117031,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/481089_1795848978.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
     {
@@ -30,16 +30,40 @@
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
     {
+      "flight_number": "IT663",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "GMP",
+      "destination": "KHH",
+      "route": "GMP ➔ KHH",
+      "eta_time": "2026-12-24 22:34",
+      "arr_ts": 1798122886,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
+    },
+    {
       "flight_number": "CI177",
       "registration": "B-18101",
       "aircraft": "A21N",
       "origin": "KIX",
       "destination": "KHH",
       "route": "KIX ➔ KHH",
-      "eta_time": "2026-12-24 22:45",
-      "arr_ts": 1798123500,
+      "eta_time": "2026-12-24 22:42",
+      "arr_ts": 1798123365,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
+      "flight_number": "JX805",
+      "registration": "B-58554",
+      "aircraft": "A35K",
+      "origin": "NRT",
+      "destination": "TPE",
+      "route": "NRT ➔ TPE",
+      "eta_time": "2026-12-24 23:20",
+      "arr_ts": 1798125600,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
     {
       "flight_number": "BR27",
@@ -60,8 +84,8 @@
       "origin": "FRA",
       "destination": "TPE",
       "route": "FRA ➔ TPE",
-      "eta_time": "2026-12-25 06:07",
-      "arr_ts": 1798150061,
+      "eta_time": "2026-12-25 06:14",
+      "arr_ts": 1798150498,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
@@ -72,8 +96,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-25 07:52",
-      "arr_ts": 1798156367,
+      "eta_time": "2026-12-25 06:56",
+      "arr_ts": 1798152987,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     }
