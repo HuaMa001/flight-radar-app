@@ -1,11 +1,25 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-24T15:13:55+08:00",
-  "generated_at_text": "2026-12-24 15:13:55",
+  "generated_at": "2026-12-24T15:24:01+08:00",
+  "generated_at_text": "2026-12-24 15:24:01",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "HD29",
+      "registration": "JA607A",
+      "aircraft": "B763",
+      "origin": "HND",
+      "destination": "CTS",
+      "route": "HND ➔ CTS",
+      "event_time": "2026-12-24 15:15",
+      "event_ts": 1798096500,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA607A"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
