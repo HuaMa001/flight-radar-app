@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-24T09:23:59+08:00",
-  "generated_at_text": "2026-12-24 09:23:59",
+  "generated_at": "2026-12-24T09:34:02+08:00",
+  "generated_at_text": "2026-12-24 09:34:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
   "flight_count": 4,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "DPS",
       "route": "TPE ➔ DPS",
-      "event_time": "2026-12-24 09:37",
-      "event_ts": 1798076220,
+      "event_time": "2026-12-24 09:34",
+      "event_ts": 1798076040,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18311"
     },
