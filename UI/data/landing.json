@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T12:08:25+08:00",
-  "generated_at_text": "2026-12-24 12:08:25",
+  "generated_at": "2026-12-24T13:09:22+08:00",
+  "generated_at_text": "2026-12-24 13:09:22",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
-  "arrival_count": 5,
+  "arrival_count": 8,
   "flights": [
     {
       "flight_number": "IT285",
@@ -12,10 +12,22 @@
       "origin": "KIX",
       "destination": "KHH",
       "route": "KIX ➔ KHH",
-      "eta_time": "2026-12-24 13:47",
-      "arr_ts": 1798091224,
+      "eta_time": "2026-12-24 13:46",
+      "arr_ts": 1798091188,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
+    },
+    {
+      "flight_number": "JX234",
+      "registration": "B-58554",
+      "aircraft": "A35K",
+      "origin": "HKG",
+      "destination": "TPE",
+      "route": "HKG ➔ TPE",
+      "eta_time": "2026-12-24 13:50",
+      "arr_ts": 1798091459,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
     {
       "flight_number": "CI185",
@@ -24,8 +36,8 @@
       "origin": "GMP",
       "destination": "KHH",
       "route": "GMP ➔ KHH",
-      "eta_time": "2026-12-24 14:02",
-      "arr_ts": 1798092155,
+      "eta_time": "2026-12-24 14:06",
+      "arr_ts": 1798092374,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -36,10 +48,22 @@
       "origin": "SGN",
       "destination": "TPE",
       "route": "SGN ➔ TPE",
-      "eta_time": "2026-12-24 15:15",
-      "arr_ts": 1798096500,
+      "eta_time": "2026-12-24 15:34",
+      "arr_ts": 1798097654,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
+    },
+    {
+      "flight_number": "BR183",
+      "registration": "B-17812",
+      "aircraft": "B78X",
+      "origin": "NRT",
+      "destination": "TPE",
+      "route": "NRT ➔ TPE",
+      "eta_time": "2026-12-24 16:12",
+      "arr_ts": 1798099927,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
     {
       "flight_number": "CI101",
@@ -64,6 +88,18 @@
       "arr_ts": 1798117200,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
+    },
+    {
+      "flight_number": "BR27",
+      "registration": "B-16715",
+      "aircraft": "B77W",
+      "origin": "SFO",
+      "destination": "TPE",
+      "route": "SFO ➔ TPE",
+      "eta_time": "2026-12-25 05:40",
+      "arr_ts": 1798148400,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     }
   ]
 }
