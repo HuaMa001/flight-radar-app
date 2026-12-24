@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-24T09:09:09+08:00",
-  "generated_at_text": "2026-12-24 09:09:09",
+  "generated_at": "2026-12-24T10:08:30+08:00",
+  "generated_at_text": "2026-12-24 10:08:30",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
-  "arrival_count": 5,
+  "arrival_count": 4,
   "flights": [
-    {
-      "flight_number": "KE2021",
-      "registration": "HL7732",
-      "aircraft": "B772",
-      "origin": "ICN",
-      "destination": "TPE",
-      "route": "ICN ➔ TPE",
-      "eta_time": "2026-12-24 09:34",
-      "arr_ts": 1798076066,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/458622_1797917838.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/hl7732"
-    },
-    {
-      "flight_number": "CX488",
-      "registration": "B-KQM",
-      "aircraft": "B77W",
-      "origin": "HKG",
-      "destination": "TPE",
-      "route": "HKG ➔ TPE",
-      "eta_time": "2026-12-24 09:55",
-      "arr_ts": 1798077320,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1147148_1797611168.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-kqm"
-    },
     {
       "flight_number": "CI185",
       "registration": "B-18101",
@@ -40,6 +16,18 @@
       "arr_ts": 1798092600,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
+      "flight_number": "CI782",
+      "registration": "B-18007",
+      "aircraft": "B77W",
+      "origin": "SGN",
+      "destination": "TPE",
+      "route": "SGN ➔ TPE",
+      "eta_time": "2026-12-24 15:15",
+      "arr_ts": 1798096500,
+      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
     {
       "flight_number": "CI101",
