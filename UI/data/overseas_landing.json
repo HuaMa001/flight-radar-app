@@ -1,82 +1,10 @@
 {
-  "generated_at": "2026-12-24T15:09:33+08:00",
-  "generated_at_text": "2026-12-24 15:09:33",
+  "generated_at": "2026-12-24T17:09:17+08:00",
+  "generated_at_text": "2026-12-24 17:09:17",
   "timezone": "Asia/Taipei",
-  "monitor_count": 129,
+  "monitor_count": 135,
   "arrival_count": 9,
   "flights": [
-    {
-      "flight_number": "NH848",
-      "registration": "JA894A",
-      "aircraft": "B789",
-      "origin": "BKK",
-      "destination": "HND",
-      "route": "BKK ➔ HND",
-      "eta_time": "2026-12-24 15:51",
-      "arr_ts": 1798098666,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
-    },
-    {
-      "flight_number": "NH185",
-      "registration": "JA923A",
-      "aircraft": "B789",
-      "origin": "HNL",
-      "destination": "HND",
-      "route": "HNL ➔ HND",
-      "eta_time": "2026-12-24 16:02",
-      "arr_ts": 1798099323,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
-    },
-    {
-      "flight_number": "BC16",
-      "registration": "JA73AB",
-      "aircraft": "B738",
-      "origin": "FUK",
-      "destination": "HND",
-      "route": "FUK ➔ HND",
-      "eta_time": "2026-12-24 16:03",
-      "arr_ts": 1798099413,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja73ab"
-    },
-    {
-      "flight_number": "NH224",
-      "registration": "JA875A",
-      "aircraft": "B789",
-      "origin": "FRA",
-      "destination": "HND",
-      "route": "FRA ➔ HND",
-      "eta_time": "2026-12-24 16:16",
-      "arr_ts": 1798100198,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1450805_1787405464.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja875a"
-    },
-    {
-      "flight_number": "NH109",
-      "registration": "JA784A",
-      "aircraft": "B77W",
-      "origin": "JFK",
-      "destination": "HND",
-      "route": "JFK ➔ HND",
-      "eta_time": "2026-12-24 16:22",
-      "arr_ts": 1798100560,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
-    },
-    {
-      "flight_number": "JL934",
-      "registration": "JA05RK",
-      "aircraft": "B738",
-      "origin": "MMY",
-      "destination": "HND",
-      "route": "MMY ➔ HND",
-      "eta_time": "2026-12-24 16:48",
-      "arr_ts": 1798102092,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2166300_1793648738.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja05rk"
-    },
     {
       "flight_number": "MU539",
       "registration": "B-6538",
@@ -84,10 +12,70 @@
       "origin": "PVG",
       "destination": "HND",
       "route": "PVG ➔ HND",
-      "eta_time": "2026-12-24 17:30",
-      "arr_ts": 1798104600,
+      "eta_time": "2026-12-24 17:27",
+      "arr_ts": 1798104438,
       "image_url": "https://t.plnspttrs.net/25150/2018471_1f376b6677_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-6538"
+    },
+    {
+      "flight_number": "KJ194",
+      "registration": "HL7419",
+      "aircraft": "B744",
+      "origin": "ICN",
+      "destination": "NRT",
+      "route": "ICN ➔ NRT",
+      "eta_time": "2026-12-24 17:46",
+      "arr_ts": 1798105560,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/904916_1794600063.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/hl7419"
+    },
+    {
+      "flight_number": "NU44",
+      "registration": "JA06RK",
+      "aircraft": "B738",
+      "origin": "OKA",
+      "destination": "NGO",
+      "route": "OKA ➔ NGO",
+      "eta_time": "2026-12-24 17:53",
+      "arr_ts": 1798106020,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1805073_1793986470.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja06rk"
+    },
+    {
+      "flight_number": "JX804",
+      "registration": "B-58554",
+      "aircraft": "A35K",
+      "origin": "TPE",
+      "destination": "NRT",
+      "route": "TPE ➔ NRT",
+      "eta_time": "2026-12-24 18:25",
+      "arr_ts": 1798107933,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
+    },
+    {
+      "flight_number": "JL518",
+      "registration": "JA15XJ",
+      "aircraft": "A359",
+      "origin": "CTS",
+      "destination": "HND",
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-24 18:28",
+      "arr_ts": 1798108103,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
+    },
+    {
+      "flight_number": "NH854",
+      "registration": "JA874A",
+      "aircraft": "B788",
+      "origin": "TSA",
+      "destination": "HND",
+      "route": "TSA ➔ HND",
+      "eta_time": "2026-12-24 19:39",
+      "arr_ts": 1798112363,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2227417_1796293941.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja874a"
     },
     {
       "flight_number": "KZ143",
@@ -96,8 +84,8 @@
       "origin": "ORD",
       "destination": "NRT",
       "route": "ORD ➔ NRT",
-      "eta_time": "2026-12-25 05:15",
-      "arr_ts": 1798146900,
+      "eta_time": "2026-12-25 04:53",
+      "arr_ts": 1798145626,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
@@ -112,6 +100,18 @@
       "arr_ts": 1798155900,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
+    },
+    {
+      "flight_number": "LH716",
+      "registration": "D-ABYT",
+      "aircraft": "B748",
+      "origin": "FRA",
+      "destination": "HND",
+      "route": "FRA ➔ HND",
+      "eta_time": "2026-12-25 09:45",
+      "arr_ts": 1798163100,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/683187_1794851731.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyt"
     }
   ],
   "airports": [
