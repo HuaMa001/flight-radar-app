@@ -1,38 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-24T09:44:01+08:00",
-  "generated_at_text": "2026-12-24 09:44:01",
+  "generated_at": "2026-12-24T09:53:57+08:00",
+  "generated_at_text": "2026-12-24 09:53:57",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
-  "flight_count": 2,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "TG683",
-      "registration": "HS-TKQ",
-      "aircraft": "B77W",
-      "origin": "HND",
-      "destination": "BKK",
-      "route": "HND ➔ BKK",
-      "event_time": "2026-12-24 09:35",
-      "event_ts": 1798076100,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/820570_1796287570.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/HS-TKQ"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "JL407",
-      "registration": "JA861J",
-      "aircraft": "B789",
-      "origin": "NRT",
-      "destination": "FRA",
-      "route": "NRT ➔ FRA",
-      "event_time": "2026-12-24 09:40",
-      "event_ts": 1798076400,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA861J"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
