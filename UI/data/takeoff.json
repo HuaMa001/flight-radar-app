@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-24T15:44:57+08:00",
-  "generated_at_text": "2026-12-24 15:44:57",
+  "generated_at": "2026-12-24T15:55:03+08:00",
+  "generated_at_text": "2026-12-24 15:55:03",
   "timezone": "Asia/Taipei",
   "monitor_count": 133,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "JX804",
-      "registration": "B-58554",
-      "aircraft": "A35K",
-      "origin": "TPE",
-      "destination": "NRT",
-      "route": "TPE ➔ NRT",
-      "event_time": "2026-12-24 15:36",
-      "event_ts": 1798097760,
-      "image_url": "https://t.plnspttrs.net/38286/2019135_8e90088628_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-58554"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI503",
