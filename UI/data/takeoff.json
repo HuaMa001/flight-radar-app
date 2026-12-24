@@ -1,37 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-24T09:04:12+08:00",
-  "generated_at_text": "2026-12-24 09:04:12",
+  "generated_at": "2026-12-24T09:13:58+08:00",
+  "generated_at_text": "2026-12-24 09:13:58",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
   "flight_count": 5,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "JX233",
-      "registration": "B-58554",
-      "aircraft": "A35K",
-      "origin": "TPE",
-      "destination": "HKG",
-      "route": "TPE ➔ HKG",
-      "event_time": "2026-12-24 08:56",
-      "event_ts": 1798073760,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1018194_1796220910.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-58554"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "CI771",
-      "registration": "B-18311",
-      "aircraft": "A333",
-      "origin": "TPE",
-      "destination": "DPS",
-      "route": "TPE ➔ DPS",
-      "event_time": "2026-12-24 09:05",
-      "event_ts": 1798074300,
-      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18311"
-    },
     {
       "direction": "takeoff",
       "flight_number": "BR211",
@@ -60,6 +34,19 @@
     },
     {
       "direction": "takeoff",
+      "flight_number": "CI771",
+      "registration": "B-18311",
+      "aircraft": "A333",
+      "origin": "TPE",
+      "destination": "DPS",
+      "route": "TPE ➔ DPS",
+      "event_time": "2026-12-24 09:37",
+      "event_ts": 1798076220,
+      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18311"
+    },
+    {
+      "direction": "takeoff",
       "flight_number": "CX489",
       "registration": "B-KQM",
       "aircraft": "B77W",
@@ -70,6 +57,19 @@
       "event_ts": 1798080300,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1147148_1797611168.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/B-KQM"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "KE2022",
+      "registration": "HL7732",
+      "aircraft": "B772",
+      "origin": "TPE",
+      "destination": "ICN",
+      "route": "TPE ➔ ICN",
+      "event_time": "2026-12-24 11:05",
+      "event_ts": 1798081500,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/458622_1797917838.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/HL7732"
     }
   ]
 }
