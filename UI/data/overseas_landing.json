@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-24T18:21:11+08:00",
-  "generated_at_text": "2026-12-24 18:21:11",
+  "generated_at": "2026-12-24T19:09:31+08:00",
+  "generated_at_text": "2026-12-24 19:09:31",
   "timezone": "Asia/Taipei",
-  "monitor_count": 136,
-  "arrival_count": 7,
+  "monitor_count": 135,
+  "arrival_count": 6,
   "flights": [
-    {
-      "flight_number": "JL518",
-      "registration": "JA15XJ",
-      "aircraft": "A359",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-24 18:27",
-      "arr_ts": 1798108064,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
-    },
-    {
-      "flight_number": "HD32",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-24 19:06",
-      "arr_ts": 1798110362,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
-    },
     {
       "flight_number": "NH76",
       "registration": "JA609A",
@@ -36,8 +12,8 @@
       "origin": "CTS",
       "destination": "HND",
       "route": "CTS ➔ HND",
-      "eta_time": "2026-12-24 19:11",
-      "arr_ts": 1798110709,
+      "eta_time": "2026-12-24 19:10",
+      "arr_ts": 1798110651,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
     },
@@ -48,10 +24,22 @@
       "origin": "TSA",
       "destination": "HND",
       "route": "TSA ➔ HND",
-      "eta_time": "2026-12-24 19:35",
-      "arr_ts": 1798112124,
+      "eta_time": "2026-12-24 19:30",
+      "arr_ts": 1798111800,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2227417_1796293941.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja874a"
+    },
+    {
+      "flight_number": "JL134",
+      "registration": "JA869J",
+      "aircraft": "B789",
+      "origin": "ITM",
+      "destination": "HND",
+      "route": "ITM ➔ HND",
+      "eta_time": "2026-12-24 19:54",
+      "arr_ts": 1798113277,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
     },
     {
       "flight_number": "KZ143",
@@ -60,8 +48,8 @@
       "origin": "ORD",
       "destination": "NRT",
       "route": "ORD ➔ NRT",
-      "eta_time": "2026-12-25 04:51",
-      "arr_ts": 1798145508,
+      "eta_time": "2026-12-25 04:59",
+      "arr_ts": 1798145961,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
@@ -72,8 +60,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-25 07:45",
-      "arr_ts": 1798155900,
+      "eta_time": "2026-12-25 07:11",
+      "arr_ts": 1798153903,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     },
