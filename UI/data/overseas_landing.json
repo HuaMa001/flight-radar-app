@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T02:10:05+08:00",
-  "generated_at_text": "2026-12-25 02:10:05",
+  "generated_at": "2026-12-25T03:09:12+08:00",
+  "generated_at_text": "2026-12-25 03:09:12",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
   "arrival_count": 5,
@@ -12,8 +12,8 @@
       "origin": "ORD",
       "destination": "NRT",
       "route": "ORD ➔ NRT",
-      "eta_time": "2026-12-25 05:15",
-      "arr_ts": 1798146939,
+      "eta_time": "2026-12-25 05:09",
+      "arr_ts": 1798146583,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
@@ -24,8 +24,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-25 07:21",
-      "arr_ts": 1798154479,
+      "eta_time": "2026-12-25 07:12",
+      "arr_ts": 1798153966,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     },
@@ -36,8 +36,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-25 09:35",
-      "arr_ts": 1798162528,
+      "eta_time": "2026-12-25 09:34",
+      "arr_ts": 1798162455,
       "image_url": "https://cdn.jetphotos.com/640cb/5/813922_1796039079.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyt"
     },
@@ -48,8 +48,8 @@
       "origin": "CDG",
       "destination": "HND",
       "route": "CDG ➔ HND",
-      "eta_time": "2026-12-25 14:40",
-      "arr_ts": 1798180840,
+      "eta_time": "2026-12-25 14:44",
+      "arr_ts": 1798181077,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
     },
