@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-24T14:09:10+08:00",
-  "generated_at_text": "2026-12-24 14:09:10",
+  "generated_at": "2026-12-24T15:09:33+08:00",
+  "generated_at_text": "2026-12-24 15:09:33",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
-  "arrival_count": 8,
+  "arrival_count": 9,
   "flights": [
-    {
-      "flight_number": "HD24",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-24 14:25",
-      "arr_ts": 1798093548,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
-    },
-    {
-      "flight_number": "NH406",
-      "registration": "JA614A",
-      "aircraft": "B763",
-      "origin": "AXT",
-      "destination": "HND",
-      "route": "AXT ➔ HND",
-      "eta_time": "2026-12-24 14:46",
-      "arr_ts": 1798094765,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
-    },
     {
       "flight_number": "NH848",
       "registration": "JA894A",
@@ -36,22 +12,10 @@
       "origin": "BKK",
       "destination": "HND",
       "route": "BKK ➔ HND",
-      "eta_time": "2026-12-24 15:52",
-      "arr_ts": 1798098732,
+      "eta_time": "2026-12-24 15:51",
+      "arr_ts": 1798098666,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
-    },
-    {
-      "flight_number": "NH109",
-      "registration": "JA784A",
-      "aircraft": "B77W",
-      "origin": "JFK",
-      "destination": "HND",
-      "route": "JFK ➔ HND",
-      "eta_time": "2026-12-24 15:52",
-      "arr_ts": 1798098754,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     },
     {
       "flight_number": "NH185",
@@ -60,10 +24,22 @@
       "origin": "HNL",
       "destination": "HND",
       "route": "HNL ➔ HND",
-      "eta_time": "2026-12-24 16:03",
-      "arr_ts": 1798099397,
+      "eta_time": "2026-12-24 16:02",
+      "arr_ts": 1798099323,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
+    },
+    {
+      "flight_number": "BC16",
+      "registration": "JA73AB",
+      "aircraft": "B738",
+      "origin": "FUK",
+      "destination": "HND",
+      "route": "FUK ➔ HND",
+      "eta_time": "2026-12-24 16:03",
+      "arr_ts": 1798099413,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja73ab"
     },
     {
       "flight_number": "NH224",
@@ -72,10 +48,46 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-24 16:17",
-      "arr_ts": 1798100263,
+      "eta_time": "2026-12-24 16:16",
+      "arr_ts": 1798100198,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1450805_1787405464.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja875a"
+    },
+    {
+      "flight_number": "NH109",
+      "registration": "JA784A",
+      "aircraft": "B77W",
+      "origin": "JFK",
+      "destination": "HND",
+      "route": "JFK ➔ HND",
+      "eta_time": "2026-12-24 16:22",
+      "arr_ts": 1798100560,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
+    },
+    {
+      "flight_number": "JL934",
+      "registration": "JA05RK",
+      "aircraft": "B738",
+      "origin": "MMY",
+      "destination": "HND",
+      "route": "MMY ➔ HND",
+      "eta_time": "2026-12-24 16:48",
+      "arr_ts": 1798102092,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2166300_1793648738.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja05rk"
+    },
+    {
+      "flight_number": "MU539",
+      "registration": "B-6538",
+      "aircraft": "A332",
+      "origin": "PVG",
+      "destination": "HND",
+      "route": "PVG ➔ HND",
+      "eta_time": "2026-12-24 17:30",
+      "arr_ts": 1798104600,
+      "image_url": "https://t.plnspttrs.net/25150/2018471_1f376b6677_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-6538"
     },
     {
       "flight_number": "KZ143",
