@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-24T10:04:36+08:00",
-  "generated_at_text": "2026-12-24 10:04:36",
+  "generated_at": "2026-12-24T10:13:54+08:00",
+  "generated_at_text": "2026-12-24 10:13:54",
   "timezone": "Asia/Taipei",
   "monitor_count": 129,
-  "flight_count": 3,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "CI100",
-      "registration": "B-18916",
-      "aircraft": "A359",
-      "origin": "TPE",
-      "destination": "NRT",
-      "route": "TPE ➔ NRT",
-      "event_time": "2026-12-24 10:02",
-      "event_ts": 1798077720,
-      "image_url": "https://t.plnspttrs.net/17958/2021963_f14cc7d20d_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18916"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CX489",
@@ -31,19 +18,6 @@
       "event_ts": 1798080360,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1147148_1797611168.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/B-KQM"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "KE2022",
-      "registration": "HL7732",
-      "aircraft": "B772",
-      "origin": "TPE",
-      "destination": "ICN",
-      "route": "TPE ➔ ICN",
-      "event_time": "2026-12-24 11:05",
-      "event_ts": 1798081500,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/458622_1797917838.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/HL7732"
     }
   ]
 }
