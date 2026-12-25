@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-26T00:05:12+08:00",
-  "generated_at_text": "2026-12-26 00:05:12",
+  "generated_at": "2026-12-26T00:14:17+08:00",
+  "generated_at_text": "2026-12-26 00:14:17",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH885",
-      "registration": "JA874A",
-      "aircraft": "B788",
-      "origin": "HND",
-      "destination": "KUL",
-      "route": "HND ➔ KUL",
-      "event_time": "2026-12-26 00:00",
-      "event_ts": 1798214400,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2227417_1796293941.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA874A"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
