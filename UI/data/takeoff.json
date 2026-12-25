@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-25T15:04:28+08:00",
-  "generated_at_text": "2026-12-25 15:04:28",
+  "generated_at": "2026-12-25T15:14:00+08:00",
+  "generated_at_text": "2026-12-25 15:14:00",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "CI172",
-      "registration": "B-18918",
-      "aircraft": "A359",
-      "origin": "TPE",
-      "destination": "KIX",
-      "route": "TPE ➔ KIX",
-      "event_time": "2026-12-25 15:02",
-      "event_ts": 1798182120,
-      "image_url": "https://t.plnspttrs.net/31625/2021956_c3f8909e99_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18918"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI176",
