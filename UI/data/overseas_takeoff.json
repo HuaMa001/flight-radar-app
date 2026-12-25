@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-25T20:05:13+08:00",
-  "generated_at_text": "2026-12-25 20:05:13",
+  "generated_at": "2026-12-25T20:16:18+08:00",
+  "generated_at_text": "2026-12-25 20:16:18",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH126",
-      "registration": "JA871A",
-      "aircraft": "B789",
-      "origin": "HND",
-      "destination": "LAX",
-      "route": "HND ➔ LAX",
-      "event_time": "2026-12-25 20:05",
-      "event_ts": 1798200300,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA871A"
-    },
     {
       "direction": "takeoff",
       "flight_number": "NH108",
@@ -29,7 +16,7 @@
       "route": "HND ➔ SFO",
       "event_time": "2026-12-25 21:55",
       "event_ts": 1798206900,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/2610514_1795956201.jpg?v=0",
+      "image_url": "https://t.plnspttrs.net/48020/2007346_658a99e435_280.jpg",
       "fr24_url": "https://www.flightradar24.com/JA784A"
     }
   ],
