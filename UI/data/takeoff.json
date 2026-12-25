@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-25T14:34:06+08:00",
-  "generated_at_text": "2026-12-25 14:34:06",
+  "generated_at": "2026-12-25T14:44:59+08:00",
+  "generated_at_text": "2026-12-25 14:44:59",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
   "flight_count": 2,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "KIX",
       "route": "TPE ➔ KIX",
-      "event_time": "2026-12-25 14:34",
-      "event_ts": 1798180440,
+      "event_time": "2026-12-25 14:53",
+      "event_ts": 1798181580,
       "image_url": "https://t.plnspttrs.net/31625/2021956_c3f8909e99_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18918"
     },
