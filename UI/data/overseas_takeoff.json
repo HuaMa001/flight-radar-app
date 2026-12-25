@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-26T07:24:51+08:00",
-  "generated_at_text": "2026-12-26 07:24:51",
+  "generated_at": "2026-12-26T07:35:13+08:00",
+  "generated_at_text": "2026-12-26 07:35:13",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
   "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "JL47",
-      "registration": "JA869J",
-      "aircraft": "B789",
+      "flight_number": "SQ631",
+      "registration": "9V-SWI",
+      "aircraft": "B77W",
       "origin": "HND",
-      "destination": "HEL",
-      "route": "HND ➔ HEL",
-      "event_time": "2026-12-26 07:20",
-      "event_ts": 1798240800,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/920333_1796472409.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA869J"
+      "destination": "SIN",
+      "route": "HND ➔ SIN",
+      "event_time": "2026-12-26 07:26",
+      "event_ts": 1798241160,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/490061_1795341024.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/9V-SWI"
     }
   ],
   "airports": [
