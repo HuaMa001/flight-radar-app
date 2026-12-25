@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-25T18:13:55+08:00",
-  "generated_at_text": "2026-12-25 18:13:55",
+  "generated_at": "2026-12-25T18:23:55+08:00",
+  "generated_at_text": "2026-12-25 18:23:55",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH629",
-      "registration": "JA609A",
-      "aircraft": "B763",
-      "origin": "HND",
-      "destination": "KOJ",
-      "route": "HND ➔ KOJ",
-      "event_time": "2026-12-25 18:08",
-      "event_ts": 1798193280,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1769413_1796284443.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA609A"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
