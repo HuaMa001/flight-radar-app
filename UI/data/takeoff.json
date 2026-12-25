@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-25T13:44:58+08:00",
-  "generated_at_text": "2026-12-25 13:44:58",
+  "generated_at": "2026-12-25T13:54:59+08:00",
+  "generated_at_text": "2026-12-25 13:54:59",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
   "flight_count": 3,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "SGN",
       "route": "TPE ➔ SGN",
-      "event_time": "2026-12-25 13:49",
-      "event_ts": 1798177740,
+      "event_time": "2026-12-25 13:59",
+      "event_ts": 1798178340,
       "image_url": "https://t.plnspttrs.net/47069/2021962_1f18392385_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18007"
     },
