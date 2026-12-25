@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-25T09:05:19+08:00",
-  "generated_at_text": "2026-12-25 09:05:19",
+  "generated_at": "2026-12-25T09:14:14+08:00",
+  "generated_at_text": "2026-12-25 09:14:14",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
@@ -14,10 +14,23 @@
       "origin": "TPE",
       "destination": "DPS",
       "route": "TPE ➔ DPS",
-      "event_time": "2026-12-25 09:21",
-      "event_ts": 1798161660,
+      "event_time": "2026-12-25 09:26",
+      "event_ts": 1798161960,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18311"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "KE2022",
+      "registration": "HL7732",
+      "aircraft": "B772",
+      "origin": "TPE",
+      "destination": "ICN",
+      "route": "TPE ➔ ICN",
+      "event_time": "2026-12-25 11:05",
+      "event_ts": 1798167900,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/458622_1797917838.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/HL7732"
     }
   ]
 }
