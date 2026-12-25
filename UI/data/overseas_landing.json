@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-25T18:09:20+08:00",
-  "generated_at_text": "2026-12-25 18:09:20",
+  "generated_at": "2026-12-25T19:10:13+08:00",
+  "generated_at_text": "2026-12-25 19:10:13",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "arrival_count": 5,
+  "arrival_count": 4,
   "flights": [
-    {
-      "flight_number": "KZ242",
-      "registration": "JA12KZ",
-      "aircraft": "B748",
-      "origin": "TPE",
-      "destination": "NRT",
-      "route": "TPE ➔ NRT",
-      "eta_time": "2026-12-25 18:17",
-      "arr_ts": 1798193862,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
-    },
-    {
-      "flight_number": "BR196",
-      "registration": "B-17812",
-      "aircraft": "B78X",
-      "origin": "TPE",
-      "destination": "NRT",
-      "route": "TPE ➔ NRT",
-      "eta_time": "2026-12-25 19:07",
-      "arr_ts": 1798196823,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
-    },
     {
       "flight_number": "NH878",
       "registration": "JA874A",
@@ -36,8 +12,8 @@
       "origin": "BKK",
       "destination": "HND",
       "route": "BKK ➔ HND",
-      "eta_time": "2026-12-25 20:58",
-      "arr_ts": 1798203532,
+      "eta_time": "2026-12-25 20:59",
+      "arr_ts": 1798203564,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2227417_1796293941.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja874a"
     },
@@ -48,10 +24,22 @@
       "origin": "KUL",
       "destination": "HND",
       "route": "KUL ➔ HND",
-      "eta_time": "2026-12-25 21:34",
-      "arr_ts": 1798205652,
+      "eta_time": "2026-12-25 21:37",
+      "arr_ts": 1798205824,
       "image_url": "https://cdn.jetphotos.com/640cb/5/553068_1795600735.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxf"
+    },
+    {
+      "flight_number": "XJ602",
+      "registration": "HS-XTR",
+      "aircraft": "A333",
+      "origin": "DMK",
+      "destination": "NRT",
+      "route": "DMK ➔ NRT",
+      "eta_time": "2026-12-26 08:45",
+      "arr_ts": 1798245900,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-xtr"
     },
     {
       "flight_number": "LH716",
