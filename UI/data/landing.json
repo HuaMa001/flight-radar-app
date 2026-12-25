@@ -1,33 +1,21 @@
 {
-  "generated_at": "2026-12-25T11:09:19+08:00",
-  "generated_at_text": "2026-12-25 11:09:19",
+  "generated_at": "2026-12-25T12:05:53+08:00",
+  "generated_at_text": "2026-12-25 12:05:53",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "arrival_count": 9,
+  "arrival_count": 10,
   "flights": [
     {
-      "flight_number": "AE772",
-      "registration": "B-16868",
+      "flight_number": "AE367",
+      "registration": "B-16858",
       "aircraft": "AT76",
-      "origin": "KNH",
-      "destination": "RMQ",
-      "route": "KNH ➔ RMQ",
-      "eta_time": "2026-12-25 11:06",
-      "arr_ts": 1798168009,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
-    },
-    {
-      "flight_number": "KZ241",
-      "registration": "JA12KZ",
-      "aircraft": "B748",
-      "origin": "NRT",
-      "destination": "TPE",
-      "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-25 12:14",
-      "arr_ts": 1798172060,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
+      "origin": "TSA",
+      "destination": "MZG",
+      "route": "TSA ➔ MZG",
+      "eta_time": "2026-12-25 12:07",
+      "arr_ts": 1798171629,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/824123_1796300365.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16858"
     },
     {
       "flight_number": "NH851",
@@ -36,22 +24,22 @@
       "origin": "HND",
       "destination": "TSA",
       "route": "HND ➔ TSA",
-      "eta_time": "2026-12-25 12:30",
-      "arr_ts": 1798173031,
+      "eta_time": "2026-12-25 12:32",
+      "arr_ts": 1798173148,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
     },
     {
-      "flight_number": "MH366",
-      "registration": "9M-MTM",
-      "aircraft": "A333",
-      "origin": "KUL",
+      "flight_number": "BR105",
+      "registration": "B-17812",
+      "aircraft": "B78X",
+      "origin": "FUK",
       "destination": "TPE",
-      "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-25 14:12",
-      "arr_ts": 1798179153,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
+      "route": "FUK ➔ TPE",
+      "eta_time": "2026-12-25 13:50",
+      "arr_ts": 1798177800,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
     {
       "flight_number": "CI165",
@@ -60,10 +48,22 @@
       "origin": "ICN",
       "destination": "KHH",
       "route": "ICN ➔ KHH",
-      "eta_time": "2026-12-25 14:15",
-      "arr_ts": 1798179300,
+      "eta_time": "2026-12-25 14:10",
+      "arr_ts": 1798179014,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
+      "flight_number": "MH366",
+      "registration": "9M-MTM",
+      "aircraft": "A333",
+      "origin": "KUL",
+      "destination": "TPE",
+      "route": "KUL ➔ TPE",
+      "eta_time": "2026-12-25 14:21",
+      "arr_ts": 1798179691,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
     },
     {
       "flight_number": "CI772",
@@ -100,6 +100,18 @@
       "arr_ts": 1798206000,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
+    },
+    {
+      "flight_number": "BR11",
+      "registration": "B-16706",
+      "aircraft": "B77W",
+      "origin": "LAX",
+      "destination": "TPE",
+      "route": "LAX ➔ TPE",
+      "eta_time": "2026-12-26 05:15",
+      "arr_ts": 1798233300,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
     {
       "flight_number": "CI21",
