@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-26T04:09:16+08:00",
-  "generated_at_text": "2026-12-26 04:09:16",
+  "generated_at": "2026-12-26T05:09:44+08:00",
+  "generated_at_text": "2026-12-26 05:09:44",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
   "arrival_count": 8,
   "flights": [
-    {
-      "flight_number": "NH844",
-      "registration": "JA923A",
-      "aircraft": "B789",
-      "origin": "SIN",
-      "destination": "HND",
-      "route": "SIN ➔ HND",
-      "eta_time": "2026-12-26 04:55",
-      "arr_ts": 1798232100,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
-    },
     {
       "flight_number": "SQ636",
       "registration": "9V-SWI",
@@ -24,8 +12,8 @@
       "origin": "SIN",
       "destination": "HND",
       "route": "SIN ➔ HND",
-      "eta_time": "2026-12-26 04:56",
-      "arr_ts": 1798232165,
+      "eta_time": "2026-12-26 05:20",
+      "arr_ts": 1798233600,
       "image_url": "https://cdn.jetphotos.com/640cb/6/490061_1795341024.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-swi"
     },
@@ -36,10 +24,22 @@
       "origin": "DEL",
       "destination": "HND",
       "route": "DEL ➔ HND",
-      "eta_time": "2026-12-26 05:04",
-      "arr_ts": 1798232644,
+      "eta_time": "2026-12-26 05:30",
+      "arr_ts": 1798234200,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
+    },
+    {
+      "flight_number": "KZ228",
+      "registration": "JA12KZ",
+      "aircraft": "B748",
+      "origin": "PVG",
+      "destination": "NRT",
+      "route": "PVG ➔ NRT",
+      "eta_time": "2026-12-26 06:45",
+      "arr_ts": 1798238700,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
     {
       "flight_number": "GA874",
@@ -48,8 +48,8 @@
       "origin": "CGK",
       "destination": "HND",
       "route": "CGK ➔ HND",
-      "eta_time": "2026-12-26 07:52",
-      "arr_ts": 1798242764,
+      "eta_time": "2026-12-26 07:56",
+      "arr_ts": 1798243004,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1638577_1794880734.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/pk-gpy"
     },
@@ -60,8 +60,8 @@
       "origin": "DMK",
       "destination": "NRT",
       "route": "DMK ➔ NRT",
-      "eta_time": "2026-12-26 08:48",
-      "arr_ts": 1798246098,
+      "eta_time": "2026-12-26 08:36",
+      "arr_ts": 1798245390,
       "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-xtr"
     },
@@ -72,8 +72,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-26 09:42",
-      "arr_ts": 1798249363,
+      "eta_time": "2026-12-26 09:41",
+      "arr_ts": 1798249294,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1470501_1793540045.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyr"
     },
@@ -84,8 +84,8 @@
       "origin": "LUX",
       "destination": "NRT",
       "route": "LUX ➔ NRT",
-      "eta_time": "2026-12-26 12:12",
-      "arr_ts": 1798258377,
+      "eta_time": "2026-12-26 12:07",
+      "arr_ts": 1798258044,
       "image_url": "https://t.plnspttrs.net/22577/2016137_a000fd05d5_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/lx-vcc"
     },
@@ -96,8 +96,8 @@
       "origin": "IAH",
       "destination": "HND",
       "route": "IAH ➔ HND",
-      "eta_time": "2026-12-26 13:47",
-      "arr_ts": 1798264029,
+      "eta_time": "2026-12-26 13:48",
+      "arr_ts": 1798264110,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     }
