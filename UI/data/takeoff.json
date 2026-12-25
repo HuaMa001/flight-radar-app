@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-25T08:44:02+08:00",
-  "generated_at_text": "2026-12-25 08:44:02",
+  "generated_at": "2026-12-25T08:54:02+08:00",
+  "generated_at_text": "2026-12-25 08:54:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
   "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "BR106",
-      "registration": "B-17812",
-      "aircraft": "B78X",
-      "origin": "TPE",
-      "destination": "FUK",
-      "route": "TPE ➔ FUK",
-      "event_time": "2026-12-25 08:57",
-      "event_ts": 1798160220,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-17812"
+      "flight_number": "IT260",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "KHH",
+      "destination": "CTS",
+      "route": "KHH ➔ CTS",
+      "event_time": "2026-12-25 08:54",
+      "event_ts": 1798160040,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1549834_1795428201.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-50033"
     },
     {
       "direction": "takeoff",
@@ -27,8 +27,8 @@
       "origin": "TPE",
       "destination": "DPS",
       "route": "TPE ➔ DPS",
-      "event_time": "2026-12-25 09:05",
-      "event_ts": 1798160700,
+      "event_time": "2026-12-25 09:21",
+      "event_ts": 1798161660,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18311"
     }
