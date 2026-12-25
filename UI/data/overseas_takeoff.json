@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-25T22:34:03+08:00",
-  "generated_at_text": "2026-12-25 22:34:03",
+  "generated_at": "2026-12-25T22:43:52+08:00",
+  "generated_at_text": "2026-12-25 22:43:52",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
   "flight_count": 2,
@@ -27,8 +27,8 @@
       "origin": "HND",
       "destination": "KUL",
       "route": "HND ➔ KUL",
-      "event_time": "2026-12-25 23:05",
-      "event_ts": 1798211100,
+      "event_time": "2026-12-26 00:00",
+      "event_ts": 1798214400,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2227417_1796293941.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA874A"
     }
