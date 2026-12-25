@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-25T10:43:54+08:00",
-  "generated_at_text": "2026-12-25 10:43:54",
+  "generated_at": "2026-12-25T10:54:02+08:00",
+  "generated_at_text": "2026-12-25 10:54:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 2,
+  "flight_count": 3,
   "flights": [
     {
       "direction": "takeoff",
@@ -14,10 +14,23 @@
       "origin": "HND",
       "destination": "DEL",
       "route": "HND ➔ DEL",
-      "event_time": "2026-12-25 10:45",
-      "event_ts": 1798166700,
+      "event_time": "2026-12-25 10:44",
+      "event_ts": 1798166640,
       "image_url": "https://cdn.jetphotos.com/640cb/5/920333_1796472409.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA869J"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "BC11",
+      "registration": "JA73AB",
+      "aircraft": "B738",
+      "origin": "HND",
+      "destination": "FUK",
+      "route": "HND ➔ FUK",
+      "event_time": "2026-12-25 11:00",
+      "event_ts": 1798167600,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA73AB"
     },
     {
       "direction": "takeoff",
