@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-25T21:34:06+08:00",
-  "generated_at_text": "2026-12-25 21:34:06",
+  "generated_at": "2026-12-25T21:45:05+08:00",
+  "generated_at_text": "2026-12-25 21:45:05",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 1,
+  "flight_count": 3,
   "flights": [
     {
       "direction": "takeoff",
@@ -18,6 +18,32 @@
       "event_ts": 1798206900,
       "image_url": "https://cdn.jetphotos.com/640cb/6/2610514_1795956201.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA784A"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "D7523",
+      "registration": "9M-XXF",
+      "aircraft": "A333",
+      "origin": "HND",
+      "destination": "KUL",
+      "route": "HND ➔ KUL",
+      "event_time": "2026-12-25 23:05",
+      "event_ts": 1798211100,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/553068_1795600735.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/9M-XXF"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "NH885",
+      "registration": "JA874A",
+      "aircraft": "B788",
+      "origin": "HND",
+      "destination": "KUL",
+      "route": "HND ➔ KUL",
+      "event_time": "2026-12-25 23:05",
+      "event_ts": 1798211100,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2227417_1796293941.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA874A"
     }
   ],
   "airports": [
