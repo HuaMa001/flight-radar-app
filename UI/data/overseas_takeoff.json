@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-25T09:54:03+08:00",
-  "generated_at_text": "2026-12-25 09:54:03",
+  "generated_at": "2026-12-25T10:04:18+08:00",
+  "generated_at_text": "2026-12-25 10:04:18",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
   "flight_count": 3,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "NH114",
-      "registration": "JA880A",
-      "aircraft": "B789",
+      "flight_number": "JL511",
+      "registration": "JA15XJ",
+      "aircraft": "A359",
       "origin": "HND",
-      "destination": "IAH",
-      "route": "HND ➔ IAH",
-      "event_time": "2026-12-25 09:45",
-      "event_ts": 1798163100,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA880A"
+      "destination": "CTS",
+      "route": "HND ➔ CTS",
+      "event_time": "2026-12-25 09:55",
+      "event_ts": 1798163700,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/903863_1796039198.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA15XJ"
     },
     {
       "direction": "takeoff",

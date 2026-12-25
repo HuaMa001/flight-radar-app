@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-25T09:54:03+08:00",
-  "generated_at_text": "2026-12-25 09:54:03",
+  "generated_at": "2026-12-25T10:04:18+08:00",
+  "generated_at_text": "2026-12-25 10:04:18",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
   "flight_count": 2,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "SIN",
       "route": "TPE ➔ SIN",
-      "event_time": "2026-12-25 09:54",
-      "event_ts": 1798163640,
+      "event_time": "2026-12-25 10:07",
+      "event_ts": 1798164420,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1204056_1796365533.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/B-16715"
     },
