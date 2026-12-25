@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-25T12:54:54+08:00",
-  "generated_at_text": "2026-12-25 12:54:54",
+  "generated_at": "2026-12-25T13:04:18+08:00",
+  "generated_at_text": "2026-12-25 13:04:18",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "JL187",
-      "registration": "JA05RK",
-      "aircraft": "B738",
-      "origin": "HND",
-      "destination": "KMQ",
-      "route": "HND ➔ KMQ",
-      "event_time": "2026-12-25 12:50",
-      "event_ts": 1798174200,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2166300_1793648738.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA05RK"
-    },
     {
       "direction": "takeoff",
       "flight_number": "BC519",
