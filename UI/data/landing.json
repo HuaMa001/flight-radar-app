@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T17:09:08+08:00",
-  "generated_at_text": "2026-12-25 17:09:08",
+  "generated_at": "2026-12-25T18:09:20+08:00",
+  "generated_at_text": "2026-12-25 18:09:20",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "arrival_count": 8,
+  "arrival_count": 9,
   "flights": [
     {
       "flight_number": "JX803",
@@ -12,8 +12,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-25 18:57",
-      "arr_ts": 1798196279,
+      "eta_time": "2026-12-25 18:53",
+      "arr_ts": 1798195981,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
@@ -24,9 +24,9 @@
       "origin": "CTS",
       "destination": "KHH",
       "route": "CTS ➔ KHH",
-      "eta_time": "2026-12-25 19:01",
-      "arr_ts": 1798196474,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "eta_time": "2026-12-25 19:00",
+      "arr_ts": 1798196400,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/708716_1796564070.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
     {
@@ -36,8 +36,8 @@
       "origin": "SIN",
       "destination": "TPE",
       "route": "SIN ➔ TPE",
-      "eta_time": "2026-12-25 20:13",
-      "arr_ts": 1798200834,
+      "eta_time": "2026-12-25 20:22",
+      "arr_ts": 1798201336,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     },
@@ -48,8 +48,8 @@
       "origin": "DPS",
       "destination": "TPE",
       "route": "DPS ➔ TPE",
-      "eta_time": "2026-12-25 21:02",
-      "arr_ts": 1798203775,
+      "eta_time": "2026-12-25 20:59",
+      "arr_ts": 1798203558,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
@@ -78,6 +78,18 @@
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
     {
+      "flight_number": "CI177",
+      "registration": "B-18101",
+      "aircraft": "A21N",
+      "origin": "KIX",
+      "destination": "KHH",
+      "route": "KIX ➔ KHH",
+      "eta_time": "2026-12-25 22:45",
+      "arr_ts": 1798209900,
+      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
       "flight_number": "BR11",
       "registration": "B-16706",
       "aircraft": "B77W",
@@ -85,7 +97,7 @@
       "destination": "TPE",
       "route": "LAX ➔ TPE",
       "eta_time": "2026-12-26 04:15",
-      "arr_ts": 1798229716,
+      "arr_ts": 1798229747,
       "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
@@ -96,8 +108,8 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-26 04:25",
-      "arr_ts": 1798230359,
+      "eta_time": "2026-12-26 04:17",
+      "arr_ts": 1798229821,
       "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     }

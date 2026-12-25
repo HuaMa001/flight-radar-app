@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-25T17:09:08+08:00",
-  "generated_at_text": "2026-12-25 17:09:08",
+  "generated_at": "2026-12-25T18:09:20+08:00",
+  "generated_at_text": "2026-12-25 18:09:20",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "arrival_count": 6,
+  "arrival_count": 5,
   "flights": [
-    {
-      "flight_number": "HD60",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "HKD",
-      "destination": "HND",
-      "route": "HKD ➔ HND",
-      "eta_time": "2026-12-25 17:44",
-      "arr_ts": 1798191894,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
-    },
     {
       "flight_number": "KZ242",
       "registration": "JA12KZ",
@@ -24,8 +12,8 @@
       "origin": "TPE",
       "destination": "NRT",
       "route": "TPE ➔ NRT",
-      "eta_time": "2026-12-25 17:52",
-      "arr_ts": 1798192378,
+      "eta_time": "2026-12-25 18:17",
+      "arr_ts": 1798193862,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
@@ -36,8 +24,8 @@
       "origin": "TPE",
       "destination": "NRT",
       "route": "TPE ➔ NRT",
-      "eta_time": "2026-12-25 19:09",
-      "arr_ts": 1798196980,
+      "eta_time": "2026-12-25 19:07",
+      "arr_ts": 1798196823,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
@@ -48,8 +36,8 @@
       "origin": "BKK",
       "destination": "HND",
       "route": "BKK ➔ HND",
-      "eta_time": "2026-12-25 20:59",
-      "arr_ts": 1798203578,
+      "eta_time": "2026-12-25 20:58",
+      "arr_ts": 1798203532,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2227417_1796293941.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja874a"
     },
@@ -60,8 +48,8 @@
       "origin": "KUL",
       "destination": "HND",
       "route": "KUL ➔ HND",
-      "eta_time": "2026-12-25 21:32",
-      "arr_ts": 1798205540,
+      "eta_time": "2026-12-25 21:34",
+      "arr_ts": 1798205652,
       "image_url": "https://cdn.jetphotos.com/640cb/5/553068_1795600735.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxf"
     },
