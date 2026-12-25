@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-25T08:54:02+08:00",
-  "generated_at_text": "2026-12-25 08:54:02",
+  "generated_at": "2026-12-25T09:05:19+08:00",
+  "generated_at_text": "2026-12-25 09:05:19",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "IT260",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "KHH",
-      "destination": "CTS",
-      "route": "KHH ➔ CTS",
-      "event_time": "2026-12-25 08:54",
-      "event_ts": 1798160040,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1549834_1795428201.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-50033"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI771",
