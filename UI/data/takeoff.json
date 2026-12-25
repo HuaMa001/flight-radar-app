@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-25T16:24:11+08:00",
-  "generated_at_text": "2026-12-25 16:24:11",
+  "generated_at": "2026-12-25T16:34:03+08:00",
+  "generated_at_text": "2026-12-25 16:34:03",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "NRT",
       "route": "TPE ➔ NRT",
-      "event_time": "2026-12-25 16:24",
-      "event_ts": 1798187040,
+      "event_time": "2026-12-25 16:44",
+      "event_ts": 1798188240,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/B-17812"
     }
