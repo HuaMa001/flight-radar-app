@@ -1,23 +1,36 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-25T08:35:10+08:00",
-  "generated_at_text": "2026-12-25 08:35:10",
+  "generated_at": "2026-12-25T08:44:02+08:00",
+  "generated_at_text": "2026-12-25 08:44:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "KZ241",
-      "registration": "JA12KZ",
-      "aircraft": "B748",
-      "origin": "NRT",
-      "destination": "TPE",
-      "route": "NRT ➔ TPE",
+      "flight_number": "NH851",
+      "registration": "JA894A",
+      "aircraft": "B789",
+      "origin": "HND",
+      "destination": "TSA",
+      "route": "HND ➔ TSA",
       "event_time": "2026-12-25 08:35",
       "event_ts": 1798158900,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1589666_1796526027.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA12KZ"
+      "image_url": "https://cdn.jetphotos.com/640cb/6/903156_1796042189.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA894A"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "JL185",
+      "registration": "JA05RK",
+      "aircraft": "B738",
+      "origin": "HND",
+      "destination": "KMQ",
+      "route": "HND ➔ KMQ",
+      "event_time": "2026-12-25 08:41",
+      "event_ts": 1798159260,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2166300_1793648738.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA05RK"
     }
   ],
   "airports": [

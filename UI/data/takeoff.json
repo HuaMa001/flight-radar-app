@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-25T08:35:10+08:00",
-  "generated_at_text": "2026-12-25 08:35:10",
+  "generated_at": "2026-12-25T08:44:02+08:00",
+  "generated_at_text": "2026-12-25 08:44:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 3,
+  "flight_count": 2,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "JX800",
-      "registration": "B-58554",
-      "aircraft": "A35K",
-      "origin": "TPE",
-      "destination": "NRT",
-      "route": "TPE ➔ NRT",
-      "event_time": "2026-12-25 08:25",
-      "event_ts": 1798158300,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1018194_1796220910.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-58554"
-    },
     {
       "direction": "takeoff",
       "flight_number": "BR106",
@@ -27,8 +14,8 @@
       "origin": "TPE",
       "destination": "FUK",
       "route": "TPE ➔ FUK",
-      "event_time": "2026-12-25 08:38",
-      "event_ts": 1798159080,
+      "event_time": "2026-12-25 08:57",
+      "event_ts": 1798160220,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/B-17812"
     },
