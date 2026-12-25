@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-26T07:43:53+08:00",
-  "generated_at_text": "2026-12-26 07:43:53",
+  "generated_at": "2026-12-26T07:54:01+08:00",
+  "generated_at_text": "2026-12-26 07:54:01",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 3,
+  "flight_count": 2,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH243",
-      "registration": "JA614A",
-      "aircraft": "B763",
-      "origin": "HND",
-      "destination": "FUK",
-      "route": "HND ➔ FUK",
-      "event_time": "2026-12-26 07:35",
-      "event_ts": 1798241700,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1120437_1795875187.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA614A"
-    },
     {
       "direction": "takeoff",
       "flight_number": "JL47",
@@ -27,23 +14,23 @@
       "origin": "HND",
       "destination": "HEL",
       "route": "HND ➔ HEL",
-      "event_time": "2026-12-26 07:38",
-      "event_ts": 1798241880,
+      "event_time": "2026-12-26 07:49",
+      "event_ts": 1798242540,
       "image_url": "https://cdn.jetphotos.com/640cb/5/920333_1796472409.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA869J"
     },
     {
       "direction": "takeoff",
-      "flight_number": "BC513",
-      "registration": "JA73AB",
-      "aircraft": "B738",
+      "flight_number": "NH223",
+      "registration": "JA875A",
+      "aircraft": "B789",
       "origin": "HND",
-      "destination": "OKA",
-      "route": "HND ➔ OKA",
-      "event_time": "2026-12-26 07:42",
-      "event_ts": 1798242120,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA73AB"
+      "destination": "FRA",
+      "route": "HND ➔ FRA",
+      "event_time": "2026-12-26 09:40",
+      "event_ts": 1798249200,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/625117_1796287631.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA875A"
     }
   ],
   "airports": [
