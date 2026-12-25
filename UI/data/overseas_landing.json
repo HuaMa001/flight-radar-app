@@ -1,33 +1,21 @@
 {
-  "generated_at": "2026-12-25T16:10:11+08:00",
-  "generated_at_text": "2026-12-25 16:10:11",
+  "generated_at": "2026-12-25T17:09:08+08:00",
+  "generated_at_text": "2026-12-25 17:09:08",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
   "arrival_count": 6,
   "flights": [
     {
-      "flight_number": "NH852",
-      "registration": "JA894A",
-      "aircraft": "B789",
-      "origin": "TSA",
-      "destination": "HND",
-      "route": "TSA ➔ HND",
-      "eta_time": "2026-12-25 16:24",
-      "arr_ts": 1798187041,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
-    },
-    {
-      "flight_number": "NH34",
-      "registration": "JA609A",
+      "flight_number": "HD60",
+      "registration": "JA607A",
       "aircraft": "B763",
-      "origin": "ITM",
+      "origin": "HKD",
       "destination": "HND",
-      "route": "ITM ➔ HND",
-      "eta_time": "2026-12-25 16:58",
-      "arr_ts": 1798189092,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
+      "route": "HKD ➔ HND",
+      "eta_time": "2026-12-25 17:44",
+      "arr_ts": 1798191894,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
     },
     {
       "flight_number": "KZ242",
@@ -36,10 +24,22 @@
       "origin": "TPE",
       "destination": "NRT",
       "route": "TPE ➔ NRT",
-      "eta_time": "2026-12-25 17:51",
-      "arr_ts": 1798192263,
+      "eta_time": "2026-12-25 17:52",
+      "arr_ts": 1798192378,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
+    },
+    {
+      "flight_number": "BR196",
+      "registration": "B-17812",
+      "aircraft": "B78X",
+      "origin": "TPE",
+      "destination": "NRT",
+      "route": "TPE ➔ NRT",
+      "eta_time": "2026-12-25 19:09",
+      "arr_ts": 1798196980,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
     {
       "flight_number": "NH878",
@@ -48,8 +48,8 @@
       "origin": "BKK",
       "destination": "HND",
       "route": "BKK ➔ HND",
-      "eta_time": "2026-12-25 21:01",
-      "arr_ts": 1798203664,
+      "eta_time": "2026-12-25 20:59",
+      "arr_ts": 1798203578,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2227417_1796293941.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja874a"
     },
@@ -60,8 +60,8 @@
       "origin": "KUL",
       "destination": "HND",
       "route": "KUL ➔ HND",
-      "eta_time": "2026-12-25 21:38",
-      "arr_ts": 1798205912,
+      "eta_time": "2026-12-25 21:32",
+      "arr_ts": 1798205540,
       "image_url": "https://cdn.jetphotos.com/640cb/5/553068_1795600735.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxf"
     },
