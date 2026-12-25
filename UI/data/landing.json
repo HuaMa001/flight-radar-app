@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-25T07:10:15+08:00",
-  "generated_at_text": "2026-12-25 07:10:15",
+  "generated_at": "2026-12-25T08:09:31+08:00",
+  "generated_at_text": "2026-12-25 08:09:31",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
   "arrival_count": 3,
   "flights": [
     {
-      "flight_number": "JX102",
-      "registration": "B-58553",
-      "aircraft": "A35K",
-      "origin": "PRG",
-      "destination": "TPE",
-      "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-25 07:10",
-      "arr_ts": 1798153800,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
+      "flight_number": "AE391",
+      "registration": "B-16858",
+      "aircraft": "AT76",
+      "origin": "TSA",
+      "destination": "TTT",
+      "route": "TSA ➔ TTT",
+      "eta_time": "2026-12-25 08:38",
+      "arr_ts": 1798159084,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/824123_1796300365.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16858"
     },
     {
       "flight_number": "KE2021",
@@ -24,8 +24,8 @@
       "origin": "ICN",
       "destination": "TPE",
       "route": "ICN ➔ TPE",
-      "eta_time": "2026-12-25 09:50",
-      "arr_ts": 1798163400,
+      "eta_time": "2026-12-25 09:28",
+      "arr_ts": 1798162104,
       "image_url": "https://cdn.jetphotos.com/640cb/5/458622_1797917838.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/hl7732"
     },
