@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-25T21:24:56+08:00",
-  "generated_at_text": "2026-12-25 21:24:56",
+  "generated_at": "2026-12-25T21:34:06+08:00",
+  "generated_at_text": "2026-12-25 21:34:06",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
@@ -18,6 +18,19 @@
       "event_ts": 1798208400,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1835211_1796599101.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/B-58554"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "CI61",
+      "registration": "B-18918",
+      "aircraft": "A359",
+      "origin": "TPE",
+      "destination": "FRA",
+      "route": "TPE ➔ FRA",
+      "event_time": "2026-12-25 23:30",
+      "event_ts": 1798212600,
+      "image_url": "https://t.plnspttrs.net/31625/2021956_c3f8909e99_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18918"
     }
   ]
 }
