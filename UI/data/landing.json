@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-25T19:10:13+08:00",
-  "generated_at_text": "2026-12-25 19:10:13",
+  "generated_at": "2026-12-25T20:11:16+08:00",
+  "generated_at_text": "2026-12-25 20:11:16",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "arrival_count": 8,
+  "arrival_count": 7,
   "flights": [
-    {
-      "flight_number": "AE377",
-      "registration": "B-16858",
-      "aircraft": "AT76",
-      "origin": "TSA",
-      "destination": "MZG",
-      "route": "TSA ➔ MZG",
-      "eta_time": "2026-12-25 19:42",
-      "arr_ts": 1798198956,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/824123_1796300365.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16858"
-    },
     {
       "flight_number": "BR216",
       "registration": "B-16715",
@@ -24,9 +12,9 @@
       "origin": "SIN",
       "destination": "TPE",
       "route": "SIN ➔ TPE",
-      "eta_time": "2026-12-25 20:21",
-      "arr_ts": 1798201302,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
+      "eta_time": "2026-12-25 20:27",
+      "arr_ts": 1798201652,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1204056_1796365533.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     },
     {
@@ -36,9 +24,9 @@
       "origin": "DPS",
       "destination": "TPE",
       "route": "DPS ➔ TPE",
-      "eta_time": "2026-12-25 21:03",
-      "arr_ts": 1798203832,
-      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
+      "eta_time": "2026-12-25 21:01",
+      "arr_ts": 1798203692,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/481089_1795848978.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
     {
@@ -48,8 +36,8 @@
       "origin": "KIX",
       "destination": "TPE",
       "route": "KIX ➔ TPE",
-      "eta_time": "2026-12-25 21:32",
-      "arr_ts": 1798205554,
+      "eta_time": "2026-12-25 21:33",
+      "arr_ts": 1798205606,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
@@ -60,8 +48,8 @@
       "origin": "SGN",
       "destination": "TPE",
       "route": "SGN ➔ TPE",
-      "eta_time": "2026-12-25 21:40",
-      "arr_ts": 1798206000,
+      "eta_time": "2026-12-25 22:15",
+      "arr_ts": 1798208141,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
@@ -72,22 +60,10 @@
       "origin": "KIX",
       "destination": "KHH",
       "route": "KIX ➔ KHH",
-      "eta_time": "2026-12-25 22:45",
-      "arr_ts": 1798209900,
+      "eta_time": "2026-12-25 22:38",
+      "arr_ts": 1798209527,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
-    },
-    {
-      "flight_number": "BR11",
-      "registration": "B-16706",
-      "aircraft": "B77W",
-      "origin": "LAX",
-      "destination": "TPE",
-      "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-26 04:11",
-      "arr_ts": 1798229505,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
     {
       "flight_number": "CI21",
@@ -96,10 +72,22 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-26 04:20",
-      "arr_ts": 1798230054,
-      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
+      "eta_time": "2026-12-26 04:13",
+      "arr_ts": 1798229636,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/502214_1796459930.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
+    },
+    {
+      "flight_number": "BR11",
+      "registration": "B-16706",
+      "aircraft": "B77W",
+      "origin": "LAX",
+      "destination": "TPE",
+      "route": "LAX ➔ TPE",
+      "eta_time": "2026-12-26 04:15",
+      "arr_ts": 1798229731,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     }
   ]
 }
