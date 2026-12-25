@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-26T02:09:24+08:00",
-  "generated_at_text": "2026-12-26 02:09:24",
+  "generated_at": "2026-12-26T03:09:07+08:00",
+  "generated_at_text": "2026-12-26 03:09:07",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
   "arrival_count": 3,
   "flights": [
-    {
-      "flight_number": "5Y4226",
-      "registration": "N454PA",
-      "aircraft": "B744",
-      "origin": "ICN",
-      "destination": "TPE",
-      "route": "ICN ➔ TPE",
-      "eta_time": "2026-12-26 02:35",
-      "arr_ts": 1798223707,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2063359_1794414470.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/n454pa"
-    },
     {
       "flight_number": "CI21",
       "registration": "B-18916",
@@ -24,8 +12,8 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-26 05:09",
-      "arr_ts": 1798232956,
+      "eta_time": "2026-12-26 05:22",
+      "arr_ts": 1798233722,
       "image_url": "https://cdn.jetphotos.com/640cb/6/502214_1796459930.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
@@ -36,10 +24,22 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-26 05:16",
-      "arr_ts": 1798233414,
+      "eta_time": "2026-12-26 05:34",
+      "arr_ts": 1798234475,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
+    },
+    {
+      "flight_number": "CI185",
+      "registration": "B-18101",
+      "aircraft": "A21N",
+      "origin": "GMP",
+      "destination": "KHH",
+      "route": "GMP ➔ KHH",
+      "eta_time": "2026-12-26 14:10",
+      "arr_ts": 1798265400,
+      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     }
   ]
 }
