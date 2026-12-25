@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-26T06:54:00+08:00",
-  "generated_at_text": "2026-12-26 06:54:00",
+  "generated_at": "2026-12-26T07:05:15+08:00",
+  "generated_at_text": "2026-12-26 07:05:15",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
   "flight_count": 3,
@@ -27,8 +27,8 @@
       "origin": "TPE",
       "destination": "CNX",
       "route": "TPE ➔ CNX",
-      "event_time": "2026-12-26 07:20",
-      "event_ts": 1798240800,
+      "event_time": "2026-12-26 07:24",
+      "event_ts": 1798241040,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18311"
     },
