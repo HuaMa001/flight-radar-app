@@ -1,11 +1,25 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-26T05:14:00+08:00",
-  "generated_at_text": "2026-12-26 05:14:00",
+  "generated_at": "2026-12-26T05:24:59+08:00",
+  "generated_at_text": "2026-12-26 05:24:59",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "JL47",
+      "registration": "JA869J",
+      "aircraft": "B789",
+      "origin": "HND",
+      "destination": "HEL",
+      "route": "HND ➔ HEL",
+      "event_time": "2026-12-26 07:20",
+      "event_ts": 1798240800,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/920333_1796472409.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA869J"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
