@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T15:09:27+08:00",
-  "generated_at_text": "2026-12-25 15:09:27",
+  "generated_at": "2026-12-25T16:10:11+08:00",
+  "generated_at_text": "2026-12-25 16:10:11",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "arrival_count": 9,
+  "arrival_count": 10,
   "flights": [
     {
       "flight_number": "JX801",
@@ -12,8 +12,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-25 16:44",
-      "arr_ts": 1798188295,
+      "eta_time": "2026-12-25 16:49",
+      "arr_ts": 1798188574,
       "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
@@ -24,8 +24,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-25 18:45",
-      "arr_ts": 1798195500,
+      "eta_time": "2026-12-25 18:52",
+      "arr_ts": 1798195967,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
@@ -36,10 +36,22 @@
       "origin": "CTS",
       "destination": "KHH",
       "route": "CTS ➔ KHH",
-      "eta_time": "2026-12-25 18:51",
-      "arr_ts": 1798195863,
+      "eta_time": "2026-12-25 18:58",
+      "arr_ts": 1798196301,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
+    },
+    {
+      "flight_number": "BR216",
+      "registration": "B-16715",
+      "aircraft": "B77W",
+      "origin": "SIN",
+      "destination": "TPE",
+      "route": "SIN ➔ TPE",
+      "eta_time": "2026-12-25 20:15",
+      "arr_ts": 1798200900,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     },
     {
       "flight_number": "CI772",
@@ -48,8 +60,8 @@
       "origin": "DPS",
       "destination": "TPE",
       "route": "DPS ➔ TPE",
-      "eta_time": "2026-12-25 21:00",
-      "arr_ts": 1798203600,
+      "eta_time": "2026-12-25 21:05",
+      "arr_ts": 1798203953,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
@@ -96,8 +108,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-26 04:25",
-      "arr_ts": 1798230335,
+      "eta_time": "2026-12-26 04:00",
+      "arr_ts": 1798228837,
       "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
