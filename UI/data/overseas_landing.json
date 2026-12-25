@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T06:10:40+08:00",
-  "generated_at_text": "2026-12-26 06:10:40",
+  "generated_at": "2026-12-26T07:10:11+08:00",
+  "generated_at_text": "2026-12-26 07:10:11",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "arrival_count": 6,
+  "arrival_count": 8,
   "flights": [
     {
       "flight_number": "KZ228",
@@ -13,7 +13,7 @@
       "destination": "NRT",
       "route": "PVG ➔ NRT",
       "eta_time": "2026-12-26 07:43",
-      "arr_ts": 1798242196,
+      "arr_ts": 1798242223,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
@@ -24,10 +24,22 @@
       "origin": "CGK",
       "destination": "HND",
       "route": "CGK ➔ HND",
-      "eta_time": "2026-12-26 07:57",
-      "arr_ts": 1798243044,
+      "eta_time": "2026-12-26 07:54",
+      "arr_ts": 1798242872,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1638577_1794880734.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/pk-gpy"
+    },
+    {
+      "flight_number": "NH620",
+      "registration": "JA609A",
+      "aircraft": "B763",
+      "origin": "KOJ",
+      "destination": "HND",
+      "route": "KOJ ➔ HND",
+      "eta_time": "2026-12-26 08:30",
+      "arr_ts": 1798245045,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
     },
     {
       "flight_number": "XJ602",
@@ -36,8 +48,8 @@
       "origin": "DMK",
       "destination": "NRT",
       "route": "DMK ➔ NRT",
-      "eta_time": "2026-12-26 08:39",
-      "arr_ts": 1798245573,
+      "eta_time": "2026-12-26 08:38",
+      "arr_ts": 1798245485,
       "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-xtr"
     },
@@ -48,8 +60,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-26 09:27",
-      "arr_ts": 1798248433,
+      "eta_time": "2026-12-26 09:36",
+      "arr_ts": 1798249010,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1470501_1793540045.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyr"
     },
@@ -60,8 +72,8 @@
       "origin": "LUX",
       "destination": "NRT",
       "route": "LUX ➔ NRT",
-      "eta_time": "2026-12-26 12:09",
-      "arr_ts": 1798258141,
+      "eta_time": "2026-12-26 12:08",
+      "arr_ts": 1798258102,
       "image_url": "https://t.plnspttrs.net/22577/2016137_a000fd05d5_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/lx-vcc"
     },
@@ -72,10 +84,22 @@
       "origin": "IAH",
       "destination": "HND",
       "route": "IAH ➔ HND",
-      "eta_time": "2026-12-26 13:55",
-      "arr_ts": 1798264512,
+      "eta_time": "2026-12-26 13:53",
+      "arr_ts": 1798264406,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
+    },
+    {
+      "flight_number": "NH125",
+      "registration": "JA871A",
+      "aircraft": "B789",
+      "origin": "LAX",
+      "destination": "HND",
+      "route": "LAX ➔ HND",
+      "eta_time": "2026-12-26 20:05",
+      "arr_ts": 1798286700,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
     }
   ],
   "airports": [
