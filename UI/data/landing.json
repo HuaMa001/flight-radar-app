@@ -1,33 +1,21 @@
 {
-  "generated_at": "2026-12-25T20:11:16+08:00",
-  "generated_at_text": "2026-12-25 20:11:16",
+  "generated_at": "2026-12-25T21:09:11+08:00",
+  "generated_at_text": "2026-12-25 21:09:11",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
   "arrival_count": 7,
   "flights": [
     {
-      "flight_number": "BR216",
-      "registration": "B-16715",
-      "aircraft": "B77W",
-      "origin": "SIN",
-      "destination": "TPE",
-      "route": "SIN ➔ TPE",
-      "eta_time": "2026-12-25 20:27",
-      "arr_ts": 1798201652,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1204056_1796365533.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
-    },
-    {
-      "flight_number": "CI772",
-      "registration": "B-18311",
-      "aircraft": "A333",
-      "origin": "DPS",
-      "destination": "TPE",
-      "route": "DPS ➔ TPE",
-      "eta_time": "2026-12-25 21:01",
-      "arr_ts": 1798203692,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/481089_1795848978.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
+      "flight_number": "AE378",
+      "registration": "B-16858",
+      "aircraft": "AT76",
+      "origin": "MZG",
+      "destination": "TSA",
+      "route": "MZG ➔ TSA",
+      "eta_time": "2026-12-25 21:16",
+      "arr_ts": 1798204587,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/824123_1796300365.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16858"
     },
     {
       "flight_number": "CI173",
@@ -36,8 +24,8 @@
       "origin": "KIX",
       "destination": "TPE",
       "route": "KIX ➔ TPE",
-      "eta_time": "2026-12-25 21:33",
-      "arr_ts": 1798205606,
+      "eta_time": "2026-12-25 21:34",
+      "arr_ts": 1798205694,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
@@ -48,8 +36,8 @@
       "origin": "SGN",
       "destination": "TPE",
       "route": "SGN ➔ TPE",
-      "eta_time": "2026-12-25 22:15",
-      "arr_ts": 1798208141,
+      "eta_time": "2026-12-25 22:12",
+      "arr_ts": 1798207966,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
@@ -60,22 +48,22 @@
       "origin": "KIX",
       "destination": "KHH",
       "route": "KIX ➔ KHH",
-      "eta_time": "2026-12-25 22:38",
-      "arr_ts": 1798209527,
+      "eta_time": "2026-12-25 22:35",
+      "arr_ts": 1798209313,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
     {
-      "flight_number": "CI21",
-      "registration": "B-18916",
-      "aircraft": "A359",
-      "origin": "SEA",
+      "flight_number": "BR195",
+      "registration": "B-17812",
+      "aircraft": "B78X",
+      "origin": "NRT",
       "destination": "TPE",
-      "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-26 04:13",
-      "arr_ts": 1798229636,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/502214_1796459930.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
+      "route": "NRT ➔ TPE",
+      "eta_time": "2026-12-25 23:25",
+      "arr_ts": 1798212300,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
     {
       "flight_number": "BR11",
@@ -84,10 +72,22 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-26 04:15",
-      "arr_ts": 1798229731,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
+      "eta_time": "2026-12-26 04:12",
+      "arr_ts": 1798229558,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
+    },
+    {
+      "flight_number": "CI21",
+      "registration": "B-18916",
+      "aircraft": "A359",
+      "origin": "SEA",
+      "destination": "TPE",
+      "route": "SEA ➔ TPE",
+      "eta_time": "2026-12-26 04:19",
+      "arr_ts": 1798229945,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/502214_1796459930.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     }
   ]
 }
