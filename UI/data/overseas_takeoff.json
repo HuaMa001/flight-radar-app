@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-25T12:44:51+08:00",
-  "generated_at_text": "2026-12-25 12:44:51",
+  "generated_at": "2026-12-25T12:54:54+08:00",
+  "generated_at_text": "2026-12-25 12:54:54",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
   "flight_count": 2,
@@ -14,8 +14,8 @@
       "origin": "HND",
       "destination": "KMQ",
       "route": "HND ➔ KMQ",
-      "event_time": "2026-12-25 12:40",
-      "event_ts": 1798173600,
+      "event_time": "2026-12-25 12:50",
+      "event_ts": 1798174200,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2166300_1793648738.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA05RK"
     },
