@@ -1,58 +1,10 @@
 {
-  "generated_at": "2026-12-25T21:09:11+08:00",
-  "generated_at_text": "2026-12-25 21:09:11",
+  "generated_at": "2026-12-25T22:11:24+08:00",
+  "generated_at_text": "2026-12-25 22:11:24",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "arrival_count": 9,
+  "arrival_count": 5,
   "flights": [
-    {
-      "flight_number": "NH878",
-      "registration": "JA874A",
-      "aircraft": "B788",
-      "origin": "BKK",
-      "destination": "HND",
-      "route": "BKK ➔ HND",
-      "eta_time": "2026-12-25 21:10",
-      "arr_ts": 1798204200,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2227417_1796293941.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja874a"
-    },
-    {
-      "flight_number": "JL920",
-      "registration": "JA15XJ",
-      "aircraft": "A359",
-      "origin": "OKA",
-      "destination": "HND",
-      "route": "OKA ➔ HND",
-      "eta_time": "2026-12-25 21:30",
-      "arr_ts": 1798205419,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
-    },
-    {
-      "flight_number": "BC24",
-      "registration": "JA73AB",
-      "aircraft": "B738",
-      "origin": "FUK",
-      "destination": "HND",
-      "route": "FUK ➔ HND",
-      "eta_time": "2026-12-25 21:32",
-      "arr_ts": 1798205561,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja73ab"
-    },
-    {
-      "flight_number": "D7522",
-      "registration": "9M-XXF",
-      "aircraft": "A333",
-      "origin": "KUL",
-      "destination": "HND",
-      "route": "KUL ➔ HND",
-      "eta_time": "2026-12-25 21:35",
-      "arr_ts": 1798205703,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/553068_1795600735.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxf"
-    },
     {
       "flight_number": "HD38",
       "registration": "JA607A",
@@ -60,8 +12,8 @@
       "origin": "CTS",
       "destination": "HND",
       "route": "CTS ➔ HND",
-      "eta_time": "2026-12-25 21:40",
-      "arr_ts": 1798206000,
+      "eta_time": "2026-12-25 23:00",
+      "arr_ts": 1798210815,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
     },
@@ -96,8 +48,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-26 09:45",
-      "arr_ts": 1798249500,
+      "eta_time": "2026-12-26 09:20",
+      "arr_ts": 1798248019,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1470501_1793540045.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyr"
     },

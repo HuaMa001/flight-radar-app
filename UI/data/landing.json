@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-25T21:09:11+08:00",
-  "generated_at_text": "2026-12-25 21:09:11",
+  "generated_at": "2026-12-25T22:11:24+08:00",
+  "generated_at_text": "2026-12-25 22:11:24",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "arrival_count": 7,
+  "arrival_count": 5,
   "flights": [
-    {
-      "flight_number": "AE378",
-      "registration": "B-16858",
-      "aircraft": "AT76",
-      "origin": "MZG",
-      "destination": "TSA",
-      "route": "MZG ➔ TSA",
-      "eta_time": "2026-12-25 21:16",
-      "arr_ts": 1798204587,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/824123_1796300365.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16858"
-    },
-    {
-      "flight_number": "CI173",
-      "registration": "B-18918",
-      "aircraft": "A359",
-      "origin": "KIX",
-      "destination": "TPE",
-      "route": "KIX ➔ TPE",
-      "eta_time": "2026-12-25 21:34",
-      "arr_ts": 1798205694,
-      "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
-    },
     {
       "flight_number": "CI784",
       "registration": "B-18007",
@@ -36,8 +12,8 @@
       "origin": "SGN",
       "destination": "TPE",
       "route": "SGN ➔ TPE",
-      "eta_time": "2026-12-25 22:12",
-      "arr_ts": 1798207966,
+      "eta_time": "2026-12-25 22:18",
+      "arr_ts": 1798208334,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
@@ -49,7 +25,7 @@
       "destination": "KHH",
       "route": "KIX ➔ KHH",
       "eta_time": "2026-12-25 22:35",
-      "arr_ts": 1798209313,
+      "arr_ts": 1798209345,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -60,8 +36,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-25 23:25",
-      "arr_ts": 1798212300,
+      "eta_time": "2026-12-26 00:57",
+      "arr_ts": 1798217822,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
@@ -84,8 +60,8 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-26 04:19",
-      "arr_ts": 1798229945,
+      "eta_time": "2026-12-26 04:14",
+      "arr_ts": 1798229677,
       "image_url": "https://cdn.jetphotos.com/640cb/6/502214_1796459930.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     }
