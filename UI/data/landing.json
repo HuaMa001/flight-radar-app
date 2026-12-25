@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-25T10:09:18+08:00",
-  "generated_at_text": "2026-12-25 10:09:18",
+  "generated_at": "2026-12-25T11:09:19+08:00",
+  "generated_at_text": "2026-12-25 11:09:19",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "arrival_count": 7,
+  "arrival_count": 9,
   "flights": [
     {
-      "flight_number": "AE392",
-      "registration": "B-16858",
+      "flight_number": "AE772",
+      "registration": "B-16868",
       "aircraft": "AT76",
-      "origin": "TTT",
-      "destination": "TSA",
-      "route": "TTT ➔ TSA",
-      "eta_time": "2026-12-25 10:21",
-      "arr_ts": 1798165288,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/824123_1796300365.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16858"
+      "origin": "KNH",
+      "destination": "RMQ",
+      "route": "KNH ➔ RMQ",
+      "eta_time": "2026-12-25 11:06",
+      "arr_ts": 1798168009,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
     },
     {
       "flight_number": "KZ241",
@@ -24,10 +24,34 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-25 12:16",
-      "arr_ts": 1798172192,
+      "eta_time": "2026-12-25 12:14",
+      "arr_ts": 1798172060,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
+    },
+    {
+      "flight_number": "NH851",
+      "registration": "JA894A",
+      "aircraft": "B789",
+      "origin": "HND",
+      "destination": "TSA",
+      "route": "HND ➔ TSA",
+      "eta_time": "2026-12-25 12:30",
+      "arr_ts": 1798173031,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
+    },
+    {
+      "flight_number": "MH366",
+      "registration": "9M-MTM",
+      "aircraft": "A333",
+      "origin": "KUL",
+      "destination": "TPE",
+      "route": "KUL ➔ TPE",
+      "eta_time": "2026-12-25 14:12",
+      "arr_ts": 1798179153,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
     },
     {
       "flight_number": "CI165",
@@ -40,18 +64,6 @@
       "arr_ts": 1798179300,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
-    },
-    {
-      "flight_number": "MH366",
-      "registration": "9M-MTM",
-      "aircraft": "A333",
-      "origin": "KUL",
-      "destination": "TPE",
-      "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-25 14:24",
-      "arr_ts": 1798179871,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
     },
     {
       "flight_number": "CI772",
@@ -88,6 +100,18 @@
       "arr_ts": 1798206000,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
+    },
+    {
+      "flight_number": "CI21",
+      "registration": "B-18916",
+      "aircraft": "A359",
+      "origin": "SEA",
+      "destination": "TPE",
+      "route": "SEA ➔ TPE",
+      "eta_time": "2026-12-26 05:20",
+      "arr_ts": 1798233600,
+      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     }
   ]
 }
