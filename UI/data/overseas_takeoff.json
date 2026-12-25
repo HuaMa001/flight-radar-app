@@ -1,23 +1,49 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-26T07:35:13+08:00",
-  "generated_at_text": "2026-12-26 07:35:13",
+  "generated_at": "2026-12-26T07:43:53+08:00",
+  "generated_at_text": "2026-12-26 07:43:53",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 1,
+  "flight_count": 3,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "SQ631",
-      "registration": "9V-SWI",
-      "aircraft": "B77W",
+      "flight_number": "NH243",
+      "registration": "JA614A",
+      "aircraft": "B763",
       "origin": "HND",
-      "destination": "SIN",
-      "route": "HND ➔ SIN",
-      "event_time": "2026-12-26 07:26",
-      "event_ts": 1798241160,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/490061_1795341024.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/9V-SWI"
+      "destination": "FUK",
+      "route": "HND ➔ FUK",
+      "event_time": "2026-12-26 07:35",
+      "event_ts": 1798241700,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1120437_1795875187.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA614A"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "JL47",
+      "registration": "JA869J",
+      "aircraft": "B789",
+      "origin": "HND",
+      "destination": "HEL",
+      "route": "HND ➔ HEL",
+      "event_time": "2026-12-26 07:38",
+      "event_ts": 1798241880,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/920333_1796472409.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA869J"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "BC513",
+      "registration": "JA73AB",
+      "aircraft": "B738",
+      "origin": "HND",
+      "destination": "OKA",
+      "route": "HND ➔ OKA",
+      "event_time": "2026-12-26 07:42",
+      "event_ts": 1798242120,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA73AB"
     }
   ],
   "airports": [
