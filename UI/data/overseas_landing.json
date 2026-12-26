@@ -1,10 +1,34 @@
 {
-  "generated_at": "2026-12-26T15:10:21+08:00",
-  "generated_at_text": "2026-12-26 15:10:21",
+  "generated_at": "2026-12-26T16:10:17+08:00",
+  "generated_at_text": "2026-12-26 16:10:17",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "arrival_count": 3,
+  "arrival_count": 7,
   "flights": [
+    {
+      "flight_number": "HD24",
+      "registration": "JA607A",
+      "aircraft": "B763",
+      "origin": "CTS",
+      "destination": "HND",
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-26 16:49",
+      "arr_ts": 1798274973,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
+    },
+    {
+      "flight_number": "NH680",
+      "registration": "JA614A",
+      "aircraft": "B763",
+      "origin": "HIJ",
+      "destination": "HND",
+      "route": "HIJ ➔ HND",
+      "eta_time": "2026-12-26 16:59",
+      "arr_ts": 1798275565,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
+    },
     {
       "flight_number": "NH117",
       "registration": "JA894A",
@@ -12,10 +36,34 @@
       "origin": "SEA",
       "destination": "HND",
       "route": "SEA ➔ HND",
-      "eta_time": "2026-12-26 18:16",
-      "arr_ts": 1798280172,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
+      "eta_time": "2026-12-26 18:27",
+      "arr_ts": 1798280836,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/903156_1796042189.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
+    },
+    {
+      "flight_number": "NH125",
+      "registration": "JA871A",
+      "aircraft": "B789",
+      "origin": "LAX",
+      "destination": "HND",
+      "route": "LAX ➔ HND",
+      "eta_time": "2026-12-26 19:37",
+      "arr_ts": 1798285028,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
+    },
+    {
+      "flight_number": "CI150",
+      "registration": "B-18311",
+      "aircraft": "A333",
+      "origin": "TPE",
+      "destination": "NGO",
+      "route": "TPE ➔ NGO",
+      "eta_time": "2026-12-26 19:50",
+      "arr_ts": 1798285800,
+      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
     {
       "flight_number": "NH886",
@@ -24,8 +72,8 @@
       "origin": "KUL",
       "destination": "HND",
       "route": "KUL ➔ HND",
-      "eta_time": "2026-12-26 20:56",
-      "arr_ts": 1798289776,
+      "eta_time": "2026-12-26 20:47",
+      "arr_ts": 1798289231,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2227417_1796293941.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja874a"
     },
