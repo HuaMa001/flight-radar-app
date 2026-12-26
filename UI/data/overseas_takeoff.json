@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-26T10:14:59+08:00",
-  "generated_at_text": "2026-12-26 10:14:59",
+  "generated_at": "2026-12-26T10:24:58+08:00",
+  "generated_at_text": "2026-12-26 10:24:58",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
   "flight_count": 2,
@@ -14,8 +14,8 @@
       "origin": "NRT",
       "destination": "DMK",
       "route": "NRT ➔ DMK",
-      "event_time": "2026-12-26 10:10",
-      "event_ts": 1798251000,
+      "event_time": "2026-12-26 10:20",
+      "event_ts": 1798251600,
       "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/HS-XTR"
     },
