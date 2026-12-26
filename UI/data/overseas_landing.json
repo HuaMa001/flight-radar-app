@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-26T21:10:20+08:00",
-  "generated_at_text": "2026-12-26 21:10:20",
+  "generated_at": "2026-12-26T22:10:06+08:00",
+  "generated_at_text": "2026-12-26 22:10:06",
   "timezone": "Asia/Taipei",
   "monitor_count": 134,
   "arrival_count": 6,
   "flights": [
     {
-      "flight_number": "NH886",
-      "registration": "JA874A",
-      "aircraft": "B788",
-      "origin": "KUL",
+      "flight_number": "HD32",
+      "registration": "JA607A",
+      "aircraft": "B763",
+      "origin": "CTS",
       "destination": "HND",
-      "route": "KUL ➔ HND",
-      "eta_time": "2026-12-26 21:15",
-      "arr_ts": 1798290900,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2227417_1796293941.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja874a"
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-26 23:09",
+      "arr_ts": 1798297746,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
     },
     {
       "flight_number": "NH107",
@@ -24,8 +24,8 @@
       "origin": "SFO",
       "destination": "HND",
       "route": "SFO ➔ HND",
-      "eta_time": "2026-12-27 03:21",
-      "arr_ts": 1798312885,
+      "eta_time": "2026-12-27 03:32",
+      "arr_ts": 1798313521,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     },
@@ -48,8 +48,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-27 09:45",
-      "arr_ts": 1798335900,
+      "eta_time": "2026-12-27 09:29",
+      "arr_ts": 1798334950,
       "image_url": "https://cdn.jetphotos.com/640cb/5/625668_1791121125.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyc"
     },
