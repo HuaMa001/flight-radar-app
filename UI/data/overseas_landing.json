@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T02:09:12+08:00",
-  "generated_at_text": "2026-12-27 02:09:12",
+  "generated_at": "2026-12-27T03:09:17+08:00",
+  "generated_at_text": "2026-12-27 03:09:17",
   "timezone": "Asia/Taipei",
   "monitor_count": 134,
   "arrival_count": 9,
@@ -12,8 +12,8 @@
       "origin": "SFO",
       "destination": "HND",
       "route": "SFO ➔ HND",
-      "eta_time": "2026-12-27 03:32",
-      "arr_ts": 1798313521,
+      "eta_time": "2026-12-27 04:26",
+      "arr_ts": 1798316760,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     },
@@ -24,8 +24,8 @@
       "origin": "SIN",
       "destination": "NRT",
       "route": "SIN ➔ NRT",
-      "eta_time": "2026-12-27 06:15",
-      "arr_ts": 1798323302,
+      "eta_time": "2026-12-27 06:08",
+      "arr_ts": 1798322909,
       "image_url": "https://cdn.jetphotos.com/640cb/6/412161_1797730260.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-scb"
     },
@@ -36,8 +36,8 @@
       "origin": "DMK",
       "destination": "NGO",
       "route": "DMK ➔ NGO",
-      "eta_time": "2026-12-27 07:30",
-      "arr_ts": 1798327800,
+      "eta_time": "2026-12-27 07:49",
+      "arr_ts": 1798328979,
       "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-xtr"
     },
@@ -48,22 +48,10 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-27 09:29",
-      "arr_ts": 1798334996,
+      "eta_time": "2026-12-27 09:44",
+      "arr_ts": 1798335865,
       "image_url": "https://cdn.jetphotos.com/640cb/5/625668_1791121125.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyc"
-    },
-    {
-      "flight_number": "JL48",
-      "registration": "JA869J",
-      "aircraft": "B789",
-      "origin": "HEL",
-      "destination": "HND",
-      "route": "HEL ➔ HND",
-      "eta_time": "2026-12-27 12:58",
-      "arr_ts": 1798347510,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
     },
     {
       "flight_number": "7L903",
@@ -78,14 +66,26 @@
       "fr24_url": "https://www.flightradar24.com/data/aircraft/4k-sw008"
     },
     {
+      "flight_number": "JL48",
+      "registration": "JA869J",
+      "aircraft": "B789",
+      "origin": "HEL",
+      "destination": "HND",
+      "route": "HEL ➔ HND",
+      "eta_time": "2026-12-27 13:04",
+      "arr_ts": 1798347874,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
+    },
+    {
       "flight_number": "JL7",
       "registration": "JA861J",
       "aircraft": "B789",
       "origin": "BOS",
       "destination": "NRT",
       "route": "BOS ➔ NRT",
-      "eta_time": "2026-12-27 14:44",
-      "arr_ts": 1798353853,
+      "eta_time": "2026-12-27 14:49",
+      "arr_ts": 1798354141,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     },

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T02:09:12+08:00",
-  "generated_at_text": "2026-12-27 02:09:12",
+  "generated_at": "2026-12-27T03:09:17+08:00",
+  "generated_at_text": "2026-12-27 03:09:17",
   "timezone": "Asia/Taipei",
   "monitor_count": 134,
-  "arrival_count": 3,
+  "arrival_count": 4,
   "flights": [
     {
       "flight_number": "JX102",
@@ -13,7 +13,7 @@
       "destination": "TPE",
       "route": "PRG ➔ TPE",
       "eta_time": "2026-12-27 06:31",
-      "arr_ts": 1798324277,
+      "arr_ts": 1798324319,
       "image_url": "https://cdn.jetphotos.com/640cb/5/370466_1796647004.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
@@ -24,8 +24,8 @@
       "origin": "FRA",
       "destination": "TPE",
       "route": "FRA ➔ TPE",
-      "eta_time": "2026-12-27 06:55",
-      "arr_ts": 1798325715,
+      "eta_time": "2026-12-27 06:42",
+      "arr_ts": 1798324947,
       "image_url": "https://cdn.jetphotos.com/640cb/5/754179_1796371431.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
@@ -40,6 +40,18 @@
       "arr_ts": 1798344900,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
+    },
+    {
+      "flight_number": "CI165",
+      "registration": "B-18101",
+      "aircraft": "A21N",
+      "origin": "ICN",
+      "destination": "KHH",
+      "route": "ICN ➔ KHH",
+      "eta_time": "2026-12-27 14:15",
+      "arr_ts": 1798352100,
+      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     }
   ]
 }
