@@ -1,57 +1,21 @@
 {
-  "generated_at": "2026-12-26T18:09:14+08:00",
-  "generated_at_text": "2026-12-26 18:09:14",
+  "generated_at": "2026-12-26T19:09:12+08:00",
+  "generated_at_text": "2026-12-26 19:09:12",
   "timezone": "Asia/Taipei",
-  "monitor_count": 135,
-  "arrival_count": 10,
+  "monitor_count": 134,
+  "arrival_count": 6,
   "flights": [
     {
-      "flight_number": "AE344",
+      "flight_number": "AE7931",
       "registration": "B-16868",
       "aircraft": "AT76",
-      "origin": "MZG",
-      "destination": "KHH",
-      "route": "MZG ➔ KHH",
-      "eta_time": "2026-12-26 18:10",
-      "arr_ts": 1798279800,
+      "origin": "KHH",
+      "destination": "HUN",
+      "route": "KHH ➔ HUN",
+      "eta_time": "2026-12-26 19:38",
+      "arr_ts": 1798285095,
       "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
-    },
-    {
-      "flight_number": "CI101",
-      "registration": "B-18916",
-      "aircraft": "A359",
-      "origin": "NRT",
-      "destination": "TPE",
-      "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-26 18:12",
-      "arr_ts": 1798279955,
-      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
-    },
-    {
-      "flight_number": "BR212",
-      "registration": "B-16715",
-      "aircraft": "B77W",
-      "origin": "BKK",
-      "destination": "TPE",
-      "route": "BKK ➔ TPE",
-      "eta_time": "2026-12-26 18:28",
-      "arr_ts": 1798280893,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
-    },
-    {
-      "flight_number": "AE2074",
-      "registration": "B-16858",
-      "aircraft": "AT76",
-      "origin": "KNH",
-      "destination": "TSA",
-      "route": "KNH ➔ TSA",
-      "eta_time": "2026-12-26 18:46",
-      "arr_ts": 1798282007,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/824123_1796300365.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16858"
     },
     {
       "flight_number": "BR228",
@@ -60,8 +24,8 @@
       "origin": "KUL",
       "destination": "TPE",
       "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-26 20:05",
-      "arr_ts": 1798286750,
+      "eta_time": "2026-12-26 20:07",
+      "arr_ts": 1798286858,
       "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
@@ -72,8 +36,8 @@
       "origin": "CTS",
       "destination": "KHH",
       "route": "CTS ➔ KHH",
-      "eta_time": "2026-12-26 20:28",
-      "arr_ts": 1798288136,
+      "eta_time": "2026-12-26 20:34",
+      "arr_ts": 1798288491,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
@@ -96,8 +60,8 @@
       "origin": "FRA",
       "destination": "TPE",
       "route": "FRA ➔ TPE",
-      "eta_time": "2026-12-27 06:20",
-      "arr_ts": 1798323600,
+      "eta_time": "2026-12-27 06:35",
+      "arr_ts": 1798324512,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
@@ -108,22 +72,10 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-27 07:07",
-      "arr_ts": 1798326425,
+      "eta_time": "2026-12-27 07:55",
+      "arr_ts": 1798329326,
       "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
-    },
-    {
-      "flight_number": "KE2021",
-      "registration": "HL7732",
-      "aircraft": "B772",
-      "origin": "ICN",
-      "destination": "TPE",
-      "route": "ICN ➔ TPE",
-      "eta_time": "2026-12-27 09:50",
-      "arr_ts": 1798336200,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/458622_1797917838.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/hl7732"
     }
   ]
 }
