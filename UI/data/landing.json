@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-26T12:09:15+08:00",
-  "generated_at_text": "2026-12-26 12:09:15",
+  "generated_at": "2026-12-26T13:09:13+08:00",
+  "generated_at_text": "2026-12-26 13:09:13",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "arrival_count": 4,
+  "arrival_count": 7,
   "flights": [
+    {
+      "flight_number": "AE304",
+      "registration": "B-16868",
+      "aircraft": "AT76",
+      "origin": "KNH",
+      "destination": "KHH",
+      "route": "KNH ➔ KHH",
+      "eta_time": "2026-12-26 13:06",
+      "arr_ts": 1798261588,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
+    },
     {
       "flight_number": "CI185",
       "registration": "B-18101",
@@ -13,7 +25,7 @@
       "destination": "KHH",
       "route": "GMP ➔ KHH",
       "eta_time": "2026-12-26 14:14",
-      "arr_ts": 1798265674,
+      "arr_ts": 1798265652,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -24,8 +36,8 @@
       "origin": "SGN",
       "destination": "TPE",
       "route": "SGN ➔ TPE",
-      "eta_time": "2026-12-26 15:15",
-      "arr_ts": 1798269300,
+      "eta_time": "2026-12-26 15:45",
+      "arr_ts": 1798271131,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
@@ -40,6 +52,30 @@
       "arr_ts": 1798271700,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
+    },
+    {
+      "flight_number": "BR183",
+      "registration": "B-17812",
+      "aircraft": "B78X",
+      "origin": "NRT",
+      "destination": "TPE",
+      "route": "NRT ➔ TPE",
+      "eta_time": "2026-12-26 16:07",
+      "arr_ts": 1798272436,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
+    },
+    {
+      "flight_number": "JX801",
+      "registration": "B-58553",
+      "aircraft": "A35K",
+      "origin": "NRT",
+      "destination": "TPE",
+      "route": "NRT ➔ TPE",
+      "eta_time": "2026-12-26 16:50",
+      "arr_ts": 1798275000,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
     {
       "flight_number": "CI101",

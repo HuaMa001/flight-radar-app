@@ -1,33 +1,21 @@
 {
-  "generated_at": "2026-12-26T12:09:15+08:00",
-  "generated_at_text": "2026-12-26 12:09:15",
+  "generated_at": "2026-12-26T13:09:13+08:00",
+  "generated_at_text": "2026-12-26 13:09:13",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "arrival_count": 6,
+  "arrival_count": 5,
   "flights": [
     {
-      "flight_number": "CV9425",
-      "registration": "LX-VCC",
-      "aircraft": "B748",
-      "origin": "LUX",
-      "destination": "NRT",
-      "route": "LUX ➔ NRT",
-      "eta_time": "2026-12-26 12:30",
-      "arr_ts": 1798259400,
-      "image_url": "https://t.plnspttrs.net/22577/2016137_a000fd05d5_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/lx-vcc"
-    },
-    {
-      "flight_number": "NH248",
-      "registration": "JA614A",
-      "aircraft": "B763",
-      "origin": "FUK",
+      "flight_number": "JL236",
+      "registration": "JA05RK",
+      "aircraft": "B738",
+      "origin": "OKJ",
       "destination": "HND",
-      "route": "FUK ➔ HND",
-      "eta_time": "2026-12-26 12:36",
-      "arr_ts": 1798259761,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
+      "route": "OKJ ➔ HND",
+      "eta_time": "2026-12-26 13:10",
+      "arr_ts": 1798261824,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2166300_1793648738.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja05rk"
     },
     {
       "flight_number": "JL904",
@@ -36,8 +24,8 @@
       "origin": "OKA",
       "destination": "HND",
       "route": "OKA ➔ HND",
-      "eta_time": "2026-12-26 13:18",
-      "arr_ts": 1798262331,
+      "eta_time": "2026-12-26 13:12",
+      "arr_ts": 1798261942,
       "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
     },
@@ -49,7 +37,7 @@
       "destination": "HND",
       "route": "IAH ➔ HND",
       "eta_time": "2026-12-26 14:22",
-      "arr_ts": 1798266120,
+      "arr_ts": 1798266146,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     },
@@ -60,8 +48,8 @@
       "origin": "SEA",
       "destination": "HND",
       "route": "SEA ➔ HND",
-      "eta_time": "2026-12-26 17:30",
-      "arr_ts": 1798277426,
+      "eta_time": "2026-12-26 17:48",
+      "arr_ts": 1798278535,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
     },
@@ -72,8 +60,8 @@
       "origin": "LAX",
       "destination": "HND",
       "route": "LAX ➔ HND",
-      "eta_time": "2026-12-26 19:20",
-      "arr_ts": 1798284059,
+      "eta_time": "2026-12-26 19:05",
+      "arr_ts": 1798283105,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
     }
