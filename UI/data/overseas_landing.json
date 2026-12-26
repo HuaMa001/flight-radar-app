@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T20:10:09+08:00",
-  "generated_at_text": "2026-12-26 20:10:09",
+  "generated_at": "2026-12-26T21:10:20+08:00",
+  "generated_at_text": "2026-12-26 21:10:20",
   "timezone": "Asia/Taipei",
   "monitor_count": 134,
-  "arrival_count": 5,
+  "arrival_count": 6,
   "flights": [
     {
       "flight_number": "NH886",
@@ -12,8 +12,8 @@
       "origin": "KUL",
       "destination": "HND",
       "route": "KUL ➔ HND",
-      "eta_time": "2026-12-26 20:29",
-      "arr_ts": 1798288140,
+      "eta_time": "2026-12-26 21:15",
+      "arr_ts": 1798290900,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2227417_1796293941.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja874a"
     },
@@ -52,6 +52,18 @@
       "arr_ts": 1798335900,
       "image_url": "https://cdn.jetphotos.com/640cb/5/625668_1791121125.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyc"
+    },
+    {
+      "flight_number": "JL48",
+      "registration": "JA869J",
+      "aircraft": "B789",
+      "origin": "HEL",
+      "destination": "HND",
+      "route": "HEL ➔ HND",
+      "eta_time": "2026-12-27 13:25",
+      "arr_ts": 1798349100,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
     },
     {
       "flight_number": "CI104",
