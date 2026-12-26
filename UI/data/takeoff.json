@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-26T07:54:01+08:00",
-  "generated_at_text": "2026-12-26 07:54:01",
+  "generated_at": "2026-12-26T08:04:32+08:00",
+  "generated_at_text": "2026-12-26 08:04:32",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
   "flight_count": 3,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "SGN",
       "route": "TPE ➔ SGN",
-      "event_time": "2026-12-26 07:55",
-      "event_ts": 1798242900,
+      "event_time": "2026-12-26 08:17",
+      "event_ts": 1798244220,
       "image_url": "https://t.plnspttrs.net/47069/2021962_1f18392385_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18007"
     },
@@ -27,8 +27,8 @@
       "origin": "TPE",
       "destination": "CNX",
       "route": "TPE ➔ CNX",
-      "event_time": "2026-12-26 08:01",
-      "event_ts": 1798243260,
+      "event_time": "2026-12-26 08:17",
+      "event_ts": 1798244220,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18311"
     },
