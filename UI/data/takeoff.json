@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-26T16:15:21+08:00",
-  "generated_at_text": "2026-12-26 16:15:21",
+  "generated_at": "2026-12-26T16:24:00+08:00",
+  "generated_at_text": "2026-12-26 16:24:00",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "AE343",
-      "registration": "B-16868",
-      "aircraft": "AT76",
-      "origin": "KHH",
-      "destination": "MZG",
-      "route": "KHH ➔ MZG",
-      "event_time": "2026-12-26 16:17",
-      "event_ts": 1798273020,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-16868"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI150",
