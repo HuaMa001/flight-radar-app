@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-26T10:54:57+08:00",
-  "generated_at_text": "2026-12-26 10:54:57",
+  "generated_at": "2026-12-26T11:04:17+08:00",
+  "generated_at_text": "2026-12-26 11:04:17",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "GA875",
-      "registration": "PK-GPY",
-      "aircraft": "A333",
-      "origin": "HND",
-      "destination": "CGK",
-      "route": "HND ➔ CGK",
-      "event_time": "2026-12-26 10:45",
-      "event_ts": 1798253100,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1638577_1794880734.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/PK-GPY"
-    },
     {
       "direction": "takeoff",
       "flight_number": "LH717",
