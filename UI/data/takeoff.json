@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-26T10:04:06+08:00",
-  "generated_at_text": "2026-12-26 10:04:06",
+  "generated_at": "2026-12-26T10:14:59+08:00",
+  "generated_at_text": "2026-12-26 10:14:59",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
   "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "CI100",
-      "registration": "B-18916",
-      "aircraft": "A359",
+      "flight_number": "BR227",
+      "registration": "B-16706",
+      "aircraft": "B77W",
       "origin": "TPE",
-      "destination": "NRT",
-      "route": "TPE ➔ NRT",
-      "event_time": "2026-12-26 09:57",
-      "event_ts": 1798250220,
-      "image_url": "https://t.plnspttrs.net/17958/2021963_f14cc7d20d_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18916"
+      "destination": "KUL",
+      "route": "TPE ➔ KUL",
+      "event_time": "2026-12-26 10:17",
+      "event_ts": 1798251420,
+      "image_url": "https://t.plnspttrs.net/47412/2010701_ab29c72864_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-16706"
     }
   ]
 }
