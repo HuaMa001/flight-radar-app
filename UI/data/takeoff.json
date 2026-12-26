@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-26T17:34:07+08:00",
-  "generated_at_text": "2026-12-26 17:34:07",
+  "generated_at": "2026-12-26T17:45:06+08:00",
+  "generated_at_text": "2026-12-26 17:45:06",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "AE344",
-      "registration": "B-16868",
-      "aircraft": "AT76",
-      "origin": "MZG",
-      "destination": "KHH",
-      "route": "MZG ➔ KHH",
-      "event_time": "2026-12-26 17:30",
-      "event_ts": 1798277400,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-16868"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI150",
