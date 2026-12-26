@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-26T14:09:06+08:00",
-  "generated_at_text": "2026-12-26 14:09:06",
+  "generated_at": "2026-12-26T15:10:21+08:00",
+  "generated_at_text": "2026-12-26 15:10:21",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
   "arrival_count": 3,
   "flights": [
-    {
-      "flight_number": "NH113",
-      "registration": "JA880A",
-      "aircraft": "B789",
-      "origin": "IAH",
-      "destination": "HND",
-      "route": "IAH ➔ HND",
-      "eta_time": "2026-12-26 14:26",
-      "arr_ts": 1798266414,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
-    },
     {
       "flight_number": "NH117",
       "registration": "JA894A",
@@ -24,22 +12,34 @@
       "origin": "SEA",
       "destination": "HND",
       "route": "SEA ➔ HND",
-      "eta_time": "2026-12-26 18:05",
-      "arr_ts": 1798279515,
+      "eta_time": "2026-12-26 18:16",
+      "arr_ts": 1798280172,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
     },
     {
-      "flight_number": "NH125",
-      "registration": "JA871A",
-      "aircraft": "B789",
-      "origin": "LAX",
+      "flight_number": "NH886",
+      "registration": "JA874A",
+      "aircraft": "B788",
+      "origin": "KUL",
       "destination": "HND",
-      "route": "LAX ➔ HND",
-      "eta_time": "2026-12-26 19:09",
-      "arr_ts": 1798283389,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
+      "route": "KUL ➔ HND",
+      "eta_time": "2026-12-26 20:56",
+      "arr_ts": 1798289776,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2227417_1796293941.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja874a"
+    },
+    {
+      "flight_number": "NH107",
+      "registration": "JA784A",
+      "aircraft": "B77W",
+      "origin": "SFO",
+      "destination": "HND",
+      "route": "SFO ➔ HND",
+      "eta_time": "2026-12-27 03:50",
+      "arr_ts": 1798314600,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     }
   ],
   "airports": [
