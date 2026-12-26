@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-26T17:09:06+08:00",
-  "generated_at_text": "2026-12-26 17:09:06",
+  "generated_at": "2026-12-26T18:09:15+08:00",
+  "generated_at_text": "2026-12-26 18:09:15",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "arrival_count": 6,
+  "arrival_count": 7,
   "flights": [
-    {
-      "flight_number": "JL240",
-      "registration": "JA05RK",
-      "aircraft": "B738",
-      "origin": "OKJ",
-      "destination": "HND",
-      "route": "OKJ ➔ HND",
-      "eta_time": "2026-12-26 17:37",
-      "arr_ts": 1798277848,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2166300_1793648738.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja05rk"
-    },
     {
       "flight_number": "NH117",
       "registration": "JA894A",
@@ -24,8 +12,8 @@
       "origin": "SEA",
       "destination": "HND",
       "route": "SEA ➔ HND",
-      "eta_time": "2026-12-26 18:35",
-      "arr_ts": 1798281332,
+      "eta_time": "2026-12-26 18:38",
+      "arr_ts": 1798281524,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
     },
@@ -36,8 +24,8 @@
       "origin": "LAX",
       "destination": "HND",
       "route": "LAX ➔ HND",
-      "eta_time": "2026-12-26 19:44",
-      "arr_ts": 1798285448,
+      "eta_time": "2026-12-26 19:55",
+      "arr_ts": 1798286146,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
     },
@@ -48,10 +36,22 @@
       "origin": "TPE",
       "destination": "NGO",
       "route": "TPE ➔ NGO",
-      "eta_time": "2026-12-26 19:50",
-      "arr_ts": 1798285800,
+      "eta_time": "2026-12-26 20:07",
+      "arr_ts": 1798286867,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
+    },
+    {
+      "flight_number": "KZ226",
+      "registration": "JA12KZ",
+      "aircraft": "B748",
+      "origin": "PVG",
+      "destination": "NRT",
+      "route": "PVG ➔ NRT",
+      "eta_time": "2026-12-26 20:19",
+      "arr_ts": 1798287541,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
     {
       "flight_number": "NH886",
@@ -61,7 +61,7 @@
       "destination": "HND",
       "route": "KUL ➔ HND",
       "eta_time": "2026-12-26 20:38",
-      "arr_ts": 1798288726,
+      "arr_ts": 1798288709,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2227417_1796293941.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja874a"
     },
@@ -72,10 +72,22 @@
       "origin": "SFO",
       "destination": "HND",
       "route": "SFO ➔ HND",
-      "eta_time": "2026-12-27 03:16",
-      "arr_ts": 1798312579,
+      "eta_time": "2026-12-27 03:21",
+      "arr_ts": 1798312885,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
+    },
+    {
+      "flight_number": "XJ638",
+      "registration": "HS-XTR",
+      "aircraft": "A333",
+      "origin": "DMK",
+      "destination": "NGO",
+      "route": "DMK ➔ NGO",
+      "eta_time": "2026-12-27 07:30",
+      "arr_ts": 1798327800,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-xtr"
     }
   ],
   "airports": [

@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-26T17:09:06+08:00",
-  "generated_at_text": "2026-12-26 17:09:06",
+  "generated_at": "2026-12-26T18:09:14+08:00",
+  "generated_at_text": "2026-12-26 18:09:14",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "arrival_count": 7,
+  "arrival_count": 10,
   "flights": [
     {
-      "flight_number": "JX801",
-      "registration": "B-58553",
-      "aircraft": "A35K",
-      "origin": "NRT",
-      "destination": "TPE",
-      "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-26 17:09",
-      "arr_ts": 1798276160,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
+      "flight_number": "AE344",
+      "registration": "B-16868",
+      "aircraft": "AT76",
+      "origin": "MZG",
+      "destination": "KHH",
+      "route": "MZG ➔ KHH",
+      "eta_time": "2026-12-26 18:10",
+      "arr_ts": 1798279800,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
     },
     {
       "flight_number": "CI101",
@@ -24,8 +24,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-26 18:10",
-      "arr_ts": 1798279807,
+      "eta_time": "2026-12-26 18:12",
+      "arr_ts": 1798279955,
       "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
@@ -36,10 +36,22 @@
       "origin": "BKK",
       "destination": "TPE",
       "route": "BKK ➔ TPE",
-      "eta_time": "2026-12-26 18:34",
-      "arr_ts": 1798281286,
+      "eta_time": "2026-12-26 18:28",
+      "arr_ts": 1798280893,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
+    },
+    {
+      "flight_number": "AE2074",
+      "registration": "B-16858",
+      "aircraft": "AT76",
+      "origin": "KNH",
+      "destination": "TSA",
+      "route": "KNH ➔ TSA",
+      "eta_time": "2026-12-26 18:46",
+      "arr_ts": 1798282007,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/824123_1796300365.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16858"
     },
     {
       "flight_number": "BR228",
@@ -48,10 +60,22 @@
       "origin": "KUL",
       "destination": "TPE",
       "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-26 20:11",
-      "arr_ts": 1798287116,
+      "eta_time": "2026-12-26 20:05",
+      "arr_ts": 1798286750,
       "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
+    },
+    {
+      "flight_number": "IT261",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "CTS",
+      "destination": "KHH",
+      "route": "CTS ➔ KHH",
+      "eta_time": "2026-12-26 20:28",
+      "arr_ts": 1798288136,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
     {
       "flight_number": "CI177",
@@ -66,14 +90,26 @@
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
     {
+      "flight_number": "CI62",
+      "registration": "B-18918",
+      "aircraft": "A359",
+      "origin": "FRA",
+      "destination": "TPE",
+      "route": "FRA ➔ TPE",
+      "eta_time": "2026-12-27 06:20",
+      "arr_ts": 1798323600,
+      "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
+    },
+    {
       "flight_number": "JX102",
       "registration": "B-58554",
       "aircraft": "A35K",
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-27 07:10",
-      "arr_ts": 1798326600,
+      "eta_time": "2026-12-27 07:07",
+      "arr_ts": 1798326425,
       "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
