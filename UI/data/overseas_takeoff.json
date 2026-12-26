@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-26T09:24:58+08:00",
-  "generated_at_text": "2026-12-26 09:24:58",
+  "generated_at": "2026-12-26T09:35:14+08:00",
+  "generated_at_text": "2026-12-26 09:35:14",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
@@ -16,8 +16,21 @@
       "route": "HND ➔ FRA",
       "event_time": "2026-12-26 09:40",
       "event_ts": 1798249200,
-      "image_url": "https://t.plnspttrs.net/14479/1974418_6ad4d9a9ca_280.jpg",
+      "image_url": "https://cdn.jetphotos.com/640cb/5/625117_1796287631.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA875A"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "XJ603",
+      "registration": "HS-XTR",
+      "aircraft": "A333",
+      "origin": "NRT",
+      "destination": "DMK",
+      "route": "NRT ➔ DMK",
+      "event_time": "2026-12-26 10:10",
+      "event_ts": 1798251000,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/HS-XTR"
     }
   ],
   "airports": [
