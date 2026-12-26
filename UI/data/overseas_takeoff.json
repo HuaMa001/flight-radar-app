@@ -1,23 +1,36 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-26T10:34:06+08:00",
-  "generated_at_text": "2026-12-26 10:34:06",
+  "generated_at": "2026-12-26T10:44:00+08:00",
+  "generated_at_text": "2026-12-26 10:44:00",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 2,
+  "flight_count": 3,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "XJ603",
-      "registration": "HS-XTR",
-      "aircraft": "A333",
+      "flight_number": "KZ225",
+      "registration": "JA12KZ",
+      "aircraft": "B748",
       "origin": "NRT",
-      "destination": "DMK",
-      "route": "NRT ➔ DMK",
-      "event_time": "2026-12-26 10:28",
-      "event_ts": 1798252080,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/HS-XTR"
+      "destination": "PVG",
+      "route": "NRT ➔ PVG",
+      "event_time": "2026-12-26 10:35",
+      "event_ts": 1798252500,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1589666_1796526027.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA12KZ"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "GA875",
+      "registration": "PK-GPY",
+      "aircraft": "A333",
+      "origin": "HND",
+      "destination": "CGK",
+      "route": "HND ➔ CGK",
+      "event_time": "2026-12-26 10:55",
+      "event_ts": 1798253700,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1638577_1794880734.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/PK-GPY"
     },
     {
       "direction": "takeoff",
