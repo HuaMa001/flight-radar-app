@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-26T10:09:07+08:00",
-  "generated_at_text": "2026-12-26 10:09:07",
+  "generated_at": "2026-12-26T11:09:23+08:00",
+  "generated_at_text": "2026-12-26 11:09:23",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "arrival_count": 4,
+  "arrival_count": 5,
   "flights": [
+    {
+      "flight_number": "AE1264",
+      "registration": "B-16858",
+      "aircraft": "AT76",
+      "origin": "KNH",
+      "destination": "TSA",
+      "route": "KNH ➔ TSA",
+      "eta_time": "2026-12-26 11:12",
+      "arr_ts": 1798254772,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/824123_1796300365.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16858"
+    },
     {
       "flight_number": "CI185",
       "registration": "B-18101",
