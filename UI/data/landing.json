@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-26T07:10:11+08:00",
-  "generated_at_text": "2026-12-26 07:10:11",
+  "generated_at": "2026-12-26T08:09:28+08:00",
+  "generated_at_text": "2026-12-26 08:09:28",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "arrival_count": 4,
+  "arrival_count": 5,
   "flights": [
+    {
+      "flight_number": "AE781",
+      "registration": "B-16868",
+      "aircraft": "AT76",
+      "origin": "RMQ",
+      "destination": "MZG",
+      "route": "RMQ ➔ MZG",
+      "eta_time": "2026-12-26 08:18",
+      "arr_ts": 1798244330,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
+    },
     {
       "flight_number": "CI185",
       "registration": "B-18101",
