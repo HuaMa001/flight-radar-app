@@ -1,11 +1,24 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-26T13:23:55+08:00",
-  "generated_at_text": "2026-12-26 13:23:55",
+  "generated_at": "2026-12-26T13:35:05+08:00",
+  "generated_at_text": "2026-12-26 13:35:05",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "NH679",
+      "registration": "JA614A",
+      "aircraft": "B763",
+      "origin": "HND",
+      "destination": "HIJ",
+      "route": "HND ➔ HIJ",
+      "event_time": "2026-12-26 13:25",
+      "event_ts": 1798262700,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1120437_1795875187.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA614A"
+    },
     {
       "direction": "takeoff",
       "flight_number": "BC519",
