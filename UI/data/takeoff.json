@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-26T08:24:04+08:00",
-  "generated_at_text": "2026-12-26 08:24:04",
+  "generated_at": "2026-12-26T08:35:11+08:00",
+  "generated_at_text": "2026-12-26 08:35:11",
   "timezone": "Asia/Taipei",
   "monitor_count": 135,
-  "flight_count": 3,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
@@ -14,23 +14,10 @@
       "origin": "TPE",
       "destination": "NRT",
       "route": "TPE ➔ NRT",
-      "event_time": "2026-12-26 08:17",
-      "event_ts": 1798244220,
+      "event_time": "2026-12-26 08:38",
+      "event_ts": 1798245480,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/B-17812"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "AE1263",
-      "registration": "B-16858",
-      "aircraft": "AT76",
-      "origin": "TSA",
-      "destination": "KNH",
-      "route": "TSA ➔ KNH",
-      "event_time": "2026-12-26 08:20",
-      "event_ts": 1798244400,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/824123_1796300365.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-16858"
     },
     {
       "direction": "takeoff",
