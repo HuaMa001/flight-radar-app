@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T22:10:06+08:00",
-  "generated_at_text": "2026-12-26 22:10:06",
+  "generated_at": "2026-12-26T23:09:03+08:00",
+  "generated_at_text": "2026-12-26 23:09:03",
   "timezone": "Asia/Taipei",
   "monitor_count": 134,
   "arrival_count": 4,
@@ -12,22 +12,10 @@
       "origin": "KIX",
       "destination": "KHH",
       "route": "KIX ➔ KHH",
-      "eta_time": "2026-12-26 23:18",
-      "arr_ts": 1798298312,
+      "eta_time": "2026-12-26 23:26",
+      "arr_ts": 1798298761,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
-    },
-    {
-      "flight_number": "JX102",
-      "registration": "B-58554",
-      "aircraft": "A35K",
-      "origin": "PRG",
-      "destination": "TPE",
-      "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-27 06:43",
-      "arr_ts": 1798325018,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/370466_1796647004.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
     {
       "flight_number": "CI62",
@@ -36,10 +24,22 @@
       "origin": "FRA",
       "destination": "TPE",
       "route": "FRA ➔ TPE",
-      "eta_time": "2026-12-27 07:02",
-      "arr_ts": 1798326148,
-      "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
+      "eta_time": "2026-12-27 06:54",
+      "arr_ts": 1798325651,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/754179_1796371431.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
+    },
+    {
+      "flight_number": "JX102",
+      "registration": "B-58554",
+      "aircraft": "A35K",
+      "origin": "PRG",
+      "destination": "TPE",
+      "route": "PRG ➔ TPE",
+      "eta_time": "2026-12-27 07:10",
+      "arr_ts": 1798326619,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/370466_1796647004.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
     {
       "flight_number": "CI151",
