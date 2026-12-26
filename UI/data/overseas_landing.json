@@ -1,10 +1,34 @@
 {
-  "generated_at": "2026-12-27T06:11:07+08:00",
-  "generated_at_text": "2026-12-27 06:11:07",
+  "generated_at": "2026-12-27T07:10:12+08:00",
+  "generated_at_text": "2026-12-27 07:10:12",
   "timezone": "Asia/Taipei",
   "monitor_count": 134,
-  "arrival_count": 7,
+  "arrival_count": 9,
   "flights": [
+    {
+      "flight_number": "JL232",
+      "registration": "JA05RK",
+      "aircraft": "B738",
+      "origin": "OKJ",
+      "destination": "HND",
+      "route": "OKJ ➔ HND",
+      "eta_time": "2026-12-27 07:14",
+      "arr_ts": 1798326853,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2166300_1793648738.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja05rk"
+    },
+    {
+      "flight_number": "BC2",
+      "registration": "JA73AB",
+      "aircraft": "B738",
+      "origin": "FUK",
+      "destination": "HND",
+      "route": "FUK ➔ HND",
+      "eta_time": "2026-12-27 07:27",
+      "arr_ts": 1798327645,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja73ab"
+    },
     {
       "flight_number": "XJ638",
       "registration": "HS-XTR",
@@ -12,8 +36,8 @@
       "origin": "DMK",
       "destination": "NGO",
       "route": "DMK ➔ NGO",
-      "eta_time": "2026-12-27 07:47",
-      "arr_ts": 1798328833,
+      "eta_time": "2026-12-27 07:43",
+      "arr_ts": 1798328606,
       "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-xtr"
     },
@@ -24,22 +48,10 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-27 09:41",
-      "arr_ts": 1798335673,
+      "eta_time": "2026-12-27 09:44",
+      "arr_ts": 1798335841,
       "image_url": "https://cdn.jetphotos.com/640cb/5/625668_1791121125.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyc"
-    },
-    {
-      "flight_number": "7L903",
-      "registration": "4K-SW008",
-      "aircraft": "B744",
-      "origin": "GYD",
-      "destination": "NRT",
-      "route": "GYD ➔ NRT",
-      "eta_time": "2026-12-27 13:03",
-      "arr_ts": 1798347781,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/970947_1790302380.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/4k-sw008"
     },
     {
       "flight_number": "JL48",
@@ -48,10 +60,22 @@
       "origin": "HEL",
       "destination": "HND",
       "route": "HEL ➔ HND",
-      "eta_time": "2026-12-27 13:04",
-      "arr_ts": 1798347843,
+      "eta_time": "2026-12-27 12:47",
+      "arr_ts": 1798346859,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
+    },
+    {
+      "flight_number": "7L903",
+      "registration": "4K-SW008",
+      "aircraft": "B744",
+      "origin": "GYD",
+      "destination": "NRT",
+      "route": "GYD ➔ NRT",
+      "eta_time": "2026-12-27 12:58",
+      "arr_ts": 1798347504,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/970947_1790302380.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/4k-sw008"
     },
     {
       "flight_number": "JL7",
@@ -60,8 +84,8 @@
       "origin": "BOS",
       "destination": "NRT",
       "route": "BOS ➔ NRT",
-      "eta_time": "2026-12-27 14:29",
-      "arr_ts": 1798352972,
+      "eta_time": "2026-12-27 14:35",
+      "arr_ts": 1798353316,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     },
@@ -84,8 +108,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-27 16:29",
-      "arr_ts": 1798360186,
+      "eta_time": "2026-12-27 16:34",
+      "arr_ts": 1798360445,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1450805_1787405464.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja875a"
     }
