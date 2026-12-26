@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-27T06:16:07+08:00",
-  "generated_at_text": "2026-12-27 06:16:07",
+  "generated_at": "2026-12-27T06:24:54+08:00",
+  "generated_at_text": "2026-12-27 06:24:54",
   "timezone": "Asia/Taipei",
   "monitor_count": 134,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "JL183",
-      "registration": "JA06RK",
-      "aircraft": "B738",
-      "origin": "HND",
-      "destination": "KMQ",
-      "route": "HND ➔ KMQ",
-      "event_time": "2026-12-27 06:09",
-      "event_ts": 1798322940,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/2281904_1796380274.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA06RK"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
