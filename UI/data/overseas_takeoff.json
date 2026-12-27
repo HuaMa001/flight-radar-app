@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-27T11:44:17+08:00",
-  "generated_at_text": "2026-12-27 11:44:17",
+  "generated_at": "2026-12-27T11:55:03+08:00",
+  "generated_at_text": "2026-12-27 11:55:03",
   "timezone": "Asia/Taipei",
   "monitor_count": 134,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
@@ -18,6 +18,19 @@
       "event_ts": 1798343100,
       "image_url": "https://cdn.jetphotos.com/640cb/5/625668_1791121125.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/D-ABYC"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "JL511",
+      "registration": "JA15XJ",
+      "aircraft": "A359",
+      "origin": "HND",
+      "destination": "CTS",
+      "route": "HND ➔ CTS",
+      "event_time": "2026-12-27 11:49",
+      "event_ts": 1798343340,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/880502_1796626535.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA15XJ"
     }
   ],
   "airports": [
