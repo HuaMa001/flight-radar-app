@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-27T09:44:55+08:00",
-  "generated_at_text": "2026-12-27 09:44:55",
+  "generated_at": "2026-12-27T09:54:56+08:00",
+  "generated_at_text": "2026-12-27 09:54:56",
   "timezone": "Asia/Taipei",
   "monitor_count": 134,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH837",
-      "registration": "JA894A",
-      "aircraft": "B789",
-      "origin": "HND",
-      "destination": "DEL",
-      "route": "HND ➔ DEL",
-      "event_time": "2026-12-27 09:34",
-      "event_ts": 1798335240,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/903156_1796042189.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA894A"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
