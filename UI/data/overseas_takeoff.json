@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-27T19:14:01+08:00",
-  "generated_at_text": "2026-12-27 19:14:01",
+  "generated_at": "2026-12-27T19:23:57+08:00",
+  "generated_at_text": "2026-12-27 19:23:57",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "JL241",
-      "registration": "JA06RK",
-      "aircraft": "B738",
+      "flight_number": "HD35",
+      "registration": "JA607A",
+      "aircraft": "B763",
       "origin": "HND",
-      "destination": "OKJ",
-      "route": "HND ➔ OKJ",
-      "event_time": "2026-12-27 19:16",
-      "event_ts": 1798370160,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/2281904_1796380274.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA06RK"
+      "destination": "CTS",
+      "route": "HND ➔ CTS",
+      "event_time": "2026-12-27 19:21",
+      "event_ts": 1798370460,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/2507092_1796551107.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA607A"
     }
   ],
   "airports": [
