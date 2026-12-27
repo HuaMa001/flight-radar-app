@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-27T23:11:22+08:00",
-  "generated_at_text": "2026-12-27 23:11:22",
+  "generated_at": "2026-12-28T00:10:25+08:00",
+  "generated_at_text": "2026-12-28 00:10:25",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "arrival_count": 6,
   "flights": [
-    {
-      "flight_number": "HD38",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-27 23:14",
-      "arr_ts": 1798384489,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
-    },
     {
       "flight_number": "NH838",
       "registration": "JA894A",
@@ -24,8 +12,8 @@
       "origin": "DEL",
       "destination": "HND",
       "route": "DEL ➔ HND",
-      "eta_time": "2026-12-28 04:53",
-      "arr_ts": 1798404817,
+      "eta_time": "2026-12-28 04:47",
+      "arr_ts": 1798404439,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
     },
@@ -36,8 +24,8 @@
       "origin": "SIN",
       "destination": "HND",
       "route": "SIN ➔ HND",
-      "eta_time": "2026-12-28 05:20",
-      "arr_ts": 1798406400,
+      "eta_time": "2026-12-28 05:17",
+      "arr_ts": 1798406236,
       "image_url": "https://cdn.jetphotos.com/640cb/5/484287_1795183766.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-swj"
     },
@@ -48,8 +36,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-28 07:11",
-      "arr_ts": 1798413095,
+      "eta_time": "2026-12-28 07:14",
+      "arr_ts": 1798413294,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
     },
@@ -72,10 +60,22 @@
       "origin": "CVG",
       "destination": "NRT",
       "route": "CVG ➔ NRT",
-      "eta_time": "2026-12-28 09:13",
-      "arr_ts": 1798420401,
+      "eta_time": "2026-12-28 09:22",
+      "arr_ts": 1798420924,
       "image_url": "https://cdn.jetphotos.com/640cb/6/654788_1793872918.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n794ck"
+    },
+    {
+      "flight_number": "NH212",
+      "registration": "JA784A",
+      "aircraft": "B77W",
+      "origin": "LHR",
+      "destination": "HND",
+      "route": "LHR ➔ HND",
+      "eta_time": "2026-12-28 16:55",
+      "arr_ts": 1798448100,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     }
   ],
   "airports": [
