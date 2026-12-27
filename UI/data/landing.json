@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-27T11:09:19+08:00",
-  "generated_at_text": "2026-12-27 11:09:19",
+  "generated_at": "2026-12-27T12:10:41+08:00",
+  "generated_at_text": "2026-12-27 12:10:41",
   "timezone": "Asia/Taipei",
   "monitor_count": 134,
-  "arrival_count": 6,
+  "arrival_count": 7,
   "flights": [
+    {
+      "flight_number": "AE337",
+      "registration": "B-16868",
+      "aircraft": "AT76",
+      "origin": "KHH",
+      "destination": "MZG",
+      "route": "KHH ➔ MZG",
+      "eta_time": "2026-12-27 12:08",
+      "arr_ts": 1798344531,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
+    },
     {
       "flight_number": "CI151",
       "registration": "B-18311",
@@ -12,9 +24,9 @@
       "origin": "NGO",
       "destination": "TPE",
       "route": "NGO ➔ TPE",
-      "eta_time": "2026-12-27 12:38",
-      "arr_ts": 1798346332,
-      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
+      "eta_time": "2026-12-27 12:39",
+      "arr_ts": 1798346360,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/481089_1795848978.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
     {
@@ -24,8 +36,8 @@
       "origin": "SIN",
       "destination": "TPE",
       "route": "SIN ➔ TPE",
-      "eta_time": "2026-12-27 12:55",
-      "arr_ts": 1798347329,
+      "eta_time": "2026-12-27 12:56",
+      "arr_ts": 1798347383,
       "image_url": "https://cdn.jetphotos.com/640cb/5/871935_1794097003.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-ojj"
     },
@@ -36,8 +48,8 @@
       "origin": "ICN",
       "destination": "KHH",
       "route": "ICN ➔ KHH",
-      "eta_time": "2026-12-27 14:15",
-      "arr_ts": 1798352100,
+      "eta_time": "2026-12-27 14:04",
+      "arr_ts": 1798351467,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
