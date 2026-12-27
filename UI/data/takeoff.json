@@ -1,9 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-28T00:54:00+08:00",
-  "generated_at_text": "2026-12-28 00:54:00",
+  "generated_at": "2026-12-28T01:04:18+08:00",
+  "generated_at_text": "2026-12-28 01:04:18",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 0,
-  "flights": []
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "5Y8523",
+      "registration": "N453PA",
+      "aircraft": "B744",
+      "origin": "TPE",
+      "destination": "ANC",
+      "route": "TPE ➔ ANC",
+      "event_time": "2026-12-28 00:57",
+      "event_ts": 1798390620,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1566301_1796633264.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/N453PA"
+    }
+  ]
 }
