@@ -1,11 +1,25 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-27T17:13:53+08:00",
-  "generated_at_text": "2026-12-27 17:13:53",
+  "generated_at": "2026-12-27T17:24:08+08:00",
+  "generated_at_text": "2026-12-27 17:24:08",
   "timezone": "Asia/Taipei",
   "monitor_count": 134,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "JL189",
+      "registration": "JA05RK",
+      "aircraft": "B738",
+      "origin": "HND",
+      "destination": "KMQ",
+      "route": "HND ➔ KMQ",
+      "event_time": "2026-12-27 17:19",
+      "event_ts": 1798363140,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2166300_1793648738.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA05RK"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
