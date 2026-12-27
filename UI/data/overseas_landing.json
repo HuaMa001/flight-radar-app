@@ -1,57 +1,21 @@
 {
-  "generated_at": "2026-12-27T18:10:29+08:00",
-  "generated_at_text": "2026-12-27 18:10:29",
+  "generated_at": "2026-12-27T19:09:13+08:00",
+  "generated_at_text": "2026-12-27 19:09:13",
   "timezone": "Asia/Taipei",
-  "monitor_count": 134,
-  "arrival_count": 6,
+  "monitor_count": 137,
+  "arrival_count": 4,
   "flights": [
     {
-      "flight_number": "JL240",
-      "registration": "JA06RK",
-      "aircraft": "B738",
-      "origin": "OKJ",
+      "flight_number": "JL522",
+      "registration": "JA03XJ",
+      "aircraft": "A359",
+      "origin": "CTS",
       "destination": "HND",
-      "route": "OKJ ➔ HND",
-      "eta_time": "2026-12-27 18:13",
-      "arr_ts": 1798366400,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1805073_1793986470.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja06rk"
-    },
-    {
-      "flight_number": "HD60",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "HKD",
-      "destination": "HND",
-      "route": "HKD ➔ HND",
-      "eta_time": "2026-12-27 18:17",
-      "arr_ts": 1798366661,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
-    },
-    {
-      "flight_number": "NH700",
-      "registration": "JA614A",
-      "aircraft": "B763",
-      "origin": "UBJ",
-      "destination": "HND",
-      "route": "UBJ ➔ HND",
-      "eta_time": "2026-12-27 18:57",
-      "arr_ts": 1798369040,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
-    },
-    {
-      "flight_number": "NH125",
-      "registration": "JA880A",
-      "aircraft": "B789",
-      "origin": "LAX",
-      "destination": "HND",
-      "route": "LAX ➔ HND",
-      "eta_time": "2026-12-27 19:37",
-      "arr_ts": 1798371459,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-27 20:15",
+      "arr_ts": 1798373736,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/797080_1796647738.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja03xj"
     },
     {
       "flight_number": "D7522",
@@ -60,8 +24,8 @@
       "origin": "KUL",
       "destination": "HND",
       "route": "KUL ➔ HND",
-      "eta_time": "2026-12-27 21:16",
-      "arr_ts": 1798377400,
+      "eta_time": "2026-12-27 21:15",
+      "arr_ts": 1798377359,
       "image_url": "https://cdn.jetphotos.com/640cb/5/685416_1793981157.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxd"
     },
@@ -72,10 +36,22 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-28 07:45",
-      "arr_ts": 1798415100,
+      "eta_time": "2026-12-28 07:12",
+      "arr_ts": 1798413139,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
+    },
+    {
+      "flight_number": "KZ39",
+      "registration": "JA12KZ",
+      "aircraft": "B748",
+      "origin": "FRA",
+      "destination": "NRT",
+      "route": "FRA ➔ NRT",
+      "eta_time": "2026-12-28 08:30",
+      "arr_ts": 1798417800,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     }
   ],
   "airports": [
