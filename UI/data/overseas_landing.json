@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-28T04:09:33+08:00",
-  "generated_at_text": "2026-12-28 04:09:33",
+  "generated_at": "2026-12-28T05:09:14+08:00",
+  "generated_at_text": "2026-12-28 05:09:14",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 10,
+  "arrival_count": 7,
   "flights": [
-    {
-      "flight_number": "NH838",
-      "registration": "JA894A",
-      "aircraft": "B789",
-      "origin": "DEL",
-      "destination": "HND",
-      "route": "DEL ➔ HND",
-      "eta_time": "2026-12-28 04:32",
-      "arr_ts": 1798403564,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
-    },
-    {
-      "flight_number": "SQ636",
-      "registration": "9V-SWJ",
-      "aircraft": "B77W",
-      "origin": "SIN",
-      "destination": "HND",
-      "route": "SIN ➔ HND",
-      "eta_time": "2026-12-28 05:04",
-      "arr_ts": 1798405474,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/251290_1796489438.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-swj"
-    },
     {
       "flight_number": "NH808",
       "registration": "JA874A",
@@ -37,7 +13,7 @@
       "destination": "NRT",
       "route": "BKK ➔ NRT",
       "eta_time": "2026-12-28 07:03",
-      "arr_ts": 1798412636,
+      "arr_ts": 1798412624,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2227417_1796293941.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja874a"
     },
@@ -48,8 +24,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-28 07:07",
-      "arr_ts": 1798412848,
+      "eta_time": "2026-12-28 07:08",
+      "arr_ts": 1798412905,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
     },
@@ -60,22 +36,10 @@
       "origin": "SIN",
       "destination": "NRT",
       "route": "SIN ➔ NRT",
-      "eta_time": "2026-12-28 07:48",
-      "arr_ts": 1798415302,
+      "eta_time": "2026-12-28 07:51",
+      "arr_ts": 1798415492,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
-    },
-    {
-      "flight_number": "GA874",
-      "registration": "PK-GPY",
-      "aircraft": "A333",
-      "origin": "CGK",
-      "destination": "HND",
-      "route": "CGK ➔ HND",
-      "eta_time": "2026-12-28 07:51",
-      "arr_ts": 1798415500,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1638577_1794880734.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/pk-gpy"
     },
     {
       "flight_number": "KZ39",
@@ -96,8 +60,8 @@
       "origin": "CVG",
       "destination": "NRT",
       "route": "CVG ➔ NRT",
-      "eta_time": "2026-12-28 09:29",
-      "arr_ts": 1798421387,
+      "eta_time": "2026-12-28 09:27",
+      "arr_ts": 1798421244,
       "image_url": "https://cdn.jetphotos.com/640cb/6/654788_1793872918.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n794ck"
     },
@@ -108,8 +72,8 @@
       "origin": "SFO",
       "destination": "NRT",
       "route": "SFO ➔ NRT",
-      "eta_time": "2026-12-28 15:00",
-      "arr_ts": 1798441200,
+      "eta_time": "2026-12-28 14:35",
+      "arr_ts": 1798439727,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     },
@@ -120,8 +84,8 @@
       "origin": "LHR",
       "destination": "HND",
       "route": "LHR ➔ HND",
-      "eta_time": "2026-12-28 16:29",
-      "arr_ts": 1798446578,
+      "eta_time": "2026-12-28 16:38",
+      "arr_ts": 1798447103,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     }

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T04:09:33+08:00",
-  "generated_at_text": "2026-12-28 04:09:33",
+  "generated_at": "2026-12-28T05:09:14+08:00",
+  "generated_at_text": "2026-12-28 05:09:14",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "arrival_count": 7,
@@ -12,8 +12,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-28 05:36",
-      "arr_ts": 1798407400,
+      "eta_time": "2026-12-28 05:37",
+      "arr_ts": 1798407463,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1204056_1796365533.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     },
@@ -25,7 +25,7 @@
       "destination": "TPE",
       "route": "SFO ➔ TPE",
       "eta_time": "2026-12-28 05:58",
-      "arr_ts": 1798408700,
+      "arr_ts": 1798408717,
       "image_url": "https://cdn.jetphotos.com/640cb/6/755201_1796218705.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
@@ -36,8 +36,8 @@
       "origin": "SFO",
       "destination": "TPE",
       "route": "SFO ➔ TPE",
-      "eta_time": "2026-12-28 06:09",
-      "arr_ts": 1798409368,
+      "eta_time": "2026-12-28 06:14",
+      "arr_ts": 1798409687,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
@@ -48,8 +48,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-28 06:18",
-      "arr_ts": 1798409937,
+      "eta_time": "2026-12-28 06:20",
+      "arr_ts": 1798410026,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2571401_1796293551.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
@@ -60,8 +60,8 @@
       "origin": "BKK",
       "destination": "TPE",
       "route": "BKK ➔ TPE",
-      "eta_time": "2026-12-28 07:00",
-      "arr_ts": 1798412440,
+      "eta_time": "2026-12-28 07:03",
+      "arr_ts": 1798412637,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
