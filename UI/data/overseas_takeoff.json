@@ -1,11 +1,25 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-27T16:34:18+08:00",
-  "generated_at_text": "2026-12-27 16:34:18",
+  "generated_at": "2026-12-27T16:44:09+08:00",
+  "generated_at_text": "2026-12-27 16:44:09",
   "timezone": "Asia/Taipei",
   "monitor_count": 134,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "NH807",
+      "registration": "JA874A",
+      "aircraft": "B788",
+      "origin": "NRT",
+      "destination": "BKK",
+      "route": "NRT ➔ BKK",
+      "event_time": "2026-12-27 16:48",
+      "event_ts": 1798361280,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2227417_1796293941.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA874A"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
