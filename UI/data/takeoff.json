@@ -1,36 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-27T10:05:14+08:00",
-  "generated_at_text": "2026-12-27 10:05:14",
+  "generated_at": "2026-12-27T10:15:36+08:00",
+  "generated_at_text": "2026-12-27 10:15:36",
   "timezone": "Asia/Taipei",
   "monitor_count": 134,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "BR116",
-      "registration": "B-17812",
-      "aircraft": "B78X",
+      "flight_number": "JX802",
+      "registration": "B-58554",
+      "aircraft": "A35K",
       "origin": "TPE",
-      "destination": "CTS",
-      "route": "TPE ➔ CTS",
-      "event_time": "2026-12-27 09:57",
-      "event_ts": 1798336620,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-17812"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "AE334",
-      "registration": "B-16868",
-      "aircraft": "AT76",
-      "origin": "MZG",
-      "destination": "KHH",
-      "route": "MZG ➔ KHH",
-      "event_time": "2026-12-27 10:10",
-      "event_ts": 1798337400,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-16868"
+      "destination": "NRT",
+      "route": "TPE ➔ NRT",
+      "event_time": "2026-12-27 10:08",
+      "event_ts": 1798337280,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/370466_1796647004.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-58554"
     }
   ]
 }
