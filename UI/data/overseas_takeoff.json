@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-27T18:05:20+08:00",
-  "generated_at_text": "2026-12-27 18:05:20",
+  "generated_at": "2026-12-27T18:14:29+08:00",
+  "generated_at_text": "2026-12-27 18:14:29",
   "timezone": "Asia/Taipei",
   "monitor_count": 134,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "7L904",
-      "registration": "4K-SW008",
-      "aircraft": "B744",
-      "origin": "NRT",
-      "destination": "GYD",
-      "route": "NRT ➔ GYD",
-      "event_time": "2026-12-27 18:00",
-      "event_ts": 1798365600,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/970947_1790302380.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/4K-SW008"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
