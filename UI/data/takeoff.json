@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-28T06:54:59+08:00",
-  "generated_at_text": "2026-12-28 06:54:59",
+  "generated_at": "2026-12-28T07:05:19+08:00",
+  "generated_at_text": "2026-12-28 07:05:19",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "flight_count": 3,
@@ -14,8 +14,8 @@
       "origin": "KHH",
       "destination": "ICN",
       "route": "KHH ➔ ICN",
-      "event_time": "2026-12-28 07:05",
-      "event_ts": 1798412700,
+      "event_time": "2026-12-28 07:07",
+      "event_ts": 1798412820,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18101"
     },
@@ -27,8 +27,8 @@
       "origin": "TPE",
       "destination": "MNL",
       "route": "TPE ➔ MNL",
-      "event_time": "2026-12-28 07:35",
-      "event_ts": 1798414500,
+      "event_time": "2026-12-28 07:36",
+      "event_ts": 1798414560,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18311"
     },
