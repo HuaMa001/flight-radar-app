@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-27T16:53:58+08:00",
-  "generated_at_text": "2026-12-27 16:53:58",
+  "generated_at": "2026-12-27T17:04:13+08:00",
+  "generated_at_text": "2026-12-27 17:04:13",
   "timezone": "Asia/Taipei",
   "monitor_count": 134,
   "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "NH807",
-      "registration": "JA874A",
-      "aircraft": "B788",
+      "flight_number": "JL58",
+      "registration": "JA861J",
+      "aircraft": "B789",
       "origin": "NRT",
-      "destination": "BKK",
-      "route": "NRT ➔ BKK",
-      "event_time": "2026-12-27 16:48",
-      "event_ts": 1798361280,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2227417_1796293941.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA874A"
+      "destination": "SFO",
+      "route": "NRT ➔ SFO",
+      "event_time": "2026-12-27 16:57",
+      "event_ts": 1798361820,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA861J"
     }
   ],
   "airports": [
