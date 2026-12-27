@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-27T09:34:10+08:00",
-  "generated_at_text": "2026-12-27 09:34:10",
+  "generated_at": "2026-12-27T09:44:55+08:00",
+  "generated_at_text": "2026-12-27 09:44:55",
   "timezone": "Asia/Taipei",
   "monitor_count": 134,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
@@ -14,23 +14,10 @@
       "origin": "HND",
       "destination": "DEL",
       "route": "HND ➔ DEL",
-      "event_time": "2026-12-27 09:35",
-      "event_ts": 1798335300,
+      "event_time": "2026-12-27 09:34",
+      "event_ts": 1798335240,
       "image_url": "https://cdn.jetphotos.com/640cb/6/903156_1796042189.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA894A"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "XJ639",
-      "registration": "HS-XTR",
-      "aircraft": "A333",
-      "origin": "NGO",
-      "destination": "DMK",
-      "route": "NGO ➔ DMK",
-      "event_time": "2026-12-27 09:40",
-      "event_ts": 1798335600,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/HS-XTR"
     }
   ],
   "airports": [
