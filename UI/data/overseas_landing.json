@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T22:10:04+08:00",
-  "generated_at_text": "2026-12-27 22:10:04",
+  "generated_at": "2026-12-27T23:11:22+08:00",
+  "generated_at_text": "2026-12-27 23:11:22",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 4,
+  "arrival_count": 6,
   "flights": [
     {
       "flight_number": "HD38",
@@ -12,8 +12,8 @@
       "origin": "CTS",
       "destination": "HND",
       "route": "CTS ➔ HND",
-      "eta_time": "2026-12-27 23:08",
-      "arr_ts": 1798384129,
+      "eta_time": "2026-12-27 23:14",
+      "arr_ts": 1798384489,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
     },
@@ -24,10 +24,22 @@
       "origin": "DEL",
       "destination": "HND",
       "route": "DEL ➔ HND",
-      "eta_time": "2026-12-28 04:51",
-      "arr_ts": 1798404714,
+      "eta_time": "2026-12-28 04:53",
+      "arr_ts": 1798404817,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
+    },
+    {
+      "flight_number": "SQ636",
+      "registration": "9V-SWJ",
+      "aircraft": "B77W",
+      "origin": "SIN",
+      "destination": "HND",
+      "route": "SIN ➔ HND",
+      "eta_time": "2026-12-28 05:20",
+      "arr_ts": 1798406400,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/484287_1795183766.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-swj"
     },
     {
       "flight_number": "NH204",
@@ -36,10 +48,22 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-28 07:13",
-      "arr_ts": 1798413211,
+      "eta_time": "2026-12-28 07:11",
+      "arr_ts": 1798413095,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
+    },
+    {
+      "flight_number": "KZ39",
+      "registration": "JA12KZ",
+      "aircraft": "B748",
+      "origin": "FRA",
+      "destination": "NRT",
+      "route": "FRA ➔ NRT",
+      "eta_time": "2026-12-28 08:30",
+      "arr_ts": 1798417800,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
     {
       "flight_number": "K4236",
@@ -48,8 +72,8 @@
       "origin": "CVG",
       "destination": "NRT",
       "route": "CVG ➔ NRT",
-      "eta_time": "2026-12-28 09:12",
-      "arr_ts": 1798420371,
+      "eta_time": "2026-12-28 09:13",
+      "arr_ts": 1798420401,
       "image_url": "https://cdn.jetphotos.com/640cb/6/654788_1793872918.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n794ck"
     }
