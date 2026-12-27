@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-28T07:34:12+08:00",
-  "generated_at_text": "2026-12-28 07:34:12",
+  "generated_at": "2026-12-28T07:43:58+08:00",
+  "generated_at_text": "2026-12-28 07:43:58",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "SQ631",
-      "registration": "9V-SWJ",
-      "aircraft": "B77W",
-      "origin": "HND",
-      "destination": "SIN",
-      "route": "HND ➔ SIN",
-      "event_time": "2026-12-28 07:30",
-      "event_ts": 1798414200,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/251290_1796489438.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/9V-SWJ"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
