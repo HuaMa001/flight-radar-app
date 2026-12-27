@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-28T01:04:18+08:00",
-  "generated_at_text": "2026-12-28 01:04:18",
+  "generated_at": "2026-12-28T01:14:02+08:00",
+  "generated_at_text": "2026-12-28 01:14:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "ANC",
       "route": "TPE ➔ ANC",
-      "event_time": "2026-12-28 00:57",
-      "event_ts": 1798390620,
+      "event_time": "2026-12-28 01:06",
+      "event_ts": 1798391160,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1566301_1796633264.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/N453PA"
     }
