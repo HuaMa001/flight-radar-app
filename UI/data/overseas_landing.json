@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-27T08:10:48+08:00",
-  "generated_at_text": "2026-12-27 08:10:48",
+  "generated_at": "2026-12-27T09:10:12+08:00",
+  "generated_at_text": "2026-12-27 09:10:12",
   "timezone": "Asia/Taipei",
   "monitor_count": 134,
-  "arrival_count": 8,
+  "arrival_count": 10,
   "flights": [
     {
-      "flight_number": "NH662",
-      "registration": "JA614A",
-      "aircraft": "B763",
-      "origin": "NGS",
+      "flight_number": "JL184",
+      "registration": "JA06RK",
+      "aircraft": "B738",
+      "origin": "KMQ",
       "destination": "HND",
-      "route": "NGS ➔ HND",
-      "eta_time": "2026-12-27 08:45",
-      "arr_ts": 1798332354,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
+      "route": "KMQ ➔ HND",
+      "eta_time": "2026-12-27 09:42",
+      "arr_ts": 1798335727,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1805073_1793986470.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja06rk"
     },
     {
       "flight_number": "LH716",
@@ -24,10 +24,34 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-27 09:46",
-      "arr_ts": 1798336008,
+      "eta_time": "2026-12-27 09:44",
+      "arr_ts": 1798335840,
       "image_url": "https://cdn.jetphotos.com/640cb/5/625668_1791121125.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyc"
+    },
+    {
+      "flight_number": "JL500",
+      "registration": "JA15XJ",
+      "aircraft": "A359",
+      "origin": "CTS",
+      "destination": "HND",
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-27 10:20",
+      "arr_ts": 1798338005,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
+    },
+    {
+      "flight_number": "JL48",
+      "registration": "JA869J",
+      "aircraft": "B789",
+      "origin": "HEL",
+      "destination": "HND",
+      "route": "HEL ➔ HND",
+      "eta_time": "2026-12-27 12:49",
+      "arr_ts": 1798346946,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
     },
     {
       "flight_number": "7L903",
@@ -48,8 +72,8 @@
       "origin": "BKK",
       "destination": "NRT",
       "route": "BKK ➔ NRT",
-      "eta_time": "2026-12-27 14:05",
-      "arr_ts": 1798351500,
+      "eta_time": "2026-12-27 13:41",
+      "arr_ts": 1798350062,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
     },
@@ -60,22 +84,10 @@
       "origin": "BOS",
       "destination": "NRT",
       "route": "BOS ➔ NRT",
-      "eta_time": "2026-12-27 14:33",
-      "arr_ts": 1798353227,
+      "eta_time": "2026-12-27 14:32",
+      "arr_ts": 1798353164,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
-    },
-    {
-      "flight_number": "CI104",
-      "registration": "B-18916",
-      "aircraft": "A359",
-      "origin": "TPE",
-      "destination": "NRT",
-      "route": "TPE ➔ NRT",
-      "eta_time": "2026-12-27 15:35",
-      "arr_ts": 1798356900,
-      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
     {
       "flight_number": "NH224",
@@ -84,8 +96,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-27 16:37",
-      "arr_ts": 1798360623,
+      "eta_time": "2026-12-27 16:40",
+      "arr_ts": 1798360844,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1450805_1787405464.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja875a"
     },
@@ -96,10 +108,22 @@
       "origin": "LAX",
       "destination": "HND",
       "route": "LAX ➔ HND",
-      "eta_time": "2026-12-27 19:09",
-      "arr_ts": 1798369781,
+      "eta_time": "2026-12-27 19:13",
+      "arr_ts": 1798369996,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
+    },
+    {
+      "flight_number": "D7522",
+      "registration": "9M-XXD",
+      "aircraft": "A333",
+      "origin": "KUL",
+      "destination": "HND",
+      "route": "KUL ➔ HND",
+      "eta_time": "2026-12-27 21:40",
+      "arr_ts": 1798378800,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/685416_1793981157.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxd"
     }
   ],
   "airports": [
