@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-27T22:15:08+08:00",
-  "generated_at_text": "2026-12-27 22:15:08",
+  "generated_at": "2026-12-27T22:24:58+08:00",
+  "generated_at_text": "2026-12-27 22:24:58",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "flight_count": 3,
@@ -14,8 +14,8 @@
       "origin": "HND",
       "destination": "FRA",
       "route": "HND ➔ FRA",
-      "event_time": "2026-12-27 22:25",
-      "event_ts": 1798381500,
+      "event_time": "2026-12-27 22:15",
+      "event_ts": 1798380900,
       "image_url": "https://cdn.jetphotos.com/640cb/5/625117_1796287631.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA875A"
     },
