@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-27T15:09:13+08:00",
-  "generated_at_text": "2026-12-27 15:09:13",
+  "generated_at": "2026-12-27T16:09:18+08:00",
+  "generated_at_text": "2026-12-27 16:09:18",
   "timezone": "Asia/Taipei",
   "monitor_count": 134,
-  "arrival_count": 7,
+  "arrival_count": 9,
   "flights": [
-    {
-      "flight_number": "JL7",
-      "registration": "JA861J",
-      "aircraft": "B789",
-      "origin": "BOS",
-      "destination": "NRT",
-      "route": "BOS ➔ NRT",
-      "eta_time": "2026-12-27 15:10",
-      "arr_ts": 1798355400,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
-    },
     {
       "flight_number": "JL510",
       "registration": "JA15XJ",
@@ -24,10 +12,34 @@
       "origin": "CTS",
       "destination": "HND",
       "route": "CTS ➔ HND",
-      "eta_time": "2026-12-27 16:15",
-      "arr_ts": 1798359354,
+      "eta_time": "2026-12-27 16:16",
+      "arr_ts": 1798359364,
       "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
+    },
+    {
+      "flight_number": "JL188",
+      "registration": "JA05RK",
+      "aircraft": "B738",
+      "origin": "KMQ",
+      "destination": "HND",
+      "route": "KMQ ➔ HND",
+      "eta_time": "2026-12-27 16:21",
+      "arr_ts": 1798359685,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2166300_1793648738.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja05rk"
+    },
+    {
+      "flight_number": "NH680",
+      "registration": "JA609A",
+      "aircraft": "B763",
+      "origin": "HIJ",
+      "destination": "HND",
+      "route": "HIJ ➔ HND",
+      "eta_time": "2026-12-27 16:35",
+      "arr_ts": 1798360555,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
     },
     {
       "flight_number": "NH224",
@@ -36,10 +48,22 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-27 16:41",
-      "arr_ts": 1798360860,
+      "eta_time": "2026-12-27 16:39",
+      "arr_ts": 1798360749,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1450805_1787405464.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja875a"
+    },
+    {
+      "flight_number": "BC16",
+      "registration": "JA73AB",
+      "aircraft": "B738",
+      "origin": "FUK",
+      "destination": "HND",
+      "route": "FUK ➔ HND",
+      "eta_time": "2026-12-27 16:50",
+      "arr_ts": 1798361448,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja73ab"
     },
     {
       "flight_number": "TR874",
@@ -48,8 +72,8 @@
       "origin": "TPE",
       "destination": "NRT",
       "route": "TPE ➔ NRT",
-      "eta_time": "2026-12-27 17:06",
-      "arr_ts": 1798362393,
+      "eta_time": "2026-12-27 17:07",
+      "arr_ts": 1798362423,
       "image_url": "https://cdn.jetphotos.com/640cb/5/871935_1794097003.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-ojj"
     },
@@ -60,8 +84,8 @@
       "origin": "LAX",
       "destination": "HND",
       "route": "LAX ➔ HND",
-      "eta_time": "2026-12-27 19:35",
-      "arr_ts": 1798371335,
+      "eta_time": "2026-12-27 19:43",
+      "arr_ts": 1798371801,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     },
@@ -72,8 +96,8 @@
       "origin": "KUL",
       "destination": "HND",
       "route": "KUL ➔ HND",
-      "eta_time": "2026-12-27 21:42",
-      "arr_ts": 1798378925,
+      "eta_time": "2026-12-27 21:19",
+      "arr_ts": 1798377582,
       "image_url": "https://cdn.jetphotos.com/640cb/5/685416_1793981157.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxd"
     },
