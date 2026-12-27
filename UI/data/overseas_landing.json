@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-27T19:09:13+08:00",
-  "generated_at_text": "2026-12-27 19:09:13",
+  "generated_at": "2026-12-27T20:05:11+08:00",
+  "generated_at_text": "2026-12-27 20:05:11",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 4,
+  "arrival_count": 7,
   "flights": [
+    {
+      "flight_number": "NH125",
+      "registration": "JA880A",
+      "aircraft": "B789",
+      "origin": "LAX",
+      "destination": "HND",
+      "route": "LAX ➔ HND",
+      "eta_time": "2026-12-27 20:05",
+      "arr_ts": 1798373100,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
+    },
     {
       "flight_number": "JL522",
       "registration": "JA03XJ",
@@ -12,8 +24,8 @@
       "origin": "CTS",
       "destination": "HND",
       "route": "CTS ➔ HND",
-      "eta_time": "2026-12-27 20:15",
-      "arr_ts": 1798373736,
+      "eta_time": "2026-12-27 20:16",
+      "arr_ts": 1798373783,
       "image_url": "https://cdn.jetphotos.com/640cb/6/797080_1796647738.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja03xj"
     },
@@ -24,10 +36,22 @@
       "origin": "KUL",
       "destination": "HND",
       "route": "KUL ➔ HND",
-      "eta_time": "2026-12-27 21:15",
-      "arr_ts": 1798377359,
+      "eta_time": "2026-12-27 21:12",
+      "arr_ts": 1798377160,
       "image_url": "https://cdn.jetphotos.com/640cb/5/685416_1793981157.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxd"
+    },
+    {
+      "flight_number": "NH838",
+      "registration": "JA894A",
+      "aircraft": "B789",
+      "origin": "DEL",
+      "destination": "HND",
+      "route": "DEL ➔ HND",
+      "eta_time": "2026-12-28 04:55",
+      "arr_ts": 1798404900,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
     },
     {
       "flight_number": "NH204",
@@ -36,8 +60,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-28 07:12",
-      "arr_ts": 1798413139,
+      "eta_time": "2026-12-28 07:07",
+      "arr_ts": 1798412830,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
     },
@@ -52,6 +76,18 @@
       "arr_ts": 1798417800,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
+    },
+    {
+      "flight_number": "K4236",
+      "registration": "N794CK",
+      "aircraft": "B77L",
+      "origin": "CVG",
+      "destination": "NRT",
+      "route": "CVG ➔ NRT",
+      "eta_time": "2026-12-28 09:00",
+      "arr_ts": 1798419600,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/654788_1793872918.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/n794ck"
     }
   ],
   "airports": [
