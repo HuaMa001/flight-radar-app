@@ -1,23 +1,9 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-27T17:24:08+08:00",
-  "generated_at_text": "2026-12-27 17:24:08",
+  "generated_at": "2026-12-27T17:34:20+08:00",
+  "generated_at_text": "2026-12-27 17:34:20",
   "timezone": "Asia/Taipei",
   "monitor_count": 134,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "AE309",
-      "registration": "B-16868",
-      "aircraft": "AT76",
-      "origin": "KHH",
-      "destination": "KNH",
-      "route": "KHH ➔ KNH",
-      "event_time": "2026-12-27 17:15",
-      "event_ts": 1798362900,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-16868"
-    }
-  ]
+  "flight_count": 0,
+  "flights": []
 }
