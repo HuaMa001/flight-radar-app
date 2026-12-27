@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-27T12:10:41+08:00",
-  "generated_at_text": "2026-12-27 12:10:41",
+  "generated_at": "2026-12-27T13:08:19+08:00",
+  "generated_at_text": "2026-12-27 13:08:19",
   "timezone": "Asia/Taipei",
   "monitor_count": 134,
   "arrival_count": 7,
   "flights": [
-    {
-      "flight_number": "AE337",
-      "registration": "B-16868",
-      "aircraft": "AT76",
-      "origin": "KHH",
-      "destination": "MZG",
-      "route": "KHH ➔ MZG",
-      "eta_time": "2026-12-27 12:08",
-      "arr_ts": 1798344531,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
-    },
-    {
-      "flight_number": "CI151",
-      "registration": "B-18311",
-      "aircraft": "A333",
-      "origin": "NGO",
-      "destination": "TPE",
-      "route": "NGO ➔ TPE",
-      "eta_time": "2026-12-27 12:39",
-      "arr_ts": 1798346360,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/481089_1795848978.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
-    },
     {
       "flight_number": "TR874",
       "registration": "9V-OJJ",
@@ -36,8 +12,8 @@
       "origin": "SIN",
       "destination": "TPE",
       "route": "SIN ➔ TPE",
-      "eta_time": "2026-12-27 12:56",
-      "arr_ts": 1798347383,
+      "eta_time": "2026-12-27 13:10",
+      "arr_ts": 1798348200,
       "image_url": "https://cdn.jetphotos.com/640cb/5/871935_1794097003.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-ojj"
     },
@@ -48,10 +24,22 @@
       "origin": "ICN",
       "destination": "KHH",
       "route": "ICN ➔ KHH",
-      "eta_time": "2026-12-27 14:04",
-      "arr_ts": 1798351467,
+      "eta_time": "2026-12-27 14:11",
+      "arr_ts": 1798351907,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
+      "flight_number": "IT797",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "OKA",
+      "destination": "TNN",
+      "route": "OKA ➔ TNN",
+      "eta_time": "2026-12-27 14:14",
+      "arr_ts": 1798352067,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
     {
       "flight_number": "CI754",
@@ -76,6 +64,18 @@
       "arr_ts": 1798376100,
       "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
+    },
+    {
+      "flight_number": "BR11",
+      "registration": "B-16715",
+      "aircraft": "B77W",
+      "origin": "LAX",
+      "destination": "TPE",
+      "route": "LAX ➔ TPE",
+      "eta_time": "2026-12-28 05:15",
+      "arr_ts": 1798406100,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     },
     {
       "flight_number": "CI3",
