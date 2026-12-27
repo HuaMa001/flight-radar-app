@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-27T21:05:18+08:00",
-  "generated_at_text": "2026-12-27 21:05:18",
+  "generated_at": "2026-12-27T21:15:15+08:00",
+  "generated_at_text": "2026-12-27 21:15:15",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "flight_count": 2,
@@ -27,8 +27,8 @@
       "origin": "HND",
       "destination": "MUC",
       "route": "HND ➔ MUC",
-      "event_time": "2026-12-27 22:30",
-      "event_ts": 1798381800,
+      "event_time": "2026-12-27 22:40",
+      "event_ts": 1798382400,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA880A"
     }
