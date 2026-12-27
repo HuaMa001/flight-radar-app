@@ -1,58 +1,10 @@
 {
-  "generated_at": "2026-12-28T06:09:07+08:00",
-  "generated_at_text": "2026-12-28 06:09:07",
+  "generated_at": "2026-12-28T07:10:22+08:00",
+  "generated_at_text": "2026-12-28 07:10:22",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 7,
+  "arrival_count": 4,
   "flights": [
-    {
-      "flight_number": "CI3",
-      "registration": "B-18007",
-      "aircraft": "B77W",
-      "origin": "SFO",
-      "destination": "TPE",
-      "route": "SFO ➔ TPE",
-      "eta_time": "2026-12-28 06:10",
-      "arr_ts": 1798409411,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/755201_1796218705.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
-    },
-    {
-      "flight_number": "BR27",
-      "registration": "B-16706",
-      "aircraft": "B77W",
-      "origin": "SFO",
-      "destination": "TPE",
-      "route": "SFO ➔ TPE",
-      "eta_time": "2026-12-28 06:21",
-      "arr_ts": 1798410070,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
-    },
-    {
-      "flight_number": "JX1",
-      "registration": "B-58553",
-      "aircraft": "A35K",
-      "origin": "LAX",
-      "destination": "TPE",
-      "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-28 06:26",
-      "arr_ts": 1798410408,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2571401_1796293551.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
-    },
-    {
-      "flight_number": "BR206",
-      "registration": "B-17812",
-      "aircraft": "B78X",
-      "origin": "BKK",
-      "destination": "TPE",
-      "route": "BKK ➔ TPE",
-      "eta_time": "2026-12-28 07:03",
-      "arr_ts": 1798412609,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
-    },
     {
       "flight_number": "TR892",
       "registration": "9V-OJJ",
@@ -60,8 +12,8 @@
       "origin": "SIN",
       "destination": "TPE",
       "route": "SIN ➔ TPE",
-      "eta_time": "2026-12-28 11:00",
-      "arr_ts": 1798426800,
+      "eta_time": "2026-12-28 10:24",
+      "arr_ts": 1798424641,
       "image_url": "https://cdn.jetphotos.com/640cb/5/871935_1794097003.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-ojj"
     },
@@ -88,6 +40,18 @@
       "arr_ts": 1798438500,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
+      "flight_number": "CI131",
+      "registration": "B-18007",
+      "aircraft": "B77W",
+      "origin": "CTS",
+      "destination": "TPE",
+      "route": "CTS ➔ TPE",
+      "eta_time": "2026-12-28 18:15",
+      "arr_ts": 1798452900,
+      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     }
   ]
 }
