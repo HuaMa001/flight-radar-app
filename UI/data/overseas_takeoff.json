@@ -1,11 +1,25 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-28T06:35:15+08:00",
-  "generated_at_text": "2026-12-28 06:35:15",
+  "generated_at": "2026-12-28T06:44:00+08:00",
+  "generated_at_text": "2026-12-28 06:44:00",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "JL903",
+      "registration": "JA15XJ",
+      "aircraft": "A359",
+      "origin": "HND",
+      "destination": "OKA",
+      "route": "HND ➔ OKA",
+      "event_time": "2026-12-28 06:43",
+      "event_ts": 1798411380,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/880502_1796626535.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA15XJ"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
