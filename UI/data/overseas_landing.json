@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-28T05:09:14+08:00",
-  "generated_at_text": "2026-12-28 05:09:14",
+  "generated_at": "2026-12-28T06:09:07+08:00",
+  "generated_at_text": "2026-12-28 06:09:07",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 7,
+  "arrival_count": 8,
   "flights": [
-    {
-      "flight_number": "NH808",
-      "registration": "JA874A",
-      "aircraft": "B788",
-      "origin": "BKK",
-      "destination": "NRT",
-      "route": "BKK ➔ NRT",
-      "eta_time": "2026-12-28 07:03",
-      "arr_ts": 1798412624,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2227417_1796293941.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja874a"
-    },
     {
       "flight_number": "NH204",
       "registration": "JA871A",
@@ -24,10 +12,22 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-28 07:08",
-      "arr_ts": 1798412905,
+      "eta_time": "2026-12-28 07:03",
+      "arr_ts": 1798412627,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
+    },
+    {
+      "flight_number": "NH808",
+      "registration": "JA874A",
+      "aircraft": "B788",
+      "origin": "BKK",
+      "destination": "NRT",
+      "route": "BKK ➔ NRT",
+      "eta_time": "2026-12-28 07:05",
+      "arr_ts": 1798412752,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2227417_1796293941.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja874a"
     },
     {
       "flight_number": "NH804",
@@ -36,10 +36,22 @@
       "origin": "SIN",
       "destination": "NRT",
       "route": "SIN ➔ NRT",
-      "eta_time": "2026-12-28 07:51",
-      "arr_ts": 1798415492,
+      "eta_time": "2026-12-28 07:47",
+      "arr_ts": 1798415264,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
+    },
+    {
+      "flight_number": "GA874",
+      "registration": "PK-GPY",
+      "aircraft": "A333",
+      "origin": "CGK",
+      "destination": "HND",
+      "route": "CGK ➔ HND",
+      "eta_time": "2026-12-28 07:54",
+      "arr_ts": 1798415649,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1638577_1794880734.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/pk-gpy"
     },
     {
       "flight_number": "KZ39",
@@ -60,8 +72,8 @@
       "origin": "CVG",
       "destination": "NRT",
       "route": "CVG ➔ NRT",
-      "eta_time": "2026-12-28 09:27",
-      "arr_ts": 1798421244,
+      "eta_time": "2026-12-28 09:30",
+      "arr_ts": 1798421402,
       "image_url": "https://cdn.jetphotos.com/640cb/6/654788_1793872918.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n794ck"
     },
@@ -72,8 +84,8 @@
       "origin": "SFO",
       "destination": "NRT",
       "route": "SFO ➔ NRT",
-      "eta_time": "2026-12-28 14:35",
-      "arr_ts": 1798439727,
+      "eta_time": "2026-12-28 14:36",
+      "arr_ts": 1798439793,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     },
@@ -84,8 +96,8 @@
       "origin": "LHR",
       "destination": "HND",
       "route": "LHR ➔ HND",
-      "eta_time": "2026-12-28 16:38",
-      "arr_ts": 1798447103,
+      "eta_time": "2026-12-28 16:24",
+      "arr_ts": 1798446240,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     }
