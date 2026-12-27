@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-27T13:03:17+08:00",
-  "generated_at_text": "2026-12-27 13:03:17",
+  "generated_at": "2026-12-27T13:14:00+08:00",
+  "generated_at_text": "2026-12-27 13:14:00",
   "timezone": "Asia/Taipei",
   "monitor_count": 134,
   "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "CI104",
-      "registration": "B-18916",
-      "aircraft": "A359",
-      "origin": "TPE",
-      "destination": "NRT",
-      "route": "TPE ➔ NRT",
-      "event_time": "2026-12-27 13:02",
-      "event_ts": 1798347720,
-      "image_url": "https://t.plnspttrs.net/17958/2021963_f14cc7d20d_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18916"
+      "flight_number": "AE338",
+      "registration": "B-16868",
+      "aircraft": "AT76",
+      "origin": "MZG",
+      "destination": "KHH",
+      "route": "MZG ➔ KHH",
+      "event_time": "2026-12-27 13:10",
+      "event_ts": 1798348200,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-16868"
     },
     {
       "direction": "takeoff",
