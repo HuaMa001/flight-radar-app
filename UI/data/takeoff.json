@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-28T08:55:00+08:00",
-  "generated_at_text": "2026-12-28 08:55:00",
+  "generated_at": "2026-12-28T09:05:14+08:00",
+  "generated_at_text": "2026-12-28 09:05:14",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "flight_count": 2,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "BKK",
       "route": "TPE ➔ BKK",
-      "event_time": "2026-12-28 08:51",
-      "event_ts": 1798419060,
+      "event_time": "2026-12-28 09:02",
+      "event_ts": 1798419720,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1204056_1796365533.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/B-16715"
     },
@@ -27,8 +27,8 @@
       "origin": "TPE",
       "destination": "CTS",
       "route": "TPE ➔ CTS",
-      "event_time": "2026-12-28 08:57",
-      "event_ts": 1798419420,
+      "event_time": "2026-12-28 09:02",
+      "event_ts": 1798419720,
       "image_url": "https://t.plnspttrs.net/47069/2021962_1f18392385_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18007"
     }
