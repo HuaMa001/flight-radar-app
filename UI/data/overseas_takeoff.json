@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-28T22:04:10+08:00",
-  "generated_at_text": "2026-12-28 22:04:10",
+  "generated_at": "2026-12-28T22:15:04+08:00",
+  "generated_at_text": "2026-12-28 22:15:04",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH108",
-      "registration": "JA784A",
-      "aircraft": "B77W",
-      "origin": "HND",
-      "destination": "SFO",
-      "route": "HND ➔ SFO",
-      "event_time": "2026-12-28 22:00",
-      "event_ts": 1798466400,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/2610514_1795956201.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA784A"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
