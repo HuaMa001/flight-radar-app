@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T19:09:16+08:00",
-  "generated_at_text": "2026-12-28 19:09:16",
+  "generated_at": "2026-12-28T20:10:17+08:00",
+  "generated_at_text": "2026-12-28 20:10:17",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 7,
+  "arrival_count": 8,
   "flights": [
     {
       "flight_number": "BR216",
@@ -12,22 +12,22 @@
       "origin": "SIN",
       "destination": "TPE",
       "route": "SIN ➔ TPE",
-      "eta_time": "2026-12-28 20:34",
-      "arr_ts": 1798461296,
+      "eta_time": "2026-12-28 20:37",
+      "arr_ts": 1798461473,
       "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
     {
-      "flight_number": "CI704",
-      "registration": "B-18311",
-      "aircraft": "A333",
-      "origin": "MNL",
-      "destination": "TPE",
-      "route": "MNL ➔ TPE",
-      "eta_time": "2026-12-28 20:35",
-      "arr_ts": 1798461300,
-      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
+      "flight_number": "AE1278",
+      "registration": "B-16868",
+      "aircraft": "AT76",
+      "origin": "KNH",
+      "destination": "TSA",
+      "route": "KNH ➔ TSA",
+      "eta_time": "2026-12-28 20:39",
+      "arr_ts": 1798461573,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
     },
     {
       "flight_number": "VN570",
@@ -36,22 +36,22 @@
       "origin": "SGN",
       "destination": "TPE",
       "route": "SGN ➔ TPE",
-      "eta_time": "2026-12-28 21:11",
-      "arr_ts": 1798463503,
+      "eta_time": "2026-12-28 21:12",
+      "arr_ts": 1798463563,
       "image_url": "https://cdn.jetphotos.com/640cb/6/499286_1793174800.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/vn-a327"
     },
     {
-      "flight_number": "IT203",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "NRT",
+      "flight_number": "CI704",
+      "registration": "B-18311",
+      "aircraft": "A333",
+      "origin": "MNL",
       "destination": "TPE",
-      "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-28 22:15",
-      "arr_ts": 1798467322,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
+      "route": "MNL ➔ TPE",
+      "eta_time": "2026-12-28 21:13",
+      "arr_ts": 1798463588,
+      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
     {
       "flight_number": "TR893",
@@ -60,10 +60,22 @@
       "origin": "CTS",
       "destination": "TPE",
       "route": "CTS ➔ TPE",
-      "eta_time": "2026-12-28 22:16",
-      "arr_ts": 1798467392,
+      "eta_time": "2026-12-28 22:19",
+      "arr_ts": 1798467573,
       "image_url": "https://cdn.jetphotos.com/640cb/5/871935_1794097003.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-ojj"
+    },
+    {
+      "flight_number": "IT203",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "NRT",
+      "destination": "TPE",
+      "route": "NRT ➔ TPE",
+      "eta_time": "2026-12-28 22:20",
+      "arr_ts": 1798467605,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
     {
       "flight_number": "CI177",
@@ -72,8 +84,8 @@
       "origin": "KIX",
       "destination": "KHH",
       "route": "KIX ➔ KHH",
-      "eta_time": "2026-12-28 22:45",
-      "arr_ts": 1798469100,
+      "eta_time": "2026-12-28 22:46",
+      "arr_ts": 1798469188,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -84,8 +96,8 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-29 04:25",
-      "arr_ts": 1798489549,
+      "eta_time": "2026-12-29 04:12",
+      "arr_ts": 1798488736,
       "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     }
