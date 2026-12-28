@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-28T22:15:04+08:00",
-  "generated_at_text": "2026-12-28 22:15:04",
+  "generated_at": "2026-12-28T22:25:04+08:00",
+  "generated_at_text": "2026-12-28 22:25:04",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "flight_count": 2,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "CI24",
-      "registration": "B-18007",
-      "aircraft": "B77W",
-      "origin": "TPE",
-      "destination": "ONT",
-      "route": "TPE ➔ ONT",
-      "event_time": "2026-12-28 22:14",
-      "event_ts": 1798467240,
-      "image_url": "https://t.plnspttrs.net/47069/2021962_1f18392385_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18007"
-    },
     {
       "direction": "takeoff",
       "flight_number": "JX101",
@@ -31,6 +18,19 @@
       "event_ts": 1798467600,
       "image_url": "https://cdn.jetphotos.com/640cb/5/370466_1796647004.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/B-58554"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "CI24",
+      "registration": "B-18007",
+      "aircraft": "B77W",
+      "origin": "TPE",
+      "destination": "ONT",
+      "route": "TPE ➔ ONT",
+      "event_time": "2026-12-28 22:40",
+      "event_ts": 1798468800,
+      "image_url": "https://t.plnspttrs.net/47069/2021962_1f18392385_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18007"
     }
   ]
 }
