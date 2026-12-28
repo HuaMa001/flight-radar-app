@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-28T15:23:53+08:00",
-  "generated_at_text": "2026-12-28 15:23:53",
+  "generated_at": "2026-12-28T15:35:24+08:00",
+  "generated_at_text": "2026-12-28 15:35:24",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH697",
-      "registration": "JA609A",
-      "aircraft": "B763",
-      "origin": "HND",
-      "destination": "UBJ",
-      "route": "HND ➔ UBJ",
-      "event_time": "2026-12-28 15:16",
-      "event_ts": 1798442160,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1626570_1796741778.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA609A"
-    },
     {
       "direction": "takeoff",
       "flight_number": "JL773",
