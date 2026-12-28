@@ -1,33 +1,21 @@
 {
-  "generated_at": "2026-12-28T17:09:22+08:00",
-  "generated_at_text": "2026-12-28 17:09:22",
+  "generated_at": "2026-12-28T18:09:25+08:00",
+  "generated_at_text": "2026-12-28 18:09:25",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "arrival_count": 5,
   "flights": [
     {
-      "flight_number": "JL240",
-      "registration": "JA05RK",
-      "aircraft": "B738",
-      "origin": "OKJ",
+      "flight_number": "NH700",
+      "registration": "JA609A",
+      "aircraft": "B763",
+      "origin": "UBJ",
       "destination": "HND",
-      "route": "OKJ ➔ HND",
-      "eta_time": "2026-12-28 17:47",
-      "arr_ts": 1798451231,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2166300_1793648738.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja05rk"
-    },
-    {
-      "flight_number": "JL518",
-      "registration": "JA15XJ",
-      "aircraft": "A359",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-28 18:02",
-      "arr_ts": 1798452124,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
+      "route": "UBJ ➔ HND",
+      "eta_time": "2026-12-28 19:05",
+      "arr_ts": 1798455908,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
     },
     {
       "flight_number": "NH218",
@@ -36,8 +24,8 @@
       "origin": "MUC",
       "destination": "HND",
       "route": "MUC ➔ HND",
-      "eta_time": "2026-12-29 05:55",
-      "arr_ts": 1798494900,
+      "eta_time": "2026-12-29 05:19",
+      "arr_ts": 1798492777,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     },
@@ -64,6 +52,18 @@
       "arr_ts": 1798502580,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
+    },
+    {
+      "flight_number": "LH716",
+      "registration": "D-ABYS",
+      "aircraft": "B748",
+      "origin": "FRA",
+      "destination": "HND",
+      "route": "FRA ➔ HND",
+      "eta_time": "2026-12-29 09:45",
+      "arr_ts": 1798508700,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1667644_1795574372.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abys"
     }
   ],
   "airports": [
