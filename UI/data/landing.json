@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-28T11:10:18+08:00",
-  "generated_at_text": "2026-12-28 11:10:18",
+  "generated_at": "2026-12-28T12:10:27+08:00",
+  "generated_at_text": "2026-12-28 12:10:27",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 5,
+  "arrival_count": 6,
   "flights": [
-    {
-      "flight_number": "AE1264",
-      "registration": "B-16858",
-      "aircraft": "AT76",
-      "origin": "KNH",
-      "destination": "TSA",
-      "route": "KNH ➔ TSA",
-      "eta_time": "2026-12-28 11:07",
-      "arr_ts": 1798427229,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/824123_1796300365.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16858"
-    },
     {
       "flight_number": "IT241",
       "registration": "B-50033",
@@ -24,8 +12,8 @@
       "origin": "FUK",
       "destination": "TPE",
       "route": "FUK ➔ TPE",
-      "eta_time": "2026-12-28 12:46",
-      "arr_ts": 1798433181,
+      "eta_time": "2026-12-28 12:48",
+      "arr_ts": 1798433328,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
@@ -36,8 +24,8 @@
       "origin": "MNL",
       "destination": "TPE",
       "route": "MNL ➔ TPE",
-      "eta_time": "2026-12-28 13:05",
-      "arr_ts": 1798434300,
+      "eta_time": "2026-12-28 13:21",
+      "arr_ts": 1798435311,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
@@ -48,8 +36,8 @@
       "origin": "ICN",
       "destination": "KHH",
       "route": "ICN ➔ KHH",
-      "eta_time": "2026-12-28 14:15",
-      "arr_ts": 1798438500,
+      "eta_time": "2026-12-28 13:53",
+      "arr_ts": 1798437232,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -60,10 +48,34 @@
       "origin": "KUL",
       "destination": "TPE",
       "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-28 14:38",
-      "arr_ts": 1798439917,
+      "eta_time": "2026-12-28 14:39",
+      "arr_ts": 1798439957,
       "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
+    },
+    {
+      "flight_number": "CI131",
+      "registration": "B-18007",
+      "aircraft": "B77W",
+      "origin": "CTS",
+      "destination": "TPE",
+      "route": "CTS ➔ TPE",
+      "eta_time": "2026-12-28 18:15",
+      "arr_ts": 1798452900,
+      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
+    },
+    {
+      "flight_number": "CI21",
+      "registration": "B-18916",
+      "aircraft": "A359",
+      "origin": "SEA",
+      "destination": "TPE",
+      "route": "SEA ➔ TPE",
+      "eta_time": "2026-12-29 05:20",
+      "arr_ts": 1798492800,
+      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     }
   ]
 }
