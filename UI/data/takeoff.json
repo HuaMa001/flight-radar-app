@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-28T10:15:19+08:00",
-  "generated_at_text": "2026-12-28 10:15:19",
+  "generated_at": "2026-12-28T10:24:54+08:00",
+  "generated_at_text": "2026-12-28 10:24:54",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "JX802",
-      "registration": "B-58554",
-      "aircraft": "A35K",
-      "origin": "TPE",
-      "destination": "NRT",
-      "route": "TPE ➔ NRT",
-      "event_time": "2026-12-28 10:10",
-      "event_ts": 1798423800,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/370466_1796647004.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-58554"
-    },
     {
       "direction": "takeoff",
       "flight_number": "BR215",
