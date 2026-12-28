@@ -1,11 +1,25 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-28T10:34:23+08:00",
-  "generated_at_text": "2026-12-28 10:34:23",
+  "generated_at": "2026-12-28T10:44:14+08:00",
+  "generated_at_text": "2026-12-28 10:44:14",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "GA875",
+      "registration": "PK-GPY",
+      "aircraft": "A333",
+      "origin": "HND",
+      "destination": "CGK",
+      "route": "HND ➔ CGK",
+      "event_time": "2026-12-28 10:39",
+      "event_ts": 1798425540,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1638577_1794880734.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/PK-GPY"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
