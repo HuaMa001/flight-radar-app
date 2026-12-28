@@ -1,33 +1,21 @@
 {
-  "generated_at": "2026-12-28T08:09:25+08:00",
-  "generated_at_text": "2026-12-28 08:09:25",
+  "generated_at": "2026-12-28T09:10:25+08:00",
+  "generated_at_text": "2026-12-28 09:10:25",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "arrival_count": 5,
   "flights": [
     {
-      "flight_number": "JL184",
-      "registration": "JA05RK",
-      "aircraft": "B738",
-      "origin": "KMQ",
-      "destination": "HND",
-      "route": "KMQ ➔ HND",
-      "eta_time": "2026-12-28 08:40",
-      "arr_ts": 1798418421,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2166300_1793648738.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja05rk"
-    },
-    {
-      "flight_number": "NH662",
-      "registration": "JA609A",
-      "aircraft": "B763",
-      "origin": "NGS",
-      "destination": "HND",
-      "route": "NGS ➔ HND",
-      "eta_time": "2026-12-28 08:47",
-      "arr_ts": 1798418832,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
+      "flight_number": "K4236",
+      "registration": "N794CK",
+      "aircraft": "B77L",
+      "origin": "CVG",
+      "destination": "NRT",
+      "route": "CVG ➔ NRT",
+      "eta_time": "2026-12-28 09:31",
+      "arr_ts": 1798421460,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/654788_1793872918.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/n794ck"
     },
     {
       "flight_number": "JL502",
@@ -36,22 +24,22 @@
       "origin": "CTS",
       "destination": "HND",
       "route": "CTS ➔ HND",
-      "eta_time": "2026-12-28 09:30",
-      "arr_ts": 1798421400,
+      "eta_time": "2026-12-28 09:34",
+      "arr_ts": 1798421645,
       "image_url": "https://cdn.jetphotos.com/640cb/6/797080_1796647738.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja03xj"
     },
     {
-      "flight_number": "K4236",
-      "registration": "N794CK",
-      "aircraft": "B77L",
-      "origin": "CVG",
+      "flight_number": "JX800",
+      "registration": "B-58553",
+      "aircraft": "A35K",
+      "origin": "TPE",
       "destination": "NRT",
-      "route": "CVG ➔ NRT",
-      "eta_time": "2026-12-28 09:33",
-      "arr_ts": 1798421599,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/654788_1793872918.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/n794ck"
+      "route": "TPE ➔ NRT",
+      "eta_time": "2026-12-28 11:13",
+      "arr_ts": 1798427601,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
     {
       "flight_number": "JL57",
@@ -60,10 +48,22 @@
       "origin": "SFO",
       "destination": "NRT",
       "route": "SFO ➔ NRT",
-      "eta_time": "2026-12-28 14:42",
-      "arr_ts": 1798440123,
+      "eta_time": "2026-12-28 14:47",
+      "arr_ts": 1798440454,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
+    },
+    {
+      "flight_number": "NH212",
+      "registration": "JA784A",
+      "aircraft": "B77W",
+      "origin": "LHR",
+      "destination": "HND",
+      "route": "LHR ➔ HND",
+      "eta_time": "2026-12-28 16:40",
+      "arr_ts": 1798447229,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     }
   ],
   "airports": [

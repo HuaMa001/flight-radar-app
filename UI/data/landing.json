@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-28T08:09:25+08:00",
-  "generated_at_text": "2026-12-28 08:09:25",
+  "generated_at": "2026-12-28T09:10:25+08:00",
+  "generated_at_text": "2026-12-28 09:10:25",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 4,
+  "arrival_count": 5,
   "flights": [
+    {
+      "flight_number": "AE1262",
+      "registration": "B-16868",
+      "aircraft": "AT76",
+      "origin": "KNH",
+      "destination": "TSA",
+      "route": "KNH ➔ TSA",
+      "eta_time": "2026-12-28 10:00",
+      "arr_ts": 1798423201,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
+    },
     {
       "flight_number": "TR892",
       "registration": "9V-OJJ",
@@ -12,8 +24,8 @@
       "origin": "SIN",
       "destination": "TPE",
       "route": "SIN ➔ TPE",
-      "eta_time": "2026-12-28 10:28",
-      "arr_ts": 1798424927,
+      "eta_time": "2026-12-28 10:25",
+      "arr_ts": 1798424734,
       "image_url": "https://cdn.jetphotos.com/640cb/5/871935_1794097003.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-ojj"
     },
