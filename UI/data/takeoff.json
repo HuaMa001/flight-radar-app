@@ -1,11 +1,24 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-28T09:55:02+08:00",
-  "generated_at_text": "2026-12-28 09:55:02",
+  "generated_at": "2026-12-28T10:05:20+08:00",
+  "generated_at_text": "2026-12-28 10:05:20",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "BR215",
+      "registration": "B-16706",
+      "aircraft": "B77W",
+      "origin": "TPE",
+      "destination": "SIN",
+      "route": "TPE ➔ SIN",
+      "event_time": "2026-12-28 09:57",
+      "event_ts": 1798423020,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-16706"
+    },
     {
       "direction": "takeoff",
       "flight_number": "BR116",
