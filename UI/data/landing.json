@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T09:10:25+08:00",
-  "generated_at_text": "2026-12-28 09:10:25",
+  "generated_at": "2026-12-28T10:10:18+08:00",
+  "generated_at_text": "2026-12-28 10:10:18",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 5,
+  "arrival_count": 7,
   "flights": [
     {
       "flight_number": "AE1262",
@@ -12,8 +12,8 @@
       "origin": "KNH",
       "destination": "TSA",
       "route": "KNH ➔ TSA",
-      "eta_time": "2026-12-28 10:00",
-      "arr_ts": 1798423201,
+      "eta_time": "2026-12-28 10:14",
+      "arr_ts": 1798424055,
       "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
     },
@@ -25,7 +25,7 @@
       "destination": "TPE",
       "route": "SIN ➔ TPE",
       "eta_time": "2026-12-28 10:25",
-      "arr_ts": 1798424734,
+      "arr_ts": 1798424720,
       "image_url": "https://cdn.jetphotos.com/640cb/5/871935_1794097003.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-ojj"
     },
@@ -40,6 +40,18 @@
       "arr_ts": 1798434300,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
+    },
+    {
+      "flight_number": "MH366",
+      "registration": "9M-MTM",
+      "aircraft": "A333",
+      "origin": "KUL",
+      "destination": "TPE",
+      "route": "KUL ➔ TPE",
+      "eta_time": "2026-12-28 14:10",
+      "arr_ts": 1798438200,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
     },
     {
       "flight_number": "CI165",
@@ -64,6 +76,18 @@
       "arr_ts": 1798452900,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
+    },
+    {
+      "flight_number": "CI504",
+      "registration": "B-18918",
+      "aircraft": "A359",
+      "origin": "PVG",
+      "destination": "TPE",
+      "route": "PVG ➔ TPE",
+      "eta_time": "2026-12-28 21:55",
+      "arr_ts": 1798466100,
+      "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     }
   ]
 }

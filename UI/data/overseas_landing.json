@@ -1,33 +1,21 @@
 {
-  "generated_at": "2026-12-28T09:10:25+08:00",
-  "generated_at_text": "2026-12-28 09:10:25",
+  "generated_at": "2026-12-28T10:10:18+08:00",
+  "generated_at_text": "2026-12-28 10:10:18",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 5,
+  "arrival_count": 4,
   "flights": [
     {
-      "flight_number": "K4236",
-      "registration": "N794CK",
-      "aircraft": "B77L",
-      "origin": "CVG",
-      "destination": "NRT",
-      "route": "CVG ➔ NRT",
-      "eta_time": "2026-12-28 09:31",
-      "arr_ts": 1798421460,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/654788_1793872918.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/n794ck"
-    },
-    {
-      "flight_number": "JL502",
-      "registration": "JA03XJ",
-      "aircraft": "A359",
+      "flight_number": "HD16",
+      "registration": "JA607A",
+      "aircraft": "B763",
       "origin": "CTS",
       "destination": "HND",
       "route": "CTS ➔ HND",
-      "eta_time": "2026-12-28 09:34",
-      "arr_ts": 1798421645,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/797080_1796647738.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja03xj"
+      "eta_time": "2026-12-28 11:00",
+      "arr_ts": 1798426800,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
     },
     {
       "flight_number": "JX800",
@@ -36,8 +24,8 @@
       "origin": "TPE",
       "destination": "NRT",
       "route": "TPE ➔ NRT",
-      "eta_time": "2026-12-28 11:13",
-      "arr_ts": 1798427601,
+      "eta_time": "2026-12-28 11:10",
+      "arr_ts": 1798427451,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
@@ -48,8 +36,8 @@
       "origin": "SFO",
       "destination": "NRT",
       "route": "SFO ➔ NRT",
-      "eta_time": "2026-12-28 14:47",
-      "arr_ts": 1798440454,
+      "eta_time": "2026-12-28 14:41",
+      "arr_ts": 1798440083,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     },
@@ -61,7 +49,7 @@
       "destination": "HND",
       "route": "LHR ➔ HND",
       "eta_time": "2026-12-28 16:40",
-      "arr_ts": 1798447229,
+      "arr_ts": 1798447251,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     }
