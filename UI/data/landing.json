@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-28T13:10:19+08:00",
-  "generated_at_text": "2026-12-28 13:10:19",
+  "generated_at": "2026-12-28T14:09:28+08:00",
+  "generated_at_text": "2026-12-28 14:09:28",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 6,
+  "arrival_count": 7,
   "flights": [
-    {
-      "flight_number": "AE7902",
-      "registration": "B-16868",
-      "aircraft": "AT76",
-      "origin": "LZN",
-      "destination": "TSA",
-      "route": "LZN ➔ TSA",
-      "eta_time": "2026-12-28 13:32",
-      "arr_ts": 1798435951,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
-    },
     {
       "flight_number": "MH366",
       "registration": "9M-MTM",
@@ -24,10 +12,22 @@
       "origin": "KUL",
       "destination": "TPE",
       "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-28 14:40",
-      "arr_ts": 1798440020,
+      "eta_time": "2026-12-28 14:36",
+      "arr_ts": 1798439818,
       "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
+    },
+    {
+      "flight_number": "AE1270",
+      "registration": "B-16858",
+      "aircraft": "AT76",
+      "origin": "KNH",
+      "destination": "TSA",
+      "route": "KNH ➔ TSA",
+      "eta_time": "2026-12-28 14:58",
+      "arr_ts": 1798441134,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/824123_1796300365.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16858"
     },
     {
       "flight_number": "K4236",
@@ -36,8 +36,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-28 16:11",
-      "arr_ts": 1798445483,
+      "eta_time": "2026-12-28 16:21",
+      "arr_ts": 1798446078,
       "image_url": "https://cdn.jetphotos.com/640cb/6/654788_1793872918.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n794ck"
     },
@@ -48,8 +48,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-28 16:50",
-      "arr_ts": 1798447800,
+      "eta_time": "2026-12-28 16:31",
+      "arr_ts": 1798446718,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
@@ -64,6 +64,18 @@
       "arr_ts": 1798452900,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
+    },
+    {
+      "flight_number": "JX803",
+      "registration": "B-58554",
+      "aircraft": "A35K",
+      "origin": "NRT",
+      "destination": "TPE",
+      "route": "NRT ➔ TPE",
+      "eta_time": "2026-12-28 18:45",
+      "arr_ts": 1798454700,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
     {
       "flight_number": "CI21",
