@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-28T08:04:24+08:00",
-  "generated_at_text": "2026-12-28 08:04:24",
+  "generated_at": "2026-12-28T08:15:04+08:00",
+  "generated_at_text": "2026-12-28 08:15:04",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH245",
-      "registration": "JA614A",
-      "aircraft": "B763",
-      "origin": "HND",
-      "destination": "FUK",
-      "route": "HND ➔ FUK",
-      "event_time": "2026-12-28 08:03",
-      "event_ts": 1798416180,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/570863_1796713101.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA614A"
-    },
     {
       "direction": "takeoff",
       "flight_number": "NH837",
