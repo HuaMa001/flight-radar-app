@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T07:10:22+08:00",
-  "generated_at_text": "2026-12-28 07:10:22",
+  "generated_at": "2026-12-28T08:09:25+08:00",
+  "generated_at_text": "2026-12-28 08:09:25",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "arrival_count": 4,
@@ -12,8 +12,8 @@
       "origin": "SIN",
       "destination": "TPE",
       "route": "SIN ➔ TPE",
-      "eta_time": "2026-12-28 10:24",
-      "arr_ts": 1798424641,
+      "eta_time": "2026-12-28 10:28",
+      "arr_ts": 1798424927,
       "image_url": "https://cdn.jetphotos.com/640cb/5/871935_1794097003.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-ojj"
     },
