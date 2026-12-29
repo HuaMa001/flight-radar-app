@@ -1,45 +1,21 @@
 {
-  "generated_at": "2026-12-29T08:05:22+08:00",
-  "generated_at_text": "2026-12-29 08:05:22",
+  "generated_at": "2026-12-29T09:09:26+08:00",
+  "generated_at_text": "2026-12-29 09:09:26",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 6,
+  "arrival_count": 3,
   "flights": [
     {
-      "flight_number": "NH602",
-      "registration": "JA614A",
+      "flight_number": "HD14",
+      "registration": "JA607A",
       "aircraft": "B763",
-      "origin": "KMI",
+      "origin": "CTS",
       "destination": "HND",
-      "route": "KMI ➔ HND",
-      "eta_time": "2026-12-29 08:43",
-      "arr_ts": 1798505039,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
-    },
-    {
-      "flight_number": "KZ39",
-      "registration": "JA12KZ",
-      "aircraft": "B748",
-      "origin": "FRA",
-      "destination": "NRT",
-      "route": "FRA ➔ NRT",
-      "eta_time": "2026-12-29 08:47",
-      "arr_ts": 1798505272,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
-    },
-    {
-      "flight_number": "CX6",
-      "registration": "B-LJE",
-      "aircraft": "B748",
-      "origin": "HKG",
-      "destination": "NRT",
-      "route": "HKG ➔ NRT",
-      "eta_time": "2026-12-29 08:48",
-      "arr_ts": 1798505286,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/576426_1795276636.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-lje"
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-29 09:42",
+      "arr_ts": 1798508548,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
     },
     {
       "flight_number": "LH716",
@@ -48,22 +24,10 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-29 09:16",
-      "arr_ts": 1798507001,
+      "eta_time": "2026-12-29 09:45",
+      "arr_ts": 1798508700,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1667644_1795574372.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abys"
-    },
-    {
-      "flight_number": "JL774",
-      "registration": "JA861J",
-      "aircraft": "B789",
-      "origin": "MEL",
-      "destination": "NRT",
-      "route": "MEL ➔ NRT",
-      "eta_time": "2026-12-29 14:46",
-      "arr_ts": 1798526810,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     },
     {
       "flight_number": "NH125",
@@ -72,8 +36,8 @@
       "origin": "LAX",
       "destination": "HND",
       "route": "LAX ➔ HND",
-      "eta_time": "2026-12-29 19:18",
-      "arr_ts": 1798543127,
+      "eta_time": "2026-12-29 19:31",
+      "arr_ts": 1798543919,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
     }
