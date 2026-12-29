@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-30T06:10:23+08:00",
-  "generated_at_text": "2026-12-30 06:10:23",
+  "generated_at": "2026-12-30T07:10:39+08:00",
+  "generated_at_text": "2026-12-30 07:10:39",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "arrival_count": 6,
   "flights": [
+    {
+      "flight_number": "BC100",
+      "registration": "JA73AB",
+      "aircraft": "B738",
+      "origin": "UKB",
+      "destination": "HND",
+      "route": "UKB ➔ HND",
+      "eta_time": "2026-12-30 07:18",
+      "arr_ts": 1798586324,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja73ab"
+    },
     {
       "flight_number": "NH808",
       "registration": "JA923A",
@@ -12,8 +24,8 @@
       "origin": "BKK",
       "destination": "NRT",
       "route": "BKK ➔ NRT",
-      "eta_time": "2026-12-30 07:22",
-      "arr_ts": 1798586528,
+      "eta_time": "2026-12-30 07:21",
+      "arr_ts": 1798586488,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
     },
@@ -24,8 +36,8 @@
       "origin": "CGK",
       "destination": "HND",
       "route": "CGK ➔ HND",
-      "eta_time": "2026-12-30 07:57",
-      "arr_ts": 1798588651,
+      "eta_time": "2026-12-30 07:54",
+      "arr_ts": 1798588485,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1638577_1794880734.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/pk-gpy"
     },
@@ -36,8 +48,8 @@
       "origin": "DMK",
       "destination": "NRT",
       "route": "DMK ➔ NRT",
-      "eta_time": "2026-12-30 09:10",
-      "arr_ts": 1798593010,
+      "eta_time": "2026-12-30 09:08",
+      "arr_ts": 1798592925,
       "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-xtr"
     },
@@ -49,21 +61,9 @@
       "destination": "HND",
       "route": "HEL ➔ HND",
       "eta_time": "2026-12-30 12:39",
-      "arr_ts": 1798605547,
+      "arr_ts": 1798605582,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
-    },
-    {
-      "flight_number": "JL57",
-      "registration": "JA861J",
-      "aircraft": "B789",
-      "origin": "SFO",
-      "destination": "NRT",
-      "route": "SFO ➔ NRT",
-      "eta_time": "2026-12-30 14:37",
-      "arr_ts": 1798612630,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     },
     {
       "flight_number": "NH224",
@@ -72,8 +72,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-30 16:39",
-      "arr_ts": 1798619973,
+      "eta_time": "2026-12-30 16:30",
+      "arr_ts": 1798619423,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     }

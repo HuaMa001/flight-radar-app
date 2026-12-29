@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-30T06:10:23+08:00",
-  "generated_at_text": "2026-12-30 06:10:23",
+  "generated_at": "2026-12-30T07:10:39+08:00",
+  "generated_at_text": "2026-12-30 07:10:39",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "arrival_count": 5,
   "flights": [
     {
-      "flight_number": "JX102",
-      "registration": "B-58554",
-      "aircraft": "A35K",
-      "origin": "PRG",
-      "destination": "TPE",
-      "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-30 06:33",
-      "arr_ts": 1798583625,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/370466_1796647004.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
+      "flight_number": "AE361",
+      "registration": "B-16868",
+      "aircraft": "AT76",
+      "origin": "TSA",
+      "destination": "MZG",
+      "route": "TSA ➔ MZG",
+      "eta_time": "2026-12-30 07:40",
+      "arr_ts": 1798587622,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
     },
     {
       "flight_number": "AK178",
@@ -24,8 +24,8 @@
       "origin": "KUL",
       "destination": "TPE",
       "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-30 07:52",
-      "arr_ts": 1798588362,
+      "eta_time": "2026-12-30 07:53",
+      "arr_ts": 1798588417,
       "image_url": "https://t.plnspttrs.net/41718/1976654_4a1a43dd59_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-vaa"
     },
