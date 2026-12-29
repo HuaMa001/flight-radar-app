@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-29T13:10:16+08:00",
-  "generated_at_text": "2026-12-29 13:10:16",
+  "generated_at": "2026-12-29T14:09:17+08:00",
+  "generated_at_text": "2026-12-29 14:09:17",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 10,
+  "arrival_count": 11,
   "flights": [
-    {
-      "flight_number": "BR177",
-      "registration": "B-17812",
-      "aircraft": "B78X",
-      "origin": "KIX",
-      "destination": "TPE",
-      "route": "KIX ➔ TPE",
-      "eta_time": "2026-12-29 13:26",
-      "arr_ts": 1798521995,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
-    },
     {
       "flight_number": "CI185",
       "registration": "B-18101",
@@ -24,22 +12,22 @@
       "origin": "GMP",
       "destination": "KHH",
       "route": "GMP ➔ KHH",
-      "eta_time": "2026-12-29 13:54",
-      "arr_ts": 1798523650,
+      "eta_time": "2026-12-29 14:10",
+      "arr_ts": 1798524600,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
     {
-      "flight_number": "IT285",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "KIX",
-      "destination": "KHH",
-      "route": "KIX ➔ KHH",
-      "eta_time": "2026-12-29 14:05",
-      "arr_ts": 1798524359,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
+      "flight_number": "AE2066",
+      "registration": "B-16868",
+      "aircraft": "AT76",
+      "origin": "KNH",
+      "destination": "TSA",
+      "route": "KNH ➔ TSA",
+      "eta_time": "2026-12-29 14:25",
+      "arr_ts": 1798525553,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
     },
     {
       "flight_number": "MH366",
@@ -48,8 +36,8 @@
       "origin": "KUL",
       "destination": "TPE",
       "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-29 14:28",
-      "arr_ts": 1798525708,
+      "eta_time": "2026-12-29 14:29",
+      "arr_ts": 1798525789,
       "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
     },
@@ -72,8 +60,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-29 15:28",
-      "arr_ts": 1798529300,
+      "eta_time": "2026-12-29 15:43",
+      "arr_ts": 1798530232,
       "image_url": "https://cdn.jetphotos.com/640cb/6/576426_1795276636.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-lje"
     },
@@ -114,6 +102,18 @@
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
     {
+      "flight_number": "JX1",
+      "registration": "B-58553",
+      "aircraft": "A35K",
+      "origin": "LAX",
+      "destination": "TPE",
+      "route": "LAX ➔ TPE",
+      "eta_time": "2026-12-30 05:30",
+      "arr_ts": 1798579800,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
+    },
+    {
       "flight_number": "BR15",
       "registration": "B-16706",
       "aircraft": "B77W",
@@ -124,6 +124,18 @@
       "arr_ts": 1798580400,
       "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
+    },
+    {
+      "flight_number": "JX102",
+      "registration": "B-58554",
+      "aircraft": "A35K",
+      "origin": "PRG",
+      "destination": "TPE",
+      "route": "PRG ➔ TPE",
+      "eta_time": "2026-12-30 07:10",
+      "arr_ts": 1798585800,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     }
   ]
 }

@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-29T13:10:16+08:00",
-  "generated_at_text": "2026-12-29 13:10:16",
+  "generated_at": "2026-12-29T14:09:17+08:00",
+  "generated_at_text": "2026-12-29 14:09:17",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 5,
+  "arrival_count": 4,
   "flights": [
-    {
-      "flight_number": "NH796",
-      "registration": "JA614A",
-      "aircraft": "B763",
-      "origin": "OIT",
-      "destination": "HND",
-      "route": "OIT ➔ HND",
-      "eta_time": "2026-12-29 13:46",
-      "arr_ts": 1798523172,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
-    },
-    {
-      "flight_number": "JL510",
-      "registration": "JA15XJ",
-      "aircraft": "A359",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-29 13:59",
-      "arr_ts": 1798523999,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
-    },
     {
       "flight_number": "HD24",
       "registration": "JA607A",
@@ -36,8 +12,8 @@
       "origin": "CTS",
       "destination": "HND",
       "route": "CTS ➔ HND",
-      "eta_time": "2026-12-29 14:14",
-      "arr_ts": 1798524862,
+      "eta_time": "2026-12-29 14:17",
+      "arr_ts": 1798525060,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
     },
@@ -48,8 +24,8 @@
       "origin": "MEL",
       "destination": "NRT",
       "route": "MEL ➔ NRT",
-      "eta_time": "2026-12-29 14:37",
-      "arr_ts": 1798526257,
+      "eta_time": "2026-12-29 14:38",
+      "arr_ts": 1798526299,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     },
@@ -60,10 +36,22 @@
       "origin": "LAX",
       "destination": "HND",
       "route": "LAX ➔ HND",
-      "eta_time": "2026-12-29 18:50",
-      "arr_ts": 1798541403,
+      "eta_time": "2026-12-29 19:01",
+      "arr_ts": 1798542062,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
+    },
+    {
+      "flight_number": "D7522",
+      "registration": "9M-XXF",
+      "aircraft": "A333",
+      "origin": "KUL",
+      "destination": "HND",
+      "route": "KUL ➔ HND",
+      "eta_time": "2026-12-29 21:40",
+      "arr_ts": 1798551600,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/553068_1795600735.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxf"
     }
   ],
   "airports": [
