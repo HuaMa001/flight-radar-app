@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-29T09:53:59+08:00",
-  "generated_at_text": "2026-12-29 09:53:59",
+  "generated_at": "2026-12-29T10:05:26+08:00",
+  "generated_at_text": "2026-12-29 10:05:26",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
@@ -14,23 +14,10 @@
       "origin": "TPE",
       "destination": "NRT",
       "route": "TPE ➔ NRT",
-      "event_time": "2026-12-29 09:50",
-      "event_ts": 1798509000,
+      "event_time": "2026-12-29 09:57",
+      "event_ts": 1798509420,
       "image_url": "https://t.plnspttrs.net/17958/2021963_f14cc7d20d_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18916"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "BR227",
-      "registration": "B-16715",
-      "aircraft": "B77W",
-      "origin": "TPE",
-      "destination": "KUL",
-      "route": "TPE ➔ KUL",
-      "event_time": "2026-12-29 09:52",
-      "event_ts": 1798509120,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1204056_1796365533.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-16715"
     }
   ]
 }

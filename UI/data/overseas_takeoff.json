@@ -1,50 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-29T09:53:59+08:00",
-  "generated_at_text": "2026-12-29 09:53:59",
+  "generated_at": "2026-12-29T10:05:26+08:00",
+  "generated_at_text": "2026-12-29 10:05:26",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 4,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH223",
-      "registration": "JA880A",
-      "aircraft": "B789",
-      "origin": "HND",
-      "destination": "FRA",
-      "route": "HND ➔ FRA",
-      "event_time": "2026-12-29 09:50",
-      "event_ts": 1798509000,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA880A"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "JL511",
-      "registration": "JA15XJ",
-      "aircraft": "A359",
-      "origin": "HND",
-      "destination": "CTS",
-      "route": "HND ➔ CTS",
-      "event_time": "2026-12-29 09:54",
-      "event_ts": 1798509240,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/880502_1796626535.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA15XJ"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "NH114",
-      "registration": "JA875A",
-      "aircraft": "B789",
-      "origin": "HND",
-      "destination": "IAH",
-      "route": "HND ➔ IAH",
-      "event_time": "2026-12-29 09:56",
-      "event_ts": 1798509360,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/625117_1796287631.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA875A"
-    },
     {
       "direction": "takeoff",
       "flight_number": "LH717",
