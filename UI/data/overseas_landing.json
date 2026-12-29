@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T17:10:28+08:00",
-  "generated_at_text": "2026-12-29 17:10:28",
+  "generated_at": "2026-12-29T18:09:30+08:00",
+  "generated_at_text": "2026-12-29 18:09:30",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 5,
+  "arrival_count": 10,
   "flights": [
     {
       "flight_number": "BR196",
@@ -12,10 +12,34 @@
       "origin": "TPE",
       "destination": "NRT",
       "route": "TPE ➔ NRT",
-      "eta_time": "2026-12-29 18:57",
-      "arr_ts": 1798541870,
+      "eta_time": "2026-12-29 18:55",
+      "arr_ts": 1798541717,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
+    },
+    {
+      "flight_number": "HD32",
+      "registration": "JA607A",
+      "aircraft": "B763",
+      "origin": "CTS",
+      "destination": "HND",
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-29 18:55",
+      "arr_ts": 1798541750,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
+    },
+    {
+      "flight_number": "NH266",
+      "registration": "JA614A",
+      "aircraft": "B763",
+      "origin": "FUK",
+      "destination": "HND",
+      "route": "FUK ➔ HND",
+      "eta_time": "2026-12-29 18:58",
+      "arr_ts": 1798541898,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
     },
     {
       "flight_number": "NH125",
@@ -24,8 +48,8 @@
       "origin": "LAX",
       "destination": "HND",
       "route": "LAX ➔ HND",
-      "eta_time": "2026-12-29 19:25",
-      "arr_ts": 1798543551,
+      "eta_time": "2026-12-29 19:24",
+      "arr_ts": 1798543461,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
     },
@@ -42,16 +66,40 @@
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
     {
+      "flight_number": "JL916",
+      "registration": "JA03XJ",
+      "aircraft": "A359",
+      "origin": "OKA",
+      "destination": "HND",
+      "route": "OKA ➔ HND",
+      "eta_time": "2026-12-29 19:56",
+      "arr_ts": 1798545363,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/797080_1796647738.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja03xj"
+    },
+    {
       "flight_number": "D7522",
       "registration": "9M-XXF",
       "aircraft": "A333",
       "origin": "KUL",
       "destination": "HND",
       "route": "KUL ➔ HND",
-      "eta_time": "2026-12-29 21:33",
-      "arr_ts": 1798551193,
+      "eta_time": "2026-12-29 21:30",
+      "arr_ts": 1798551035,
       "image_url": "https://cdn.jetphotos.com/640cb/5/553068_1795600735.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxf"
+    },
+    {
+      "flight_number": "TR804",
+      "registration": "9V-OJJ",
+      "aircraft": "B789",
+      "origin": "SIN",
+      "destination": "HND",
+      "route": "SIN ➔ HND",
+      "eta_time": "2026-12-30 00:06",
+      "arr_ts": 1798560372,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/871935_1794097003.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-ojj"
     },
     {
       "flight_number": "NH107",
@@ -60,10 +108,22 @@
       "origin": "SFO",
       "destination": "HND",
       "route": "SFO ➔ HND",
-      "eta_time": "2026-12-30 03:50",
-      "arr_ts": 1798573800,
+      "eta_time": "2026-12-30 03:46",
+      "arr_ts": 1798573562,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
+    },
+    {
+      "flight_number": "K4230",
+      "registration": "N794CK",
+      "aircraft": "B77L",
+      "origin": "CVG",
+      "destination": "NRT",
+      "route": "CVG ➔ NRT",
+      "eta_time": "2026-12-30 05:19",
+      "arr_ts": 1798579182,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/654788_1793872918.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/n794ck"
     }
   ],
   "airports": [

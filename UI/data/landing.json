@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-29T17:10:28+08:00",
-  "generated_at_text": "2026-12-29 17:10:28",
+  "generated_at": "2026-12-29T18:09:30+08:00",
+  "generated_at_text": "2026-12-29 18:09:30",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 9,
+  "arrival_count": 7,
   "flights": [
-    {
-      "flight_number": "AE374",
-      "registration": "B-16868",
-      "aircraft": "AT76",
-      "origin": "MZG",
-      "destination": "TSA",
-      "route": "MZG ➔ TSA",
-      "eta_time": "2026-12-29 17:45",
-      "arr_ts": 1798537500,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
-    },
     {
       "flight_number": "CI101",
       "registration": "B-18916",
@@ -24,8 +12,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-29 17:52",
-      "arr_ts": 1798537954,
+      "eta_time": "2026-12-29 18:10",
+      "arr_ts": 1798539045,
       "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
@@ -37,7 +25,7 @@
       "destination": "TPE",
       "route": "KUL ➔ TPE",
       "eta_time": "2026-12-29 19:54",
-      "arr_ts": 1798545298,
+      "arr_ts": 1798545250,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     },
@@ -66,26 +54,14 @@
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
     {
-      "flight_number": "CI23",
-      "registration": "B-18007",
-      "aircraft": "B77W",
-      "origin": "ONT",
-      "destination": "TPE",
-      "route": "ONT ➔ TPE",
-      "eta_time": "2026-12-30 05:02",
-      "arr_ts": 1798578127,
-      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
-    },
-    {
       "flight_number": "JX1",
       "registration": "B-58553",
       "aircraft": "A35K",
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-30 05:05",
-      "arr_ts": 1798578314,
+      "eta_time": "2026-12-30 05:02",
+      "arr_ts": 1798578123,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
@@ -96,8 +72,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-30 05:08",
-      "arr_ts": 1798578499,
+      "eta_time": "2026-12-30 05:15",
+      "arr_ts": 1798578957,
       "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
