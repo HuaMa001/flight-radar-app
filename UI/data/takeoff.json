@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-29T17:35:07+08:00",
-  "generated_at_text": "2026-12-29 17:35:07",
+  "generated_at": "2026-12-29T17:45:00+08:00",
+  "generated_at_text": "2026-12-29 17:45:00",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "NGO",
       "route": "TPE ➔ NGO",
-      "event_time": "2026-12-29 17:34",
-      "event_ts": 1798536840,
+      "event_time": "2026-12-29 18:12",
+      "event_ts": 1798539120,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18311"
     }
