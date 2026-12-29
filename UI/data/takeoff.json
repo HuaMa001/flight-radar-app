@@ -1,11 +1,24 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-29T15:05:11+08:00",
-  "generated_at_text": "2026-12-29 15:05:11",
+  "generated_at": "2026-12-29T15:15:41+08:00",
+  "generated_at_text": "2026-12-29 15:15:41",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "CI703",
+      "registration": "B-18918",
+      "aircraft": "A359",
+      "origin": "TPE",
+      "destination": "MNL",
+      "route": "TPE ➔ MNL",
+      "event_time": "2026-12-29 15:17",
+      "event_ts": 1798528620,
+      "image_url": "https://t.plnspttrs.net/31625/2021956_c3f8909e99_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18918"
+    },
     {
       "direction": "takeoff",
       "flight_number": "CI176",
