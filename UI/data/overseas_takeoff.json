@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-29T09:44:15+08:00",
-  "generated_at_text": "2026-12-29 09:44:15",
+  "generated_at": "2026-12-29T09:53:59+08:00",
+  "generated_at_text": "2026-12-29 09:53:59",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 1,
+  "flight_count": 4,
   "flights": [
     {
       "direction": "takeoff",
@@ -14,10 +14,49 @@
       "origin": "HND",
       "destination": "FRA",
       "route": "HND ➔ FRA",
-      "event_time": "2026-12-29 09:40",
-      "event_ts": 1798508400,
+      "event_time": "2026-12-29 09:50",
+      "event_ts": 1798509000,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA880A"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "JL511",
+      "registration": "JA15XJ",
+      "aircraft": "A359",
+      "origin": "HND",
+      "destination": "CTS",
+      "route": "HND ➔ CTS",
+      "event_time": "2026-12-29 09:54",
+      "event_ts": 1798509240,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/880502_1796626535.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA15XJ"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "NH114",
+      "registration": "JA875A",
+      "aircraft": "B789",
+      "origin": "HND",
+      "destination": "IAH",
+      "route": "HND ➔ IAH",
+      "event_time": "2026-12-29 09:56",
+      "event_ts": 1798509360,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/625117_1796287631.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA875A"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "LH717",
+      "registration": "D-ABYS",
+      "aircraft": "B748",
+      "origin": "HND",
+      "destination": "FRA",
+      "route": "HND ➔ FRA",
+      "event_time": "2026-12-29 11:45",
+      "event_ts": 1798515900,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1667644_1795574372.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/D-ABYS"
     }
   ],
   "airports": [
