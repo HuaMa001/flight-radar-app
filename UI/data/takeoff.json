@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-30T00:15:16+08:00",
-  "generated_at_text": "2026-12-30 00:15:16",
+  "generated_at": "2026-12-30T00:25:08+08:00",
+  "generated_at_text": "2026-12-30 00:25:08",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "CI67",
-      "registration": "B-18918",
-      "aircraft": "A359",
-      "origin": "TPE",
-      "destination": "PRG",
-      "route": "TPE ➔ PRG",
-      "event_time": "2026-12-30 00:23",
-      "event_ts": 1798561380,
-      "image_url": "https://t.plnspttrs.net/31625/2021956_c3f8909e99_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18918"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI22",
