@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T12:10:18+08:00",
-  "generated_at_text": "2026-12-29 12:10:18",
+  "generated_at": "2026-12-29T13:10:16+08:00",
+  "generated_at_text": "2026-12-29 13:10:16",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 9,
+  "arrival_count": 10,
   "flights": [
     {
       "flight_number": "BR177",
@@ -12,8 +12,8 @@
       "origin": "KIX",
       "destination": "TPE",
       "route": "KIX ➔ TPE",
-      "eta_time": "2026-12-29 13:28",
-      "arr_ts": 1798522089,
+      "eta_time": "2026-12-29 13:26",
+      "arr_ts": 1798521995,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
@@ -24,8 +24,8 @@
       "origin": "GMP",
       "destination": "KHH",
       "route": "GMP ➔ KHH",
-      "eta_time": "2026-12-29 13:52",
-      "arr_ts": 1798523563,
+      "eta_time": "2026-12-29 13:54",
+      "arr_ts": 1798523650,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -36,8 +36,8 @@
       "origin": "KIX",
       "destination": "KHH",
       "route": "KIX ➔ KHH",
-      "eta_time": "2026-12-29 14:01",
-      "arr_ts": 1798524060,
+      "eta_time": "2026-12-29 14:05",
+      "arr_ts": 1798524359,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
@@ -48,8 +48,8 @@
       "origin": "KUL",
       "destination": "TPE",
       "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-29 14:34",
-      "arr_ts": 1798526047,
+      "eta_time": "2026-12-29 14:28",
+      "arr_ts": 1798525708,
       "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
     },
@@ -72,8 +72,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-29 15:26",
-      "arr_ts": 1798529183,
+      "eta_time": "2026-12-29 15:28",
+      "arr_ts": 1798529300,
       "image_url": "https://cdn.jetphotos.com/640cb/6/576426_1795276636.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-lje"
     },
@@ -112,6 +112,18 @@
       "arr_ts": 1798579800,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
+    },
+    {
+      "flight_number": "BR15",
+      "registration": "B-16706",
+      "aircraft": "B77W",
+      "origin": "LAX",
+      "destination": "TPE",
+      "route": "LAX ➔ TPE",
+      "eta_time": "2026-12-30 05:40",
+      "arr_ts": 1798580400,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     }
   ]
 }
