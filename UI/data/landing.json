@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-29T23:09:31+08:00",
-  "generated_at_text": "2026-12-29 23:09:31",
+  "generated_at": "2026-12-30T00:05:19+08:00",
+  "generated_at_text": "2026-12-30 00:05:19",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 7,
+  "arrival_count": 6,
   "flights": [
-    {
-      "flight_number": "BR195",
-      "registration": "B-17812",
-      "aircraft": "B78X",
-      "origin": "NRT",
-      "destination": "TPE",
-      "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-29 23:56",
-      "arr_ts": 1798559783,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
-    },
     {
       "flight_number": "CI23",
       "registration": "B-18007",
@@ -24,9 +12,9 @@
       "origin": "ONT",
       "destination": "TPE",
       "route": "ONT ➔ TPE",
-      "eta_time": "2026-12-30 04:54",
-      "arr_ts": 1798577684,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/755201_1796218705.jpg?v=0",
+      "eta_time": "2026-12-30 05:01",
+      "arr_ts": 1798578078,
+      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
     {
@@ -36,9 +24,9 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-30 04:54",
-      "arr_ts": 1798577689,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2571401_1796293551.jpg?v=0",
+      "eta_time": "2026-12-30 05:04",
+      "arr_ts": 1798578297,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
     {
@@ -50,7 +38,7 @@
       "route": "LAX ➔ TPE",
       "eta_time": "2026-12-30 05:09",
       "arr_ts": 1798578545,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
     {
@@ -60,8 +48,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-30 06:53",
-      "arr_ts": 1798584819,
+      "eta_time": "2026-12-30 06:46",
+      "arr_ts": 1798584385,
       "image_url": "https://cdn.jetphotos.com/640cb/5/370466_1796647004.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
