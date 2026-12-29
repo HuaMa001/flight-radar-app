@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-29T19:09:28+08:00",
-  "generated_at_text": "2026-12-29 19:09:28",
+  "generated_at": "2026-12-29T20:10:35+08:00",
+  "generated_at_text": "2026-12-29 20:10:35",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 6,
+  "arrival_count": 7,
   "flights": [
-    {
-      "flight_number": "BR228",
-      "registration": "B-16715",
-      "aircraft": "B77W",
-      "origin": "KUL",
-      "destination": "TPE",
-      "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-29 19:52",
-      "arr_ts": 1798545155,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
-    },
     {
       "flight_number": "CI704",
       "registration": "B-18918",
@@ -25,9 +13,21 @@
       "destination": "TPE",
       "route": "MNL ➔ TPE",
       "eta_time": "2026-12-29 20:40",
-      "arr_ts": 1798548002,
+      "arr_ts": 1798548018,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
+    },
+    {
+      "flight_number": "IT271",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "FUK",
+      "destination": "KHH",
+      "route": "FUK ➔ KHH",
+      "eta_time": "2026-12-29 22:05",
+      "arr_ts": 1798553129,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
     {
       "flight_number": "CI177",
@@ -36,8 +36,8 @@
       "origin": "KIX",
       "destination": "KHH",
       "route": "KIX ➔ KHH",
-      "eta_time": "2026-12-29 22:45",
-      "arr_ts": 1798555500,
+      "eta_time": "2026-12-29 22:42",
+      "arr_ts": 1798555354,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -48,10 +48,22 @@
       "origin": "ONT",
       "destination": "TPE",
       "route": "ONT ➔ TPE",
-      "eta_time": "2026-12-30 04:34",
-      "arr_ts": 1798576468,
-      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
+      "eta_time": "2026-12-30 04:40",
+      "arr_ts": 1798576845,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/755201_1796218705.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
+    },
+    {
+      "flight_number": "JX1",
+      "registration": "B-58553",
+      "aircraft": "A35K",
+      "origin": "LAX",
+      "destination": "TPE",
+      "route": "LAX ➔ TPE",
+      "eta_time": "2026-12-30 04:53",
+      "arr_ts": 1798577629,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2571401_1796293551.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
     {
       "flight_number": "BR15",
@@ -60,9 +72,9 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-30 05:15",
-      "arr_ts": 1798578957,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
+      "eta_time": "2026-12-30 05:07",
+      "arr_ts": 1798578434,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
     {
@@ -72,8 +84,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-30 08:03",
-      "arr_ts": 1798588988,
+      "eta_time": "2026-12-30 07:13",
+      "arr_ts": 1798586008,
       "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     }
