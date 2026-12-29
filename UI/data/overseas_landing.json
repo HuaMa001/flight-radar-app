@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T00:05:19+08:00",
-  "generated_at_text": "2026-12-30 00:05:19",
+  "generated_at": "2026-12-30T01:08:16+08:00",
+  "generated_at_text": "2026-12-30 01:08:16",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 7,
+  "arrival_count": 8,
   "flights": [
     {
       "flight_number": "NH107",
@@ -18,18 +18,6 @@
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     },
     {
-      "flight_number": "5Y8563",
-      "registration": "N431GT",
-      "aircraft": "B744",
-      "origin": "ANC",
-      "destination": "NRT",
-      "route": "ANC ➔ NRT",
-      "eta_time": "2026-12-30 05:02",
-      "arr_ts": 1798578141,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1007794_1794752098.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/n431gt"
-    },
-    {
       "flight_number": "5Y8423",
       "registration": "N453PA",
       "aircraft": "B744",
@@ -42,6 +30,18 @@
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n453pa"
     },
     {
+      "flight_number": "5Y8563",
+      "registration": "N431GT",
+      "aircraft": "B744",
+      "origin": "ANC",
+      "destination": "NRT",
+      "route": "ANC ➔ NRT",
+      "eta_time": "2026-12-30 05:13",
+      "arr_ts": 1798578793,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1007794_1794752098.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/n431gt"
+    },
+    {
       "flight_number": "K4230",
       "registration": "N794CK",
       "aircraft": "B77L",
@@ -49,7 +49,7 @@
       "destination": "NRT",
       "route": "CVG ➔ NRT",
       "eta_time": "2026-12-30 05:34",
-      "arr_ts": 1798580070,
+      "arr_ts": 1798580081,
       "image_url": "https://cdn.jetphotos.com/640cb/6/654788_1793872918.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n794ck"
     },
@@ -60,22 +60,22 @@
       "origin": "CGK",
       "destination": "HND",
       "route": "CGK ➔ HND",
-      "eta_time": "2026-12-30 05:42",
-      "arr_ts": 1798580558,
+      "eta_time": "2026-12-30 05:40",
+      "arr_ts": 1798580435,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
     },
     {
-      "flight_number": "JL48",
-      "registration": "JA869J",
-      "aircraft": "B789",
-      "origin": "HEL",
+      "flight_number": "GA874",
+      "registration": "PK-GPY",
+      "aircraft": "A333",
+      "origin": "CGK",
       "destination": "HND",
-      "route": "HEL ➔ HND",
-      "eta_time": "2026-12-30 13:00",
-      "arr_ts": 1798606821,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
+      "route": "CGK ➔ HND",
+      "eta_time": "2026-12-30 08:03",
+      "arr_ts": 1798589032,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1638577_1794880734.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/pk-gpy"
     },
     {
       "flight_number": "NH113",
@@ -84,10 +84,22 @@
       "origin": "IAH",
       "destination": "HND",
       "route": "IAH ➔ HND",
-      "eta_time": "2026-12-30 14:25",
-      "arr_ts": 1798611900,
+      "eta_time": "2026-12-30 14:05",
+      "arr_ts": 1798610707,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1450805_1787405464.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja875a"
+    },
+    {
+      "flight_number": "NH224",
+      "registration": "JA880A",
+      "aircraft": "B789",
+      "origin": "FRA",
+      "destination": "HND",
+      "route": "FRA ➔ HND",
+      "eta_time": "2026-12-30 16:55",
+      "arr_ts": 1798620900,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     }
   ],
   "airports": [
