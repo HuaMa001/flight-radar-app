@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-29T14:24:58+08:00",
-  "generated_at_text": "2026-12-29 14:24:58",
+  "generated_at": "2026-12-29T14:35:09+08:00",
+  "generated_at_text": "2026-12-29 14:35:09",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
@@ -18,6 +18,19 @@
       "event_ts": 1798526700,
       "image_url": null,
       "fr24_url": "https://www.flightradar24.com/BC519"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "NH807",
+      "registration": "JA923A",
+      "aircraft": "B789",
+      "origin": "NRT",
+      "destination": "BKK",
+      "route": "NRT ➔ BKK",
+      "event_time": "2026-12-29 16:30",
+      "event_ts": 1798533000,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA923A"
     }
   ],
   "airports": [
