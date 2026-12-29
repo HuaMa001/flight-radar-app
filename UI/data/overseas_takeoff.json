@@ -1,11 +1,25 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-29T18:14:04+08:00",
-  "generated_at_text": "2026-12-29 18:14:04",
+  "generated_at": "2026-12-29T18:24:01+08:00",
+  "generated_at_text": "2026-12-29 18:24:01",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "NH669",
+      "registration": "JA609A",
+      "aircraft": "B763",
+      "origin": "HND",
+      "destination": "NGS",
+      "route": "HND ➔ NGS",
+      "event_time": "2026-12-29 18:20",
+      "event_ts": 1798539600,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/2120370_1796918615.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA609A"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
