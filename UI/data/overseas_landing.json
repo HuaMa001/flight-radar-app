@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-29T15:10:26+08:00",
-  "generated_at_text": "2026-12-29 15:10:26",
+  "generated_at": "2026-12-29T16:10:44+08:00",
+  "generated_at_text": "2026-12-29 16:10:44",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 6,
+  "arrival_count": 5,
   "flights": [
-    {
-      "flight_number": "JL188",
-      "registration": "JA05RK",
-      "aircraft": "B738",
-      "origin": "KMQ",
-      "destination": "HND",
-      "route": "KMQ ➔ HND",
-      "eta_time": "2026-12-29 15:37",
-      "arr_ts": 1798529858,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2166300_1793648738.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja05rk"
-    },
-    {
-      "flight_number": "NH32",
-      "registration": "JA609A",
-      "aircraft": "B763",
-      "origin": "ITM",
-      "destination": "HND",
-      "route": "ITM ➔ HND",
-      "eta_time": "2026-12-29 15:57",
-      "arr_ts": 1798531024,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
-    },
     {
       "flight_number": "BC764",
       "registration": "JA73AB",
@@ -37,7 +13,7 @@
       "destination": "NGO",
       "route": "CTS ➔ NGO",
       "eta_time": "2026-12-29 16:35",
-      "arr_ts": 1798533309,
+      "arr_ts": 1798533343,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja73ab"
     },
@@ -48,8 +24,8 @@
       "origin": "LAX",
       "destination": "HND",
       "route": "LAX ➔ HND",
-      "eta_time": "2026-12-29 19:28",
-      "arr_ts": 1798543729,
+      "eta_time": "2026-12-29 19:27",
+      "arr_ts": 1798543672,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
     },
@@ -60,8 +36,8 @@
       "origin": "KUL",
       "destination": "HND",
       "route": "KUL ➔ HND",
-      "eta_time": "2026-12-29 21:37",
-      "arr_ts": 1798551477,
+      "eta_time": "2026-12-29 21:30",
+      "arr_ts": 1798551008,
       "image_url": "https://cdn.jetphotos.com/640cb/5/553068_1795600735.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxf"
     },
@@ -76,6 +52,18 @@
       "arr_ts": 1798573800,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
+    },
+    {
+      "flight_number": "K4230",
+      "registration": "N794CK",
+      "aircraft": "B77L",
+      "origin": "CVG",
+      "destination": "NRT",
+      "route": "CVG ➔ NRT",
+      "eta_time": "2026-12-30 05:06",
+      "arr_ts": 1798578360,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/654788_1793872918.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/n794ck"
     }
   ],
   "airports": [
