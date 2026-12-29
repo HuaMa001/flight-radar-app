@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T03:10:28+08:00",
-  "generated_at_text": "2026-12-30 03:10:28",
+  "generated_at": "2026-12-30T04:10:34+08:00",
+  "generated_at_text": "2026-12-30 04:10:34",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "arrival_count": 7,
@@ -12,8 +12,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-30 05:19",
-      "arr_ts": 1798579195,
+      "eta_time": "2026-12-30 05:21",
+      "arr_ts": 1798579304,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2571401_1796293551.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
@@ -24,8 +24,8 @@
       "origin": "ONT",
       "destination": "TPE",
       "route": "ONT ➔ TPE",
-      "eta_time": "2026-12-30 05:21",
-      "arr_ts": 1798579315,
+      "eta_time": "2026-12-30 05:23",
+      "arr_ts": 1798579390,
       "image_url": "https://cdn.jetphotos.com/640cb/6/755201_1796218705.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
@@ -36,8 +36,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-30 05:42",
-      "arr_ts": 1798580574,
+      "eta_time": "2026-12-30 05:50",
+      "arr_ts": 1798581054,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
@@ -48,8 +48,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-30 06:16",
-      "arr_ts": 1798582564,
+      "eta_time": "2026-12-30 06:29",
+      "arr_ts": 1798583375,
       "image_url": "https://cdn.jetphotos.com/640cb/5/370466_1796647004.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
@@ -60,8 +60,8 @@
       "origin": "KUL",
       "destination": "TPE",
       "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-30 08:20",
-      "arr_ts": 1798590000,
+      "eta_time": "2026-12-30 07:45",
+      "arr_ts": 1798587924,
       "image_url": "https://t.plnspttrs.net/41718/1976654_4a1a43dd59_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-vaa"
     },
