@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-29T18:09:30+08:00",
-  "generated_at_text": "2026-12-29 18:09:30",
+  "generated_at": "2026-12-29T19:09:28+08:00",
+  "generated_at_text": "2026-12-29 19:09:28",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 10,
+  "arrival_count": 8,
   "flights": [
-    {
-      "flight_number": "BR196",
-      "registration": "B-17812",
-      "aircraft": "B78X",
-      "origin": "TPE",
-      "destination": "NRT",
-      "route": "TPE ➔ NRT",
-      "eta_time": "2026-12-29 18:55",
-      "arr_ts": 1798541717,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
-    },
-    {
-      "flight_number": "HD32",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-29 18:55",
-      "arr_ts": 1798541750,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
-    },
     {
       "flight_number": "NH266",
       "registration": "JA614A",
@@ -36,8 +12,8 @@
       "origin": "FUK",
       "destination": "HND",
       "route": "FUK ➔ HND",
-      "eta_time": "2026-12-29 18:58",
-      "arr_ts": 1798541898,
+      "eta_time": "2026-12-29 19:10",
+      "arr_ts": 1798542600,
       "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
     },
@@ -48,8 +24,8 @@
       "origin": "LAX",
       "destination": "HND",
       "route": "LAX ➔ HND",
-      "eta_time": "2026-12-29 19:24",
-      "arr_ts": 1798543461,
+      "eta_time": "2026-12-29 19:29",
+      "arr_ts": 1798543794,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
     },
@@ -72,8 +48,8 @@
       "origin": "OKA",
       "destination": "HND",
       "route": "OKA ➔ HND",
-      "eta_time": "2026-12-29 19:56",
-      "arr_ts": 1798545363,
+      "eta_time": "2026-12-29 19:53",
+      "arr_ts": 1798545226,
       "image_url": "https://cdn.jetphotos.com/640cb/6/797080_1796647738.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja03xj"
     },
@@ -84,8 +60,8 @@
       "origin": "KUL",
       "destination": "HND",
       "route": "KUL ➔ HND",
-      "eta_time": "2026-12-29 21:30",
-      "arr_ts": 1798551035,
+      "eta_time": "2026-12-29 21:34",
+      "arr_ts": 1798551246,
       "image_url": "https://cdn.jetphotos.com/640cb/5/553068_1795600735.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxf"
     },
@@ -96,8 +72,8 @@
       "origin": "SIN",
       "destination": "HND",
       "route": "SIN ➔ HND",
-      "eta_time": "2026-12-30 00:06",
-      "arr_ts": 1798560372,
+      "eta_time": "2026-12-29 23:52",
+      "arr_ts": 1798559578,
       "image_url": "https://cdn.jetphotos.com/640cb/5/871935_1794097003.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-ojj"
     },
@@ -108,8 +84,8 @@
       "origin": "SFO",
       "destination": "HND",
       "route": "SFO ➔ HND",
-      "eta_time": "2026-12-30 03:46",
-      "arr_ts": 1798573562,
+      "eta_time": "2026-12-30 03:42",
+      "arr_ts": 1798573368,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     },
@@ -120,8 +96,8 @@
       "origin": "CVG",
       "destination": "NRT",
       "route": "CVG ➔ NRT",
-      "eta_time": "2026-12-30 05:19",
-      "arr_ts": 1798579182,
+      "eta_time": "2026-12-30 05:13",
+      "arr_ts": 1798578785,
       "image_url": "https://cdn.jetphotos.com/640cb/6/654788_1793872918.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n794ck"
     }

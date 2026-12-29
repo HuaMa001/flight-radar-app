@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-29T18:09:30+08:00",
-  "generated_at_text": "2026-12-29 18:09:30",
+  "generated_at": "2026-12-29T19:09:28+08:00",
+  "generated_at_text": "2026-12-29 19:09:28",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 7,
+  "arrival_count": 6,
   "flights": [
-    {
-      "flight_number": "CI101",
-      "registration": "B-18916",
-      "aircraft": "A359",
-      "origin": "NRT",
-      "destination": "TPE",
-      "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-29 18:10",
-      "arr_ts": 1798539045,
-      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
-    },
     {
       "flight_number": "BR228",
       "registration": "B-16715",
@@ -24,8 +12,8 @@
       "origin": "KUL",
       "destination": "TPE",
       "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-29 19:54",
-      "arr_ts": 1798545250,
+      "eta_time": "2026-12-29 19:52",
+      "arr_ts": 1798545155,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     },
@@ -36,8 +24,8 @@
       "origin": "MNL",
       "destination": "TPE",
       "route": "MNL ➔ TPE",
-      "eta_time": "2026-12-29 20:35",
-      "arr_ts": 1798547700,
+      "eta_time": "2026-12-29 20:40",
+      "arr_ts": 1798548002,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
@@ -54,16 +42,16 @@
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
     {
-      "flight_number": "JX1",
-      "registration": "B-58553",
-      "aircraft": "A35K",
-      "origin": "LAX",
+      "flight_number": "CI23",
+      "registration": "B-18007",
+      "aircraft": "B77W",
+      "origin": "ONT",
       "destination": "TPE",
-      "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-30 05:02",
-      "arr_ts": 1798578123,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
+      "route": "ONT ➔ TPE",
+      "eta_time": "2026-12-30 04:34",
+      "arr_ts": 1798576468,
+      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
     {
       "flight_number": "BR15",
@@ -84,8 +72,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-30 07:10",
-      "arr_ts": 1798585800,
+      "eta_time": "2026-12-30 08:03",
+      "arr_ts": 1798588988,
       "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     }
