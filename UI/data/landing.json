@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-29T20:10:35+08:00",
-  "generated_at_text": "2026-12-29 20:10:35",
+  "generated_at": "2026-12-29T21:09:16+08:00",
+  "generated_at_text": "2026-12-29 21:09:16",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "arrival_count": 7,
   "flights": [
-    {
-      "flight_number": "CI704",
-      "registration": "B-18918",
-      "aircraft": "A359",
-      "origin": "MNL",
-      "destination": "TPE",
-      "route": "MNL ➔ TPE",
-      "eta_time": "2026-12-29 20:40",
-      "arr_ts": 1798548018,
-      "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
-    },
-    {
-      "flight_number": "IT271",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "FUK",
-      "destination": "KHH",
-      "route": "FUK ➔ KHH",
-      "eta_time": "2026-12-29 22:05",
-      "arr_ts": 1798553129,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
-    },
     {
       "flight_number": "CI177",
       "registration": "B-18101",
@@ -36,10 +12,22 @@
       "origin": "KIX",
       "destination": "KHH",
       "route": "KIX ➔ KHH",
-      "eta_time": "2026-12-29 22:42",
-      "arr_ts": 1798555354,
+      "eta_time": "2026-12-29 22:41",
+      "arr_ts": 1798555283,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
+      "flight_number": "BR195",
+      "registration": "B-17812",
+      "aircraft": "B78X",
+      "origin": "NRT",
+      "destination": "TPE",
+      "route": "NRT ➔ TPE",
+      "eta_time": "2026-12-29 23:56",
+      "arr_ts": 1798559772,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
     {
       "flight_number": "CI23",
@@ -48,8 +36,8 @@
       "origin": "ONT",
       "destination": "TPE",
       "route": "ONT ➔ TPE",
-      "eta_time": "2026-12-30 04:40",
-      "arr_ts": 1798576845,
+      "eta_time": "2026-12-30 04:42",
+      "arr_ts": 1798576973,
       "image_url": "https://cdn.jetphotos.com/640cb/6/755201_1796218705.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
@@ -60,8 +48,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-30 04:53",
-      "arr_ts": 1798577629,
+      "eta_time": "2026-12-30 04:58",
+      "arr_ts": 1798577884,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2571401_1796293551.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
@@ -72,8 +60,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-30 05:07",
-      "arr_ts": 1798578434,
+      "eta_time": "2026-12-30 05:09",
+      "arr_ts": 1798578561,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
@@ -84,10 +72,22 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-30 07:13",
-      "arr_ts": 1798586008,
+      "eta_time": "2026-12-30 06:29",
+      "arr_ts": 1798583365,
       "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
+    },
+    {
+      "flight_number": "AK178",
+      "registration": "9M-VAA",
+      "aircraft": "A21N",
+      "origin": "KUL",
+      "destination": "TPE",
+      "route": "KUL ➔ TPE",
+      "eta_time": "2026-12-30 08:20",
+      "arr_ts": 1798590000,
+      "image_url": "https://t.plnspttrs.net/41718/1976654_4a1a43dd59_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-vaa"
     }
   ]
 }

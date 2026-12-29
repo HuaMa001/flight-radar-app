@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-29T20:10:35+08:00",
-  "generated_at_text": "2026-12-29 20:10:35",
+  "generated_at": "2026-12-29T21:09:16+08:00",
+  "generated_at_text": "2026-12-29 21:09:16",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "arrival_count": 8,
   "flights": [
     {
-      "flight_number": "JL190",
-      "registration": "JA05RK",
-      "aircraft": "B738",
-      "origin": "KMQ",
+      "flight_number": "D7522",
+      "registration": "9M-XXF",
+      "aircraft": "A333",
+      "origin": "KUL",
       "destination": "HND",
-      "route": "KMQ ➔ HND",
-      "eta_time": "2026-12-29 20:10",
-      "arr_ts": 1798546250,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2166300_1793648738.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja05rk"
+      "route": "KUL ➔ HND",
+      "eta_time": "2026-12-29 21:25",
+      "arr_ts": 1798550730,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/553068_1795600735.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxf"
     },
     {
       "flight_number": "NU46",
@@ -24,22 +24,10 @@
       "origin": "OKA",
       "destination": "NGO",
       "route": "OKA ➔ NGO",
-      "eta_time": "2026-12-29 21:21",
-      "arr_ts": 1798550516,
+      "eta_time": "2026-12-29 21:25",
+      "arr_ts": 1798550733,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1805073_1793986470.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja06rk"
-    },
-    {
-      "flight_number": "D7522",
-      "registration": "9M-XXF",
-      "aircraft": "A333",
-      "origin": "KUL",
-      "destination": "HND",
-      "route": "KUL ➔ HND",
-      "eta_time": "2026-12-29 21:30",
-      "arr_ts": 1798551000,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/553068_1795600735.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxf"
     },
     {
       "flight_number": "JL920",
@@ -48,8 +36,8 @@
       "origin": "OKA",
       "destination": "HND",
       "route": "OKA ➔ HND",
-      "eta_time": "2026-12-29 21:35",
-      "arr_ts": 1798551302,
+      "eta_time": "2026-12-29 21:33",
+      "arr_ts": 1798551224,
       "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
     },
@@ -60,8 +48,8 @@
       "origin": "TPE",
       "destination": "NGO",
       "route": "TPE ➔ NGO",
-      "eta_time": "2026-12-29 22:22",
-      "arr_ts": 1798554160,
+      "eta_time": "2026-12-29 22:17",
+      "arr_ts": 1798553859,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
@@ -72,8 +60,8 @@
       "origin": "SIN",
       "destination": "HND",
       "route": "SIN ➔ HND",
-      "eta_time": "2026-12-29 23:56",
-      "arr_ts": 1798559812,
+      "eta_time": "2026-12-29 23:53",
+      "arr_ts": 1798559622,
       "image_url": "https://cdn.jetphotos.com/640cb/5/871935_1794097003.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9v-ojj"
     },
@@ -84,8 +72,8 @@
       "origin": "SFO",
       "destination": "HND",
       "route": "SFO ➔ HND",
-      "eta_time": "2026-12-30 03:42",
-      "arr_ts": 1798573368,
+      "eta_time": "2026-12-30 03:39",
+      "arr_ts": 1798573187,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     },
@@ -96,10 +84,22 @@
       "origin": "CVG",
       "destination": "NRT",
       "route": "CVG ➔ NRT",
-      "eta_time": "2026-12-30 05:24",
-      "arr_ts": 1798579447,
+      "eta_time": "2026-12-30 05:22",
+      "arr_ts": 1798579337,
       "image_url": "https://cdn.jetphotos.com/640cb/6/654788_1793872918.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n794ck"
+    },
+    {
+      "flight_number": "JL48",
+      "registration": "JA869J",
+      "aircraft": "B789",
+      "origin": "HEL",
+      "destination": "HND",
+      "route": "HEL ➔ HND",
+      "eta_time": "2026-12-30 13:25",
+      "arr_ts": 1798608300,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
     }
   ],
   "airports": [
