@@ -1,11 +1,25 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-30T07:05:37+08:00",
-  "generated_at_text": "2026-12-30 07:05:37",
+  "generated_at": "2026-12-30T07:14:37+08:00",
+  "generated_at_text": "2026-12-30 07:14:37",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "NH903",
+      "registration": "JA923A",
+      "aircraft": "B789",
+      "origin": "NRT",
+      "destination": "DLC",
+      "route": "NRT ➔ DLC",
+      "event_time": "2026-12-30 09:10",
+      "event_ts": 1798593000,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA923A"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
