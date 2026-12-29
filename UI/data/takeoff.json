@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-29T09:04:19+08:00",
-  "generated_at_text": "2026-12-29 09:04:19",
+  "generated_at": "2026-12-29T09:14:03+08:00",
+  "generated_at_text": "2026-12-29 09:14:03",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "flight_count": 2,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "HAN",
       "route": "TPE ➔ HAN",
-      "event_time": "2026-12-29 08:59",
-      "event_ts": 1798505940,
+      "event_time": "2026-12-29 09:22",
+      "event_ts": 1798507320,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18311"
     },
@@ -27,8 +27,8 @@
       "origin": "TPE",
       "destination": "NRT",
       "route": "TPE ➔ NRT",
-      "event_time": "2026-12-29 09:40",
-      "event_ts": 1798508400,
+      "event_time": "2026-12-29 09:44",
+      "event_ts": 1798508640,
       "image_url": "https://t.plnspttrs.net/17958/2021963_f14cc7d20d_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18916"
     }
