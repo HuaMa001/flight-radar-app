@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-29T11:09:11+08:00",
-  "generated_at_text": "2026-12-29 11:09:11",
+  "generated_at": "2026-12-29T12:10:18+08:00",
+  "generated_at_text": "2026-12-29 12:10:18",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 3,
+  "arrival_count": 2,
   "flights": [
-    {
-      "flight_number": "JL186",
-      "registration": "JA05RK",
-      "aircraft": "B738",
-      "origin": "KMQ",
-      "destination": "HND",
-      "route": "KMQ ➔ HND",
-      "eta_time": "2026-12-29 11:22",
-      "arr_ts": 1798514572,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2166300_1793648738.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja05rk"
-    },
     {
       "flight_number": "JL774",
       "registration": "JA861J",
@@ -24,8 +12,8 @@
       "origin": "MEL",
       "destination": "NRT",
       "route": "MEL ➔ NRT",
-      "eta_time": "2026-12-29 14:41",
-      "arr_ts": 1798526491,
+      "eta_time": "2026-12-29 14:37",
+      "arr_ts": 1798526236,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     },

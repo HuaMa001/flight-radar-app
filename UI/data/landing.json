@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-29T11:09:11+08:00",
-  "generated_at_text": "2026-12-29 11:09:11",
+  "generated_at": "2026-12-29T12:10:18+08:00",
+  "generated_at_text": "2026-12-29 12:10:18",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "arrival_count": 9,
   "flights": [
-    {
-      "flight_number": "AE1264",
-      "registration": "B-16858",
-      "aircraft": "AT76",
-      "origin": "KNH",
-      "destination": "TSA",
-      "route": "KNH ➔ TSA",
-      "eta_time": "2026-12-29 11:34",
-      "arr_ts": 1798515261,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/824123_1796300365.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16858"
-    },
     {
       "flight_number": "BR177",
       "registration": "B-17812",
@@ -25,21 +13,9 @@
       "destination": "TPE",
       "route": "KIX ➔ TPE",
       "eta_time": "2026-12-29 13:28",
-      "arr_ts": 1798522088,
+      "arr_ts": 1798522089,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
-    },
-    {
-      "flight_number": "IT285",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "KIX",
-      "destination": "KHH",
-      "route": "KIX ➔ KHH",
-      "eta_time": "2026-12-29 13:54",
-      "arr_ts": 1798523699,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
     {
       "flight_number": "CI185",
@@ -48,10 +24,22 @@
       "origin": "GMP",
       "destination": "KHH",
       "route": "GMP ➔ KHH",
-      "eta_time": "2026-12-29 14:10",
-      "arr_ts": 1798524600,
+      "eta_time": "2026-12-29 13:52",
+      "arr_ts": 1798523563,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
+      "flight_number": "IT285",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "KIX",
+      "destination": "KHH",
+      "route": "KIX ➔ KHH",
+      "eta_time": "2026-12-29 14:01",
+      "arr_ts": 1798524060,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
     {
       "flight_number": "MH366",
@@ -60,8 +48,8 @@
       "origin": "KUL",
       "destination": "TPE",
       "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-29 14:26",
-      "arr_ts": 1798525614,
+      "eta_time": "2026-12-29 14:34",
+      "arr_ts": 1798526047,
       "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
     },
@@ -76,6 +64,18 @@
       "arr_ts": 1798528200,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
+    },
+    {
+      "flight_number": "CX9",
+      "registration": "B-LJE",
+      "aircraft": "B748",
+      "origin": "NRT",
+      "destination": "TPE",
+      "route": "NRT ➔ TPE",
+      "eta_time": "2026-12-29 15:26",
+      "arr_ts": 1798529183,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/576426_1795276636.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-lje"
     },
     {
       "flight_number": "CI101",
