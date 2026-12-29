@@ -1,33 +1,45 @@
 {
-  "generated_at": "2026-12-29T14:09:17+08:00",
-  "generated_at_text": "2026-12-29 14:09:17",
+  "generated_at": "2026-12-29T15:10:26+08:00",
+  "generated_at_text": "2026-12-29 15:10:26",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 4,
+  "arrival_count": 6,
   "flights": [
     {
-      "flight_number": "HD24",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "CTS",
+      "flight_number": "JL188",
+      "registration": "JA05RK",
+      "aircraft": "B738",
+      "origin": "KMQ",
       "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-29 14:17",
-      "arr_ts": 1798525060,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
+      "route": "KMQ ➔ HND",
+      "eta_time": "2026-12-29 15:37",
+      "arr_ts": 1798529858,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2166300_1793648738.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja05rk"
     },
     {
-      "flight_number": "JL774",
-      "registration": "JA861J",
-      "aircraft": "B789",
-      "origin": "MEL",
-      "destination": "NRT",
-      "route": "MEL ➔ NRT",
-      "eta_time": "2026-12-29 14:38",
-      "arr_ts": 1798526299,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
+      "flight_number": "NH32",
+      "registration": "JA609A",
+      "aircraft": "B763",
+      "origin": "ITM",
+      "destination": "HND",
+      "route": "ITM ➔ HND",
+      "eta_time": "2026-12-29 15:57",
+      "arr_ts": 1798531024,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
+    },
+    {
+      "flight_number": "BC764",
+      "registration": "JA73AB",
+      "aircraft": "B738",
+      "origin": "CTS",
+      "destination": "NGO",
+      "route": "CTS ➔ NGO",
+      "eta_time": "2026-12-29 16:35",
+      "arr_ts": 1798533309,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja73ab"
     },
     {
       "flight_number": "NH125",
@@ -36,8 +48,8 @@
       "origin": "LAX",
       "destination": "HND",
       "route": "LAX ➔ HND",
-      "eta_time": "2026-12-29 19:01",
-      "arr_ts": 1798542062,
+      "eta_time": "2026-12-29 19:28",
+      "arr_ts": 1798543729,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
     },
@@ -48,10 +60,22 @@
       "origin": "KUL",
       "destination": "HND",
       "route": "KUL ➔ HND",
-      "eta_time": "2026-12-29 21:40",
-      "arr_ts": 1798551600,
+      "eta_time": "2026-12-29 21:37",
+      "arr_ts": 1798551477,
       "image_url": "https://cdn.jetphotos.com/640cb/5/553068_1795600735.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-xxf"
+    },
+    {
+      "flight_number": "NH107",
+      "registration": "JA784A",
+      "aircraft": "B77W",
+      "origin": "SFO",
+      "destination": "HND",
+      "route": "SFO ➔ HND",
+      "eta_time": "2026-12-30 03:50",
+      "arr_ts": 1798573800,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     }
   ],
   "airports": [

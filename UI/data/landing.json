@@ -1,45 +1,33 @@
 {
-  "generated_at": "2026-12-29T14:09:17+08:00",
-  "generated_at_text": "2026-12-29 14:09:17",
+  "generated_at": "2026-12-29T15:10:26+08:00",
+  "generated_at_text": "2026-12-29 15:10:26",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 11,
+  "arrival_count": 10,
   "flights": [
     {
-      "flight_number": "CI185",
-      "registration": "B-18101",
-      "aircraft": "A21N",
-      "origin": "GMP",
-      "destination": "KHH",
-      "route": "GMP ➔ KHH",
-      "eta_time": "2026-12-29 14:10",
-      "arr_ts": 1798524600,
-      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+      "flight_number": "CX9",
+      "registration": "B-LJE",
+      "aircraft": "B748",
+      "origin": "NRT",
+      "destination": "TPE",
+      "route": "NRT ➔ TPE",
+      "eta_time": "2026-12-29 15:28",
+      "arr_ts": 1798529302,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/576426_1795276636.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-lje"
     },
     {
-      "flight_number": "AE2066",
-      "registration": "B-16868",
+      "flight_number": "AE766",
+      "registration": "B-16858",
       "aircraft": "AT76",
       "origin": "KNH",
-      "destination": "TSA",
-      "route": "KNH ➔ TSA",
-      "eta_time": "2026-12-29 14:25",
-      "arr_ts": 1798525553,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
-    },
-    {
-      "flight_number": "MH366",
-      "registration": "9M-MTM",
-      "aircraft": "A333",
-      "origin": "KUL",
-      "destination": "TPE",
-      "route": "KUL ➔ TPE",
-      "eta_time": "2026-12-29 14:29",
-      "arr_ts": 1798525789,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/624176_1793623221.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mtm"
+      "destination": "RMQ",
+      "route": "KNH ➔ RMQ",
+      "eta_time": "2026-12-29 15:35",
+      "arr_ts": 1798529706,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/824123_1796300365.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16858"
     },
     {
       "flight_number": "CI792",
@@ -48,22 +36,10 @@
       "origin": "HAN",
       "destination": "TPE",
       "route": "HAN ➔ TPE",
-      "eta_time": "2026-12-29 15:10",
-      "arr_ts": 1798528200,
+      "eta_time": "2026-12-29 16:19",
+      "arr_ts": 1798532397,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
-    },
-    {
-      "flight_number": "CX9",
-      "registration": "B-LJE",
-      "aircraft": "B748",
-      "origin": "NRT",
-      "destination": "TPE",
-      "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-29 15:43",
-      "arr_ts": 1798530232,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/576426_1795276636.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-lje"
     },
     {
       "flight_number": "CI101",
@@ -72,8 +48,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-29 17:45",
-      "arr_ts": 1798537500,
+      "eta_time": "2026-12-29 17:54",
+      "arr_ts": 1798538062,
       "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
@@ -88,6 +64,18 @@
       "arr_ts": 1798547700,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
+    },
+    {
+      "flight_number": "CI177",
+      "registration": "B-18101",
+      "aircraft": "A21N",
+      "origin": "KIX",
+      "destination": "KHH",
+      "route": "KIX ➔ KHH",
+      "eta_time": "2026-12-29 22:45",
+      "arr_ts": 1798555500,
+      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
     {
       "flight_number": "CI23",
