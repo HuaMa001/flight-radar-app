@@ -1,9 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-29T11:45:04+08:00",
-  "generated_at_text": "2026-12-29 11:45:04",
+  "generated_at": "2026-12-29T11:54:03+08:00",
+  "generated_at_text": "2026-12-29 11:54:03",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 0,
-  "flights": []
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "CX431",
+      "registration": "B-KQU",
+      "aircraft": "B77W",
+      "origin": "KHH",
+      "destination": "HKG",
+      "route": "KHH ➔ HKG",
+      "event_time": "2026-12-29 11:48",
+      "event_ts": 1798516080,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1856310_1795626479.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-KQU"
+    }
+  ]
 }
