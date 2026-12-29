@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-29T23:55:02+08:00",
-  "generated_at_text": "2026-12-29 23:55:02",
+  "generated_at": "2026-12-30T00:10:16+08:00",
+  "generated_at_text": "2026-12-30 00:10:16",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 3,
+  "flight_count": 2,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "BR28",
-      "registration": "B-16715",
-      "aircraft": "B77W",
-      "origin": "TPE",
-      "destination": "SFO",
-      "route": "TPE ➔ SFO",
-      "event_time": "2026-12-29 23:48",
-      "event_ts": 1798559280,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1204056_1796365533.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-16715"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI22",
@@ -40,8 +27,8 @@
       "origin": "TPE",
       "destination": "PRG",
       "route": "TPE ➔ PRG",
-      "event_time": "2026-12-30 00:07",
-      "event_ts": 1798560420,
+      "event_time": "2026-12-30 00:18",
+      "event_ts": 1798561080,
       "image_url": "https://t.plnspttrs.net/31625/2021956_c3f8909e99_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18918"
     }
