@@ -1,11 +1,24 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-29T08:09:37+08:00",
-  "generated_at_text": "2026-12-29 08:09:37",
+  "generated_at": "2026-12-29T08:15:04+08:00",
+  "generated_at_text": "2026-12-29 08:15:04",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 2,
+  "flight_count": 3,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "VN571",
+      "registration": "VN-A327",
+      "aircraft": "A321",
+      "origin": "TPE",
+      "destination": "SGN",
+      "route": "TPE ➔ SGN",
+      "event_time": "2026-12-29 08:08",
+      "event_ts": 1798502880,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/434748_1796363214.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/VN-A327"
+    },
     {
       "direction": "takeoff",
       "flight_number": "CI791",
