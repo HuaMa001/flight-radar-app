@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-30T22:09:34+08:00",
-  "generated_at_text": "2026-12-30 22:09:34",
+  "generated_at": "2026-12-30T23:11:18+08:00",
+  "generated_at_text": "2026-12-30 23:11:18",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "arrival_count": 3,
   "flights": [
-    {
-      "flight_number": "K4231",
-      "registration": "N794CK",
-      "aircraft": "B77L",
-      "origin": "BKK",
-      "destination": "NGO",
-      "route": "BKK ➔ NGO",
-      "eta_time": "2026-12-30 22:27",
-      "arr_ts": 1798640829,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/654788_1793872918.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/n794ck"
-    },
     {
       "flight_number": "NH218",
       "registration": "JA871A",
@@ -24,10 +12,22 @@
       "origin": "MUC",
       "destination": "HND",
       "route": "MUC ➔ HND",
-      "eta_time": "2026-12-31 05:18",
-      "arr_ts": 1798665507,
+      "eta_time": "2026-12-31 05:24",
+      "arr_ts": 1798665849,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
+    },
+    {
+      "flight_number": "5Y4316",
+      "registration": "N249BA",
+      "aircraft": "BLCF",
+      "origin": "ANC",
+      "destination": "NGO",
+      "route": "ANC ➔ NGO",
+      "eta_time": "2026-12-31 06:34",
+      "arr_ts": 1798670068,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1607639_1793115832.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/n249ba"
     },
     {
       "flight_number": "KZ49",
@@ -36,8 +36,8 @@
       "origin": "MXP",
       "destination": "NRT",
       "route": "MXP ➔ NRT",
-      "eta_time": "2026-12-31 09:19",
-      "arr_ts": 1798679968,
+      "eta_time": "2026-12-31 09:17",
+      "arr_ts": 1798679866,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     }
