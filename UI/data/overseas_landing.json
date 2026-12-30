@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-31T03:09:09+08:00",
-  "generated_at_text": "2026-12-31 03:09:09",
+  "generated_at": "2026-12-31T04:09:33+08:00",
+  "generated_at_text": "2026-12-31 04:09:33",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 5,
+  "arrival_count": 4,
   "flights": [
-    {
-      "flight_number": "NH218",
-      "registration": "JA871A",
-      "aircraft": "B789",
-      "origin": "MUC",
-      "destination": "HND",
-      "route": "MUC ➔ HND",
-      "eta_time": "2026-12-31 05:18",
-      "arr_ts": 1798665494,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
-    },
     {
       "flight_number": "5Y4316",
       "registration": "N249BA",
@@ -24,8 +12,8 @@
       "origin": "ANC",
       "destination": "NGO",
       "route": "ANC ➔ NGO",
-      "eta_time": "2026-12-31 06:46",
-      "arr_ts": 1798670780,
+      "eta_time": "2026-12-31 06:43",
+      "arr_ts": 1798670593,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1607639_1793115832.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n249ba"
     },
@@ -36,8 +24,8 @@
       "origin": "BKK",
       "destination": "NRT",
       "route": "BKK ➔ NRT",
-      "eta_time": "2026-12-31 07:22",
-      "arr_ts": 1798672928,
+      "eta_time": "2026-12-31 07:33",
+      "arr_ts": 1798673603,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2227417_1796293941.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja874a"
     },
@@ -48,8 +36,8 @@
       "origin": "CGK",
       "destination": "HND",
       "route": "CGK ➔ HND",
-      "eta_time": "2026-12-31 08:01",
-      "arr_ts": 1798675314,
+      "eta_time": "2026-12-31 08:02",
+      "arr_ts": 1798675325,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1638577_1794880734.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/pk-gpy"
     },
@@ -60,8 +48,8 @@
       "origin": "MXP",
       "destination": "NRT",
       "route": "MXP ➔ NRT",
-      "eta_time": "2026-12-31 09:18",
-      "arr_ts": 1798679890,
+      "eta_time": "2026-12-31 09:32",
+      "arr_ts": 1798680736,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     }
