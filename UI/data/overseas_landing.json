@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T00:05:29+08:00",
-  "generated_at_text": "2026-12-31 00:05:29",
+  "generated_at": "2026-12-31T01:09:12+08:00",
+  "generated_at_text": "2026-12-31 01:09:12",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "arrival_count": 3,
@@ -12,8 +12,8 @@
       "origin": "MUC",
       "destination": "HND",
       "route": "MUC ➔ HND",
-      "eta_time": "2026-12-31 05:30",
-      "arr_ts": 1798666258,
+      "eta_time": "2026-12-31 05:20",
+      "arr_ts": 1798665640,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
     },
@@ -24,22 +24,22 @@
       "origin": "ANC",
       "destination": "NGO",
       "route": "ANC ➔ NGO",
-      "eta_time": "2026-12-31 06:33",
-      "arr_ts": 1798670030,
+      "eta_time": "2026-12-31 06:35",
+      "arr_ts": 1798670137,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1607639_1793115832.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n249ba"
     },
     {
-      "flight_number": "KZ49",
-      "registration": "JA12KZ",
-      "aircraft": "B748",
-      "origin": "MXP",
-      "destination": "NRT",
-      "route": "MXP ➔ NRT",
-      "eta_time": "2026-12-31 09:25",
-      "arr_ts": 1798680336,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
+      "flight_number": "GA874",
+      "registration": "PK-GPY",
+      "aircraft": "A333",
+      "origin": "CGK",
+      "destination": "HND",
+      "route": "CGK ➔ HND",
+      "eta_time": "2026-12-31 08:13",
+      "arr_ts": 1798676010,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1638577_1794880734.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/pk-gpy"
     }
   ],
   "airports": [
