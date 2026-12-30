@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T04:09:33+08:00",
-  "generated_at_text": "2026-12-31 04:09:33",
+  "generated_at": "2026-12-31T05:07:18+08:00",
+  "generated_at_text": "2026-12-31 05:07:18",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "arrival_count": 7,
@@ -12,9 +12,9 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-31 04:34",
-      "arr_ts": 1798662864,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/502214_1796459930.jpg?v=0",
+      "eta_time": "2026-12-31 05:20",
+      "arr_ts": 1798665600,
+      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
     {
@@ -24,8 +24,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-31 05:31",
-      "arr_ts": 1798666295,
+      "eta_time": "2026-12-31 05:26",
+      "arr_ts": 1798665980,
       "image_url": "https://cdn.jetphotos.com/640cb/5/754179_1796371431.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
@@ -36,8 +36,8 @@
       "origin": "BKK",
       "destination": "TPE",
       "route": "BKK ➔ TPE",
-      "eta_time": "2026-12-31 06:50",
-      "arr_ts": 1798671000,
+      "eta_time": "2026-12-31 07:13",
+      "arr_ts": 1798672426,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
@@ -48,8 +48,8 @@
       "origin": "SFO",
       "destination": "TPE",
       "route": "SFO ➔ TPE",
-      "eta_time": "2026-12-31 07:42",
-      "arr_ts": 1798674160,
+      "eta_time": "2026-12-31 07:51",
+      "arr_ts": 1798674697,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1204056_1796365533.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     },
@@ -84,8 +84,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-31 16:58",
-      "arr_ts": 1798707534,
+      "eta_time": "2026-12-31 16:44",
+      "arr_ts": 1798706676,
       "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     }
