@@ -1,34 +1,10 @@
 {
-  "generated_at": "2026-12-31T06:10:14+08:00",
-  "generated_at_text": "2026-12-31 06:10:14",
+  "generated_at": "2026-12-31T07:09:26+08:00",
+  "generated_at_text": "2026-12-31 07:09:26",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "arrival_count": 5,
   "flights": [
-    {
-      "flight_number": "5Y4316",
-      "registration": "N249BA",
-      "aircraft": "BLCF",
-      "origin": "ANC",
-      "destination": "NGO",
-      "route": "ANC ➔ NGO",
-      "eta_time": "2026-12-31 06:46",
-      "arr_ts": 1798670809,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1607639_1793115832.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/n249ba"
-    },
-    {
-      "flight_number": "NH808",
-      "registration": "JA874A",
-      "aircraft": "B788",
-      "origin": "BKK",
-      "destination": "NRT",
-      "route": "BKK ➔ NRT",
-      "eta_time": "2026-12-31 07:30",
-      "arr_ts": 1798673436,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2227417_1796293941.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja874a"
-    },
     {
       "flight_number": "GA874",
       "registration": "PK-GPY",
@@ -36,10 +12,22 @@
       "origin": "CGK",
       "destination": "HND",
       "route": "CGK ➔ HND",
-      "eta_time": "2026-12-31 08:00",
-      "arr_ts": 1798675222,
+      "eta_time": "2026-12-31 07:59",
+      "arr_ts": 1798675185,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1638577_1794880734.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/pk-gpy"
+    },
+    {
+      "flight_number": "JL500",
+      "registration": "JA03XJ",
+      "aircraft": "A359",
+      "origin": "CTS",
+      "destination": "HND",
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-31 08:30",
+      "arr_ts": 1798677000,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/797080_1796647738.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja03xj"
     },
     {
       "flight_number": "KZ49",
@@ -48,8 +36,8 @@
       "origin": "MXP",
       "destination": "NRT",
       "route": "MXP ➔ NRT",
-      "eta_time": "2026-12-31 09:15",
-      "arr_ts": 1798679736,
+      "eta_time": "2026-12-31 09:27",
+      "arr_ts": 1798680437,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     },
@@ -60,10 +48,22 @@
       "origin": "SFO",
       "destination": "NRT",
       "route": "SFO ➔ NRT",
-      "eta_time": "2026-12-31 14:54",
-      "arr_ts": 1798700043,
+      "eta_time": "2026-12-31 14:48",
+      "arr_ts": 1798699739,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
+    },
+    {
+      "flight_number": "NH185",
+      "registration": "JA894A",
+      "aircraft": "B789",
+      "origin": "HNL",
+      "destination": "HND",
+      "route": "HNL ➔ HND",
+      "eta_time": "2026-12-31 16:20",
+      "arr_ts": 1798705200,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
     }
   ],
   "airports": [
