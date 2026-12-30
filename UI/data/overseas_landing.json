@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T23:11:18+08:00",
-  "generated_at_text": "2026-12-30 23:11:18",
+  "generated_at": "2026-12-31T00:05:29+08:00",
+  "generated_at_text": "2026-12-31 00:05:29",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "arrival_count": 3,
@@ -12,8 +12,8 @@
       "origin": "MUC",
       "destination": "HND",
       "route": "MUC ➔ HND",
-      "eta_time": "2026-12-31 05:24",
-      "arr_ts": 1798665849,
+      "eta_time": "2026-12-31 05:30",
+      "arr_ts": 1798666258,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
     },
@@ -24,8 +24,8 @@
       "origin": "ANC",
       "destination": "NGO",
       "route": "ANC ➔ NGO",
-      "eta_time": "2026-12-31 06:34",
-      "arr_ts": 1798670068,
+      "eta_time": "2026-12-31 06:33",
+      "arr_ts": 1798670030,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1607639_1793115832.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n249ba"
     },
@@ -36,8 +36,8 @@
       "origin": "MXP",
       "destination": "NRT",
       "route": "MXP ➔ NRT",
-      "eta_time": "2026-12-31 09:17",
-      "arr_ts": 1798679866,
+      "eta_time": "2026-12-31 09:25",
+      "arr_ts": 1798680336,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
     }
