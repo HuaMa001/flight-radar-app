@@ -1,9 +1,36 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-30T20:13:59+08:00",
-  "generated_at_text": "2026-12-30 20:13:59",
+  "generated_at": "2026-12-30T20:25:05+08:00",
+  "generated_at_text": "2026-12-30 20:25:05",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 0,
-  "flights": []
+  "flight_count": 2,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "NU308",
+      "registration": "JA06RK",
+      "aircraft": "B738",
+      "origin": "TPE",
+      "destination": "OKA",
+      "route": "TPE ➔ OKA",
+      "event_time": "2026-12-30 20:16",
+      "event_ts": 1798632960,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/2281904_1796380274.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA06RK"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "JX101",
+      "registration": "B-58553",
+      "aircraft": "A35K",
+      "origin": "TPE",
+      "destination": "PRG",
+      "route": "TPE ➔ PRG",
+      "event_time": "2026-12-30 22:20",
+      "event_ts": 1798640400,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2571401_1796293551.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-58553"
+    }
+  ]
 }
