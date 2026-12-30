@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-30T14:44:02+08:00",
-  "generated_at_text": "2026-12-30 14:44:02",
+  "generated_at": "2026-12-30T14:55:20+08:00",
+  "generated_at_text": "2026-12-30 14:55:20",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 2,
+  "flight_count": 3,
   "flights": [
     {
       "direction": "takeoff",
@@ -14,10 +14,23 @@
       "origin": "HND",
       "destination": "OKA",
       "route": "HND ➔ OKA",
-      "event_time": "2026-12-30 14:45",
-      "event_ts": 1798613100,
+      "event_time": "2026-12-30 14:49",
+      "event_ts": 1798613340,
       "image_url": "https://cdn.jetphotos.com/640cb/6/870252_1793633156.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA73NA"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "JL93",
+      "registration": "JA869J",
+      "aircraft": "B789",
+      "origin": "HND",
+      "destination": "GMP",
+      "route": "HND ➔ GMP",
+      "event_time": "2026-12-30 14:54",
+      "event_ts": 1798613640,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1451510_1796920195.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA869J"
     },
     {
       "direction": "takeoff",
