@@ -1,49 +1,9 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-30T15:55:00+08:00",
-  "generated_at_text": "2026-12-30 15:55:00",
+  "generated_at": "2026-12-30T16:05:18+08:00",
+  "generated_at_text": "2026-12-30 16:05:18",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 3,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "CI527",
-      "registration": "B-18311",
-      "aircraft": "A333",
-      "origin": "TPE",
-      "destination": "SZX",
-      "route": "TPE ➔ SZX",
-      "event_time": "2026-12-30 15:58",
-      "event_ts": 1798617480,
-      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18311"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "CI162",
-      "registration": "B-18007",
-      "aircraft": "B77W",
-      "origin": "TPE",
-      "destination": "ICN",
-      "route": "TPE ➔ ICN",
-      "event_time": "2026-12-30 15:59",
-      "event_ts": 1798617540,
-      "image_url": "https://t.plnspttrs.net/47069/2021962_1f18392385_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18007"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "CI176",
-      "registration": "B-18101",
-      "aircraft": "A21N",
-      "origin": "KHH",
-      "destination": "KIX",
-      "route": "KHH ➔ KIX",
-      "event_time": "2026-12-30 16:08",
-      "event_ts": 1798618080,
-      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18101"
-    }
-  ]
+  "flight_count": 0,
+  "flights": []
 }
