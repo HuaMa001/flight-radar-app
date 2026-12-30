@@ -1,37 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-30T08:15:11+08:00",
-  "generated_at_text": "2026-12-30 08:15:11",
+  "generated_at": "2026-12-30T08:25:03+08:00",
+  "generated_at_text": "2026-12-30 08:25:03",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 3,
+  "flight_count": 2,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "5Y8423",
-      "registration": "N431GT",
-      "aircraft": "B744",
-      "origin": "NRT",
-      "destination": "ICN",
-      "route": "NRT ➔ ICN",
-      "event_time": "2026-12-30 08:05",
-      "event_ts": 1798589100,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/814051_1796836323.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/N431GT"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "BC303",
-      "registration": "JA73AB",
-      "aircraft": "B738",
-      "origin": "HND",
-      "destination": "KOJ",
-      "route": "HND ➔ KOJ",
-      "event_time": "2026-12-30 08:15",
-      "event_ts": 1798589700,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1198668_1796762273.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA73AB"
-    },
     {
       "direction": "takeoff",
       "flight_number": "NH903",
@@ -44,6 +18,19 @@
       "event_ts": 1798593000,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA923A"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "XJ603",
+      "registration": "HS-XTR",
+      "aircraft": "A333",
+      "origin": "NRT",
+      "destination": "DMK",
+      "route": "NRT ➔ DMK",
+      "event_time": "2026-12-30 10:20",
+      "event_ts": 1798597200,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/HS-XTR"
     }
   ],
   "airports": [
