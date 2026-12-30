@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T01:09:12+08:00",
-  "generated_at_text": "2026-12-31 01:09:12",
+  "generated_at": "2026-12-31T02:10:18+08:00",
+  "generated_at_text": "2026-12-31 02:10:18",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "arrival_count": 4,
@@ -12,8 +12,8 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-31 04:32",
-      "arr_ts": 1798662735,
+      "eta_time": "2026-12-31 04:36",
+      "arr_ts": 1798663018,
       "image_url": "https://cdn.jetphotos.com/640cb/6/502214_1796459930.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
@@ -24,8 +24,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-31 04:55",
-      "arr_ts": 1798664116,
+      "eta_time": "2026-12-31 04:56",
+      "arr_ts": 1798664174,
       "image_url": "https://cdn.jetphotos.com/640cb/5/754179_1796371431.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
