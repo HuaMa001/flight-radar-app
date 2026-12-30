@@ -1,11 +1,24 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-30T20:54:03+08:00",
-  "generated_at_text": "2026-12-30 20:54:03",
+  "generated_at": "2026-12-30T21:05:35+08:00",
+  "generated_at_text": "2026-12-30 21:05:35",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "NH186",
+      "registration": "JA894A",
+      "aircraft": "B789",
+      "origin": "HND",
+      "destination": "HNL",
+      "route": "HND ➔ HNL",
+      "event_time": "2026-12-30 20:57",
+      "event_ts": 1798635420,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/903156_1796042189.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA894A"
+    },
     {
       "direction": "takeoff",
       "flight_number": "NH207",
@@ -14,8 +27,8 @@
       "origin": "HND",
       "destination": "MXP",
       "route": "HND ➔ MXP",
-      "event_time": "2026-12-30 20:50",
-      "event_ts": 1798635000,
+      "event_time": "2026-12-30 21:06",
+      "event_ts": 1798635960,
       "image_url": "https://cdn.jetphotos.com/640cb/5/625117_1796287631.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA875A"
     }
