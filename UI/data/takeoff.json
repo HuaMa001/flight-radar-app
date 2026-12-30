@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-30T21:05:35+08:00",
-  "generated_at_text": "2026-12-30 21:05:35",
+  "generated_at": "2026-12-30T21:14:43+08:00",
+  "generated_at_text": "2026-12-30 21:14:43",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "JX101",
-      "registration": "B-58553",
-      "aircraft": "A35K",
+      "flight_number": "BR205",
+      "registration": "B-17812",
+      "aircraft": "B78X",
       "origin": "TPE",
-      "destination": "PRG",
-      "route": "TPE ➔ PRG",
-      "event_time": "2026-12-30 22:20",
-      "event_ts": 1798640400,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2571401_1796293551.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-58553"
+      "destination": "BKK",
+      "route": "TPE ➔ BKK",
+      "event_time": "2026-12-30 21:13",
+      "event_ts": 1798636380,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-17812"
     }
   ]
 }
