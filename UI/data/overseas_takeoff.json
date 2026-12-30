@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-30T09:45:11+08:00",
-  "generated_at_text": "2026-12-30 09:45:11",
+  "generated_at": "2026-12-30T09:54:00+08:00",
+  "generated_at_text": "2026-12-30 09:54:00",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "flight_count": 2,
@@ -14,8 +14,8 @@
       "origin": "HND",
       "destination": "OKJ",
       "route": "HND ➔ OKJ",
-      "event_time": "2026-12-30 09:35",
-      "event_ts": 1798594500,
+      "event_time": "2026-12-30 09:52",
+      "event_ts": 1798595520,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2166300_1793648738.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA05RK"
     },
