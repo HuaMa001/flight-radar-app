@@ -1,36 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-30T07:55:13+08:00",
-  "generated_at_text": "2026-12-30 07:55:13",
+  "generated_at": "2026-12-30T08:04:23+08:00",
+  "generated_at_text": "2026-12-30 08:04:23",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 3,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "K4230",
-      "registration": "N794CK",
-      "aircraft": "B77L",
+      "flight_number": "5Y8423",
+      "registration": "N431GT",
+      "aircraft": "B744",
       "origin": "NRT",
-      "destination": "BKK",
-      "route": "NRT ➔ BKK",
-      "event_time": "2026-12-30 07:51",
-      "event_ts": 1798588296,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/654788_1793872918.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/N794CK"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "JL907",
-      "registration": "JA15XJ",
-      "aircraft": "A359",
-      "origin": "HND",
-      "destination": "OKA",
-      "route": "HND ➔ OKA",
-      "event_time": "2026-12-30 07:53",
-      "event_ts": 1798588380,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/880502_1796626535.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA15XJ"
+      "destination": "ICN",
+      "route": "NRT ➔ ICN",
+      "event_time": "2026-12-30 08:05",
+      "event_ts": 1798589100,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/814051_1796836323.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/N431GT"
     },
     {
       "direction": "takeoff",
