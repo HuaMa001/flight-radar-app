@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-30T10:10:20+08:00",
-  "generated_at_text": "2026-12-30 10:10:20",
+  "generated_at": "2026-12-30T11:09:24+08:00",
+  "generated_at_text": "2026-12-30 11:09:24",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 4,
+  "arrival_count": 5,
   "flights": [
+    {
+      "flight_number": "AE772",
+      "registration": "B-16858",
+      "aircraft": "AT76",
+      "origin": "KNH",
+      "destination": "RMQ",
+      "route": "KNH ➔ RMQ",
+      "eta_time": "2026-12-30 11:11",
+      "arr_ts": 1798600310,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/824123_1796300365.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16858"
+    },
     {
       "flight_number": "CI151",
       "registration": "B-18311",
@@ -18,6 +30,18 @@
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
     {
+      "flight_number": "IT285",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "KIX",
+      "destination": "KHH",
+      "route": "KIX ➔ KHH",
+      "eta_time": "2026-12-30 14:00",
+      "arr_ts": 1798610400,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
+    },
+    {
       "flight_number": "CI165",
       "registration": "B-18101",
       "aircraft": "A21N",
@@ -28,18 +52,6 @@
       "arr_ts": 1798611300,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
-    },
-    {
-      "flight_number": "CI161",
-      "registration": "B-18007",
-      "aircraft": "B77W",
-      "origin": "ICN",
-      "destination": "TPE",
-      "route": "ICN ➔ TPE",
-      "eta_time": "2026-12-30 14:20",
-      "arr_ts": 1798611600,
-      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
     {
       "flight_number": "AK179",
