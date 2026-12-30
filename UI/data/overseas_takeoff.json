@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-31T00:34:06+08:00",
-  "generated_at_text": "2026-12-31 00:34:06",
+  "generated_at": "2026-12-31T00:44:01+08:00",
+  "generated_at_text": "2026-12-31 00:44:01",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "K4231",
-      "registration": "N794CK",
-      "aircraft": "B77L",
-      "origin": "NGO",
-      "destination": "CVG",
-      "route": "NGO ➔ CVG",
-      "event_time": "2026-12-31 00:50",
-      "event_ts": 1798649400,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/654788_1793872918.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/N794CK"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
