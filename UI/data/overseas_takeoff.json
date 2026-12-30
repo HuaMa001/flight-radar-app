@@ -1,11 +1,38 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-31T07:44:11+08:00",
-  "generated_at_text": "2026-12-31 07:44:11",
+  "generated_at": "2026-12-31T07:55:07+08:00",
+  "generated_at_text": "2026-12-31 07:55:07",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 2,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "NH819",
+      "registration": "JA874A",
+      "aircraft": "B788",
+      "origin": "NRT",
+      "destination": "MNL",
+      "route": "NRT ➔ MNL",
+      "event_time": "2026-12-31 09:45",
+      "event_ts": 1798681500,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2227417_1796293941.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA874A"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "NH223",
+      "registration": "JA871A",
+      "aircraft": "B789",
+      "origin": "HND",
+      "destination": "FRA",
+      "route": "HND ➔ FRA",
+      "event_time": "2026-12-31 09:50",
+      "event_ts": 1798681800,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA871A"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
