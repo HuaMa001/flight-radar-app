@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-31T06:44:56+08:00",
-  "generated_at_text": "2026-12-31 06:44:56",
+  "generated_at": "2026-12-31T06:55:03+08:00",
+  "generated_at_text": "2026-12-31 06:55:03",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 3,
+  "flight_count": 4,
   "flights": [
     {
       "direction": "takeoff",
@@ -44,6 +44,19 @@
       "event_ts": 1798676700,
       "image_url": "https://t.plnspttrs.net/31625/2021956_c3f8909e99_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18918"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "CI130",
+      "registration": "B-18007",
+      "aircraft": "B77W",
+      "origin": "TPE",
+      "destination": "CTS",
+      "route": "TPE ➔ CTS",
+      "event_time": "2026-12-31 08:45",
+      "event_ts": 1798677900,
+      "image_url": "https://t.plnspttrs.net/47069/2021962_1f18392385_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18007"
     }
   ]
 }
