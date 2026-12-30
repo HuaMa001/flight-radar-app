@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-30T18:15:32+08:00",
-  "generated_at_text": "2026-12-30 18:15:32",
+  "generated_at": "2026-12-30T18:24:58+08:00",
+  "generated_at_text": "2026-12-30 18:24:58",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "NH805",
-      "registration": "JA923A",
-      "aircraft": "B789",
-      "origin": "NRT",
-      "destination": "BKK",
-      "route": "NRT ➔ BKK",
-      "event_time": "2026-12-30 18:06",
-      "event_ts": 1798625160,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1055652_1797118979.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA923A"
+      "flight_number": "NH669",
+      "registration": "JA614A",
+      "aircraft": "B763",
+      "origin": "HND",
+      "destination": "NGS",
+      "route": "HND ➔ NGS",
+      "event_time": "2026-12-30 18:30",
+      "event_ts": 1798626600,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/794296_1796984193.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA614A"
     }
   ],
   "airports": [
