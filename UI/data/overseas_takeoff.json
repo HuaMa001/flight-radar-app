@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-30T20:25:05+08:00",
-  "generated_at_text": "2026-12-30 20:25:05",
+  "generated_at": "2026-12-30T20:35:25+08:00",
+  "generated_at_text": "2026-12-30 20:35:25",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH126",
-      "registration": "JA880A",
-      "aircraft": "B789",
-      "origin": "HND",
-      "destination": "LAX",
-      "route": "HND ➔ LAX",
-      "event_time": "2026-12-30 20:24",
-      "event_ts": 1798633440,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA880A"
-    },
     {
       "direction": "takeoff",
       "flight_number": "NH207",
