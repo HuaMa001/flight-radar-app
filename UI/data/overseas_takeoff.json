@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-30T14:25:16+08:00",
-  "generated_at_text": "2026-12-30 14:25:16",
+  "generated_at": "2026-12-30T14:35:08+08:00",
+  "generated_at_text": "2026-12-30 14:35:08",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "flight_count": 2,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "JL519",
-      "registration": "JA03XJ",
-      "aircraft": "A359",
-      "origin": "HND",
-      "destination": "CTS",
-      "route": "HND ➔ CTS",
-      "event_time": "2026-12-30 14:26",
-      "event_ts": 1798611960,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/797080_1796647738.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA03XJ"
-    },
     {
       "direction": "takeoff",
       "flight_number": "BC519",
@@ -31,6 +18,19 @@
       "event_ts": 1798613100,
       "image_url": null,
       "fr24_url": "https://www.flightradar24.com/BC519"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "NH807",
+      "registration": "JA874A",
+      "aircraft": "B788",
+      "origin": "NRT",
+      "destination": "BKK",
+      "route": "NRT ➔ BKK",
+      "event_time": "2026-12-30 16:30",
+      "event_ts": 1798619400,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2227417_1796293941.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA874A"
     }
   ],
   "airports": [
