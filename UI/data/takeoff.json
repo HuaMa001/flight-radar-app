@@ -1,23 +1,36 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-30T08:25:03+08:00",
-  "generated_at_text": "2026-12-30 08:25:03",
+  "generated_at": "2026-12-30T08:35:17+08:00",
+  "generated_at_text": "2026-12-30 08:35:17",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "CI160",
-      "registration": "B-18007",
-      "aircraft": "B77W",
+      "flight_number": "BR184",
+      "registration": "B-17812",
+      "aircraft": "B78X",
       "origin": "TPE",
-      "destination": "ICN",
-      "route": "TPE ➔ ICN",
-      "event_time": "2026-12-30 08:23",
-      "event_ts": 1798590180,
-      "image_url": "https://t.plnspttrs.net/47069/2021962_1f18392385_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18007"
+      "destination": "NRT",
+      "route": "TPE ➔ NRT",
+      "event_time": "2026-12-30 08:36",
+      "event_ts": 1798590960,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-17812"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "AK178",
+      "registration": "9M-VAA",
+      "aircraft": "A21N",
+      "origin": "TPE",
+      "destination": "KIX",
+      "route": "TPE ➔ KIX",
+      "event_time": "2026-12-30 09:20",
+      "event_ts": 1798593600,
+      "image_url": "https://t.plnspttrs.net/41718/1976654_4a1a43dd59_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/9M-VAA"
     }
   ]
 }
