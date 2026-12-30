@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T15:10:13+08:00",
-  "generated_at_text": "2026-12-30 15:10:13",
+  "generated_at": "2026-12-30T16:09:29+08:00",
+  "generated_at_text": "2026-12-30 16:09:29",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 3,
+  "arrival_count": 7,
   "flights": [
     {
       "flight_number": "NH904",
@@ -12,8 +12,8 @@
       "origin": "DLC",
       "destination": "NRT",
       "route": "DLC ➔ NRT",
-      "eta_time": "2026-12-30 15:49",
-      "arr_ts": 1798616962,
+      "eta_time": "2026-12-30 16:25",
+      "arr_ts": 1798619100,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
     },
@@ -24,8 +24,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2026-12-30 16:35",
-      "arr_ts": 1798619739,
+      "eta_time": "2026-12-30 16:30",
+      "arr_ts": 1798619453,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     },
@@ -36,10 +36,58 @@
       "origin": "DXB",
       "destination": "NRT",
       "route": "DXB ➔ NRT",
-      "eta_time": "2026-12-30 16:44",
-      "arr_ts": 1798620295,
+      "eta_time": "2026-12-30 16:38",
+      "arr_ts": 1798619912,
       "image_url": "https://cdn.jetphotos.com/640cb/6/588233_1795564572.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/a6-eeu"
+    },
+    {
+      "flight_number": "NH680",
+      "registration": "JA614A",
+      "aircraft": "B763",
+      "origin": "HIJ",
+      "destination": "HND",
+      "route": "HIJ ➔ HND",
+      "eta_time": "2026-12-30 16:39",
+      "arr_ts": 1798619974,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
+    },
+    {
+      "flight_number": "HD28",
+      "registration": "JA607A",
+      "aircraft": "B763",
+      "origin": "CTS",
+      "destination": "HND",
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-30 16:48",
+      "arr_ts": 1798620524,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
+    },
+    {
+      "flight_number": "IT268",
+      "registration": "B-50033",
+      "aircraft": "A20N",
+      "origin": "KHH",
+      "destination": "NGO",
+      "route": "KHH ➔ NGO",
+      "eta_time": "2026-12-30 18:21",
+      "arr_ts": 1798626079,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
+    },
+    {
+      "flight_number": "NH218",
+      "registration": "JA871A",
+      "aircraft": "B789",
+      "origin": "MUC",
+      "destination": "HND",
+      "route": "MUC ➔ HND",
+      "eta_time": "2026-12-31 05:55",
+      "arr_ts": 1798667700,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
     }
   ],
   "airports": [

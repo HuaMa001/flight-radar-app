@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T15:10:13+08:00",
-  "generated_at_text": "2026-12-30 15:10:13",
+  "generated_at": "2026-12-30T16:09:29+08:00",
+  "generated_at_text": "2026-12-30 16:09:29",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "arrival_count": 11,
@@ -12,8 +12,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-30 16:13",
-      "arr_ts": 1798618425,
+      "eta_time": "2026-12-30 16:22",
+      "arr_ts": 1798618955,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
@@ -24,8 +24,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-30 16:54",
-      "arr_ts": 1798620886,
+      "eta_time": "2026-12-30 16:52",
+      "arr_ts": 1798620760,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
@@ -36,8 +36,8 @@
       "origin": "KIX",
       "destination": "TPE",
       "route": "KIX ➔ TPE",
-      "eta_time": "2026-12-30 17:37",
-      "arr_ts": 1798623466,
+      "eta_time": "2026-12-30 17:52",
+      "arr_ts": 1798624350,
       "image_url": "https://t.plnspttrs.net/41718/1976654_4a1a43dd59_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-vaa"
     },
@@ -48,8 +48,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-30 18:45",
-      "arr_ts": 1798627500,
+      "eta_time": "2026-12-30 18:38",
+      "arr_ts": 1798627104,
       "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
@@ -72,8 +72,8 @@
       "origin": "NQZ",
       "destination": "TPE",
       "route": "NQZ ➔ TPE",
-      "eta_time": "2026-12-30 21:09",
-      "arr_ts": 1798636170,
+      "eta_time": "2026-12-30 21:16",
+      "arr_ts": 1798636608,
       "image_url": "https://cdn.jetphotos.com/640cb/5/431637_1793886940.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/lx-vcf"
     },
