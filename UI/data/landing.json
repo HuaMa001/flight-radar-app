@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T12:09:08+08:00",
-  "generated_at_text": "2026-12-30 12:09:08",
+  "generated_at": "2026-12-30T13:09:31+08:00",
+  "generated_at_text": "2026-12-30 13:09:31",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 6,
+  "arrival_count": 8,
   "flights": [
     {
       "flight_number": "CI151",
@@ -12,10 +12,22 @@
       "origin": "NGO",
       "destination": "TPE",
       "route": "NGO ➔ TPE",
-      "eta_time": "2026-12-30 12:15",
-      "arr_ts": 1798604100,
+      "eta_time": "2026-12-30 13:36",
+      "arr_ts": 1798609018,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
+    },
+    {
+      "flight_number": "AE1266",
+      "registration": "B-16868",
+      "aircraft": "AT76",
+      "origin": "KNH",
+      "destination": "TSA",
+      "route": "KNH ➔ TSA",
+      "eta_time": "2026-12-30 13:39",
+      "arr_ts": 1798609140,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
     },
     {
       "flight_number": "IT285",
@@ -24,8 +36,8 @@
       "origin": "KIX",
       "destination": "KHH",
       "route": "KIX ➔ KHH",
-      "eta_time": "2026-12-30 14:12",
-      "arr_ts": 1798611156,
+      "eta_time": "2026-12-30 14:13",
+      "arr_ts": 1798611232,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
@@ -36,8 +48,8 @@
       "origin": "ICN",
       "destination": "KHH",
       "route": "ICN ➔ KHH",
-      "eta_time": "2026-12-30 14:12",
-      "arr_ts": 1798611159,
+      "eta_time": "2026-12-30 14:17",
+      "arr_ts": 1798611447,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -48,10 +60,22 @@
       "origin": "ICN",
       "destination": "TPE",
       "route": "ICN ➔ TPE",
-      "eta_time": "2026-12-30 14:20",
-      "arr_ts": 1798611600,
+      "eta_time": "2026-12-30 14:46",
+      "arr_ts": 1798613211,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
+    },
+    {
+      "flight_number": "BR183",
+      "registration": "B-17812",
+      "aircraft": "B78X",
+      "origin": "NRT",
+      "destination": "TPE",
+      "route": "NRT ➔ TPE",
+      "eta_time": "2026-12-30 16:13",
+      "arr_ts": 1798618384,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
     {
       "flight_number": "AK179",
