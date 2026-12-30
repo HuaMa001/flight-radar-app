@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-30T18:10:34+08:00",
-  "generated_at_text": "2026-12-30 18:10:34",
+  "generated_at": "2026-12-30T19:10:29+08:00",
+  "generated_at_text": "2026-12-30 19:10:29",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 9,
+  "arrival_count": 8,
   "flights": [
-    {
-      "flight_number": "JX803",
-      "registration": "B-58554",
-      "aircraft": "A35K",
-      "origin": "NRT",
-      "destination": "TPE",
-      "route": "NRT ➔ TPE",
-      "eta_time": "2026-12-30 18:33",
-      "arr_ts": 1798626802,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
-    },
     {
       "flight_number": "NU307",
       "registration": "JA06RK",
@@ -24,10 +12,22 @@
       "origin": "OKA",
       "destination": "TPE",
       "route": "OKA ➔ TPE",
-      "eta_time": "2026-12-30 19:11",
-      "arr_ts": 1798629091,
+      "eta_time": "2026-12-30 19:17",
+      "arr_ts": 1798629478,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1805073_1793986470.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja06rk"
+    },
+    {
+      "flight_number": "AE395",
+      "registration": "B-16868",
+      "aircraft": "AT76",
+      "origin": "TSA",
+      "destination": "TTT",
+      "route": "TSA ➔ TTT",
+      "eta_time": "2026-12-30 19:47",
+      "arr_ts": 1798631274,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
     },
     {
       "flight_number": "CI528",
@@ -36,22 +36,10 @@
       "origin": "SZX",
       "destination": "TPE",
       "route": "SZX ➔ TPE",
-      "eta_time": "2026-12-30 20:30",
-      "arr_ts": 1798633800,
+      "eta_time": "2026-12-30 20:26",
+      "arr_ts": 1798633590,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
-    },
-    {
-      "flight_number": "CV9362",
-      "registration": "LX-VCF",
-      "aircraft": "B748",
-      "origin": "NQZ",
-      "destination": "TPE",
-      "route": "NQZ ➔ TPE",
-      "eta_time": "2026-12-30 21:17",
-      "arr_ts": 1798636648,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/431637_1793886940.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/lx-vcf"
     },
     {
       "flight_number": "CI163",
@@ -84,8 +72,8 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2026-12-31 04:12",
-      "arr_ts": 1798661521,
+      "eta_time": "2026-12-31 04:10",
+      "arr_ts": 1798661412,
       "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
@@ -96,8 +84,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2026-12-31 05:07",
-      "arr_ts": 1798664856,
+      "eta_time": "2026-12-31 05:05",
+      "arr_ts": 1798664753,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
@@ -108,8 +96,8 @@
       "origin": "SFO",
       "destination": "TPE",
       "route": "SFO ➔ TPE",
-      "eta_time": "2026-12-31 05:40",
-      "arr_ts": 1798666800,
+      "eta_time": "2026-12-31 07:08",
+      "arr_ts": 1798672090,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     }
