@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-30T16:54:04+08:00",
-  "generated_at_text": "2026-12-30 16:54:04",
+  "generated_at": "2026-12-30T17:05:12+08:00",
+  "generated_at_text": "2026-12-30 17:05:12",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "JL58",
-      "registration": "JA861J",
-      "aircraft": "B789",
-      "origin": "NRT",
-      "destination": "SFO",
-      "route": "NRT ➔ SFO",
-      "event_time": "2026-12-30 16:48",
-      "event_ts": 1798620480,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA861J"
-    },
     {
       "direction": "takeoff",
       "flight_number": "NH805",
