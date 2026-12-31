@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-31T12:10:13+08:00",
-  "generated_at_text": "2026-12-31 12:10:13",
+  "generated_at": "2026-12-31T13:10:32+08:00",
+  "generated_at_text": "2026-12-31 13:10:32",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 8,
+  "arrival_count": 10,
   "flights": [
+    {
+      "flight_number": "NH612",
+      "registration": "JA614A",
+      "aircraft": "B763",
+      "origin": "KMI",
+      "destination": "HND",
+      "route": "KMI ➔ HND",
+      "eta_time": "2026-12-31 13:33",
+      "arr_ts": 1798695224,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
+    },
     {
       "flight_number": "HD20",
       "registration": "JA607A",
@@ -12,10 +24,34 @@
       "origin": "CTS",
       "destination": "HND",
       "route": "CTS ➔ HND",
-      "eta_time": "2026-12-31 13:00",
-      "arr_ts": 1798693200,
+      "eta_time": "2026-12-31 13:38",
+      "arr_ts": 1798695502,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
+    },
+    {
+      "flight_number": "JL510",
+      "registration": "JA03XJ",
+      "aircraft": "A359",
+      "origin": "CTS",
+      "destination": "HND",
+      "route": "CTS ➔ HND",
+      "eta_time": "2026-12-31 13:56",
+      "arr_ts": 1798696605,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/797080_1796647738.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja03xj"
+    },
+    {
+      "flight_number": "KJ194",
+      "registration": "HL7646",
+      "aircraft": "B744",
+      "origin": "ICN",
+      "destination": "NRT",
+      "route": "ICN ➔ NRT",
+      "eta_time": "2026-12-31 14:45",
+      "arr_ts": 1798699500,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/930012_1796832816.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/hl7646"
     },
     {
       "flight_number": "JL57",
@@ -24,22 +60,10 @@
       "origin": "SFO",
       "destination": "NRT",
       "route": "SFO ➔ NRT",
-      "eta_time": "2026-12-31 15:02",
-      "arr_ts": 1798700556,
+      "eta_time": "2026-12-31 14:59",
+      "arr_ts": 1798700376,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
-    },
-    {
-      "flight_number": "NH848",
-      "registration": "JA923A",
-      "aircraft": "B789",
-      "origin": "BKK",
-      "destination": "HND",
-      "route": "BKK ➔ HND",
-      "eta_time": "2026-12-31 15:47",
-      "arr_ts": 1798703277,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
     },
     {
       "flight_number": "NH185",
@@ -48,8 +72,8 @@
       "origin": "HNL",
       "destination": "HND",
       "route": "HNL ➔ HND",
-      "eta_time": "2026-12-31 15:59",
-      "arr_ts": 1798703971,
+      "eta_time": "2026-12-31 15:57",
+      "arr_ts": 1798703858,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
     },
@@ -72,8 +96,8 @@
       "origin": "LAX",
       "destination": "HND",
       "route": "LAX ➔ HND",
-      "eta_time": "2026-12-31 19:31",
-      "arr_ts": 1798716679,
+      "eta_time": "2026-12-31 19:42",
+      "arr_ts": 1798717344,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     },
