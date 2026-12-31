@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-31T10:14:28+08:00",
-  "generated_at_text": "2026-12-31 10:14:28",
+  "generated_at": "2026-12-31T10:24:04+08:00",
+  "generated_at_text": "2026-12-31 10:24:04",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "JL37",
-      "registration": "JA869J",
-      "aircraft": "B789",
-      "origin": "HND",
-      "destination": "SIN",
-      "route": "HND ➔ SIN",
-      "event_time": "2026-12-31 10:07",
-      "event_ts": 1798682820,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1451510_1796920195.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA869J"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
