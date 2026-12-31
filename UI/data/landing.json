@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T05:10:04+08:00",
-  "generated_at_text": "2027-01-01 05:10:04",
+  "generated_at": "2027-01-01T06:11:13+08:00",
+  "generated_at_text": "2027-01-01 06:11:13",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 4,
+  "arrival_count": 5,
   "flights": [
     {
       "flight_number": "JX1",
@@ -12,8 +12,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2027-01-01 06:48",
-      "arr_ts": 1798757289,
+      "eta_time": "2027-01-01 06:46",
+      "arr_ts": 1798757219,
       "image_url": "https://cdn.jetphotos.com/640cb/5/370466_1796647004.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
@@ -24,8 +24,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2027-01-01 07:05",
-      "arr_ts": 1798758356,
+      "eta_time": "2027-01-01 06:56",
+      "arr_ts": 1798757783,
       "image_url": "https://cdn.jetphotos.com/640cb/5/391502_1797140848.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
@@ -52,6 +52,18 @@
       "arr_ts": 1798784100,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
+      "flight_number": "CV9364",
+      "registration": "LX-VCC",
+      "aircraft": "B748",
+      "origin": "LUX",
+      "destination": "TPE",
+      "route": "LUX ➔ TPE",
+      "eta_time": "2027-01-01 17:10",
+      "arr_ts": 1798794600,
+      "image_url": "https://t.plnspttrs.net/22577/2016137_a000fd05d5_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/lx-vcc"
     }
   ]
 }

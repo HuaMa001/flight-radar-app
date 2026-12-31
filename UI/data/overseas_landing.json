@@ -1,22 +1,10 @@
 {
-  "generated_at": "2027-01-01T05:10:04+08:00",
-  "generated_at_text": "2027-01-01 05:10:04",
+  "generated_at": "2027-01-01T06:11:13+08:00",
+  "generated_at_text": "2027-01-01 06:11:13",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 7,
+  "arrival_count": 6,
   "flights": [
-    {
-      "flight_number": "NZ95",
-      "registration": "ZK-NZE",
-      "aircraft": "B789",
-      "origin": "AKL",
-      "destination": "NRT",
-      "route": "AKL ➔ NRT",
-      "eta_time": "2027-01-01 05:42",
-      "arr_ts": 1798753322,
-      "image_url": "https://t.plnspttrs.net/24009/2019667_bfc04fec87_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/zk-nze"
-    },
     {
       "flight_number": "NH208",
       "registration": "JA875A",
@@ -24,22 +12,10 @@
       "origin": "MXP",
       "destination": "HND",
       "route": "MXP ➔ HND",
-      "eta_time": "2027-01-01 05:54",
-      "arr_ts": 1798754068,
+      "eta_time": "2027-01-01 06:20",
+      "arr_ts": 1798755600,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1450805_1787405464.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja875a"
-    },
-    {
-      "flight_number": "FX5608",
-      "registration": "N884FD",
-      "aircraft": "B77L",
-      "origin": "CAN",
-      "destination": "NRT",
-      "route": "CAN ➔ NRT",
-      "eta_time": "2027-01-01 06:53",
-      "arr_ts": 1798757636,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/515609_1795285247.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/n884fd"
     },
     {
       "flight_number": "GA874",
@@ -49,7 +25,7 @@
       "destination": "HND",
       "route": "CGK ➔ HND",
       "eta_time": "2027-01-01 07:59",
-      "arr_ts": 1798761552,
+      "arr_ts": 1798761590,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1638577_1794880734.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/pk-gpy"
     },
@@ -60,22 +36,10 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2027-01-01 09:43",
-      "arr_ts": 1798767821,
+      "eta_time": "2027-01-01 09:41",
+      "arr_ts": 1798767670,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1667644_1795574372.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abys"
-    },
-    {
-      "flight_number": "JL67",
-      "registration": "JA861J",
-      "aircraft": "B789",
-      "origin": "SEA",
-      "destination": "NRT",
-      "route": "SEA ➔ NRT",
-      "eta_time": "2027-01-01 14:01",
-      "arr_ts": 1798783273,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     },
     {
       "flight_number": "NH11",
@@ -84,10 +48,34 @@
       "origin": "ORD",
       "destination": "NRT",
       "route": "ORD ➔ NRT",
-      "eta_time": "2027-01-01 14:03",
-      "arr_ts": 1798783424,
+      "eta_time": "2027-01-01 14:00",
+      "arr_ts": 1798783234,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
+    },
+    {
+      "flight_number": "JL67",
+      "registration": "JA861J",
+      "aircraft": "B789",
+      "origin": "SEA",
+      "destination": "NRT",
+      "route": "SEA ➔ NRT",
+      "eta_time": "2027-01-01 14:02",
+      "arr_ts": 1798783366,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
+    },
+    {
+      "flight_number": "NH224",
+      "registration": "JA871A",
+      "aircraft": "B789",
+      "origin": "FRA",
+      "destination": "HND",
+      "route": "FRA ➔ HND",
+      "eta_time": "2027-01-01 16:26",
+      "arr_ts": 1798791998,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
     }
   ],
   "airports": [
