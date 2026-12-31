@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-01T00:35:07+08:00",
-  "generated_at_text": "2027-01-01 00:35:07",
+  "generated_at": "2027-01-01T00:44:55+08:00",
+  "generated_at_text": "2027-01-01 00:44:55",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "flight_count": 1,
@@ -16,7 +16,7 @@
       "route": "HND ➔ HKG",
       "event_time": "2027-01-01 00:45",
       "event_ts": 1798735500,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2227417_1796293941.jpg?v=0",
+      "image_url": "https://t.plnspttrs.net/28038/2026938_2ddb0118f4_280.jpg",
       "fr24_url": "https://www.flightradar24.com/JA874A"
     }
   ],
