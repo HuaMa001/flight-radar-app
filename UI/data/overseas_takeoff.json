@@ -1,11 +1,25 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-31T14:45:02+08:00",
-  "generated_at_text": "2026-12-31 14:45:02",
+  "generated_at": "2026-12-31T14:54:57+08:00",
+  "generated_at_text": "2026-12-31 14:54:57",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "NH261",
+      "registration": "JA614A",
+      "aircraft": "B763",
+      "origin": "HND",
+      "destination": "FUK",
+      "route": "HND ➔ FUK",
+      "event_time": "2026-12-31 14:46",
+      "event_ts": 1798699560,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/794296_1796984193.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA614A"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
