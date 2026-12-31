@@ -1,33 +1,21 @@
 {
-  "generated_at": "2026-12-31T18:09:25+08:00",
-  "generated_at_text": "2026-12-31 18:09:25",
+  "generated_at": "2026-12-31T19:09:17+08:00",
+  "generated_at_text": "2026-12-31 19:09:17",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 8,
+  "arrival_count": 6,
   "flights": [
     {
-      "flight_number": "AE2074",
-      "registration": "B-16858",
-      "aircraft": "AT76",
-      "origin": "KNH",
-      "destination": "TSA",
-      "route": "KNH ➔ TSA",
-      "eta_time": "2026-12-31 18:56",
-      "arr_ts": 1798714591,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/824123_1796300365.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16858"
-    },
-    {
-      "flight_number": "CI131",
-      "registration": "B-18007",
-      "aircraft": "B77W",
+      "flight_number": "IT261",
+      "registration": "B-50033",
+      "aircraft": "A20N",
       "origin": "CTS",
-      "destination": "TPE",
-      "route": "CTS ➔ TPE",
-      "eta_time": "2026-12-31 19:05",
-      "arr_ts": 1798715147,
-      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
+      "destination": "KHH",
+      "route": "CTS ➔ KHH",
+      "eta_time": "2026-12-31 19:59",
+      "arr_ts": 1798718359,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1861938_1796837813.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
     {
       "flight_number": "CI522",
@@ -36,22 +24,10 @@
       "origin": "CAN",
       "destination": "TPE",
       "route": "CAN ➔ TPE",
-      "eta_time": "2026-12-31 19:35",
-      "arr_ts": 1798716900,
+      "eta_time": "2026-12-31 20:05",
+      "arr_ts": 1798718753,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
-    },
-    {
-      "flight_number": "IT261",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "CTS",
-      "destination": "KHH",
-      "route": "CTS ➔ KHH",
-      "eta_time": "2026-12-31 20:00",
-      "arr_ts": 1798718407,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
     {
       "flight_number": "BR216",
@@ -60,8 +36,8 @@
       "origin": "SIN",
       "destination": "TPE",
       "route": "SIN ➔ TPE",
-      "eta_time": "2026-12-31 20:21",
-      "arr_ts": 1798719707,
+      "eta_time": "2026-12-31 20:22",
+      "arr_ts": 1798719735,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     },
@@ -96,8 +72,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2027-01-01 07:10",
-      "arr_ts": 1798758600,
+      "eta_time": "2027-01-01 08:44",
+      "arr_ts": 1798764263,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     }
