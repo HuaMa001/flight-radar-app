@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-31T15:23:52+08:00",
-  "generated_at_text": "2026-12-31 15:23:52",
+  "generated_at": "2026-12-31T15:35:08+08:00",
+  "generated_at_text": "2026-12-31 15:35:08",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "JL921",
-      "registration": "JA03XJ",
-      "aircraft": "A359",
-      "origin": "HND",
-      "destination": "OKA",
-      "route": "HND ➔ OKA",
-      "event_time": "2026-12-31 15:21",
-      "event_ts": 1798701660,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/797080_1796647738.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA03XJ"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
