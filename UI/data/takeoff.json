@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-31T08:55:02+08:00",
-  "generated_at_text": "2026-12-31 08:55:02",
+  "generated_at": "2026-12-31T09:05:19+08:00",
+  "generated_at_text": "2026-12-31 09:05:19",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 3,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
@@ -18,19 +18,6 @@
       "event_ts": 1798678920,
       "image_url": "https://t.plnspttrs.net/47069/2021962_1f18392385_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18007"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "IT260",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "KHH",
-      "destination": "CTS",
-      "route": "KHH ➔ CTS",
-      "event_time": "2026-12-31 09:04",
-      "event_ts": 1798679040,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1861938_1796837813.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-50033"
     },
     {
       "direction": "takeoff",
