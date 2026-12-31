@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-31T13:10:32+08:00",
-  "generated_at_text": "2026-12-31 13:10:32",
+  "generated_at": "2026-12-31T14:10:05+08:00",
+  "generated_at_text": "2026-12-31 14:10:05",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 7,
+  "arrival_count": 9,
   "flights": [
-    {
-      "flight_number": "CI702",
-      "registration": "B-18311",
-      "aircraft": "A333",
-      "origin": "MNL",
-      "destination": "TPE",
-      "route": "MNL ➔ TPE",
-      "eta_time": "2026-12-31 13:13",
-      "arr_ts": 1798693992,
-      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
-    },
     {
       "flight_number": "CI185",
       "registration": "B-18101",
@@ -24,10 +12,34 @@
       "origin": "GMP",
       "destination": "KHH",
       "route": "GMP ➔ KHH",
-      "eta_time": "2026-12-31 14:29",
-      "arr_ts": 1798698568,
+      "eta_time": "2026-12-31 14:31",
+      "arr_ts": 1798698699,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
+      "flight_number": "AE2066",
+      "registration": "B-16868",
+      "aircraft": "AT76",
+      "origin": "KNH",
+      "destination": "TSA",
+      "route": "KNH ➔ TSA",
+      "eta_time": "2026-12-31 14:44",
+      "arr_ts": 1798699453,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
+    },
+    {
+      "flight_number": "AE1270",
+      "registration": "B-16858",
+      "aircraft": "AT76",
+      "origin": "KNH",
+      "destination": "TSA",
+      "route": "KNH ➔ TSA",
+      "eta_time": "2026-12-31 15:02",
+      "arr_ts": 1798700553,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/824123_1796300365.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16858"
     },
     {
       "flight_number": "CI792",
@@ -36,10 +48,22 @@
       "origin": "HAN",
       "destination": "TPE",
       "route": "HAN ➔ TPE",
-      "eta_time": "2026-12-31 15:06",
-      "arr_ts": 1798700808,
+      "eta_time": "2026-12-31 15:07",
+      "arr_ts": 1798700826,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
+    },
+    {
+      "flight_number": "BR197",
+      "registration": "B-17812",
+      "aircraft": "B78X",
+      "origin": "NRT",
+      "destination": "TPE",
+      "route": "NRT ➔ TPE",
+      "eta_time": "2026-12-31 16:43",
+      "arr_ts": 1798706639,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
     {
       "flight_number": "BR5",
@@ -48,8 +72,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-31 17:20",
-      "arr_ts": 1798708851,
+      "eta_time": "2026-12-31 17:33",
+      "arr_ts": 1798709619,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
@@ -78,16 +102,16 @@
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
     {
-      "flight_number": "JX1",
-      "registration": "B-58554",
-      "aircraft": "A35K",
-      "origin": "LAX",
+      "flight_number": "CI522",
+      "registration": "B-18311",
+      "aircraft": "A333",
+      "origin": "CAN",
       "destination": "TPE",
-      "route": "LAX ➔ TPE",
-      "eta_time": "2027-01-01 05:30",
-      "arr_ts": 1798752600,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
+      "route": "CAN ➔ TPE",
+      "eta_time": "2026-12-31 19:35",
+      "arr_ts": 1798716900,
+      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     }
   ]
 }
