@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-31T21:05:13+08:00",
-  "generated_at_text": "2026-12-31 21:05:13",
+  "generated_at": "2026-12-31T21:14:01+08:00",
+  "generated_at_text": "2026-12-31 21:14:01",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "flight_count": 2,
@@ -14,8 +14,8 @@
       "origin": "HND",
       "destination": "HNL",
       "route": "HND ➔ HNL",
-      "event_time": "2026-12-31 21:10",
-      "event_ts": 1798722600,
+      "event_time": "2026-12-31 21:12",
+      "event_ts": 1798722720,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1250277_1797245825.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA923A"
     },
