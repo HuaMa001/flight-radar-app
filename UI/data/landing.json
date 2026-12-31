@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-31T22:10:25+08:00",
-  "generated_at_text": "2026-12-31 22:10:25",
+  "generated_at": "2026-12-31T23:10:28+08:00",
+  "generated_at_text": "2026-12-31 23:10:28",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 3,
+  "arrival_count": 2,
   "flights": [
-    {
-      "flight_number": "CI177",
-      "registration": "B-18101",
-      "aircraft": "A21N",
-      "origin": "KIX",
-      "destination": "KHH",
-      "route": "KIX ➔ KHH",
-      "eta_time": "2026-12-31 22:53",
-      "arr_ts": 1798728788,
-      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
-    },
     {
       "flight_number": "JX1",
       "registration": "B-58554",
@@ -36,9 +24,9 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2027-01-01 07:27",
-      "arr_ts": 1798759630,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
+      "eta_time": "2027-01-01 07:22",
+      "arr_ts": 1798759360,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/391502_1797140848.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     }
   ]
