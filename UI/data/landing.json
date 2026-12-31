@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T03:05:27+08:00",
-  "generated_at_text": "2027-01-01 03:05:27",
+  "generated_at": "2027-01-01T04:09:14+08:00",
+  "generated_at_text": "2027-01-01 04:09:14",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "arrival_count": 4,
@@ -12,8 +12,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2027-01-01 06:27",
-      "arr_ts": 1798756025,
+      "eta_time": "2027-01-01 06:38",
+      "arr_ts": 1798756730,
       "image_url": "https://cdn.jetphotos.com/640cb/5/370466_1796647004.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
@@ -24,8 +24,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2027-01-01 06:34",
-      "arr_ts": 1798756452,
+      "eta_time": "2027-01-01 06:43",
+      "arr_ts": 1798757005,
       "image_url": "https://cdn.jetphotos.com/640cb/5/391502_1797140848.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
