@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T08:05:28+08:00",
-  "generated_at_text": "2026-12-31 08:05:28",
+  "generated_at": "2026-12-31T09:10:22+08:00",
+  "generated_at_text": "2026-12-31 09:10:22",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 7,
+  "arrival_count": 8,
   "flights": [
     {
       "flight_number": "NU301",
@@ -12,10 +12,22 @@
       "origin": "OKA",
       "destination": "TPE",
       "route": "OKA ➔ TPE",
-      "eta_time": "2026-12-31 08:50",
-      "arr_ts": 1798678242,
+      "eta_time": "2026-12-31 09:15",
+      "arr_ts": 1798679700,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1805073_1793986470.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja06rk"
+    },
+    {
+      "flight_number": "AE365",
+      "registration": "B-16868",
+      "aircraft": "AT76",
+      "origin": "TSA",
+      "destination": "MZG",
+      "route": "TSA ➔ MZG",
+      "eta_time": "2026-12-31 09:18",
+      "arr_ts": 1798679888,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
     },
     {
       "flight_number": "CI702",
@@ -60,9 +72,9 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-31 16:46",
-      "arr_ts": 1798706798,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
+      "eta_time": "2026-12-31 16:51",
+      "arr_ts": 1798707111,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
     {

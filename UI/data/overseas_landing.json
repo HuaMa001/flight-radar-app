@@ -1,46 +1,10 @@
 {
-  "generated_at": "2026-12-31T08:05:28+08:00",
-  "generated_at_text": "2026-12-31 08:05:28",
+  "generated_at": "2026-12-31T09:10:22+08:00",
+  "generated_at_text": "2026-12-31 09:10:22",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 7,
+  "arrival_count": 6,
   "flights": [
-    {
-      "flight_number": "JL500",
-      "registration": "JA03XJ",
-      "aircraft": "A359",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-31 08:32",
-      "arr_ts": 1798677139,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/797080_1796647738.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja03xj"
-    },
-    {
-      "flight_number": "HD12",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2026-12-31 08:40",
-      "arr_ts": 1798677622,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
-    },
-    {
-      "flight_number": "NH662",
-      "registration": "JA614A",
-      "aircraft": "B763",
-      "origin": "NGS",
-      "destination": "HND",
-      "route": "NGS ➔ HND",
-      "eta_time": "2026-12-31 08:48",
-      "arr_ts": 1798678139,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
-    },
     {
       "flight_number": "KZ49",
       "registration": "JA12KZ",
@@ -48,10 +12,34 @@
       "origin": "MXP",
       "destination": "NRT",
       "route": "MXP ➔ NRT",
-      "eta_time": "2026-12-31 09:22",
-      "arr_ts": 1798680158,
+      "eta_time": "2026-12-31 09:20",
+      "arr_ts": 1798680025,
       "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
+    },
+    {
+      "flight_number": "BR198",
+      "registration": "B-17812",
+      "aircraft": "B78X",
+      "origin": "TPE",
+      "destination": "NRT",
+      "route": "TPE ➔ NRT",
+      "eta_time": "2026-12-31 11:55",
+      "arr_ts": 1798689300,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
+    },
+    {
+      "flight_number": "5Y4312",
+      "registration": "N747BC",
+      "aircraft": "BLCF",
+      "origin": "ANC",
+      "destination": "NGO",
+      "route": "ANC ➔ NGO",
+      "eta_time": "2026-12-31 14:11",
+      "arr_ts": 1798697460,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1077745_1795701996.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/n747bc"
     },
     {
       "flight_number": "JL57",
@@ -60,8 +48,8 @@
       "origin": "SFO",
       "destination": "NRT",
       "route": "SFO ➔ NRT",
-      "eta_time": "2026-12-31 14:48",
-      "arr_ts": 1798699690,
+      "eta_time": "2026-12-31 14:54",
+      "arr_ts": 1798700059,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     },
@@ -72,8 +60,8 @@
       "origin": "HNL",
       "destination": "HND",
       "route": "HNL ➔ HND",
-      "eta_time": "2026-12-31 15:31",
-      "arr_ts": 1798702260,
+      "eta_time": "2026-12-31 15:33",
+      "arr_ts": 1798702427,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
     },
@@ -84,8 +72,8 @@
       "origin": "LAX",
       "destination": "HND",
       "route": "LAX ➔ HND",
-      "eta_time": "2026-12-31 20:05",
-      "arr_ts": 1798718700,
+      "eta_time": "2026-12-31 19:49",
+      "arr_ts": 1798717755,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     }
