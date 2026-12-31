@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-31T08:35:07+08:00",
-  "generated_at_text": "2026-12-31 08:35:07",
+  "generated_at": "2026-12-31T08:45:04+08:00",
+  "generated_at_text": "2026-12-31 08:45:04",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "flight_count": 3,
@@ -14,8 +14,8 @@
       "origin": "TPE",
       "destination": "HAN",
       "route": "TPE ➔ HAN",
-      "event_time": "2026-12-31 08:36",
-      "event_ts": 1798677360,
+      "event_time": "2026-12-31 08:42",
+      "event_ts": 1798677720,
       "image_url": "https://t.plnspttrs.net/31625/2021956_c3f8909e99_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18918"
     },
