@@ -1,11 +1,25 @@
 {
   "direction": "takeoff",
-  "generated_at": "2026-12-31T16:04:13+08:00",
-  "generated_at_text": "2026-12-31 16:04:13",
+  "generated_at": "2026-12-31T16:14:50+08:00",
+  "generated_at_text": "2026-12-31 16:14:50",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "BC521",
+      "registration": "JA73AB",
+      "aircraft": "B738",
+      "origin": "HND",
+      "destination": "OKA",
+      "route": "HND ➔ OKA",
+      "event_time": "2026-12-31 16:08",
+      "event_ts": 1798704480,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/991260_1797114524.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA73AB"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
