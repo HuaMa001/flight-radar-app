@@ -1,11 +1,24 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-01T05:55:00+08:00",
-  "generated_at_text": "2027-01-01 05:55:00",
+  "generated_at": "2027-01-01T06:05:18+08:00",
+  "generated_at_text": "2027-01-01 06:05:18",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "HD11",
+      "registration": "JA607A",
+      "aircraft": "B763",
+      "origin": "HND",
+      "destination": "CTS",
+      "route": "HND ➔ CTS",
+      "event_time": "2027-01-01 05:57",
+      "event_ts": 1798754220,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/2507092_1796551107.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA607A"
+    },
     {
       "direction": "takeoff",
       "flight_number": "JL47",
