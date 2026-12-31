@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-31T11:10:18+08:00",
-  "generated_at_text": "2026-12-31 11:10:18",
+  "generated_at": "2026-12-31T12:10:13+08:00",
+  "generated_at_text": "2026-12-31 12:10:13",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 7,
+  "arrival_count": 6,
   "flights": [
-    {
-      "flight_number": "AE1264",
-      "registration": "B-16858",
-      "aircraft": "AT76",
-      "origin": "KNH",
-      "destination": "TSA",
-      "route": "KNH ➔ TSA",
-      "eta_time": "2026-12-31 11:26",
-      "arr_ts": 1798687618,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/824123_1796300365.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16858"
-    },
     {
       "flight_number": "CI702",
       "registration": "B-18311",
@@ -24,8 +12,8 @@
       "origin": "MNL",
       "destination": "TPE",
       "route": "MNL ➔ TPE",
-      "eta_time": "2026-12-31 13:05",
-      "arr_ts": 1798693500,
+      "eta_time": "2026-12-31 13:04",
+      "arr_ts": 1798693497,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
@@ -36,8 +24,8 @@
       "origin": "GMP",
       "destination": "KHH",
       "route": "GMP ➔ KHH",
-      "eta_time": "2026-12-31 14:10",
-      "arr_ts": 1798697400,
+      "eta_time": "2026-12-31 14:27",
+      "arr_ts": 1798698437,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -60,8 +48,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2026-12-31 16:51",
-      "arr_ts": 1798707111,
+      "eta_time": "2026-12-31 17:05",
+      "arr_ts": 1798707908,
       "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
