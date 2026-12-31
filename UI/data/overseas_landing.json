@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-31T09:10:22+08:00",
-  "generated_at_text": "2026-12-31 09:10:22",
+  "generated_at": "2026-12-31T10:10:26+08:00",
+  "generated_at_text": "2026-12-31 10:10:26",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "arrival_count": 6,
   "flights": [
-    {
-      "flight_number": "KZ49",
-      "registration": "JA12KZ",
-      "aircraft": "B748",
-      "origin": "MXP",
-      "destination": "NRT",
-      "route": "MXP ➔ NRT",
-      "eta_time": "2026-12-31 09:20",
-      "arr_ts": 1798680025,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/707151_1794844732.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja12kz"
-    },
     {
       "flight_number": "BR198",
       "registration": "B-17812",
@@ -24,22 +12,10 @@
       "origin": "TPE",
       "destination": "NRT",
       "route": "TPE ➔ NRT",
-      "eta_time": "2026-12-31 11:55",
-      "arr_ts": 1798689300,
+      "eta_time": "2026-12-31 11:49",
+      "arr_ts": 1798688965,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
-    },
-    {
-      "flight_number": "5Y4312",
-      "registration": "N747BC",
-      "aircraft": "BLCF",
-      "origin": "ANC",
-      "destination": "NGO",
-      "route": "ANC ➔ NGO",
-      "eta_time": "2026-12-31 14:11",
-      "arr_ts": 1798697460,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1077745_1795701996.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/n747bc"
     },
     {
       "flight_number": "JL57",
@@ -48,8 +24,8 @@
       "origin": "SFO",
       "destination": "NRT",
       "route": "SFO ➔ NRT",
-      "eta_time": "2026-12-31 14:54",
-      "arr_ts": 1798700059,
+      "eta_time": "2026-12-31 15:02",
+      "arr_ts": 1798700545,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     },
@@ -60,10 +36,34 @@
       "origin": "HNL",
       "destination": "HND",
       "route": "HNL ➔ HND",
-      "eta_time": "2026-12-31 15:33",
-      "arr_ts": 1798702427,
+      "eta_time": "2026-12-31 15:35",
+      "arr_ts": 1798702538,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
+    },
+    {
+      "flight_number": "NH848",
+      "registration": "JA923A",
+      "aircraft": "B789",
+      "origin": "BKK",
+      "destination": "HND",
+      "route": "BKK ➔ HND",
+      "eta_time": "2026-12-31 15:55",
+      "arr_ts": 1798703700,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
+    },
+    {
+      "flight_number": "5Y4312",
+      "registration": "N747BC",
+      "aircraft": "BLCF",
+      "origin": "ANC",
+      "destination": "NGO",
+      "route": "ANC ➔ NGO",
+      "eta_time": "2026-12-31 17:44",
+      "arr_ts": 1798710250,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1077745_1795701996.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/n747bc"
     },
     {
       "flight_number": "NH125",
@@ -72,8 +72,8 @@
       "origin": "LAX",
       "destination": "HND",
       "route": "LAX ➔ HND",
-      "eta_time": "2026-12-31 19:49",
-      "arr_ts": 1798717755,
+      "eta_time": "2026-12-31 19:42",
+      "arr_ts": 1798717365,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     }
