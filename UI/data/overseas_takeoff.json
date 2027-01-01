@@ -1,11 +1,24 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-01T16:44:05+08:00",
-  "generated_at_text": "2027-01-01 16:44:05",
+  "generated_at": "2027-01-01T16:54:51+08:00",
+  "generated_at_text": "2027-01-01 16:54:51",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "NH12",
+      "registration": "JA784A",
+      "aircraft": "B77W",
+      "origin": "NRT",
+      "destination": "ORD",
+      "route": "NRT ➔ ORD",
+      "event_time": "2027-01-01 16:46",
+      "event_ts": 1798793160,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/2610514_1795956201.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA784A"
+    },
     {
       "direction": "takeoff",
       "flight_number": "JL921",
@@ -14,8 +27,8 @@
       "origin": "HND",
       "destination": "OKA",
       "route": "HND ➔ OKA",
-      "event_time": "2027-01-01 16:37",
-      "event_ts": 1798792620,
+      "event_time": "2027-01-01 16:47",
+      "event_ts": 1798793220,
       "image_url": "https://cdn.jetphotos.com/640cb/6/797080_1796647738.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA03XJ"
     }
