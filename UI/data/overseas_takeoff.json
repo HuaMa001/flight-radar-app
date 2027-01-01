@@ -1,11 +1,37 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-01T10:44:18+08:00",
-  "generated_at_text": "2027-01-01 10:44:18",
+  "generated_at": "2027-01-01T10:55:06+08:00",
+  "generated_at_text": "2027-01-01 10:55:06",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 1,
+  "flight_count": 3,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "GA875",
+      "registration": "PK-GPY",
+      "aircraft": "A333",
+      "origin": "HND",
+      "destination": "CGK",
+      "route": "HND ➔ CGK",
+      "event_time": "2027-01-01 10:47",
+      "event_ts": 1798771620,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/2521836_1796913399.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/PK-GPY"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "BC11",
+      "registration": "JA73AB",
+      "aircraft": "B738",
+      "origin": "HND",
+      "destination": "FUK",
+      "route": "HND ➔ FUK",
+      "event_time": "2027-01-01 11:00",
+      "event_ts": 1798772400,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/991260_1797114524.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA73AB"
+    },
     {
       "direction": "takeoff",
       "flight_number": "LH717",
