@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-02T06:54:53+08:00",
-  "generated_at_text": "2027-01-02 06:54:53",
+  "generated_at": "2027-01-02T07:05:35+08:00",
+  "generated_at_text": "2027-01-02 07:05:35",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "JL903",
-      "registration": "JA03XJ",
-      "aircraft": "A359",
+      "flight_number": "NH215",
+      "registration": "JA875A",
+      "aircraft": "B789",
       "origin": "HND",
-      "destination": "OKA",
-      "route": "HND ➔ OKA",
-      "event_time": "2027-01-02 06:45",
-      "event_ts": 1798843500,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/797080_1796647738.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA03XJ"
+      "destination": "CDG",
+      "route": "HND ➔ CDG",
+      "event_time": "2027-01-02 09:00",
+      "event_ts": 1798851600,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/625117_1796287631.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA875A"
     }
   ],
   "airports": [
