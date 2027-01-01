@@ -1,10 +1,47 @@
 {
-  "generated_at": "2027-01-01T20:09:07+08:00",
-  "generated_at_text": "2027-01-01 20:09:07",
+  "generated_at": "2027-01-01T21:10:14+08:00",
+  "generated_at_text": "2027-01-01 21:10:14",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 0,
-  "flights": [],
+  "arrival_count": 3,
+  "flights": [
+    {
+      "flight_number": "BC24",
+      "registration": "JA73AB",
+      "aircraft": "B738",
+      "origin": "FUK",
+      "destination": "HND",
+      "route": "FUK ➔ HND",
+      "eta_time": "2027-01-01 22:05",
+      "arr_ts": 1798812347,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja73ab"
+    },
+    {
+      "flight_number": "NU48",
+      "registration": "JA06RK",
+      "aircraft": "B738",
+      "origin": "OKA",
+      "destination": "NGO",
+      "route": "OKA ➔ NGO",
+      "eta_time": "2027-01-01 22:06",
+      "arr_ts": 1798812401,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1805073_1793986470.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja06rk"
+    },
+    {
+      "flight_number": "JL48",
+      "registration": "JA869J",
+      "aircraft": "B789",
+      "origin": "HEL",
+      "destination": "HND",
+      "route": "HEL ➔ HND",
+      "eta_time": "2027-01-02 13:25",
+      "arr_ts": 1798867500,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
