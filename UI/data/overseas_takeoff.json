@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-01T13:34:13+08:00",
-  "generated_at_text": "2027-01-01 13:34:13",
+  "generated_at": "2027-01-01T13:44:58+08:00",
+  "generated_at_text": "2027-01-01 13:44:58",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NZ94",
-      "registration": "ZK-NZE",
-      "aircraft": "B789",
-      "origin": "NRT",
-      "destination": "AKL",
-      "route": "NRT ➔ AKL",
-      "event_time": "2027-01-01 13:40",
-      "event_ts": 1798782000,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/571851_1796047450.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/ZK-NZE"
-    },
     {
       "direction": "takeoff",
       "flight_number": "BC519",

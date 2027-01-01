@@ -1,11 +1,24 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-01T13:34:13+08:00",
-  "generated_at_text": "2027-01-01 13:34:13",
+  "generated_at": "2027-01-01T13:44:58+08:00",
+  "generated_at_text": "2027-01-01 13:44:58",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 1,
+  "flight_count": 3,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "BR130",
+      "registration": "B-16715",
+      "aircraft": "B77W",
+      "origin": "TPE",
+      "destination": "KIX",
+      "route": "TPE ➔ KIX",
+      "event_time": "2027-01-01 13:36",
+      "event_ts": 1798781760,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1204056_1796365533.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-16715"
+    },
     {
       "direction": "takeoff",
       "flight_number": "CI527",
@@ -18,6 +31,19 @@
       "event_ts": 1798788300,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18311"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "CI176",
+      "registration": "B-18101",
+      "aircraft": "A21N",
+      "origin": "KHH",
+      "destination": "KIX",
+      "route": "KHH ➔ KIX",
+      "event_time": "2027-01-01 15:35",
+      "event_ts": 1798788900,
+      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18101"
     }
   ]
 }
