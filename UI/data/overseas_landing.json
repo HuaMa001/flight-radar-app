@@ -1,34 +1,10 @@
 {
-  "generated_at": "2027-01-01T22:10:07+08:00",
-  "generated_at_text": "2027-01-01 22:10:07",
+  "generated_at": "2027-01-01T23:10:04+08:00",
+  "generated_at_text": "2027-01-01 23:10:04",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 4,
+  "arrival_count": 2,
   "flights": [
-    {
-      "flight_number": "HD32",
-      "registration": "JA607A",
-      "aircraft": "B763",
-      "origin": "CTS",
-      "destination": "HND",
-      "route": "CTS ➔ HND",
-      "eta_time": "2027-01-01 22:54",
-      "arr_ts": 1798815296,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
-    },
-    {
-      "flight_number": "JL920",
-      "registration": "JA03XJ",
-      "aircraft": "A359",
-      "origin": "OKA",
-      "destination": "HND",
-      "route": "OKA ➔ HND",
-      "eta_time": "2027-01-01 23:10",
-      "arr_ts": 1798816241,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/797080_1796647738.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja03xj"
-    },
     {
       "flight_number": "XJ602",
       "registration": "HS-XTR",
