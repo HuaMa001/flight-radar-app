@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-01T11:43:51+08:00",
-  "generated_at_text": "2027-01-01 11:43:51",
+  "generated_at": "2027-01-01T11:54:51+08:00",
+  "generated_at_text": "2027-01-01 11:54:51",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "flight_count": 3,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "HD21",
-      "registration": "JA607A",
-      "aircraft": "B763",
+      "flight_number": "JL117",
+      "registration": "JA03XJ",
+      "aircraft": "A359",
       "origin": "HND",
-      "destination": "CTS",
-      "route": "HND ➔ CTS",
-      "event_time": "2027-01-01 11:37",
-      "event_ts": 1798774620,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/2507092_1796551107.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA607A"
+      "destination": "ITM",
+      "route": "HND ➔ ITM",
+      "event_time": "2027-01-01 11:48",
+      "event_ts": 1798775280,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/797080_1796647738.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA03XJ"
     },
     {
       "direction": "takeoff",
@@ -27,8 +27,8 @@
       "origin": "HND",
       "destination": "FRA",
       "route": "HND ➔ FRA",
-      "event_time": "2027-01-01 12:01",
-      "event_ts": 1798776060,
+      "event_time": "2027-01-01 11:51",
+      "event_ts": 1798775460,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1667644_1795574372.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/D-ABYS"
     },
