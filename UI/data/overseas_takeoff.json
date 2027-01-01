@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-01T21:55:00+08:00",
-  "generated_at_text": "2027-01-01 21:55:00",
+  "generated_at": "2027-01-01T22:05:13+08:00",
+  "generated_at_text": "2027-01-01 22:05:13",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "HND",
       "destination": "SYD",
       "route": "HND ➔ SYD",
-      "event_time": "2027-01-01 21:45",
-      "event_ts": 1798811100,
+      "event_time": "2027-01-01 22:03",
+      "event_ts": 1798812180,
       "image_url": "https://cdn.jetphotos.com/640cb/6/903156_1796042189.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA894A"
     }
