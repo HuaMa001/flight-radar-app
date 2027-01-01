@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-02T01:08:56+08:00",
-  "generated_at_text": "2027-01-02 01:08:56",
+  "generated_at": "2027-01-02T02:09:06+08:00",
+  "generated_at_text": "2027-01-02 02:09:06",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 5,
+  "arrival_count": 6,
   "flights": [
     {
       "flight_number": "IT603",
@@ -12,8 +12,8 @@
       "origin": "ICN",
       "destination": "TPE",
       "route": "ICN ➔ TPE",
-      "eta_time": "2027-01-02 02:07",
-      "arr_ts": 1798826869,
+      "eta_time": "2027-01-02 02:09",
+      "arr_ts": 1798826989,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
@@ -24,8 +24,8 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2027-01-02 04:35",
-      "arr_ts": 1798835719,
+      "eta_time": "2027-01-02 04:47",
+      "arr_ts": 1798836441,
       "image_url": "https://cdn.jetphotos.com/640cb/6/502214_1796459930.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
@@ -36,8 +36,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2027-01-02 05:07",
-      "arr_ts": 1798837635,
+      "eta_time": "2027-01-02 05:13",
+      "arr_ts": 1798838002,
       "image_url": "https://cdn.jetphotos.com/640cb/5/754179_1796371431.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
@@ -48,8 +48,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2027-01-02 05:07",
-      "arr_ts": 1798837659,
+      "eta_time": "2027-01-02 05:17",
+      "arr_ts": 1798838265,
       "image_url": "https://cdn.jetphotos.com/640cb/6/755201_1796218705.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
@@ -60,10 +60,22 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2027-01-02 05:13",
-      "arr_ts": 1798838026,
+      "eta_time": "2027-01-02 05:28",
+      "arr_ts": 1798838908,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
+    },
+    {
+      "flight_number": "AE992",
+      "registration": "B-18311",
+      "aircraft": "A333",
+      "origin": "XMN",
+      "destination": "TPE",
+      "route": "XMN ➔ TPE",
+      "eta_time": "2027-01-02 13:20",
+      "arr_ts": 1798867200,
+      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     }
   ]
 }
