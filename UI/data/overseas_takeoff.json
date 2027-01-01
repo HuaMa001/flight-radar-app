@@ -1,38 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-01T16:23:54+08:00",
-  "generated_at_text": "2027-01-01 16:23:54",
+  "generated_at": "2027-01-01T16:33:57+08:00",
+  "generated_at_text": "2027-01-01 16:33:57",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 2,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH12",
-      "registration": "JA784A",
-      "aircraft": "B77W",
-      "origin": "NRT",
-      "destination": "ORD",
-      "route": "NRT ➔ ORD",
-      "event_time": "2027-01-01 16:15",
-      "event_ts": 1798791300,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/2610514_1795956201.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA784A"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "JL62",
-      "registration": "JA861J",
-      "aircraft": "B789",
-      "origin": "NRT",
-      "destination": "LAX",
-      "route": "NRT ➔ LAX",
-      "event_time": "2027-01-01 16:20",
-      "event_ts": 1798791600,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA861J"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
