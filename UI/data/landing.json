@@ -1,10 +1,22 @@
 {
-  "generated_at": "2027-01-01T10:10:10+08:00",
-  "generated_at_text": "2027-01-01 10:10:10",
+  "generated_at": "2027-01-01T11:08:58+08:00",
+  "generated_at_text": "2027-01-01 11:08:58",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 2,
+  "arrival_count": 6,
   "flights": [
+    {
+      "flight_number": "AE7901",
+      "registration": "B-16858",
+      "aircraft": "AT76",
+      "origin": "TSA",
+      "destination": "LZN",
+      "route": "TSA ➔ LZN",
+      "eta_time": "2027-01-01 11:32",
+      "arr_ts": 1798774333,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/824123_1796300365.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16858"
+    },
     {
       "flight_number": "CI702",
       "registration": "B-18311",
@@ -18,6 +30,30 @@
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
     {
+      "flight_number": "BR177",
+      "registration": "B-17812",
+      "aircraft": "B78X",
+      "origin": "KIX",
+      "destination": "TPE",
+      "route": "KIX ➔ TPE",
+      "eta_time": "2027-01-01 13:26",
+      "arr_ts": 1798781182,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
+    },
+    {
+      "flight_number": "CI165",
+      "registration": "B-18101",
+      "aircraft": "A21N",
+      "origin": "ICN",
+      "destination": "KHH",
+      "route": "ICN ➔ KHH",
+      "eta_time": "2027-01-01 14:15",
+      "arr_ts": 1798784100,
+      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
       "flight_number": "CV9364",
       "registration": "LX-VCC",
       "aircraft": "B748",
@@ -28,6 +64,18 @@
       "arr_ts": 1798794600,
       "image_url": "https://t.plnspttrs.net/22577/2016137_a000fd05d5_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/lx-vcc"
+    },
+    {
+      "flight_number": "CI21",
+      "registration": "B-18916",
+      "aircraft": "A359",
+      "origin": "SEA",
+      "destination": "TPE",
+      "route": "SEA ➔ TPE",
+      "eta_time": "2027-01-02 05:20",
+      "arr_ts": 1798838400,
+      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     }
   ]
 }
