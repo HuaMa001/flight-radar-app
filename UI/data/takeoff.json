@@ -1,23 +1,9 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-02T00:25:06+08:00",
-  "generated_at_text": "2027-01-02 00:25:06",
+  "generated_at": "2027-01-02T00:34:00+08:00",
+  "generated_at_text": "2027-01-02 00:34:00",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "BR28",
-      "registration": "B-16715",
-      "aircraft": "B77W",
-      "origin": "TPE",
-      "destination": "SFO",
-      "route": "TPE ➔ SFO",
-      "event_time": "2027-01-02 00:22",
-      "event_ts": 1798820520,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1204056_1796365533.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-16715"
-    }
-  ]
+  "flight_count": 0,
+  "flights": []
 }
