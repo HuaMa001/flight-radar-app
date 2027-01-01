@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-02T07:35:10+08:00",
-  "generated_at_text": "2027-01-02 07:35:10",
+  "generated_at": "2027-01-02T07:45:04+08:00",
+  "generated_at_text": "2027-01-02 07:45:04",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "flight_count": 4,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "VN581",
-      "registration": "VN-A327",
-      "aircraft": "A321",
-      "origin": "KHH",
-      "destination": "SGN",
-      "route": "KHH ➔ SGN",
-      "event_time": "2027-01-02 07:30",
-      "event_ts": 1798846200,
-      "image_url": "https://t.plnspttrs.net/27321/2025057_783dcdb24c_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/VN-A327"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI781",
@@ -27,8 +14,8 @@
       "origin": "TPE",
       "destination": "SGN",
       "route": "TPE ➔ SGN",
-      "event_time": "2027-01-02 07:42",
-      "event_ts": 1798846920,
+      "event_time": "2027-01-02 07:57",
+      "event_ts": 1798847820,
       "image_url": "https://t.plnspttrs.net/31625/2021956_c3f8909e99_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18918"
     },
@@ -40,8 +27,8 @@
       "origin": "TPE",
       "destination": "KIX",
       "route": "TPE ➔ KIX",
-      "event_time": "2027-01-02 08:15",
-      "event_ts": 1798848900,
+      "event_time": "2027-01-02 08:11",
+      "event_ts": 1798848660,
       "image_url": "https://t.plnspttrs.net/47069/2021962_1f18392385_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18007"
     },
@@ -57,6 +44,19 @@
       "event_ts": 1798850400,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18311"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "CI100",
+      "registration": "B-18916",
+      "aircraft": "A359",
+      "origin": "TPE",
+      "destination": "NRT",
+      "route": "TPE ➔ NRT",
+      "event_time": "2027-01-02 09:40",
+      "event_ts": 1798854000,
+      "image_url": "https://t.plnspttrs.net/46170/2028662_1013671826_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18916"
     }
   ]
 }
