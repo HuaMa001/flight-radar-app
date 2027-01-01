@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-02T06:45:00+08:00",
-  "generated_at_text": "2027-01-02 06:45:00",
+  "generated_at": "2027-01-02T06:54:53+08:00",
+  "generated_at_text": "2027-01-02 06:54:53",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NU43",
-      "registration": "JA06RK",
-      "aircraft": "B738",
-      "origin": "NGO",
-      "destination": "OKA",
-      "route": "NGO ➔ OKA",
-      "event_time": "2027-01-02 06:39",
-      "event_ts": 1798843140,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/2281904_1796380274.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA06RK"
-    },
     {
       "direction": "takeoff",
       "flight_number": "JL903",
