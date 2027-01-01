@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T03:10:15+08:00",
-  "generated_at_text": "2027-01-02 03:10:15",
+  "generated_at": "2027-01-02T04:09:17+08:00",
+  "generated_at_text": "2027-01-02 04:09:17",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "arrival_count": 6,
@@ -12,22 +12,10 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2027-01-02 05:00",
-      "arr_ts": 1798837225,
+      "eta_time": "2027-01-02 05:04",
+      "arr_ts": 1798837452,
       "image_url": "https://cdn.jetphotos.com/640cb/6/502214_1796459930.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
-    },
-    {
-      "flight_number": "CI68",
-      "registration": "B-18918",
-      "aircraft": "A359",
-      "origin": "PRG",
-      "destination": "TPE",
-      "route": "PRG ➔ TPE",
-      "eta_time": "2027-01-02 05:15",
-      "arr_ts": 1798838157,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/754179_1796371431.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
     {
       "flight_number": "CI7",
@@ -36,10 +24,22 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2027-01-02 05:24",
-      "arr_ts": 1798838674,
+      "eta_time": "2027-01-02 05:35",
+      "arr_ts": 1798839308,
       "image_url": "https://cdn.jetphotos.com/640cb/6/755201_1796218705.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
+    },
+    {
+      "flight_number": "CI68",
+      "registration": "B-18918",
+      "aircraft": "A359",
+      "origin": "PRG",
+      "destination": "TPE",
+      "route": "PRG ➔ TPE",
+      "eta_time": "2027-01-02 05:40",
+      "arr_ts": 1798839646,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/754179_1796371431.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
     {
       "flight_number": "BR15",
@@ -48,8 +48,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2027-01-02 05:35",
-      "arr_ts": 1798839302,
+      "eta_time": "2027-01-02 05:43",
+      "arr_ts": 1798839832,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
