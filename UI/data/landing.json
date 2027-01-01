@@ -1,46 +1,10 @@
 {
-  "generated_at": "2027-01-02T05:10:16+08:00",
-  "generated_at_text": "2027-01-02 05:10:16",
+  "generated_at": "2027-01-02T06:09:52+08:00",
+  "generated_at_text": "2027-01-02 06:09:52",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "arrival_count": 5,
   "flights": [
-    {
-      "flight_number": "CI7",
-      "registration": "B-18007",
-      "aircraft": "B77W",
-      "origin": "LAX",
-      "destination": "TPE",
-      "route": "LAX ➔ TPE",
-      "eta_time": "2027-01-02 05:33",
-      "arr_ts": 1798839190,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/755201_1796218705.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
-    },
-    {
-      "flight_number": "CI68",
-      "registration": "B-18918",
-      "aircraft": "A359",
-      "origin": "PRG",
-      "destination": "TPE",
-      "route": "PRG ➔ TPE",
-      "eta_time": "2027-01-02 05:36",
-      "arr_ts": 1798839381,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/754179_1796371431.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
-    },
-    {
-      "flight_number": "BR15",
-      "registration": "B-16706",
-      "aircraft": "B77W",
-      "origin": "LAX",
-      "destination": "TPE",
-      "route": "LAX ➔ TPE",
-      "eta_time": "2027-01-02 05:49",
-      "arr_ts": 1798840174,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
-    },
     {
       "flight_number": "AE992",
       "registration": "B-18311",
@@ -64,6 +28,42 @@
       "arr_ts": 1798870200,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
+    },
+    {
+      "flight_number": "CI157",
+      "registration": "B-18007",
+      "aircraft": "B77W",
+      "origin": "KIX",
+      "destination": "TPE",
+      "route": "KIX ➔ TPE",
+      "eta_time": "2027-01-02 15:00",
+      "arr_ts": 1798873200,
+      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
+    },
+    {
+      "flight_number": "CI782",
+      "registration": "B-18918",
+      "aircraft": "A359",
+      "origin": "SGN",
+      "destination": "TPE",
+      "route": "SGN ➔ TPE",
+      "eta_time": "2027-01-02 15:15",
+      "arr_ts": 1798874100,
+      "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
+    },
+    {
+      "flight_number": "CI101",
+      "registration": "B-18916",
+      "aircraft": "A359",
+      "origin": "NRT",
+      "destination": "TPE",
+      "route": "NRT ➔ TPE",
+      "eta_time": "2027-01-02 17:45",
+      "arr_ts": 1798883100,
+      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     }
   ]
 }
