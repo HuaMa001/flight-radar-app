@@ -1,23 +1,9 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-01T20:23:52+08:00",
-  "generated_at_text": "2027-01-01 20:23:52",
+  "generated_at": "2027-01-01T20:35:08+08:00",
+  "generated_at_text": "2027-01-01 20:35:08",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "IT602",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "TPE",
-      "destination": "ICN",
-      "route": "TPE ➔ ICN",
-      "event_time": "2027-01-01 20:22",
-      "event_ts": 1798806120,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1861938_1796837813.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-50033"
-    }
-  ]
+  "flight_count": 0,
+  "flights": []
 }
