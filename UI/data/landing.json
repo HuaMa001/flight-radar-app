@@ -1,34 +1,10 @@
 {
-  "generated_at": "2027-01-01T09:10:06+08:00",
-  "generated_at_text": "2027-01-01 09:10:06",
+  "generated_at": "2027-01-01T10:10:10+08:00",
+  "generated_at_text": "2027-01-01 10:10:10",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 5,
+  "arrival_count": 2,
   "flights": [
-    {
-      "flight_number": "AE365",
-      "registration": "B-16868",
-      "aircraft": "AT76",
-      "origin": "TSA",
-      "destination": "MZG",
-      "route": "TSA ➔ MZG",
-      "eta_time": "2027-01-01 09:20",
-      "arr_ts": 1798766455,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
-    },
-    {
-      "flight_number": "AE1262",
-      "registration": "B-16858",
-      "aircraft": "AT76",
-      "origin": "KNH",
-      "destination": "TSA",
-      "route": "KNH ➔ TSA",
-      "eta_time": "2027-01-01 10:01",
-      "arr_ts": 1798768874,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/824123_1796300365.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16858"
-    },
     {
       "flight_number": "CI702",
       "registration": "B-18311",
@@ -40,18 +16,6 @@
       "arr_ts": 1798779900,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
-    },
-    {
-      "flight_number": "CI165",
-      "registration": "B-18101",
-      "aircraft": "A21N",
-      "origin": "ICN",
-      "destination": "KHH",
-      "route": "ICN ➔ KHH",
-      "eta_time": "2027-01-01 14:15",
-      "arr_ts": 1798784100,
-      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
     {
       "flight_number": "CV9364",

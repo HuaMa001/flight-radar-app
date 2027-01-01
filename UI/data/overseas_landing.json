@@ -1,34 +1,10 @@
 {
-  "generated_at": "2027-01-01T09:10:06+08:00",
-  "generated_at_text": "2027-01-01 09:10:06",
+  "generated_at": "2027-01-01T10:10:10+08:00",
+  "generated_at_text": "2027-01-01 10:10:10",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "arrival_count": 11,
   "flights": [
-    {
-      "flight_number": "LH716",
-      "registration": "D-ABYS",
-      "aircraft": "B748",
-      "origin": "FRA",
-      "destination": "HND",
-      "route": "FRA ➔ HND",
-      "eta_time": "2027-01-01 09:31",
-      "arr_ts": 1798767083,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1667644_1795574372.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abys"
-    },
-    {
-      "flight_number": "BC4",
-      "registration": "JA73AB",
-      "aircraft": "B738",
-      "origin": "FUK",
-      "destination": "HND",
-      "route": "FUK ➔ HND",
-      "eta_time": "2027-01-01 10:00",
-      "arr_ts": 1798768813,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja73ab"
-    },
     {
       "flight_number": "HD14",
       "registration": "JA607A",
@@ -36,8 +12,8 @@
       "origin": "CTS",
       "destination": "HND",
       "route": "CTS ➔ HND",
-      "eta_time": "2027-01-01 10:10",
-      "arr_ts": 1798769438,
+      "eta_time": "2027-01-01 10:11",
+      "arr_ts": 1798769503,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
     },
@@ -48,10 +24,34 @@
       "origin": "SDJ",
       "destination": "NGO",
       "route": "SDJ ➔ NGO",
-      "eta_time": "2027-01-01 10:13",
-      "arr_ts": 1798769595,
+      "eta_time": "2027-01-01 10:22",
+      "arr_ts": 1798770166,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1386409_1796737034.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja461a"
+    },
+    {
+      "flight_number": "JL112",
+      "registration": "JA03XJ",
+      "aircraft": "A359",
+      "origin": "ITM",
+      "destination": "HND",
+      "route": "ITM ➔ HND",
+      "eta_time": "2027-01-01 10:40",
+      "arr_ts": 1798771221,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/797080_1796647738.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja03xj"
+    },
+    {
+      "flight_number": "JL308",
+      "registration": "JA15XJ",
+      "aircraft": "A359",
+      "origin": "FUK",
+      "destination": "HND",
+      "route": "FUK ➔ HND",
+      "eta_time": "2027-01-01 10:59",
+      "arr_ts": 1798772353,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
     },
     {
       "flight_number": "IT280",
@@ -60,8 +60,8 @@
       "origin": "KHH",
       "destination": "NRT",
       "route": "KHH ➔ NRT",
-      "eta_time": "2027-01-01 11:18",
-      "arr_ts": 1798773497,
+      "eta_time": "2027-01-01 11:15",
+      "arr_ts": 1798773343,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
     },
@@ -72,8 +72,8 @@
       "origin": "TPE",
       "destination": "NRT",
       "route": "TPE ➔ NRT",
-      "eta_time": "2027-01-01 11:42",
-      "arr_ts": 1798774963,
+      "eta_time": "2027-01-01 11:28",
+      "arr_ts": 1798774120,
       "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
@@ -85,7 +85,7 @@
       "destination": "NRT",
       "route": "SEA ➔ NRT",
       "eta_time": "2027-01-01 13:57",
-      "arr_ts": 1798783058,
+      "arr_ts": 1798783055,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     },
@@ -108,8 +108,8 @@
       "origin": "HNL",
       "destination": "HND",
       "route": "HNL ➔ HND",
-      "eta_time": "2027-01-01 15:38",
-      "arr_ts": 1798789098,
+      "eta_time": "2027-01-01 15:41",
+      "arr_ts": 1798789315,
       "image_url": "https://cdn.jetphotos.com/640cb/6/696330_1794909787.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja923a"
     },
@@ -120,8 +120,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2027-01-01 16:37",
-      "arr_ts": 1798792672,
+      "eta_time": "2027-01-01 16:40",
+      "arr_ts": 1798792828,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja871a"
     },
@@ -132,8 +132,8 @@
       "origin": "SYD",
       "destination": "HND",
       "route": "SYD ➔ HND",
-      "eta_time": "2027-01-01 19:15",
-      "arr_ts": 1798802100,
+      "eta_time": "2027-01-01 19:20",
+      "arr_ts": 1798802439,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
     }
