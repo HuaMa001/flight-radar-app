@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-01T20:54:56+08:00",
-  "generated_at_text": "2027-01-01 20:54:56",
+  "generated_at": "2027-01-01T21:05:12+08:00",
+  "generated_at_text": "2027-01-01 21:05:12",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "FX5153",
-      "registration": "N884FD",
-      "aircraft": "B77L",
-      "origin": "NRT",
-      "destination": "CAN",
-      "route": "NRT ➔ CAN",
-      "event_time": "2027-01-01 20:49",
-      "event_ts": 1798807792,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/870376_1797354296.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/N884FD"
+      "flight_number": "NH879",
+      "registration": "JA894A",
+      "aircraft": "B789",
+      "origin": "HND",
+      "destination": "SYD",
+      "route": "HND ➔ SYD",
+      "event_time": "2027-01-01 21:45",
+      "event_ts": 1798811100,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/903156_1796042189.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA894A"
     }
   ],
   "airports": [
