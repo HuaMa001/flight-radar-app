@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T23:10:04+08:00",
-  "generated_at_text": "2027-01-01 23:10:04",
+  "generated_at": "2027-01-02T00:09:04+08:00",
+  "generated_at_text": "2027-01-02 00:09:04",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 2,
+  "arrival_count": 3,
   "flights": [
     {
       "flight_number": "XJ602",
@@ -28,6 +28,18 @@
       "arr_ts": 1798867500,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
+    },
+    {
+      "flight_number": "NZ95",
+      "registration": "ZK-NZE",
+      "aircraft": "B789",
+      "origin": "AKL",
+      "destination": "NRT",
+      "route": "AKL ➔ NRT",
+      "eta_time": "2027-01-03 06:05",
+      "arr_ts": 1798927500,
+      "image_url": "https://t.plnspttrs.net/24009/2019667_bfc04fec87_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/zk-nze"
     }
   ],
   "airports": [
