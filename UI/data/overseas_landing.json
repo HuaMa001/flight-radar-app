@@ -1,22 +1,10 @@
 {
-  "generated_at": "2027-01-01T17:09:12+08:00",
-  "generated_at_text": "2027-01-01 17:09:12",
+  "generated_at": "2027-01-01T18:09:29+08:00",
+  "generated_at_text": "2027-01-01 18:09:29",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "arrival_count": 3,
   "flights": [
-    {
-      "flight_number": "NH568",
-      "registration": "JA614A",
-      "aircraft": "B763",
-      "origin": "KCZ",
-      "destination": "HND",
-      "route": "KCZ ➔ HND",
-      "eta_time": "2027-01-01 17:39",
-      "arr_ts": 1798796379,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
-    },
     {
       "flight_number": "JL514",
       "registration": "JA15XJ",
@@ -24,10 +12,22 @@
       "origin": "CTS",
       "destination": "HND",
       "route": "CTS ➔ HND",
-      "eta_time": "2027-01-01 18:05",
-      "arr_ts": 1798797925,
+      "eta_time": "2027-01-01 18:21",
+      "arr_ts": 1798798894,
       "image_url": "https://cdn.jetphotos.com/640cb/6/881214_1794403343.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja15xj"
+    },
+    {
+      "flight_number": "NH682",
+      "registration": "JA609A",
+      "aircraft": "B763",
+      "origin": "HIJ",
+      "destination": "HND",
+      "route": "HIJ ➔ HND",
+      "eta_time": "2027-01-01 18:48",
+      "arr_ts": 1798800503,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1725454_1795267745.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja609a"
     },
     {
       "flight_number": "NH890",
@@ -36,8 +36,8 @@
       "origin": "SYD",
       "destination": "HND",
       "route": "SYD ➔ HND",
-      "eta_time": "2027-01-01 19:09",
-      "arr_ts": 1798801781,
+      "eta_time": "2027-01-01 19:13",
+      "arr_ts": 1798802005,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
     }

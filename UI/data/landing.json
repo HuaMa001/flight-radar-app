@@ -1,58 +1,10 @@
 {
-  "generated_at": "2027-01-01T17:09:12+08:00",
-  "generated_at_text": "2027-01-01 17:09:12",
+  "generated_at": "2027-01-01T18:09:29+08:00",
+  "generated_at_text": "2027-01-01 18:09:29",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 11,
+  "arrival_count": 9,
   "flights": [
-    {
-      "flight_number": "IT201",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "NRT",
-      "destination": "TPE",
-      "route": "NRT ➔ TPE",
-      "eta_time": "2027-01-01 17:09",
-      "arr_ts": 1798794566,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1861938_1796837813.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
-    },
-    {
-      "flight_number": "CV9364",
-      "registration": "LX-VCC",
-      "aircraft": "B748",
-      "origin": "LUX",
-      "destination": "TPE",
-      "route": "LUX ➔ TPE",
-      "eta_time": "2027-01-01 17:10",
-      "arr_ts": 1798794600,
-      "image_url": "https://t.plnspttrs.net/22577/2016137_a000fd05d5_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/lx-vcc"
-    },
-    {
-      "flight_number": "JX801",
-      "registration": "B-58554",
-      "aircraft": "A35K",
-      "origin": "NRT",
-      "destination": "TPE",
-      "route": "NRT ➔ TPE",
-      "eta_time": "2027-01-01 17:10",
-      "arr_ts": 1798794653,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
-    },
-    {
-      "flight_number": "AE374",
-      "registration": "B-16868",
-      "aircraft": "AT76",
-      "origin": "MZG",
-      "destination": "TSA",
-      "route": "MZG ➔ TSA",
-      "eta_time": "2027-01-01 17:42",
-      "arr_ts": 1798796521,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
-    },
     {
       "flight_number": "JX803",
       "registration": "B-58553",
@@ -60,10 +12,22 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2027-01-01 19:06",
-      "arr_ts": 1798801608,
+      "eta_time": "2027-01-01 19:07",
+      "arr_ts": 1798801641,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
+    },
+    {
+      "flight_number": "CV9364",
+      "registration": "LX-VCC",
+      "aircraft": "B748",
+      "origin": "NQZ",
+      "destination": "TPE",
+      "route": "NQZ ➔ TPE",
+      "eta_time": "2027-01-01 20:21",
+      "arr_ts": 1798806085,
+      "image_url": "https://t.plnspttrs.net/22577/2016137_a000fd05d5_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/lx-vcc"
     },
     {
       "flight_number": "CI528",
@@ -76,6 +40,18 @@
       "arr_ts": 1798806600,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
+    },
+    {
+      "flight_number": "BR129",
+      "registration": "B-16715",
+      "aircraft": "B77W",
+      "origin": "KIX",
+      "destination": "TPE",
+      "route": "KIX ➔ TPE",
+      "eta_time": "2027-01-01 20:31",
+      "arr_ts": 1798806693,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     },
     {
       "flight_number": "CI177",
@@ -96,8 +72,8 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2027-01-02 04:14",
-      "arr_ts": 1798834495,
+      "eta_time": "2027-01-02 04:13",
+      "arr_ts": 1798834419,
       "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
@@ -108,8 +84,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2027-01-02 04:39",
-      "arr_ts": 1798835998,
+      "eta_time": "2027-01-02 04:42",
+      "arr_ts": 1798836144,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
@@ -120,8 +96,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2027-01-02 04:44",
-      "arr_ts": 1798836257,
+      "eta_time": "2027-01-02 04:48",
+      "arr_ts": 1798836517,
       "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
@@ -132,8 +108,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2027-01-02 05:25",
-      "arr_ts": 1798838700,
+      "eta_time": "2027-01-02 05:12",
+      "arr_ts": 1798837930,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     }
