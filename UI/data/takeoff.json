@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-02T06:35:02+08:00",
-  "generated_at_text": "2027-01-02 06:35:02",
+  "generated_at": "2027-01-02T06:45:00+08:00",
+  "generated_at_text": "2027-01-02 06:45:00",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 2,
+  "flight_count": 5,
   "flights": [
     {
       "direction": "takeoff",
@@ -21,6 +21,19 @@
     },
     {
       "direction": "takeoff",
+      "flight_number": "VN581",
+      "registration": "VN-A327",
+      "aircraft": "A321",
+      "origin": "KHH",
+      "destination": "SGN",
+      "route": "KHH ➔ SGN",
+      "event_time": "2027-01-02 07:30",
+      "event_ts": 1798846200,
+      "image_url": "https://t.plnspttrs.net/27321/2025057_783dcdb24c_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/VN-A327"
+    },
+    {
+      "direction": "takeoff",
       "flight_number": "CI781",
       "registration": "B-18918",
       "aircraft": "A359",
@@ -31,6 +44,32 @@
       "event_ts": 1798846800,
       "image_url": "https://t.plnspttrs.net/31625/2021956_c3f8909e99_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18918"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "CI156",
+      "registration": "B-18007",
+      "aircraft": "B77W",
+      "origin": "TPE",
+      "destination": "KIX",
+      "route": "TPE ➔ KIX",
+      "event_time": "2027-01-02 08:15",
+      "event_ts": 1798848900,
+      "image_url": "https://t.plnspttrs.net/47069/2021962_1f18392385_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18007"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "AE991",
+      "registration": "B-18311",
+      "aircraft": "A333",
+      "origin": "TPE",
+      "destination": "XMN",
+      "route": "TPE ➔ XMN",
+      "event_time": "2027-01-02 08:40",
+      "event_ts": 1798850400,
+      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18311"
     }
   ]
 }
