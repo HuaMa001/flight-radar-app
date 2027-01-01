@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-01T11:54:51+08:00",
-  "generated_at_text": "2027-01-01 11:54:51",
+  "generated_at": "2027-01-01T12:05:20+08:00",
+  "generated_at_text": "2027-01-01 12:05:20",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 3,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
@@ -14,23 +14,10 @@
       "origin": "HND",
       "destination": "ITM",
       "route": "HND ➔ ITM",
-      "event_time": "2027-01-01 11:48",
-      "event_ts": 1798775280,
+      "event_time": "2027-01-01 11:58",
+      "event_ts": 1798775880,
       "image_url": "https://cdn.jetphotos.com/640cb/6/797080_1796647738.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA03XJ"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "LH717",
-      "registration": "D-ABYS",
-      "aircraft": "B748",
-      "origin": "HND",
-      "destination": "FRA",
-      "route": "HND ➔ FRA",
-      "event_time": "2027-01-01 11:51",
-      "event_ts": 1798775460,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1667644_1795574372.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/D-ABYS"
     },
     {
       "direction": "takeoff",
