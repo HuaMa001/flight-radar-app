@@ -1,22 +1,10 @@
 {
-  "generated_at": "2027-01-02T04:09:17+08:00",
-  "generated_at_text": "2027-01-02 04:09:17",
+  "generated_at": "2027-01-02T05:10:16+08:00",
+  "generated_at_text": "2027-01-02 05:10:16",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 6,
+  "arrival_count": 5,
   "flights": [
-    {
-      "flight_number": "CI21",
-      "registration": "B-18916",
-      "aircraft": "A359",
-      "origin": "SEA",
-      "destination": "TPE",
-      "route": "SEA ➔ TPE",
-      "eta_time": "2027-01-02 05:04",
-      "arr_ts": 1798837452,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/502214_1796459930.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
-    },
     {
       "flight_number": "CI7",
       "registration": "B-18007",
@@ -24,8 +12,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2027-01-02 05:35",
-      "arr_ts": 1798839308,
+      "eta_time": "2027-01-02 05:33",
+      "arr_ts": 1798839190,
       "image_url": "https://cdn.jetphotos.com/640cb/6/755201_1796218705.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
@@ -36,8 +24,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2027-01-02 05:40",
-      "arr_ts": 1798839646,
+      "eta_time": "2027-01-02 05:36",
+      "arr_ts": 1798839381,
       "image_url": "https://cdn.jetphotos.com/640cb/5/754179_1796371431.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
@@ -48,8 +36,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2027-01-02 05:43",
-      "arr_ts": 1798839832,
+      "eta_time": "2027-01-02 05:49",
+      "arr_ts": 1798840174,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },

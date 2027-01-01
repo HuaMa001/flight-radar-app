@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-02T04:09:17+08:00",
-  "generated_at_text": "2027-01-02 04:09:17",
+  "generated_at": "2027-01-02T05:10:16+08:00",
+  "generated_at_text": "2027-01-02 05:10:16",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 6,
+  "arrival_count": 7,
   "flights": [
     {
       "flight_number": "GA874",
@@ -12,8 +12,8 @@
       "origin": "CGK",
       "destination": "HND",
       "route": "CGK ➔ HND",
-      "eta_time": "2027-01-02 07:34",
-      "arr_ts": 1798846472,
+      "eta_time": "2027-01-02 07:37",
+      "arr_ts": 1798846664,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1638577_1794880734.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/pk-gpy"
     },
@@ -24,8 +24,8 @@
       "origin": "DMK",
       "destination": "NRT",
       "route": "DMK ➔ NRT",
-      "eta_time": "2027-01-02 09:24",
-      "arr_ts": 1798853071,
+      "eta_time": "2027-01-02 09:07",
+      "arr_ts": 1798852060,
       "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-xtr"
     },
@@ -36,8 +36,8 @@
       "origin": "HEL",
       "destination": "HND",
       "route": "HEL ➔ HND",
-      "eta_time": "2027-01-02 13:37",
-      "arr_ts": 1798868236,
+      "eta_time": "2027-01-02 13:18",
+      "arr_ts": 1798867125,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1891783_1791903143.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja869j"
     },
@@ -48,8 +48,8 @@
       "origin": "LAX",
       "destination": "NRT",
       "route": "LAX ➔ NRT",
-      "eta_time": "2027-01-02 15:40",
-      "arr_ts": 1798875600,
+      "eta_time": "2027-01-02 15:15",
+      "arr_ts": 1798874126,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     },
@@ -60,10 +60,22 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2027-01-02 16:55",
-      "arr_ts": 1798880100,
+      "eta_time": "2027-01-02 16:31",
+      "arr_ts": 1798878673,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
+    },
+    {
+      "flight_number": "NH111",
+      "registration": "JA784A",
+      "aircraft": "B77W",
+      "origin": "ORD",
+      "destination": "HND",
+      "route": "ORD ➔ HND",
+      "eta_time": "2027-01-02 20:10",
+      "arr_ts": 1798891800,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     },
     {
       "flight_number": "NZ95",
