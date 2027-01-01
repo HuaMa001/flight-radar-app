@@ -1,22 +1,10 @@
 {
-  "generated_at": "2027-01-02T02:09:06+08:00",
-  "generated_at_text": "2027-01-02 02:09:06",
+  "generated_at": "2027-01-02T03:10:15+08:00",
+  "generated_at_text": "2027-01-02 03:10:15",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "arrival_count": 6,
   "flights": [
-    {
-      "flight_number": "IT603",
-      "registration": "B-50033",
-      "aircraft": "A20N",
-      "origin": "ICN",
-      "destination": "TPE",
-      "route": "ICN ➔ TPE",
-      "eta_time": "2027-01-02 02:09",
-      "arr_ts": 1798826989,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2191117_1795217446.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50033"
-    },
     {
       "flight_number": "CI21",
       "registration": "B-18916",
@@ -24,8 +12,8 @@
       "origin": "SEA",
       "destination": "TPE",
       "route": "SEA ➔ TPE",
-      "eta_time": "2027-01-02 04:47",
-      "arr_ts": 1798836441,
+      "eta_time": "2027-01-02 05:00",
+      "arr_ts": 1798837225,
       "image_url": "https://cdn.jetphotos.com/640cb/6/502214_1796459930.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
@@ -36,8 +24,8 @@
       "origin": "PRG",
       "destination": "TPE",
       "route": "PRG ➔ TPE",
-      "eta_time": "2027-01-02 05:13",
-      "arr_ts": 1798838002,
+      "eta_time": "2027-01-02 05:15",
+      "arr_ts": 1798838157,
       "image_url": "https://cdn.jetphotos.com/640cb/5/754179_1796371431.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
@@ -48,8 +36,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2027-01-02 05:17",
-      "arr_ts": 1798838265,
+      "eta_time": "2027-01-02 05:24",
+      "arr_ts": 1798838674,
       "image_url": "https://cdn.jetphotos.com/640cb/6/755201_1796218705.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
@@ -60,8 +48,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2027-01-02 05:28",
-      "arr_ts": 1798838908,
+      "eta_time": "2027-01-02 05:35",
+      "arr_ts": 1798839302,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1374473_1795988895.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
@@ -76,6 +64,18 @@
       "arr_ts": 1798867200,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
+    },
+    {
+      "flight_number": "CI185",
+      "registration": "B-18101",
+      "aircraft": "A21N",
+      "origin": "GMP",
+      "destination": "KHH",
+      "route": "GMP ➔ KHH",
+      "eta_time": "2027-01-02 14:10",
+      "arr_ts": 1798870200,
+      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     }
   ]
 }
