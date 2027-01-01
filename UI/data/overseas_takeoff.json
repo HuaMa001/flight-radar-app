@@ -1,23 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-02T06:23:52+08:00",
-  "generated_at_text": "2027-01-02 06:23:52",
+  "generated_at": "2027-01-02T06:35:02+08:00",
+  "generated_at_text": "2027-01-02 06:35:02",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "BC101",
-      "registration": "JA73AB",
+      "flight_number": "NU43",
+      "registration": "JA06RK",
       "aircraft": "B738",
-      "origin": "HND",
-      "destination": "UKB",
-      "route": "HND ➔ UKB",
-      "event_time": "2027-01-02 06:30",
-      "event_ts": 1798842600,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/991260_1797114524.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA73AB"
+      "origin": "NGO",
+      "destination": "OKA",
+      "route": "NGO ➔ OKA",
+      "event_time": "2027-01-02 06:28",
+      "event_ts": 1798842480,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/2281904_1796380274.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA06RK"
     }
   ],
   "airports": [
