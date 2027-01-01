@@ -1,10 +1,10 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-01T09:53:52+08:00",
-  "generated_at_text": "2027-01-01 09:53:52",
+  "generated_at": "2027-01-01T10:05:07+08:00",
+  "generated_at_text": "2027-01-01 10:05:07",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
     {
       "direction": "takeoff",
@@ -14,10 +14,23 @@
       "origin": "HND",
       "destination": "FRA",
       "route": "HND ➔ FRA",
-      "event_time": "2027-01-01 09:50",
-      "event_ts": 1798768200,
+      "event_time": "2027-01-01 09:57",
+      "event_ts": 1798768620,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA880A"
+    },
+    {
+      "direction": "takeoff",
+      "flight_number": "LH717",
+      "registration": "D-ABYS",
+      "aircraft": "B748",
+      "origin": "HND",
+      "destination": "FRA",
+      "route": "HND ➔ FRA",
+      "event_time": "2027-01-01 12:01",
+      "event_ts": 1798776060,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1667644_1795574372.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/D-ABYS"
     }
   ],
   "airports": [
