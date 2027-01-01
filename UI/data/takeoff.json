@@ -1,9 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-01T20:35:08+08:00",
-  "generated_at_text": "2027-01-01 20:35:08",
+  "generated_at": "2027-01-01T20:43:57+08:00",
+  "generated_at_text": "2027-01-01 20:43:57",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 0,
-  "flights": []
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "CV9365",
+      "registration": "LX-VCC",
+      "aircraft": "B748",
+      "origin": "TPE",
+      "destination": "GYD",
+      "route": "TPE ➔ GYD",
+      "event_time": "2027-01-01 22:35",
+      "event_ts": 1798814100,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1196953_1796203207.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/LX-VCC"
+    }
+  ]
 }
