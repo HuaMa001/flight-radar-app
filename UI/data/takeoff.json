@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-02T07:05:35+08:00",
-  "generated_at_text": "2027-01-02 07:05:35",
+  "generated_at": "2027-01-02T07:16:19+08:00",
+  "generated_at_text": "2027-01-02 07:16:19",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "flight_count": 5,
@@ -14,8 +14,8 @@
       "origin": "KHH",
       "destination": "GMP",
       "route": "KHH ➔ GMP",
-      "event_time": "2027-01-02 07:20",
-      "event_ts": 1798845600,
+      "event_time": "2027-01-02 07:29",
+      "event_ts": 1798846140,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18101"
     },
@@ -40,8 +40,8 @@
       "origin": "TPE",
       "destination": "SGN",
       "route": "TPE ➔ SGN",
-      "event_time": "2027-01-02 07:40",
-      "event_ts": 1798846800,
+      "event_time": "2027-01-02 07:42",
+      "event_ts": 1798846920,
       "image_url": "https://t.plnspttrs.net/31625/2021956_c3f8909e99_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18918"
     },
