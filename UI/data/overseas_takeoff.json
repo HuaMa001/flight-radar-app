@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-01T13:54:52+08:00",
-  "generated_at_text": "2027-01-01 13:54:52",
+  "generated_at": "2027-01-01T14:05:10+08:00",
+  "generated_at_text": "2027-01-01 14:05:10",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH565",
-      "registration": "JA614A",
-      "aircraft": "B763",
-      "origin": "HND",
-      "destination": "KCZ",
-      "route": "HND ➔ KCZ",
-      "event_time": "2027-01-01 13:50",
-      "event_ts": 1798782600,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/794296_1796984193.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA614A"
-    },
     {
       "direction": "takeoff",
       "flight_number": "BC519",
