@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-01T13:24:52+08:00",
-  "generated_at_text": "2027-01-01 13:24:52",
+  "generated_at": "2027-01-01T13:34:13+08:00",
+  "generated_at_text": "2027-01-01 13:34:13",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "flight_count": 2,
@@ -14,9 +14,9 @@
       "origin": "NRT",
       "destination": "AKL",
       "route": "NRT ➔ AKL",
-      "event_time": "2027-01-01 13:30",
-      "event_ts": 1798781400,
-      "image_url": "https://t.plnspttrs.net/24009/2019667_bfc04fec87_280.jpg",
+      "event_time": "2027-01-01 13:40",
+      "event_ts": 1798782000,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/571851_1796047450.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/ZK-NZE"
     },
     {
