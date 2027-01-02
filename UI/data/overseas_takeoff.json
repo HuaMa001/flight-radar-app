@@ -1,25 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-02T21:24:58+08:00",
-  "generated_at_text": "2027-01-02 21:24:58",
+  "generated_at": "2027-01-02T21:35:01+08:00",
+  "generated_at_text": "2027-01-02 21:35:01",
   "timezone": "Asia/Taipei",
   "monitor_count": 144,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH186",
-      "registration": "JA894A",
-      "aircraft": "B789",
-      "origin": "HND",
-      "destination": "HNL",
-      "route": "HND ➔ HNL",
-      "event_time": "2027-01-02 21:15",
-      "event_ts": 1798895700,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/903156_1796042189.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA894A"
-    }
-  ],
+  "flight_count": 0,
+  "flights": [],
   "airports": [
     "HND",
     "NGO",
