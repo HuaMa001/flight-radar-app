@@ -1,9 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-02T11:24:52+08:00",
-  "generated_at_text": "2027-01-02 11:24:52",
+  "generated_at": "2027-01-02T11:35:01+08:00",
+  "generated_at_text": "2027-01-02 11:35:01",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 0,
-  "flights": []
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "AE337",
+      "registration": "B-16858",
+      "aircraft": "AT76",
+      "origin": "KHH",
+      "destination": "MZG",
+      "route": "KHH ➔ MZG",
+      "event_time": "2027-01-02 11:40",
+      "event_ts": 1798861200,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/380124_1797347407.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/B-16858"
+    }
+  ]
 }
