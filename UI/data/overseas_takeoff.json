@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-02T15:14:50+08:00",
-  "generated_at_text": "2027-01-02 15:14:50",
+  "generated_at": "2027-01-02T15:24:52+08:00",
+  "generated_at_text": "2027-01-02 15:24:52",
   "timezone": "Asia/Taipei",
   "monitor_count": 144,
   "flight_count": 1,
@@ -14,8 +14,8 @@
       "origin": "HND",
       "destination": "DEL",
       "route": "HND ➔ DEL",
-      "event_time": "2027-01-02 15:12",
-      "event_ts": 1798873920,
+      "event_time": "2027-01-02 15:19",
+      "event_ts": 1798874340,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1451510_1796920195.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/JA869J"
     }
