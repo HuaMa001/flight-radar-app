@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-02T10:15:13+08:00",
-  "generated_at_text": "2027-01-02 10:15:13",
+  "generated_at": "2027-01-02T10:24:55+08:00",
+  "generated_at_text": "2027-01-02 10:24:55",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "NH793",
-      "registration": "JA614A",
-      "aircraft": "B763",
-      "origin": "HND",
-      "destination": "OIT",
-      "route": "HND ➔ OIT",
-      "event_time": "2027-01-02 10:06",
-      "event_ts": 1798855560,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/794296_1796984193.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/JA614A"
-    },
     {
       "direction": "takeoff",
       "flight_number": "XJ603",
