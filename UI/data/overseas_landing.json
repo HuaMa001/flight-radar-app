@@ -1,34 +1,10 @@
 {
-  "generated_at": "2027-01-02T16:41:00+08:00",
-  "generated_at_text": "2027-01-02 16:41:00",
+  "generated_at": "2027-01-02T17:11:06+08:00",
+  "generated_at_text": "2027-01-02 17:11:06",
   "timezone": "Asia/Taipei",
   "monitor_count": 144,
-  "arrival_count": 8,
+  "arrival_count": 6,
   "flights": [
-    {
-      "flight_number": "NU44",
-      "registration": "JA05RK",
-      "aircraft": "B738",
-      "origin": "OKA",
-      "destination": "NGO",
-      "route": "OKA ➔ NGO",
-      "eta_time": "2027-01-02 16:55",
-      "arr_ts": 1798880100,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/2166300_1793648738.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja05rk"
-    },
-    {
-      "flight_number": "NH224",
-      "registration": "JA880A",
-      "aircraft": "B789",
-      "origin": "FRA",
-      "destination": "HND",
-      "route": "FRA ➔ HND",
-      "eta_time": "2027-01-02 16:55",
-      "arr_ts": 1798880100,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
-    },
     {
       "flight_number": "IT202",
       "registration": "B-50005",
@@ -37,7 +13,7 @@
       "destination": "NRT",
       "route": "TPE ➔ NRT",
       "eta_time": "2027-01-02 17:10",
-      "arr_ts": 1798881039,
+      "arr_ts": 1798881012,
       "image_url": "https://cdn.jetphotos.com/640cb/6/2231320_1796163843.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50005"
     },
@@ -48,8 +24,8 @@
       "origin": "CTS",
       "destination": "HND",
       "route": "CTS ➔ HND",
-      "eta_time": "2027-01-02 17:55",
-      "arr_ts": 1798883743,
+      "eta_time": "2027-01-02 17:57",
+      "arr_ts": 1798883869,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
     },
@@ -61,7 +37,7 @@
       "destination": "HND",
       "route": "SYD ➔ HND",
       "eta_time": "2027-01-02 19:34",
-      "arr_ts": 1798889691,
+      "arr_ts": 1798889656,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
     },
