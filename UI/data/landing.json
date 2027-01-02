@@ -1,21 +1,33 @@
 {
-  "generated_at": "2027-01-02T17:40:04+08:00",
-  "generated_at_text": "2027-01-02 17:40:04",
+  "generated_at": "2027-01-02T18:11:19+08:00",
+  "generated_at_text": "2027-01-02 18:11:19",
   "timezone": "Asia/Taipei",
   "monitor_count": 144,
-  "arrival_count": 7,
+  "arrival_count": 8,
   "flights": [
     {
-      "flight_number": "AE374",
-      "registration": "B-16868",
+      "flight_number": "NU307",
+      "registration": "JA06RK",
+      "aircraft": "B738",
+      "origin": "OKA",
+      "destination": "TPE",
+      "route": "OKA ➔ TPE",
+      "eta_time": "2027-01-02 18:34",
+      "arr_ts": 1798886081,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1805073_1793986470.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja06rk"
+    },
+    {
+      "flight_number": "AE395",
+      "registration": "B-16859",
       "aircraft": "AT76",
-      "origin": "MZG",
-      "destination": "TSA",
-      "route": "MZG ➔ TSA",
-      "eta_time": "2027-01-02 17:50",
-      "arr_ts": 1798883459,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
+      "origin": "TSA",
+      "destination": "TTT",
+      "route": "TSA ➔ TTT",
+      "eta_time": "2027-01-02 18:45",
+      "arr_ts": 1798886749,
+      "image_url": "https://t.plnspttrs.net/27364/1871273_e998abf17e_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16859"
     },
     {
       "flight_number": "CI101",
@@ -24,8 +36,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2027-01-02 18:43",
-      "arr_ts": 1798886602,
+      "eta_time": "2027-01-02 18:53",
+      "arr_ts": 1798887203,
       "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
     },
@@ -36,8 +48,8 @@
       "origin": "SIN",
       "destination": "TPE",
       "route": "SIN ➔ TPE",
-      "eta_time": "2027-01-02 20:07",
-      "arr_ts": 1798891656,
+      "eta_time": "2027-01-02 20:04",
+      "arr_ts": 1798891454,
       "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
     },
@@ -84,8 +96,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2027-01-03 05:29",
-      "arr_ts": 1798925358,
+      "eta_time": "2027-01-03 05:37",
+      "arr_ts": 1798925848,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     }
