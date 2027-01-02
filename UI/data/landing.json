@@ -1,58 +1,10 @@
 {
-  "generated_at": "2027-01-02T15:11:01+08:00",
-  "generated_at_text": "2027-01-02 15:11:01",
+  "generated_at": "2027-01-02T15:40:10+08:00",
+  "generated_at_text": "2027-01-02 15:40:10",
   "timezone": "Asia/Taipei",
   "monitor_count": 144,
-  "arrival_count": 10,
+  "arrival_count": 8,
   "flights": [
-    {
-      "flight_number": "SL382",
-      "registration": "HS-LUY",
-      "aircraft": "B738",
-      "origin": "DMK",
-      "destination": "TPE",
-      "route": "DMK ➔ TPE",
-      "eta_time": "2027-01-02 15:10",
-      "arr_ts": 1798873800,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/1029094_1794398507.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-luy"
-    },
-    {
-      "flight_number": "CI157",
-      "registration": "B-18007",
-      "aircraft": "B77W",
-      "origin": "KIX",
-      "destination": "TPE",
-      "route": "KIX ➔ TPE",
-      "eta_time": "2027-01-02 15:14",
-      "arr_ts": 1798874057,
-      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
-    },
-    {
-      "flight_number": "AE341",
-      "registration": "B-16858",
-      "aircraft": "AT76",
-      "origin": "KHH",
-      "destination": "MZG",
-      "route": "KHH ➔ MZG",
-      "eta_time": "2027-01-02 15:18",
-      "arr_ts": 1798874307,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/824123_1796300365.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16858"
-    },
-    {
-      "flight_number": "CI782",
-      "registration": "B-18918",
-      "aircraft": "A359",
-      "origin": "SGN",
-      "destination": "TPE",
-      "route": "SGN ➔ TPE",
-      "eta_time": "2027-01-02 15:35",
-      "arr_ts": 1798875329,
-      "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
-    },
     {
       "flight_number": "BR131",
       "registration": "B-17812",
@@ -60,10 +12,22 @@
       "origin": "KIX",
       "destination": "TPE",
       "route": "KIX ➔ TPE",
-      "eta_time": "2027-01-02 15:41",
-      "arr_ts": 1798875667,
+      "eta_time": "2027-01-02 15:45",
+      "arr_ts": 1798875911,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
+    },
+    {
+      "flight_number": "AE373",
+      "registration": "B-16868",
+      "aircraft": "AT76",
+      "origin": "TSA",
+      "destination": "MZG",
+      "route": "TSA ➔ MZG",
+      "eta_time": "2027-01-02 16:12",
+      "arr_ts": 1798877550,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
     },
     {
       "flight_number": "JX801",
@@ -72,8 +36,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2027-01-02 17:11",
-      "arr_ts": 1798881103,
+      "eta_time": "2027-01-02 17:16",
+      "arr_ts": 1798881409,
       "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
@@ -84,10 +48,22 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2027-01-02 18:11",
-      "arr_ts": 1798884717,
+      "eta_time": "2027-01-02 18:26",
+      "arr_ts": 1798885584,
       "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
+    },
+    {
+      "flight_number": "CI504",
+      "registration": "B-18007",
+      "aircraft": "B77W",
+      "origin": "PVG",
+      "destination": "TPE",
+      "route": "PVG ➔ TPE",
+      "eta_time": "2027-01-02 21:55",
+      "arr_ts": 1798898100,
+      "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
     {
       "flight_number": "CI177",
