@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T20:40:58+08:00",
-  "generated_at_text": "2027-01-02 20:40:58",
+  "generated_at": "2027-01-02T21:09:00+08:00",
+  "generated_at_text": "2027-01-02 21:09:00",
   "timezone": "Asia/Taipei",
   "monitor_count": 144,
   "arrival_count": 5,
@@ -12,8 +12,8 @@
       "origin": "AKL",
       "destination": "NRT",
       "route": "AKL ➔ NRT",
-      "eta_time": "2027-01-03 05:44",
-      "arr_ts": 1798926274,
+      "eta_time": "2027-01-03 05:41",
+      "arr_ts": 1798926098,
       "image_url": "https://t.plnspttrs.net/24009/2019667_bfc04fec87_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/zk-nze"
     },
@@ -24,8 +24,8 @@
       "origin": "CVG",
       "destination": "NRT",
       "route": "CVG ➔ NRT",
-      "eta_time": "2027-01-03 06:40",
-      "arr_ts": 1798929647,
+      "eta_time": "2027-01-03 06:41",
+      "arr_ts": 1798929711,
       "image_url": "https://cdn.jetphotos.com/640cb/6/654788_1793872918.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n794ck"
     },

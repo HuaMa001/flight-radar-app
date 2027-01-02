@@ -1,22 +1,10 @@
 {
-  "generated_at": "2027-01-02T20:40:58+08:00",
-  "generated_at_text": "2027-01-02 20:40:58",
+  "generated_at": "2027-01-02T21:09:00+08:00",
+  "generated_at_text": "2027-01-02 21:09:00",
   "timezone": "Asia/Taipei",
   "monitor_count": 144,
   "arrival_count": 7,
   "flights": [
-    {
-      "flight_number": "AE396",
-      "registration": "B-16859",
-      "aircraft": "AT76",
-      "origin": "TTT",
-      "destination": "TSA",
-      "route": "TTT ➔ TSA",
-      "eta_time": "2027-01-02 20:38",
-      "arr_ts": 1798893517,
-      "image_url": "https://t.plnspttrs.net/27364/1871273_e998abf17e_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16859"
-    },
     {
       "flight_number": "CI504",
       "registration": "B-18007",
@@ -24,8 +12,8 @@
       "origin": "PVG",
       "destination": "TPE",
       "route": "PVG ➔ TPE",
-      "eta_time": "2027-01-02 21:47",
-      "arr_ts": 1798897664,
+      "eta_time": "2027-01-02 21:48",
+      "arr_ts": 1798897704,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
     },
@@ -36,8 +24,8 @@
       "origin": "PVG",
       "destination": "TPE",
       "route": "PVG ➔ TPE",
-      "eta_time": "2027-01-02 21:53",
-      "arr_ts": 1798898038,
+      "eta_time": "2027-01-02 22:05",
+      "arr_ts": 1798898738,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
@@ -48,8 +36,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2027-01-02 22:49",
-      "arr_ts": 1798901370,
+      "eta_time": "2027-01-02 22:59",
+      "arr_ts": 1798901998,
       "image_url": "https://cdn.jetphotos.com/640cb/6/2231320_1796163843.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50005"
     },
@@ -60,8 +48,8 @@
       "origin": "KIX",
       "destination": "KHH",
       "route": "KIX ➔ KHH",
-      "eta_time": "2027-01-02 23:01",
-      "arr_ts": 1798902071,
+      "eta_time": "2027-01-02 23:04",
+      "arr_ts": 1798902259,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -73,7 +61,7 @@
       "destination": "TPE",
       "route": "SFO ➔ TPE",
       "eta_time": "2027-01-03 05:02",
-      "arr_ts": 1798923720,
+      "arr_ts": 1798923749,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1204056_1796365533.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     },
@@ -84,10 +72,22 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2027-01-03 05:24",
-      "arr_ts": 1798925070,
+      "eta_time": "2027-01-03 05:25",
+      "arr_ts": 1798925109,
       "image_url": "https://cdn.jetphotos.com/640cb/5/391502_1797140848.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
+    },
+    {
+      "flight_number": "CI151",
+      "registration": "B-18311",
+      "aircraft": "A333",
+      "origin": "NGO",
+      "destination": "TPE",
+      "route": "NGO ➔ TPE",
+      "eta_time": "2027-01-03 12:15",
+      "arr_ts": 1798949700,
+      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     }
   ]
 }
