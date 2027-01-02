@@ -1,11 +1,25 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-02T12:43:51+08:00",
-  "generated_at_text": "2027-01-02 12:43:51",
+  "generated_at": "2027-01-02T12:55:09+08:00",
+  "generated_at_text": "2027-01-02 12:55:09",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "BC519",
+      "registration": "未知",
+      "aircraft": "737",
+      "origin": "HND",
+      "destination": "OKA",
+      "route": "HND ➔ OKA",
+      "event_time": "2027-01-02 14:45",
+      "event_ts": 1798872300,
+      "image_url": null,
+      "fr24_url": "https://www.flightradar24.com/BC519"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
