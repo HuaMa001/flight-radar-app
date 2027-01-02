@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-02T09:54:52+08:00",
-  "generated_at_text": "2027-01-02 09:54:52",
+  "generated_at": "2027-01-02T10:05:26+08:00",
+  "generated_at_text": "2027-01-02 10:05:26",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "AE366",
-      "registration": "B-16868",
-      "aircraft": "AT76",
-      "origin": "MZG",
-      "destination": "TSA",
-      "route": "MZG ➔ TSA",
-      "event_time": "2027-01-02 09:54",
-      "event_ts": 1798854840,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1567872_1796827497.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-16868"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI100",
