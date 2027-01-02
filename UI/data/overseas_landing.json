@@ -1,22 +1,10 @@
 {
-  "generated_at": "2027-01-02T14:11:17+08:00",
-  "generated_at_text": "2027-01-02 14:11:17",
+  "generated_at": "2027-01-02T14:40:22+08:00",
+  "generated_at_text": "2027-01-02 14:40:22",
   "timezone": "Asia/Taipei",
-  "monitor_count": 139,
-  "arrival_count": 7,
+  "monitor_count": 143,
+  "arrival_count": 6,
   "flights": [
-    {
-      "flight_number": "NH796",
-      "registration": "JA614A",
-      "aircraft": "B763",
-      "origin": "OIT",
-      "destination": "HND",
-      "route": "OIT ➔ HND",
-      "eta_time": "2027-01-02 14:09",
-      "arr_ts": 1798870157,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
-    },
     {
       "flight_number": "JL61",
       "registration": "JA861J",
@@ -24,8 +12,8 @@
       "origin": "LAX",
       "destination": "NRT",
       "route": "LAX ➔ NRT",
-      "eta_time": "2027-01-02 15:32",
-      "arr_ts": 1798875172,
+      "eta_time": "2027-01-02 15:36",
+      "arr_ts": 1798875372,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1252069_1793462906.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja861j"
     },
@@ -36,8 +24,8 @@
       "origin": "FRA",
       "destination": "HND",
       "route": "FRA ➔ HND",
-      "eta_time": "2027-01-02 16:31",
-      "arr_ts": 1798878666,
+      "eta_time": "2027-01-02 16:32",
+      "arr_ts": 1798878750,
       "image_url": "https://cdn.jetphotos.com/640cb/5/688219_1793547032.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja880a"
     },
@@ -48,8 +36,8 @@
       "origin": "SYD",
       "destination": "HND",
       "route": "SYD ➔ HND",
-      "eta_time": "2027-01-02 19:41",
-      "arr_ts": 1798890091,
+      "eta_time": "2027-01-02 19:42",
+      "arr_ts": 1798890173,
       "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
     },

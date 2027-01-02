@@ -1,33 +1,21 @@
 {
-  "generated_at": "2027-01-02T14:11:17+08:00",
-  "generated_at_text": "2027-01-02 14:11:17",
+  "generated_at": "2027-01-02T14:40:22+08:00",
+  "generated_at_text": "2027-01-02 14:40:22",
   "timezone": "Asia/Taipei",
-  "monitor_count": 139,
-  "arrival_count": 10,
+  "monitor_count": 143,
+  "arrival_count": 9,
   "flights": [
     {
-      "flight_number": "CI185",
-      "registration": "B-18101",
-      "aircraft": "A21N",
-      "origin": "GMP",
-      "destination": "KHH",
-      "route": "GMP ➔ KHH",
-      "eta_time": "2027-01-02 14:28",
-      "arr_ts": 1798871284,
-      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
-    },
-    {
-      "flight_number": "AE2066",
-      "registration": "B-16868",
-      "aircraft": "AT76",
-      "origin": "KNH",
-      "destination": "TSA",
-      "route": "KNH ➔ TSA",
-      "eta_time": "2027-01-02 14:28",
-      "arr_ts": 1798871331,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
+      "flight_number": "MH366",
+      "registration": "9M-MTO",
+      "aircraft": "A333",
+      "origin": "KUL",
+      "destination": "TPE",
+      "route": "KUL ➔ TPE",
+      "eta_time": "2027-01-02 14:42",
+      "arr_ts": 1798872131,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/800163_1796182779.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/9m-mto"
     },
     {
       "flight_number": "5Y8576",
@@ -36,8 +24,8 @@
       "origin": "ICN",
       "destination": "TPE",
       "route": "ICN ➔ TPE",
-      "eta_time": "2027-01-02 14:31",
-      "arr_ts": 1798871493,
+      "eta_time": "2027-01-02 14:45",
+      "arr_ts": 1798872341,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1757904_1795143431.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n453pa"
     },
@@ -48,22 +36,10 @@
       "origin": "KIX",
       "destination": "TPE",
       "route": "KIX ➔ TPE",
-      "eta_time": "2027-01-02 15:01",
-      "arr_ts": 1798873291,
+      "eta_time": "2027-01-02 15:06",
+      "arr_ts": 1798873586,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
-    },
-    {
-      "flight_number": "CI782",
-      "registration": "B-18918",
-      "aircraft": "A359",
-      "origin": "SGN",
-      "destination": "TPE",
-      "route": "SGN ➔ TPE",
-      "eta_time": "2027-01-02 15:37",
-      "arr_ts": 1798875429,
-      "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
     {
       "flight_number": "BR131",
@@ -72,8 +48,8 @@
       "origin": "KIX",
       "destination": "TPE",
       "route": "KIX ➔ TPE",
-      "eta_time": "2027-01-02 15:42",
-      "arr_ts": 1798875733,
+      "eta_time": "2027-01-02 15:40",
+      "arr_ts": 1798875617,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
@@ -84,8 +60,8 @@
       "origin": "NRT",
       "destination": "TPE",
       "route": "NRT ➔ TPE",
-      "eta_time": "2027-01-02 16:51",
-      "arr_ts": 1798879879,
+      "eta_time": "2027-01-02 17:04",
+      "arr_ts": 1798880645,
       "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
@@ -100,6 +76,18 @@
       "arr_ts": 1798883100,
       "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
+    },
+    {
+      "flight_number": "CI177",
+      "registration": "B-18101",
+      "aircraft": "A21N",
+      "origin": "KIX",
+      "destination": "KHH",
+      "route": "KIX ➔ KHH",
+      "eta_time": "2027-01-02 22:45",
+      "arr_ts": 1798901100,
+      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
     {
       "flight_number": "JX1",
