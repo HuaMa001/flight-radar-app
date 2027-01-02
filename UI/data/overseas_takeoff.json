@@ -1,11 +1,25 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-02T20:46:01+08:00",
-  "generated_at_text": "2027-01-02 20:46:01",
+  "generated_at": "2027-01-02T20:54:54+08:00",
+  "generated_at_text": "2027-01-02 20:54:54",
   "timezone": "Asia/Taipei",
   "monitor_count": 144,
-  "flight_count": 0,
-  "flights": [],
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "NH207",
+      "registration": "JA871A",
+      "aircraft": "B789",
+      "origin": "HND",
+      "destination": "MXP",
+      "route": "HND ➔ MXP",
+      "event_time": "2027-01-02 20:50",
+      "event_ts": 1798894200,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1889520_1796063677.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA871A"
+    }
+  ],
   "airports": [
     "HND",
     "NGO",
