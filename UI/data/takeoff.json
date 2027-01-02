@@ -1,11 +1,24 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-02T16:05:16+08:00",
-  "generated_at_text": "2027-01-02 16:05:16",
+  "generated_at": "2027-01-02T16:15:22+08:00",
+  "generated_at_text": "2027-01-02 16:15:22",
   "timezone": "Asia/Taipei",
   "monitor_count": 144,
-  "flight_count": 2,
+  "flight_count": 3,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "SL382",
+      "registration": "HS-LUY",
+      "aircraft": "B738",
+      "origin": "TPE",
+      "destination": "OKA",
+      "route": "TPE ➔ OKA",
+      "event_time": "2027-01-02 16:10",
+      "event_ts": 1798877400,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1029094_1794398507.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/HS-LUY"
+    },
     {
       "direction": "takeoff",
       "flight_number": "CI503",
