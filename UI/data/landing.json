@@ -1,22 +1,10 @@
 {
-  "generated_at": "2027-01-02T22:39:50+08:00",
-  "generated_at_text": "2027-01-02 22:39:50",
+  "generated_at": "2027-01-02T23:11:20+08:00",
+  "generated_at_text": "2027-01-02 23:11:20",
   "timezone": "Asia/Taipei",
   "monitor_count": 144,
-  "arrival_count": 5,
+  "arrival_count": 4,
   "flights": [
-    {
-      "flight_number": "CI177",
-      "registration": "B-18101",
-      "aircraft": "A21N",
-      "origin": "KIX",
-      "destination": "KHH",
-      "route": "KIX ➔ KHH",
-      "eta_time": "2027-01-02 23:06",
-      "arr_ts": 1798902373,
-      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
-    },
     {
       "flight_number": "BR27",
       "registration": "B-16715",
@@ -36,8 +24,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2027-01-03 05:41",
-      "arr_ts": 1798926115,
+      "eta_time": "2027-01-03 05:36",
+      "arr_ts": 1798925794,
       "image_url": "https://cdn.jetphotos.com/640cb/5/391502_1797140848.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
