@@ -1,11 +1,24 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-02T09:15:20+08:00",
-  "generated_at_text": "2027-01-02 09:15:20",
+  "generated_at": "2027-01-02T09:25:10+08:00",
+  "generated_at_text": "2027-01-02 09:25:10",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 1,
+  "flight_count": 2,
   "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "NH215",
+      "registration": "JA875A",
+      "aircraft": "B789",
+      "origin": "HND",
+      "destination": "CDG",
+      "route": "HND ➔ CDG",
+      "event_time": "2027-01-02 09:21",
+      "event_ts": 1798852860,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/625117_1796287631.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/JA875A"
+    },
     {
       "direction": "takeoff",
       "flight_number": "XJ603",
