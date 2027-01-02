@@ -1,7 +1,7 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-02T08:24:04+08:00",
-  "generated_at_text": "2027-01-02 08:24:04",
+  "generated_at": "2027-01-02T08:35:14+08:00",
+  "generated_at_text": "2027-01-02 08:35:14",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
   "flight_count": 1,
@@ -14,9 +14,9 @@
       "origin": "HND",
       "destination": "CDG",
       "route": "HND ➔ CDG",
-      "event_time": "2027-01-02 09:00",
-      "event_ts": 1798851600,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/625117_1796287631.jpg?v=0",
+      "event_time": "2027-01-02 08:50",
+      "event_ts": 1798851000,
+      "image_url": "https://t.plnspttrs.net/14479/1974418_6ad4d9a9ca_280.jpg",
       "fr24_url": "https://www.flightradar24.com/JA875A"
     }
   ],
