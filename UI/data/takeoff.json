@@ -1,9 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-02T13:24:59+08:00",
-  "generated_at_text": "2027-01-02 13:24:59",
+  "generated_at": "2027-01-02T13:35:16+08:00",
+  "generated_at_text": "2027-01-02 13:35:16",
   "timezone": "Asia/Taipei",
-  "monitor_count": 137,
-  "flight_count": 0,
-  "flights": []
+  "monitor_count": 138,
+  "flight_count": 1,
+  "flights": [
+    {
+      "direction": "takeoff",
+      "flight_number": "CI176",
+      "registration": "B-18101",
+      "aircraft": "A21N",
+      "origin": "KHH",
+      "destination": "KIX",
+      "route": "KHH ➔ KIX",
+      "event_time": "2027-01-02 15:35",
+      "event_ts": 1798875300,
+      "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/B-18101"
+    }
+  ]
 }
