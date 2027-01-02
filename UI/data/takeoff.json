@@ -1,23 +1,9 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-02T17:34:03+08:00",
-  "generated_at_text": "2027-01-02 17:34:03",
+  "generated_at": "2027-01-02T17:44:54+08:00",
+  "generated_at_text": "2027-01-02 17:44:54",
   "timezone": "Asia/Taipei",
   "monitor_count": 144,
-  "flight_count": 1,
-  "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "5Y8577",
-      "registration": "N453PA",
-      "aircraft": "B744",
-      "origin": "TPE",
-      "destination": "ANC",
-      "route": "TPE ➔ ANC",
-      "event_time": "2027-01-02 17:32",
-      "event_ts": 1798882320,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1566301_1796633264.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/N453PA"
-    }
-  ]
+  "flight_count": 0,
+  "flights": []
 }
