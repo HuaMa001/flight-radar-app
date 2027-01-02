@@ -1,22 +1,10 @@
 {
-  "generated_at": "2027-01-02T17:11:06+08:00",
-  "generated_at_text": "2027-01-02 17:11:06",
+  "generated_at": "2027-01-02T17:40:04+08:00",
+  "generated_at_text": "2027-01-02 17:40:04",
   "timezone": "Asia/Taipei",
   "monitor_count": 144,
-  "arrival_count": 6,
+  "arrival_count": 7,
   "flights": [
-    {
-      "flight_number": "IT202",
-      "registration": "B-50005",
-      "aircraft": "A320",
-      "origin": "TPE",
-      "destination": "NRT",
-      "route": "TPE ➔ NRT",
-      "eta_time": "2027-01-02 17:10",
-      "arr_ts": 1798881012,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/2231320_1796163843.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50005"
-    },
     {
       "flight_number": "HD28",
       "registration": "JA607A",
@@ -24,10 +12,34 @@
       "origin": "CTS",
       "destination": "HND",
       "route": "CTS ➔ HND",
-      "eta_time": "2027-01-02 17:57",
-      "arr_ts": 1798883869,
+      "eta_time": "2027-01-02 17:52",
+      "arr_ts": 1798883542,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1055335_1795275983.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja607a"
+    },
+    {
+      "flight_number": "BC764",
+      "registration": "JA73AB",
+      "aircraft": "B738",
+      "origin": "CTS",
+      "destination": "NGO",
+      "route": "CTS ➔ NGO",
+      "eta_time": "2027-01-02 18:56",
+      "arr_ts": 1798887379,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja73ab"
+    },
+    {
+      "flight_number": "CI150",
+      "registration": "B-18311",
+      "aircraft": "A333",
+      "origin": "TPE",
+      "destination": "NGO",
+      "route": "TPE ➔ NGO",
+      "eta_time": "2027-01-02 19:30",
+      "arr_ts": 1798889444,
+      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
     {
       "flight_number": "NH890",
@@ -36,9 +48,9 @@
       "origin": "SYD",
       "destination": "HND",
       "route": "SYD ➔ HND",
-      "eta_time": "2027-01-02 19:34",
-      "arr_ts": 1798889656,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
+      "eta_time": "2027-01-02 19:36",
+      "arr_ts": 1798889771,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/903156_1796042189.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
     },
     {
@@ -54,18 +66,6 @@
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     },
     {
-      "flight_number": "CI150",
-      "registration": "B-18311",
-      "aircraft": "A333",
-      "origin": "TPE",
-      "destination": "NGO",
-      "route": "TPE ➔ NGO",
-      "eta_time": "2027-01-02 19:50",
-      "arr_ts": 1798890600,
-      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
-    },
-    {
       "flight_number": "NZ95",
       "registration": "ZK-NZE",
       "aircraft": "B789",
@@ -76,6 +76,18 @@
       "arr_ts": 1798927500,
       "image_url": "https://t.plnspttrs.net/24009/2019667_bfc04fec87_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/zk-nze"
+    },
+    {
+      "flight_number": "K4206",
+      "registration": "N794CK",
+      "aircraft": "B77L",
+      "origin": "CVG",
+      "destination": "NRT",
+      "route": "CVG ➔ NRT",
+      "eta_time": "2027-01-03 06:33",
+      "arr_ts": 1798929180,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/654788_1793872918.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/n794ck"
     }
   ],
   "airports": [
