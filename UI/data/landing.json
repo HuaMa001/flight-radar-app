@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-02T18:11:19+08:00",
-  "generated_at_text": "2027-01-02 18:11:19",
+  "generated_at": "2027-01-02T18:38:51+08:00",
+  "generated_at_text": "2027-01-02 18:38:51",
   "timezone": "Asia/Taipei",
   "monitor_count": 144,
-  "arrival_count": 8,
+  "arrival_count": 10,
   "flights": [
     {
       "flight_number": "NU307",
@@ -12,8 +12,8 @@
       "origin": "OKA",
       "destination": "TPE",
       "route": "OKA ➔ TPE",
-      "eta_time": "2027-01-02 18:34",
-      "arr_ts": 1798886081,
+      "eta_time": "2027-01-02 18:40",
+      "arr_ts": 1798886400,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1805073_1793986470.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja06rk"
     },
@@ -24,8 +24,8 @@
       "origin": "TSA",
       "destination": "TTT",
       "route": "TSA ➔ TTT",
-      "eta_time": "2027-01-02 18:45",
-      "arr_ts": 1798886749,
+      "eta_time": "2027-01-02 18:47",
+      "arr_ts": 1798886836,
       "image_url": "https://t.plnspttrs.net/27364/1871273_e998abf17e_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16859"
     },
@@ -37,9 +37,21 @@
       "destination": "TPE",
       "route": "NRT ➔ TPE",
       "eta_time": "2027-01-02 18:53",
-      "arr_ts": 1798887203,
-      "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
+      "arr_ts": 1798887206,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/871329_1797431791.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
+    },
+    {
+      "flight_number": "SL383",
+      "registration": "HS-LUY",
+      "aircraft": "B738",
+      "origin": "OKA",
+      "destination": "TPE",
+      "route": "OKA ➔ TPE",
+      "eta_time": "2027-01-02 20:05",
+      "arr_ts": 1798891500,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1029094_1794398507.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-luy"
     },
     {
       "flight_number": "BR216",
@@ -48,10 +60,22 @@
       "origin": "SIN",
       "destination": "TPE",
       "route": "SIN ➔ TPE",
-      "eta_time": "2027-01-02 20:04",
-      "arr_ts": 1798891454,
+      "eta_time": "2027-01-02 20:05",
+      "arr_ts": 1798891528,
       "image_url": "https://cdn.jetphotos.com/640cb/6/820825_1793600913.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16706"
+    },
+    {
+      "flight_number": "IT203",
+      "registration": "B-50005",
+      "aircraft": "A320",
+      "origin": "NRT",
+      "destination": "TPE",
+      "route": "NRT ➔ TPE",
+      "eta_time": "2027-01-02 21:50",
+      "arr_ts": 1798897800,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/2231320_1796163843.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-50005"
     },
     {
       "flight_number": "CI504",
@@ -96,8 +120,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2027-01-03 05:37",
-      "arr_ts": 1798925848,
+      "eta_time": "2027-01-03 05:41",
+      "arr_ts": 1798926088,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     }

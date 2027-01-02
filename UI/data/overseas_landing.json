@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-02T18:11:19+08:00",
-  "generated_at_text": "2027-01-02 18:11:19",
+  "generated_at": "2027-01-02T18:38:51+08:00",
+  "generated_at_text": "2027-01-02 18:38:51",
   "timezone": "Asia/Taipei",
   "monitor_count": 144,
-  "arrival_count": 6,
+  "arrival_count": 10,
   "flights": [
     {
       "flight_number": "BC764",
@@ -12,10 +12,22 @@
       "origin": "CTS",
       "destination": "NGO",
       "route": "CTS ➔ NGO",
-      "eta_time": "2027-01-02 18:54",
-      "arr_ts": 1798887279,
+      "eta_time": "2027-01-02 18:56",
+      "arr_ts": 1798887403,
       "image_url": "https://cdn.jetphotos.com/640cb/5/1179765_1791931200.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja73ab"
+    },
+    {
+      "flight_number": "NH266",
+      "registration": "JA614A",
+      "aircraft": "B763",
+      "origin": "FUK",
+      "destination": "HND",
+      "route": "FUK ➔ HND",
+      "eta_time": "2027-01-02 19:10",
+      "arr_ts": 1798888200,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/600550_1793710364.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja614a"
     },
     {
       "flight_number": "NU44",
@@ -24,22 +36,10 @@
       "origin": "OKA",
       "destination": "NGO",
       "route": "OKA ➔ NGO",
-      "eta_time": "2027-01-02 19:16",
-      "arr_ts": 1798888562,
+      "eta_time": "2027-01-02 19:14",
+      "arr_ts": 1798888474,
       "image_url": "https://cdn.jetphotos.com/640cb/5/2339594_1794924959.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja07rk"
-    },
-    {
-      "flight_number": "NH111",
-      "registration": "JA784A",
-      "aircraft": "B77W",
-      "origin": "ORD",
-      "destination": "HND",
-      "route": "ORD ➔ HND",
-      "eta_time": "2027-01-02 19:36",
-      "arr_ts": 1798889796,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/443375_1797435862.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     },
     {
       "flight_number": "NH890",
@@ -48,10 +48,22 @@
       "origin": "SYD",
       "destination": "HND",
       "route": "SYD ➔ HND",
-      "eta_time": "2027-01-02 19:37",
-      "arr_ts": 1798889852,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/346684_1795178991.jpg?v=0",
+      "eta_time": "2027-01-02 19:35",
+      "arr_ts": 1798889750,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/903156_1796042189.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/ja894a"
+    },
+    {
+      "flight_number": "NH111",
+      "registration": "JA784A",
+      "aircraft": "B77W",
+      "origin": "ORD",
+      "destination": "HND",
+      "route": "ORD ➔ HND",
+      "eta_time": "2027-01-02 19:38",
+      "arr_ts": 1798889928,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/443375_1797435862.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
     },
     {
       "flight_number": "CI150",
@@ -60,8 +72,8 @@
       "origin": "TPE",
       "destination": "NGO",
       "route": "TPE ➔ NGO",
-      "eta_time": "2027-01-02 19:42",
-      "arr_ts": 1798890139,
+      "eta_time": "2027-01-02 19:40",
+      "arr_ts": 1798890003,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
@@ -76,6 +88,42 @@
       "arr_ts": 1798927500,
       "image_url": "https://t.plnspttrs.net/24009/2019667_bfc04fec87_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/zk-nze"
+    },
+    {
+      "flight_number": "K4206",
+      "registration": "N794CK",
+      "aircraft": "B77L",
+      "origin": "CVG",
+      "destination": "NRT",
+      "route": "CVG ➔ NRT",
+      "eta_time": "2027-01-03 06:48",
+      "arr_ts": 1798930130,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/654788_1793872918.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/n794ck"
+    },
+    {
+      "flight_number": "XJ638",
+      "registration": "HS-XTR",
+      "aircraft": "A333",
+      "origin": "DMK",
+      "destination": "NGO",
+      "route": "DMK ➔ NGO",
+      "eta_time": "2027-01-03 07:30",
+      "arr_ts": 1798932600,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-xtr"
+    },
+    {
+      "flight_number": "LH716",
+      "registration": "D-ABYT",
+      "aircraft": "B748",
+      "origin": "FRA",
+      "destination": "HND",
+      "route": "FRA ➔ HND",
+      "eta_time": "2027-01-03 09:45",
+      "arr_ts": 1798940700,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/683187_1794851731.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyt"
     }
   ],
   "airports": [
