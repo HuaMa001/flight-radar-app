@@ -1,22 +1,10 @@
 {
-  "generated_at": "2027-01-02T20:09:07+08:00",
-  "generated_at_text": "2027-01-02 20:09:07",
+  "generated_at": "2027-01-02T20:40:58+08:00",
+  "generated_at_text": "2027-01-02 20:40:58",
   "timezone": "Asia/Taipei",
   "monitor_count": 144,
   "arrival_count": 5,
   "flights": [
-    {
-      "flight_number": "NH111",
-      "registration": "JA784A",
-      "aircraft": "B77W",
-      "origin": "ORD",
-      "destination": "HND",
-      "route": "ORD ➔ HND",
-      "eta_time": "2027-01-02 20:10",
-      "arr_ts": 1798891800,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1145291_1795006005.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/ja784a"
-    },
     {
       "flight_number": "NZ95",
       "registration": "ZK-NZE",
@@ -24,8 +12,8 @@
       "origin": "AKL",
       "destination": "NRT",
       "route": "AKL ➔ NRT",
-      "eta_time": "2027-01-03 05:46",
-      "arr_ts": 1798926362,
+      "eta_time": "2027-01-03 05:44",
+      "arr_ts": 1798926274,
       "image_url": "https://t.plnspttrs.net/24009/2019667_bfc04fec87_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/zk-nze"
     },
@@ -37,7 +25,7 @@
       "destination": "NRT",
       "route": "CVG ➔ NRT",
       "eta_time": "2027-01-03 06:40",
-      "arr_ts": 1798929648,
+      "arr_ts": 1798929647,
       "image_url": "https://cdn.jetphotos.com/640cb/6/654788_1793872918.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n794ck"
     },
@@ -52,6 +40,18 @@
       "arr_ts": 1798932600,
       "image_url": "https://cdn.jetphotos.com/640cb/5/711738_1791625355.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/hs-xtr"
+    },
+    {
+      "flight_number": "LH716",
+      "registration": "D-ABYT",
+      "aircraft": "B748",
+      "origin": "FRA",
+      "destination": "HND",
+      "route": "FRA ➔ HND",
+      "eta_time": "2027-01-03 09:45",
+      "arr_ts": 1798940700,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/683187_1794851731.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/d-abyt"
     },
     {
       "flight_number": "CI100",
