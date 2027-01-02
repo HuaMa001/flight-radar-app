@@ -1,10 +1,22 @@
 {
-  "generated_at": "2027-01-02T12:05:14+08:00",
-  "generated_at_text": "2027-01-02 12:05:14",
+  "generated_at": "2027-01-02T13:09:57+08:00",
+  "generated_at_text": "2027-01-02 13:09:57",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 6,
+  "arrival_count": 10,
   "flights": [
+    {
+      "flight_number": "AE338",
+      "registration": "B-16858",
+      "aircraft": "AT76",
+      "origin": "MZG",
+      "destination": "KHH",
+      "route": "MZG ➔ KHH",
+      "eta_time": "2027-01-02 13:29",
+      "arr_ts": 1798867783,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/824123_1796300365.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16858"
+    },
     {
       "flight_number": "AE992",
       "registration": "B-18311",
@@ -12,8 +24,8 @@
       "origin": "XMN",
       "destination": "TPE",
       "route": "XMN ➔ TPE",
-      "eta_time": "2027-01-02 13:20",
-      "arr_ts": 1798867200,
+      "eta_time": "2027-01-02 13:40",
+      "arr_ts": 1798868433,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18311"
     },
@@ -24,8 +36,8 @@
       "origin": "ICN",
       "destination": "TPE",
       "route": "ICN ➔ TPE",
-      "eta_time": "2027-01-02 14:16",
-      "arr_ts": 1798870566,
+      "eta_time": "2027-01-02 14:20",
+      "arr_ts": 1798870822,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1757904_1795143431.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/n453pa"
     },
@@ -36,8 +48,8 @@
       "origin": "GMP",
       "destination": "KHH",
       "route": "GMP ➔ KHH",
-      "eta_time": "2027-01-02 14:21",
-      "arr_ts": 1798870894,
+      "eta_time": "2027-01-02 14:31",
+      "arr_ts": 1798871484,
       "image_url": "https://t.plnspttrs.net/38843/2015928_e272bdab53_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18101"
     },
@@ -48,10 +60,22 @@
       "origin": "KIX",
       "destination": "TPE",
       "route": "KIX ➔ TPE",
-      "eta_time": "2027-01-02 15:00",
-      "arr_ts": 1798873200,
+      "eta_time": "2027-01-02 14:58",
+      "arr_ts": 1798873132,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
+    },
+    {
+      "flight_number": "BR131",
+      "registration": "B-17812",
+      "aircraft": "B78X",
+      "origin": "KIX",
+      "destination": "TPE",
+      "route": "KIX ➔ TPE",
+      "eta_time": "2027-01-02 15:29",
+      "arr_ts": 1798874989,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-17812"
     },
     {
       "flight_number": "CI782",
@@ -60,10 +84,22 @@
       "origin": "SGN",
       "destination": "TPE",
       "route": "SGN ➔ TPE",
-      "eta_time": "2027-01-02 15:15",
-      "arr_ts": 1798874100,
+      "eta_time": "2027-01-02 15:40",
+      "arr_ts": 1798875609,
       "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
+    },
+    {
+      "flight_number": "JX801",
+      "registration": "B-58554",
+      "aircraft": "A35K",
+      "origin": "NRT",
+      "destination": "TPE",
+      "route": "NRT ➔ TPE",
+      "eta_time": "2027-01-02 16:50",
+      "arr_ts": 1798879800,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/758605_1794661907.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58554"
     },
     {
       "flight_number": "CI101",
@@ -76,6 +112,18 @@
       "arr_ts": 1798883100,
       "image_url": "https://t.plnspttrs.net/19927/2014651_eeb0ae2f43_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18916"
+    },
+    {
+      "flight_number": "JX1",
+      "registration": "B-58553",
+      "aircraft": "A35K",
+      "origin": "LAX",
+      "destination": "TPE",
+      "route": "LAX ➔ TPE",
+      "eta_time": "2027-01-03 05:30",
+      "arr_ts": 1798925400,
+      "image_url": "https://cdn.jetphotos.com/640cb/6/1582932_1794488619.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     }
   ]
 }
