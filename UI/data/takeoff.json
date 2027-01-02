@@ -1,36 +1,23 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-02T17:24:55+08:00",
-  "generated_at_text": "2027-01-02 17:24:55",
+  "generated_at": "2027-01-02T17:34:03+08:00",
+  "generated_at_text": "2027-01-02 17:34:03",
   "timezone": "Asia/Taipei",
   "monitor_count": 144,
-  "flight_count": 2,
+  "flight_count": 1,
   "flights": [
     {
       "direction": "takeoff",
-      "flight_number": "AE309",
-      "registration": "B-16858",
-      "aircraft": "AT76",
-      "origin": "KHH",
-      "destination": "KNH",
-      "route": "KHH ➔ KNH",
-      "event_time": "2027-01-02 17:15",
-      "event_ts": 1798881300,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/380124_1797347407.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-16858"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "CI150",
-      "registration": "B-18311",
-      "aircraft": "A333",
+      "flight_number": "5Y8577",
+      "registration": "N453PA",
+      "aircraft": "B744",
       "origin": "TPE",
-      "destination": "NGO",
-      "route": "TPE ➔ NGO",
-      "event_time": "2027-01-02 17:18",
-      "event_ts": 1798881480,
-      "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18311"
+      "destination": "ANC",
+      "route": "TPE ➔ ANC",
+      "event_time": "2027-01-02 17:32",
+      "event_ts": 1798882320,
+      "image_url": "https://cdn.jetphotos.com/640cb/5/1566301_1796633264.jpg?v=0",
+      "fr24_url": "https://www.flightradar24.com/N453PA"
     }
   ]
 }
