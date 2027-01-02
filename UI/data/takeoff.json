@@ -1,9 +1,9 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-02T14:24:53+08:00",
-  "generated_at_text": "2027-01-02 14:24:53",
+  "generated_at": "2027-01-02T14:34:21+08:00",
+  "generated_at_text": "2027-01-02 14:34:21",
   "timezone": "Asia/Taipei",
-  "monitor_count": 140,
+  "monitor_count": 143,
   "flight_count": 1,
   "flights": [
     {
