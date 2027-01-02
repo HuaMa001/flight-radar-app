@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-02T07:54:54+08:00",
-  "generated_at_text": "2027-01-02 07:54:54",
+  "generated_at": "2027-01-02T08:05:30+08:00",
+  "generated_at_text": "2027-01-02 08:05:30",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 5,
+  "flight_count": 4,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "CI781",
-      "registration": "B-18918",
-      "aircraft": "A359",
-      "origin": "TPE",
-      "destination": "SGN",
-      "route": "TPE ➔ SGN",
-      "event_time": "2027-01-02 08:03",
-      "event_ts": 1798848180,
-      "image_url": "https://t.plnspttrs.net/31625/2021956_c3f8909e99_280.jpg",
-      "fr24_url": "https://www.flightradar24.com/B-18918"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI156",
