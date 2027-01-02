@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-02T14:54:51+08:00",
-  "generated_at_text": "2027-01-02 14:54:51",
+  "generated_at": "2027-01-02T15:05:11+08:00",
+  "generated_at_text": "2027-01-02 15:05:11",
   "timezone": "Asia/Taipei",
-  "monitor_count": 143,
-  "flight_count": 3,
+  "monitor_count": 144,
+  "flight_count": 2,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "AE341",
-      "registration": "B-16858",
-      "aircraft": "AT76",
-      "origin": "KHH",
-      "destination": "MZG",
-      "route": "KHH ➔ MZG",
-      "event_time": "2027-01-02 14:45",
-      "event_ts": 1798872300,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/380124_1797347407.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-16858"
-    },
     {
       "direction": "takeoff",
       "flight_number": "CI176",
