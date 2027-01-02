@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T23:11:20+08:00",
-  "generated_at_text": "2027-01-02 23:11:20",
+  "generated_at": "2027-01-02T23:41:15+08:00",
+  "generated_at_text": "2027-01-02 23:41:15",
   "timezone": "Asia/Taipei",
   "monitor_count": 144,
   "arrival_count": 4,
@@ -12,8 +12,8 @@
       "origin": "SFO",
       "destination": "TPE",
       "route": "SFO ➔ TPE",
-      "eta_time": "2027-01-03 05:07",
-      "arr_ts": 1798924051,
+      "eta_time": "2027-01-03 05:09",
+      "arr_ts": 1798924197,
       "image_url": "https://cdn.jetphotos.com/640cb/6/1820751_1794915939.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16715"
     },
@@ -24,8 +24,8 @@
       "origin": "LAX",
       "destination": "TPE",
       "route": "LAX ➔ TPE",
-      "eta_time": "2027-01-03 05:36",
-      "arr_ts": 1798925794,
+      "eta_time": "2027-01-03 05:41",
+      "arr_ts": 1798926092,
       "image_url": "https://cdn.jetphotos.com/640cb/5/391502_1797140848.jpg?v=0",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-58553"
     },
