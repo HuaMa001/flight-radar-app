@@ -1,34 +1,10 @@
 {
-  "generated_at": "2027-01-02T10:10:20+08:00",
-  "generated_at_text": "2027-01-02 10:10:20",
+  "generated_at": "2027-01-02T11:10:01+08:00",
+  "generated_at_text": "2027-01-02 11:10:01",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "arrival_count": 6,
+  "arrival_count": 5,
   "flights": [
-    {
-      "flight_number": "AE366",
-      "registration": "B-16868",
-      "aircraft": "AT76",
-      "origin": "MZG",
-      "destination": "TSA",
-      "route": "MZG ➔ TSA",
-      "eta_time": "2027-01-02 10:37",
-      "arr_ts": 1798857464,
-      "image_url": "https://cdn.jetphotos.com/640cb/6/559296_1792391272.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16868"
-    },
-    {
-      "flight_number": "AE334",
-      "registration": "B-16858",
-      "aircraft": "AT76",
-      "origin": "MZG",
-      "destination": "KHH",
-      "route": "MZG ➔ KHH",
-      "eta_time": "2027-01-02 10:40",
-      "arr_ts": 1798857600,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/824123_1796300365.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-16858"
-    },
     {
       "flight_number": "AE992",
       "registration": "B-18311",
@@ -64,6 +40,18 @@
       "arr_ts": 1798873200,
       "image_url": "https://t.plnspttrs.net/03940/2016720_96a888f34c_280.jpg",
       "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18007"
+    },
+    {
+      "flight_number": "CI782",
+      "registration": "B-18918",
+      "aircraft": "A359",
+      "origin": "SGN",
+      "destination": "TPE",
+      "route": "SGN ➔ TPE",
+      "eta_time": "2027-01-02 15:15",
+      "arr_ts": 1798874100,
+      "image_url": "https://t.plnspttrs.net/27885/2006931_e6ce2042d6_280.jpg",
+      "fr24_url": "https://www.flightradar24.com/data/aircraft/b-18918"
     },
     {
       "flight_number": "CI101",
