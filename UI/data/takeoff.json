@@ -1,24 +1,11 @@
 {
   "direction": "takeoff",
-  "generated_at": "2027-01-02T08:55:01+08:00",
-  "generated_at_text": "2027-01-02 08:55:01",
+  "generated_at": "2027-01-02T09:05:12+08:00",
+  "generated_at_text": "2027-01-02 09:05:12",
   "timezone": "Asia/Taipei",
   "monitor_count": 137,
-  "flight_count": 4,
+  "flight_count": 2,
   "flights": [
-    {
-      "direction": "takeoff",
-      "flight_number": "AE333",
-      "registration": "B-16858",
-      "aircraft": "AT76",
-      "origin": "KHH",
-      "destination": "MZG",
-      "route": "KHH ➔ MZG",
-      "event_time": "2027-01-02 08:45",
-      "event_ts": 1798850700,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/380124_1797347407.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-16858"
-    },
     {
       "direction": "takeoff",
       "flight_number": "AE991",
@@ -27,23 +14,10 @@
       "origin": "TPE",
       "destination": "XMN",
       "route": "TPE ➔ XMN",
-      "event_time": "2027-01-02 08:52",
-      "event_ts": 1798851120,
+      "event_time": "2027-01-02 09:15",
+      "event_ts": 1798852500,
       "image_url": "https://t.plnspttrs.net/35721/1988019_d2767c7684_280.jpg",
       "fr24_url": "https://www.flightradar24.com/B-18311"
-    },
-    {
-      "direction": "takeoff",
-      "flight_number": "BR132",
-      "registration": "B-17812",
-      "aircraft": "B78X",
-      "origin": "TPE",
-      "destination": "KIX",
-      "route": "TPE ➔ KIX",
-      "event_time": "2027-01-02 08:59",
-      "event_ts": 1798851540,
-      "image_url": "https://cdn.jetphotos.com/640cb/5/1058898_1794807117.jpg?v=0",
-      "fr24_url": "https://www.flightradar24.com/B-17812"
     },
     {
       "direction": "takeoff",
